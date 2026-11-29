@@ -15,6 +15,10 @@ export const site = {
   lastReviewed: "2026-11-16",
   /** Date the exchange pages were last edited (ISO): visible "updated" line, dateModified, sitemap lastmod. Facts keep lastReviewed. */
   pagesUpdated: "2026-11-26",
+  /** Date of the last edit that touched every page (ISO; 2026-11-26: new titles and descriptions, URLs with trailing slash). dateModified and sitemap lastmod of all pages except the exchange pages. */
+  allPagesUpdated: "2026-11-26",
+  /** Day the translated pages went live (ISO, fixed): datePublished of every page that is not English. */
+  translationsPublished: "2026-11-17",
   /** Snapshot date of the CoinMarketCap market data shown on the pages. */
   marketDataDate: "2026-10-11",
   contactEmail: "hello@referral-code.org",

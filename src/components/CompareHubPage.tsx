@@ -100,7 +100,7 @@ export function CompareHubPage({ locale }: { locale: Locale }) {
             inLanguage: localeInfo[locale].htmlLang,
             ...translationOfLd(locale, comparePath),
             isPartOf: { "@id": absoluteUrl("/#website") },
-            dateModified: site.lastReviewed,
+            dateModified: site.allPagesUpdated,
             mainEntity: { "@id": absoluteUrl(`${path}#comparisons`) },
           },
           breadcrumbLd(crumbs),

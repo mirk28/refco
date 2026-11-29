@@ -46,7 +46,7 @@ export function versusMetadata({ a, b }: Pair, locale: Locale): Metadata {
       title,
       description,
       url: path,
-      modifiedTime: site.lastReviewed,
+      modifiedTime: site.allPagesUpdated,
       ...(locale === "en" ? { images: shareImages(path, title) } : { locale: localeInfo[locale].ogLocale }),
     },
     twitter: { card: "summary_large_image", title, description, ...(locale === "en" ? { images: shareImages(path, title) } : {}) },

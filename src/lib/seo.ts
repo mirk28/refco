@@ -102,15 +102,15 @@ export function homePageLd(locale: Locale, title: string, description: string) {
     inLanguage: localeInfo[locale].htmlLang,
     isPartOf: { "@id": websiteId },
     publisher: { "@id": orgId },
-    dateModified: site.lastReviewed,
+    dateModified: site.allPagesUpdated,
   };
 }
 
 /** A translated page names the English page it was translated from. */
 export const translationOfLd = (locale: Locale, englishPath: string) =>
   locale === "en" ? {} : { translationOfWork: { "@id": `${absoluteUrl(englishPath)}#webpage` } };
-/** A translated page counts as published on the day of the last review. */
-export const publishedOn = (locale: Locale, englishDate: string) => (locale === "en" ? englishDate : site.lastReviewed);
+/** A translated page was published on the day the translations went live (fixed date, does not move with reviews). */
+export const publishedOn = (locale: Locale, englishDate: string) => (locale === "en" ? englishDate : site.translationsPublished);
 
 export function exchangePageLd(e: Exchange, title: string, description: string, locale: Locale = "en") {
   const t = getDictionary(locale).exchange;
@@ -126,7 +126,7 @@ export function exchangePageLd(e: Exchange, title: string, description: string, 
     ...(locale === "en" ? {} : { translationOfWork: { "@id": `${absoluteUrl(exchangePath(e.slug))}#webpage` } }),
     isPartOf: { "@id": websiteId },
     publisher: { "@id": orgId },
-    datePublished: locale === "en" ? "2026-10-11" : site.lastReviewed,
+    datePublished: publishedOn(locale, "2026-10-11"),
     dateModified: site.pagesUpdated,
     lastReviewed: site.lastReviewed,
     reviewedBy: { "@id": orgId },
@@ -218,7 +218,7 @@ export function alternativesPageLd(
     isPartOf: { "@id": websiteId },
     publisher: { "@id": orgId },
     datePublished: publishedOn(locale, "2026-11-16"),
-    dateModified: site.lastReviewed,
+    dateModified: site.allPagesUpdated,
     lastReviewed: site.lastReviewed,
     reviewedBy: { "@id": orgId },
     primaryImageOfPage: { "@type": "ImageObject", url: `${url}opengraph-image/` },
@@ -308,7 +308,7 @@ export function versusPageLd(
     isPartOf: { "@id": websiteId },
     publisher: { "@id": orgId },
     datePublished: publishedOn(locale, "2026-11-16"),
-    dateModified: site.lastReviewed,
+    dateModified: site.allPagesUpdated,
     lastReviewed: site.lastReviewed,
     reviewedBy: { "@id": orgId },
     primaryImageOfPage: { "@type": "ImageObject", url: `${url}opengraph-image/` },

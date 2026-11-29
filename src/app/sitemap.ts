@@ -46,7 +46,7 @@ const rows: Row[] = [
 
 /** The English pages first, then the same pages of every other language. Each entry names all its language versions (hreflang). */
 export default function sitemap(): MetadataRoute.Sitemap {
-  const lastModified = new Date(`${site.lastReviewed}T00:00:00Z`);
+  const lastModified = new Date(`${site.allPagesUpdated}T00:00:00Z`);
   return locales.flatMap((locale) =>
     rows.map((row) => ({
       url: absoluteUrl(row.path(locale)),
