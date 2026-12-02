@@ -81,6 +81,13 @@ function fields(x, english) {
   (english ? x.extraFees.map((f) => f.market) : x.extraFeeMarkets).forEach((m, i) => add(`extraFeeMarkets[${i}]`, m));
   (english ? x.sources.map((src) => src.label) : x.sourceLabels).forEach((l, i) => add(`sourceLabels[${i}]`, l));
   if (x.guides) for (const k of ["heading", "intro", "linkLabel"]) add(`guides.${k}`, x.guides[k]);
+  if (x.firstTrade) {
+    for (const k of ["heading", "intro", "note"]) add(`firstTrade.${k}`, x.firstTrade[k]);
+    x.firstTrade.steps.forEach((st, i) => {
+      add(`firstTrade.steps[${i}].title`, st.title);
+      add(`firstTrade.steps[${i}].text`, st.text);
+    });
+  }
   for (const k of ["feeDiscount", "bonusHeadline", "benefitNote", "headquarters", "regulation", "users", "assets", "maxLeverage", "feeNote", "tagline", "quickAnswer", "signupTip", "safety", "restricted"])
     add(k, x[k]);
   for (const k of ["referralCovers", "benefits", "products", "about", "pros", "cons", "bestFor"]) x[k].forEach((v, i) => add(`${k}[${i}]`, v));

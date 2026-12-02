@@ -14,7 +14,7 @@ export const site = {
   /** Date the facts on the site were last reviewed (ISO). Update whenever you re-check data. */
   lastReviewed: "2026-11-16",
   /** Date the exchange pages were last edited (ISO): visible "updated" line, dateModified, sitemap lastmod. Facts keep lastReviewed. */
-  pagesUpdated: "2026-11-26",
+  pagesUpdated: "2026-12-02",
   /** Date of the last edit that touched every page (ISO; 2026-11-26: new titles and descriptions, URLs with trailing slash). dateModified and sitemap lastmod of all pages except the exchange pages. */
   allPagesUpdated: "2026-11-26",
   /** Day the translated pages went live (ISO, fixed): datePublished of every page that is not English. */

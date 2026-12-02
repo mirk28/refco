@@ -5,20 +5,20 @@ export const binance: Exchange = {
   slug: "binance",
   name: "Binance",
   homepage: "https://www.binance.com/",
-  affiliateUrl: "https://www.binance.com/register?ref=REFCO888",
-  referralCode: "REFCO888",
+  affiliateUrl: "https://www.binance.com/register?ref=TOPBINANCE",
+  referralCode: "TOPBINANCE",
   referral: {
     codeName: "Referral ID",
     whereShort: "“Referral ID (Optional)” field on the last step of registration",
     apply:
       "Enter it in the “Referral ID (Optional)” field on the last step of registration, or open the sign-up link on this page, which fills it in for you.",
     whereToEnter:
-      "Binance asks for the referral code on the last step of registration – after you have confirmed your email address or phone number and set a password – both on the website and in the app. If you arrive through a referral link, Binance fills the code in for you and shows a green tick with “Linked” next to it. Otherwise type REFCO888 into the “Referral ID (Optional)” field. The step is optional and can be skipped.",
+      "Binance asks for the referral code on the last step of registration – after you have confirmed your email address or phone number and set a password – both on the website and in the app. If you arrive through a referral link, Binance fills the code in for you and shows a green tick with “Linked” next to it. Otherwise type TOPBINANCE into the “Referral ID (Optional)” field. The step is optional and can be skipped.",
     afterSignupShort: "Yes – within 30 days, before any deposit or trade",
     afterSignup:
       "Yes, under conditions. Binance lets you bind a missing referral code on its referral binding page (binance.com/en/activity/referral/bind-ref) if your account is less than 30 days old, has no deposit or trading activity, has no referral yet and is a main account, if your identity verification was not used on another account in the past 180 days, and if the account is not flagged for wash trading. Once a referral is linked, Binance states that it cannot be changed or removed.",
     inviteeReward:
-      "REFCO888 is a Binance Referral Pro code. In Pro mode the invited user receives a share of their own trading fees back, paid in USDC, if the referrer has chosen to share commission – Binance shows the rate that applies during sign-up. Separately from the code, Binance gives every verified new user beginner tasks worth up to 100 USD in trading-fee rebate vouchers.",
+      "TOPBINANCE is a Binance Referral Pro code. In Pro mode the invited user receives a share of their own trading fees back, paid in USDC. With TOPBINANCE that share is 20% of Spot and 10% of Futures fees – Binance's sign-up page for the code shows “up to 20% trading fee rebates”. Separately from the code, Binance gives every verified new user beginner tasks worth up to 100 USD in trading-fee rebate vouchers.",
     guide: [
       "Binance runs two referral modes, and a new user can only be in one of them. Links of the form binance.com/register?ref=… – like the one on this page – belong to Referral Pro: the referrer earns a commission on your trading fees and can pass part of it back to you as a rebate in USDC. The other mode, Referral Lite, works with trading-fee rebate vouchers for small first purchases and trades; Binance does not issue those vouchers under a Pro code.",
       "One Pro referral covers Spot, Margin and Futures. When you later open a Futures account, Binance shows a second, optional “Futures Referral ID” field. It only accepts a code from the same referrer who invited your main account, so you cannot combine two different inviters.",
@@ -30,7 +30,7 @@ export const binance: Exchange = {
     steps: [
       {
         title: "Open the Binance registration page",
-        text: "Use the sign-up button on this page. It opens accounts.binance.com with the referral attached – Binance shows the code REFCO888 next to the form.",
+        text: "Use the sign-up button on this page. It opens accounts.binance.com with the referral attached – Binance shows the code TOPBINANCE next to the form.",
       },
       {
         title: "Enter your email address or phone number",
@@ -46,7 +46,7 @@ export const binance: Exchange = {
       },
       {
         title: "Check the referral code",
-        text: "On the last step the Referral ID should already be filled in, with a green tick and “Linked”. If the field is empty, enter REFCO888 – or skip it if you do not want a referral.",
+        text: "On the last step the Referral ID should already be filled in, with a green tick and “Linked”. If the field is empty, enter TOPBINANCE – or skip it if you do not want a referral.",
       },
       {
         title: "Verify your identity",
@@ -86,12 +86,12 @@ export const binance: Exchange = {
     src: "/video/binance-referral-code-guide.mp4",
     poster: "/video/binance-referral-code-guide.jpg",
     captions: "/video/binance-referral-code-guide.en.vtt",
-    title: "Binance referral code REFCO888: how to enter it and what it gives you",
+    title: "Binance referral code TOPBINANCE: how to enter it and what it gives you",
     description:
-      "Step-by-step video: where the Referral ID field is in Binance registration, what the REFCO888 Referral Pro code gives you, and three mistakes that cost you the referral.",
-    duration: "PT1M52S",
-    uploadDate: "2026-11-26",
-    transcript: "A referral code on Binance only works if you enter it at the right moment. Here are the four steps, and then the three mistakes that make a code count for nothing. First, on binance.com, choose register and enter your email or phone number. Confirm it is you with the 6-digit code Binance sends. Choose a password with at least eight characters, a number and an uppercase letter. Now the final screen. Find the optional field called Referral ID and type REFCO888, spelled R-E-F-C-O-8-8-8. If you used the sign-up link on referral-code.org, the field is already filled in for you. So why use a code at all? First, REFCO888 is a Referral Pro code, so you get part of your own trading fees back, paid in USDC. Binance shows your exact rate on the sign-up page. Second, one code covers spot, margin and futures. Third, it costs you nothing. Your fee rate stays the same, and the rebate comes back on top. Mistake one. Depositing before the code is linked. After your first deposit or trade, a code can no longer be added. Mistake two. Typing a different code into the Futures Referral ID field. It only accepts the code from whoever referred your main account. Mistake three. Not checking your region. Since July 2026, users registered in EEA countries cannot take part in the referral programme. The code is REFCO888. The full rules and answers are on referral-code.org.",
+      "Step-by-step video: where the Referral ID field is in Binance registration, what the TOPBINANCE Referral Pro code gives you (20% of Spot and 10% of Futures fees back), and three mistakes that cost you the referral.",
+    duration: "PT1M49S",
+    uploadDate: "2026-12-02",
+    transcript: "A referral code on Binance only works if you enter it at the right moment. Here are the four steps, and then the three mistakes that make a code count for nothing. First, on binance.com, choose register and enter your email or phone number. Confirm it is you with the 6-digit code Binance sends. Choose a password with at least eight characters, a number and an uppercase letter. Now the final screen. Find the optional field called Referral ID and type TOPBINANCE, spelled T-O-P-B-I-N-A-N-C-E. If you used the sign-up link on referral-code.org, the field is already filled in for you. So why use a code at all? First, TOPBINANCE is a Referral Pro code, so 20% of your spot fees and 10% of your futures fees come back to you, paid in USDC. Second, one code covers spot, margin and futures. Third, it costs you nothing. Your fee rate stays the same, and the rebate comes back on top. Mistake one. Depositing before the code is linked. After your first deposit or trade, a code can no longer be added. Mistake two. Typing a different code into the Futures Referral ID field. It only accepts the code from whoever referred your main account. Mistake three. Not checking your region. Since July 2026, users registered in EEA countries cannot take part in the referral programme. The code is TOPBINANCE. The full rules and answers are on referral-code.org.",
   },
   guides: {
     heading: "Guides on Binance Square",
@@ -164,7 +164,7 @@ export const binance: Exchange = {
   market: { rank: 1, openInterestBn: 34.09, volume24hBn: 27.59, markets: 819 },
   tagline: "The deepest liquidity in crypto derivatives",
   quickAnswer:
-    "The Binance referral code is REFCO888. Binance asks for it on the last step of registration; through the button on this page it is filled in automatically. One code covers Spot, Margin and Futures. If you forgot it, Binance lets you bind a code within 30 days of registration as long as you have not deposited or traded. Verified new users can also earn up to 100 USD in trading-fee rebate vouchers.",
+    "The Binance referral code is TOPBINANCE. Binance asks for it on the last step of registration; through the button on this page it is filled in automatically. One code covers Spot, Margin and Futures. If you forgot it, Binance lets you bind a code within 30 days of registration as long as you have not deposited or traded. Verified new users can also earn up to 100 USD in trading-fee rebate vouchers.",
   about: [
     "Binance launched in July 2017 and, by its own account, became the largest crypto exchange in the world within 180 days. Today it reports more than 320 million registered users in over 180 countries and lists more than 600 cryptocurrencies. In derivatives it is the clear number one: on our market-data date it held more open interest than the next three exchanges on CoinMarketCap's derivatives ranking combined. For traders that matters, because deep order books mean tighter spreads and less slippage on large orders.",
     "One login gives access to spot and margin trading, USDⓈ-margined and coin-margined futures, options, trading bots and copy trading, plus Earn and Launchpool. Leverage on USDⓈ-M futures goes up to 150x on the BTCUSDT and ETHUSDT perpetuals for positions of up to 300,000 USDT; coin-margined contracts go up to 125x. New futures accounts cannot use more than 20x during their first 30 days.",
@@ -188,6 +188,19 @@ export const binance: Exchange = {
     "EEA residents have been excluded from the referral programme since July 2026",
   ],
   bestFor: ["Active futures traders who need deep liquidity", "Traders who want one platform for everything", "High-volume users who benefit from VIP tiers"],
+  firstTrade: {
+    heading: "Deposited but no rebate yet? Make your first trade",
+    intro:
+      "The TOPBINANCE rebate is a share of the trading fees you pay. A deposit on its own pays no fee, so nothing comes back until your first trade – and many new users stop right after depositing.",
+    steps: [
+      { title: "Open Spot trading", text: "In the app tap Trade, on the website open Trade → Spot, and choose a pair such as BTC/USDT." },
+      { title: "Place a small order", text: "Buy a small amount with a market order, or with a limit order, which pays the lower maker fee. The order form shows the smallest amount Binance accepts for the pair." },
+      { title: "Pay the fee in BNB", text: "With BNB in your Spot wallet and BNB fee payment turned on, the spot fee is 25% lower – the TOPBINANCE rebate comes on top." },
+      { title: "Find the rebate", text: "Binance pays it in USDC into your Spot wallet; your trade history shows what each trade cost in fees." },
+      { title: "Check the welcome tasks", text: "Open the Rewards Hub in the app: several beginner tasks are trading tasks with a deadline, so look at them right after your first deposit." },
+    ],
+    note: "Only trade money you can afford to lose. The rebate lowers your fees; it does not protect you from price losses.",
+  },
   signupTip:
     "Finish identity verification straight away: Binance does not let new accounts deposit or trade without it, and the welcome tasks are only issued once you are verified.",
   safety:
@@ -197,13 +210,13 @@ export const binance: Exchange = {
   faqs: [
     {
       topic: "referral",
-      q: "Is REFCO888 a working Binance referral code?",
-      a: "Yes. On 16 November 2026 the link binance.com/register?ref=REFCO888 opened Binance's own registration page, which displayed the code REFCO888 next to the sign-up form.",
+      q: "Is TOPBINANCE a working Binance referral code?",
+      a: "Yes. On 2 December 2026 the link binance.com/register?ref=TOPBINANCE opened Binance's own registration page, which displayed the code TOPBINANCE next to the sign-up form together with “up to 20% trading fee rebates”.",
     },
     {
       topic: "referral",
       q: "What is the difference between Binance Referral Pro and Referral Lite?",
-      a: "They are two separate modes, and a new user can only be in one. In Referral Pro the referrer earns commission on your trading fees and may share part of it with you as a rebate paid in USDC. In Referral Lite both sides receive trading-fee rebate vouchers for completing small first-purchase and first-trade tasks. REFCO888 is a Referral Pro code, so the Lite vouchers do not apply.",
+      a: "They are two separate modes, and a new user can only be in one. In Referral Pro the referrer earns commission on your trading fees and may share part of it with you as a rebate paid in USDC. In Referral Lite both sides receive trading-fee rebate vouchers for completing small first-purchase and first-trade tasks. TOPBINANCE is a Referral Pro code, so the Lite vouchers do not apply.",
     },
     {
       topic: "referral",

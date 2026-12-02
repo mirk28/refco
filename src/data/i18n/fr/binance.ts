@@ -7,12 +7,12 @@ export const binance: ExchangeText = {
     apply:
       "Saisissez-le dans le champ “Referral ID (Optional)” à la dernière étape de l'inscription, ou ouvrez le lien d'inscription de cette page, qui le renseigne à votre place.",
     whereToEnter:
-      "Sur le site comme dans l'application, Binance demande le code de parrainage à la dernière étape de l'inscription, une fois que vous avez confirmé votre adresse e-mail ou votre numéro de téléphone et défini un mot de passe. Si vous arrivez par un lien de parrainage, Binance renseigne le code à votre place et affiche à côté une coche verte avec “Linked”. Sinon, saisissez REFCO888 dans le champ “Referral ID (Optional)”. Cette étape est facultative : vous pouvez la passer.",
+      "Sur le site comme dans l'application, Binance demande le code de parrainage à la dernière étape de l'inscription, une fois que vous avez confirmé votre adresse e-mail ou votre numéro de téléphone et défini un mot de passe. Si vous arrivez par un lien de parrainage, Binance renseigne le code à votre place et affiche à côté une coche verte avec “Linked”. Sinon, saisissez TOPBINANCE dans le champ “Referral ID (Optional)”. Cette étape est facultative : vous pouvez la passer.",
     afterSignupShort: "Oui – dans les 30 jours, avant tout dépôt ou trade",
     afterSignup:
       "Oui, sous conditions. Binance permet de lier un code de parrainage manquant sur sa page dédiée (binance.com/en/activity/referral/bind-ref) si votre compte a moins de 30 jours, n'a enregistré ni dépôt ni activité de trading, n'est encore rattaché à aucun parrain et est un compte principal, si votre vérification d'identité n'a pas servi pour un autre compte au cours des 180 derniers jours et si le compte n'est pas signalé pour du wash trading. Selon Binance, un parrainage lié ne peut ensuite être ni modifié ni supprimé.",
     inviteeReward:
-      "REFCO888 est un code Binance Referral Pro. En mode Pro, le filleul récupère une partie de ses propres frais de trading, versée en USDC, si le parrain a choisi de partager sa commission : Binance affiche le taux applicable lors de l'inscription. Indépendamment du code, Binance propose à chaque nouvel utilisateur vérifié des tâches pour débutants qui rapportent jusqu'à 100 USD de bons de remise sur les frais de trading.",
+      "TOPBINANCE est un code Binance Referral Pro. En mode Pro, le filleul récupère une partie de ses propres frais de trading, versée en USDC. Avec TOPBINANCE, cette part est de 20 % des frais Spot et de 10 % des frais Futures – la page d'inscription de Binance pour ce code affiche “up to 20% trading fee rebates”. Indépendamment du code, Binance propose à chaque nouvel utilisateur vérifié des tâches pour débutants qui rapportent jusqu'à 100 USD de bons de remise sur les frais de trading.",
     guide: [
       "Binance fonctionne avec deux modes de parrainage, et un nouvel utilisateur ne peut relever que de l'un d'eux. Les liens de la forme binance.com/register?ref=…, comme celui de cette page, relèvent de Referral Pro : le parrain touche une commission sur vos frais de trading et peut vous en reverser une partie sous forme de remise en USDC. L'autre mode, Referral Lite, repose sur des bons de remise sur les frais de trading pour de petits premiers achats et premiers trades ; Binance n'émet pas ces bons avec un code Pro.",
       "Un seul parrainage Pro couvre le spot, la marge et les futures. Si vous ouvrez plus tard un compte Futures, Binance affiche un second champ facultatif, “Futures Referral ID”. Il n'accepte que le code du parrain qui a invité votre compte principal : impossible, donc, de combiner deux parrains différents.",
@@ -24,7 +24,7 @@ export const binance: ExchangeText = {
     steps: [
       {
         title: "Ouvrez la page d'inscription de Binance",
-        text: "Utilisez le bouton d'inscription de cette page. Il ouvre accounts.binance.com avec le parrainage déjà rattaché : Binance affiche le code REFCO888 à côté du formulaire.",
+        text: "Utilisez le bouton d'inscription de cette page. Il ouvre accounts.binance.com avec le parrainage déjà rattaché : Binance affiche le code TOPBINANCE à côté du formulaire.",
       },
       {
         title: "Saisissez votre adresse e-mail ou votre numéro de téléphone",
@@ -40,7 +40,7 @@ export const binance: ExchangeText = {
       },
       {
         title: "Contrôlez le code de parrainage",
-        text: "À la dernière étape, le champ Referral ID devrait déjà être rempli, avec une coche verte et “Linked”. Si le champ est vide, saisissez REFCO888, ou passez l'étape si vous ne souhaitez pas de parrainage.",
+        text: "À la dernière étape, le champ Referral ID devrait déjà être rempli, avec une coche verte et “Linked”. Si le champ est vide, saisissez TOPBINANCE, ou passez l'étape si vous ne souhaitez pas de parrainage.",
       },
       {
         title: "Vérifiez votre identité",
@@ -105,7 +105,7 @@ export const binance: ExchangeText = {
   products: ["Spot", "Marge", "Futures USDⓈ-M et COIN-M", "Options", "Copy trading", "Bots de trading", "Earn et Launchpool"],
   tagline: "La liquidité la plus profonde sur les dérivés crypto",
   quickAnswer:
-    "Le code de parrainage Binance est REFCO888. Binance le demande à la dernière étape de l'inscription ; le bouton de cette page le renseigne automatiquement. Un seul code couvre le spot, la marge et les futures. Si vous l'avez oublié, Binance permet de lier un code dans les 30 jours suivant l'inscription, tant que vous n'avez ni déposé ni tradé. Les nouveaux utilisateurs vérifiés peuvent aussi obtenir jusqu'à 100 USD de bons de remise sur les frais de trading.",
+    "Le code de parrainage Binance est TOPBINANCE. Binance le demande à la dernière étape de l'inscription ; le bouton de cette page le renseigne automatiquement. Un seul code couvre le spot, la marge et les futures. Si vous l'avez oublié, Binance permet de lier un code dans les 30 jours suivant l'inscription, tant que vous n'avez ni déposé ni tradé. Les nouveaux utilisateurs vérifiés peuvent aussi obtenir jusqu'à 100 USD de bons de remise sur les frais de trading.",
   about: [
     "Binance a vu le jour en juillet 2017 et, selon ses propres dires, est devenue en 180 jours la plus grande plateforme crypto au monde. Elle revendique aujourd'hui plus de 320 millions d'utilisateurs inscrits dans plus de 180 pays et liste plus de 600 cryptomonnaies. Sur les produits dérivés, elle est nettement numéro un : à la date de nos données de marché, son open interest (intérêt ouvert) dépassait celui des trois plateformes suivantes du classement des dérivés de CoinMarketCap réunies. Pour les traders, ce n'est pas un détail : des carnets d'ordres profonds signifient des spreads plus serrés et moins de slippage sur les gros ordres.",
     "Un seul identifiant donne accès au trading spot et sur marge, aux futures (contrats à terme) à marge en USDⓈ et à marge en crypto, aux options, aux bots de trading et au copy trading, ainsi qu'à Earn et Launchpool. Sur les futures USDⓈ-M, l'effet de levier monte jusqu'à 150x sur les contrats perpétuels BTCUSDT et ETHUSDT, pour des positions allant jusqu'à 300 000 USDT ; les contrats à marge en crypto vont jusqu'à 125x. Les nouveaux comptes futures ne peuvent pas dépasser 20x pendant leurs 30 premiers jours.",
@@ -133,6 +133,19 @@ export const binance: ExchangeText = {
     "Traders qui veulent une seule plateforme pour tout",
     "Utilisateurs à fort volume qui profitent des niveaux VIP",
   ],
+  firstTrade: {
+    heading: "Dépôt fait, mais toujours pas de remise ? Passez votre premier trade",
+    intro:
+      "La remise TOPBINANCE correspond à une partie des frais de trading que vous payez. Un dépôt seul ne vous coûte pas de frais : rien ne vous revient donc avant votre premier trade – et beaucoup de nouveaux utilisateurs s'arrêtent juste après leur dépôt.",
+    steps: [
+      { title: "Ouvrez le trading Spot", text: "Dans l'application, touchez Trade ; sur le site, ouvrez Trade → Spot, puis choisissez une paire comme BTC/USDT." },
+      { title: "Passez un petit ordre", text: "Achetez un petit montant avec un ordre au marché, ou avec un ordre à cours limité, qui paie les frais maker, plus bas. Le formulaire d'ordre indique le montant minimum que Binance accepte pour la paire." },
+      { title: "Payez les frais en BNB", text: "Avec du BNB dans votre portefeuille Spot et le paiement des frais en BNB activé, les frais spot baissent de 25 % – la remise TOPBINANCE s'y ajoute." },
+      { title: "Retrouvez la remise", text: "Binance la verse en USDC sur votre portefeuille Spot ; votre historique de trades indique les frais payés pour chaque trade." },
+      { title: "Consultez les tâches de bienvenue", text: "Ouvrez le Rewards Hub dans l'application : plusieurs tâches pour débutants sont des tâches de trading avec une date limite, regardez-les donc dès votre premier dépôt." },
+    ],
+    note: "Ne tradez que de l'argent que vous pouvez vous permettre de perdre. La remise réduit vos frais ; elle ne vous protège pas des pertes liées aux variations de prix.",
+  },
   signupTip:
     "Terminez la vérification d'identité tout de suite : Binance ne laisse pas les nouveaux comptes déposer ni trader sans elle, et n'attribue les tâches de bienvenue qu'une fois votre compte vérifié.",
   safety:
@@ -142,13 +155,13 @@ export const binance: ExchangeText = {
   faqs: [
     {
       topic: "referral",
-      q: "Le code de parrainage Binance REFCO888 fonctionne-t-il ?",
-      a: "Oui. Le 16 novembre 2026, le lien binance.com/register?ref=REFCO888 ouvrait la page d'inscription officielle de Binance, qui affichait le code REFCO888 à côté du formulaire d'inscription.",
+      q: "Le code de parrainage Binance TOPBINANCE fonctionne-t-il ?",
+      a: "Oui. Le 2 décembre 2026, le lien binance.com/register?ref=TOPBINANCE ouvrait la page d'inscription officielle de Binance, qui affichait le code TOPBINANCE à côté du formulaire d'inscription, avec la mention “up to 20% trading fee rebates”.",
     },
     {
       topic: "referral",
       q: "Quelle est la différence entre Binance Referral Pro et Referral Lite ?",
-      a: "Ce sont deux modes distincts, et un nouvel utilisateur ne peut relever que de l'un d'eux. Avec Referral Pro, le parrain touche une commission sur vos frais de trading et peut vous en reverser une partie sous forme de remise payée en USDC. Avec Referral Lite, parrain et filleul reçoivent des bons de remise sur les frais de trading pour l'accomplissement de petites tâches liées au premier achat et au premier trade. REFCO888 est un code Referral Pro : les bons Lite ne s'appliquent donc pas.",
+      a: "Ce sont deux modes distincts, et un nouvel utilisateur ne peut relever que de l'un d'eux. Avec Referral Pro, le parrain touche une commission sur vos frais de trading et peut vous en reverser une partie sous forme de remise payée en USDC. Avec Referral Lite, parrain et filleul reçoivent des bons de remise sur les frais de trading pour l'accomplissement de petites tâches liées au premier achat et au premier trade. TOPBINANCE est un code Referral Pro : les bons Lite ne s'appliquent donc pas.",
     },
     {
       topic: "referral",

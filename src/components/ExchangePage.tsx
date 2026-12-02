@@ -105,7 +105,11 @@ export function ExchangePage({ exchange: e, locale = "en" }: { exchange: Exchang
   const guides = e.guides;
   // The guides block is optional; when present it sits between the FAQ and the sources.
   const tocItems = tocOrder.flatMap((id): (readonly [string, string])[] =>
-    guides && id === "sources" ? [["guides", guides.heading], [id, t.toc[id]]] : [[id, t.toc[id]]],
+    guides && id === "sources"
+      ? [["guides", guides.heading], [id, t.toc[id]]]
+      : e.firstTrade && id === "how-to"
+        ? [[id, t.toc[id]], ["first-trade", e.firstTrade.heading]]
+        : [[id, t.toc[id]]],
   );
   const codeFacts = t.codeFacts(e, reviewed);
   const interfaceNote = t.interfaceNote(e);
@@ -348,6 +352,26 @@ export function ExchangePage({ exchange: e, locale = "en" }: { exchange: Exchang
                 <CtaLink exchange={e}>{t.startRegistration(e)}</CtaLink>
               </p>
             </section>
+
+            {e.firstTrade ? (
+              <section id="first-trade" aria-labelledby="h-first-trade">
+                <h2 id="h-first-trade">{e.firstTrade.heading}</h2>
+                <p>{e.firstTrade.intro}</p>
+                <ol className="how">
+                  {e.firstTrade.steps.map((s) => (
+                    <li key={s.title}>
+                      <div>
+                        <strong>{s.title}</strong>
+                        {s.text}
+                      </div>
+                    </li>
+                  ))}
+                </ol>
+                <p className="small muted" style={{ marginTop: 14 }}>
+                  {e.firstTrade.note}
+                </p>
+              </section>
+            ) : null}
 
             <section id="verification" aria-labelledby="h-kyc">
               <h2 id="h-kyc">{t.kycTitle(e)}</h2>

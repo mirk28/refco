@@ -7,12 +7,12 @@ export const binance: ExchangeText = {
     apply:
       "Uweke kwenye sehemu ya “Referral ID (Optional)” katika hatua ya mwisho ya usajili, au fungua kiungo cha usajili kilicho kwenye ukurasa huu, ambacho hukujazia msimbo moja kwa moja.",
     whereToEnter:
-      "Binance inaomba msimbo wa rufaa katika hatua ya mwisho ya usajili – baada ya kuthibitisha barua pepe au namba yako ya simu na kuweka nenosiri – kwenye tovuti na pia kwenye app. Ukifika kupitia kiungo cha rufaa, Binance inakujazia msimbo yenyewe na kuonyesha alama ya vema ya kijani yenye “Linked” kando yake. Vinginevyo, andika REFCO888 kwenye sehemu ya “Referral ID (Optional)”. Hatua hii ni ya hiari na unaweza kuiruka.",
+      "Binance inaomba msimbo wa rufaa katika hatua ya mwisho ya usajili – baada ya kuthibitisha barua pepe au namba yako ya simu na kuweka nenosiri – kwenye tovuti na pia kwenye app. Ukifika kupitia kiungo cha rufaa, Binance inakujazia msimbo yenyewe na kuonyesha alama ya vema ya kijani yenye “Linked” kando yake. Vinginevyo, andika TOPBINANCE kwenye sehemu ya “Referral ID (Optional)”. Hatua hii ni ya hiari na unaweza kuiruka.",
     afterSignupShort: "Ndiyo – ndani ya siku 30, kabla ya kuweka pesa au kufanya biashara yoyote",
     afterSignup:
       "Ndiyo, kwa masharti. Binance inakuruhusu kuunganisha msimbo wa rufaa uliokosekana kwenye ukurasa wake wa kuunganisha rufaa (binance.com/en/activity/referral/bind-ref) ikiwa akaunti yako ina umri wa chini ya siku 30, haina amana wala shughuli yoyote ya biashara, bado haina rufaa na ni akaunti kuu; ikiwa uthibitishaji wa utambulisho wako haukutumika kwenye akaunti nyingine katika siku 180 zilizopita; na ikiwa akaunti haijawekewa alama ya wash trading. Rufaa ikishaunganishwa, Binance inasema haiwezi kubadilishwa wala kuondolewa.",
     inviteeReward:
-      "REFCO888 ni msimbo wa Binance Referral Pro. Katika njia ya Pro, mwalikwa hurudishiwa sehemu ya ada zake mwenyewe za biashara, ikilipwa kwa USDC, ikiwa mwalikaji amechagua kugawana kamisheni yake – Binance inaonyesha kiwango kinachohusika wakati wa usajili. Mbali na msimbo huu, Binance inampa kila mtumiaji mpya aliyethibitishwa kazi za wanaoanza zenye thamani ya hadi 100 USD katika vocha za marejesho ya ada za biashara.",
+      "TOPBINANCE ni msimbo wa Binance Referral Pro. Katika njia ya Pro, mwalikwa hurudishiwa sehemu ya ada zake mwenyewe za biashara, ikilipwa kwa USDC. Kwa TOPBINANCE, sehemu hiyo ni 20% ya ada za Spot na 10% ya ada za Futures – ukurasa wa usajili wa Binance kwa msimbo huu unaonyesha “up to 20% trading fee rebates”. Mbali na msimbo huu, Binance inampa kila mtumiaji mpya aliyethibitishwa kazi za wanaoanza zenye thamani ya hadi 100 USD katika vocha za marejesho ya ada za biashara.",
     guide: [
       "Binance ina njia mbili za rufaa, na mtumiaji mpya anaweza kuwa katika moja tu kati ya hizo. Viungo vya muundo binance.com/register?ref=… – kama kile kilicho kwenye ukurasa huu – ni vya Referral Pro: mwalikaji anapata kamisheni kutoka kwenye ada zako za biashara na anaweza kukurudishia sehemu yake kama marejesho kwa USDC. Njia nyingine, Referral Lite, inatumia vocha za marejesho ya ada za biashara kwa ununuzi na biashara ndogo za kwanza; Binance haitoi vocha hizo chini ya msimbo wa Pro.",
       "Rufaa moja ya Pro inahusu spot, margin na futures. Ukifungua akaunti ya futures baadaye, Binance inaonyesha sehemu ya pili ya hiari, “Futures Referral ID”. Sehemu hiyo inakubali msimbo wa mwalikaji yule yule aliyealika akaunti yako kuu pekee, kwa hivyo huwezi kuchanganya waalikaji wawili tofauti.",
@@ -24,7 +24,7 @@ export const binance: ExchangeText = {
     steps: [
       {
         title: "Fungua ukurasa wa usajili wa Binance",
-        text: "Tumia kitufe cha kujisajili kilicho kwenye ukurasa huu. Kinafungua accounts.binance.com huku rufaa ikiwa imeshaunganishwa – Binance inaonyesha msimbo REFCO888 kando ya fomu.",
+        text: "Tumia kitufe cha kujisajili kilicho kwenye ukurasa huu. Kinafungua accounts.binance.com huku rufaa ikiwa imeshaunganishwa – Binance inaonyesha msimbo TOPBINANCE kando ya fomu.",
       },
       {
         title: "Weka barua pepe au namba yako ya simu",
@@ -40,7 +40,7 @@ export const binance: ExchangeText = {
       },
       {
         title: "Kagua msimbo wa rufaa",
-        text: "Katika hatua ya mwisho, sehemu ya Referral ID inapaswa kuwa imeshajazwa, ikiwa na alama ya vema ya kijani na “Linked”. Ikiwa sehemu hiyo iko wazi, weka REFCO888 – au iruke ikiwa hutaki rufaa.",
+        text: "Katika hatua ya mwisho, sehemu ya Referral ID inapaswa kuwa imeshajazwa, ikiwa na alama ya vema ya kijani na “Linked”. Ikiwa sehemu hiyo iko wazi, weka TOPBINANCE – au iruke ikiwa hutaki rufaa.",
       },
       {
         title: "Thibitisha utambulisho wako",
@@ -105,7 +105,7 @@ export const binance: ExchangeText = {
   products: ["Spot", "Margin", "Futures za USDⓈ-M na COIN-M", "Options", "Copy trading", "Roboti za biashara", "Earn na Launchpool"],
   tagline: "Ukwasi mkubwa zaidi kwenye derivatives za crypto",
   quickAnswer:
-    "Msimbo wa rufaa wa Binance ni REFCO888. Binance inauomba katika hatua ya mwisho ya usajili; ukitumia kitufe kilicho kwenye ukurasa huu, unajazwa moja kwa moja. Msimbo mmoja unahusu spot, margin na futures. Ikiwa ulisahau kuuweka, Binance inakuruhusu kuunganisha msimbo ndani ya siku 30 baada ya usajili, ilimradi hujaweka pesa wala kufanya biashara. Watumiaji wapya waliothibitishwa wanaweza pia kupata hadi 100 USD katika vocha za marejesho ya ada za biashara.",
+    "Msimbo wa rufaa wa Binance ni TOPBINANCE. Binance inauomba katika hatua ya mwisho ya usajili; ukitumia kitufe kilicho kwenye ukurasa huu, unajazwa moja kwa moja. Msimbo mmoja unahusu spot, margin na futures. Ikiwa ulisahau kuuweka, Binance inakuruhusu kuunganisha msimbo ndani ya siku 30 baada ya usajili, ilimradi hujaweka pesa wala kufanya biashara. Watumiaji wapya waliothibitishwa wanaweza pia kupata hadi 100 USD katika vocha za marejesho ya ada za biashara.",
   about: [
     "Binance ilianzishwa Julai 2017 na, kwa maelezo yake yenyewe, ndani ya siku 180 ikawa jukwaa kubwa zaidi la crypto (exchange) duniani. Leo inaripoti kuwa na watumiaji waliosajiliwa zaidi ya milioni 320 katika nchi zaidi ya 180, na inaorodhesha sarafu za kidijitali (crypto) zaidi ya 600. Kwenye derivatives ndiyo namba moja bila ubishi: katika tarehe ya takwimu zetu za soko, ilikuwa na open interest (jumla ya mikataba iliyo wazi) kubwa kuliko majukwaa matatu yanayoifuata kwenye orodha ya derivatives ya CoinMarketCap yakijumlishwa. Hili ni muhimu kwa wafanyabiashara, kwa sababu vitabu vya oda vyenye kina humaanisha spread ndogo zaidi na slippage ndogo kwenye oda kubwa.",
     "Kwa akaunti moja unapata biashara ya spot na margin, futures zenye margin ya USDⓈ na zenye margin ya sarafu, options, roboti za biashara (trading bots) na copy trading, pamoja na Earn na Launchpool. Kwenye futures za USDⓈ-M, leverage inafika hadi 150x kwenye mikataba ya perpetual ya BTCUSDT na ETHUSDT kwa nafasi za hadi 300,000 USDT; mikataba yenye margin ya sarafu inafika hadi 125x. Akaunti mpya za futures haziwezi kutumia zaidi ya 20x katika siku 30 za kwanza.",
@@ -133,6 +133,19 @@ export const binance: ExchangeText = {
     "Wafanyabiashara wanaotaka jukwaa moja kwa kila kitu",
     "Watumiaji wenye kiasi kikubwa cha biashara wanaonufaika na ngazi za VIP",
   ],
+  firstTrade: {
+    heading: "Umeweka amana lakini hujapata marejesho? Fanya muamala wako wa kwanza",
+    intro:
+      "Marejesho ya TOPBINANCE hukokotolewa kutoka kwenye ada za biashara unazolipa. Amana yenyewe haitozwi ada, kwa hiyo hakuna kinachorudishwa kabla ya muamala wa kwanza – na watumiaji wapya wengi huishia hapo hapo baada ya kuweka amana.",
+    steps: [
+      { title: "Ingia kwenye Spot", text: "Chagua Trade ndani ya app, au Trade → Spot kwenye tovuti, kisha uchague jozi ya biashara, kwa mfano BTC/USDT." },
+      { title: "Anza na oda ndogo", text: "Nunua kiasi kidogo kupitia market order, au kupitia limit order inayotozwa ada ya chini ya maker. Kiwango cha chini ambacho Binance inaruhusu kwa jozi hiyo kimeandikwa kwenye fomu ya oda." },
+      { title: "Lipia ada kwa BNB", text: "Ukiwa na BNB kwenye pochi ya Spot na chaguo la kulipa ada kwa BNB likiwa limewashwa, ada ya spot inashuka kwa 25% – marejesho ya TOPBINANCE yanakuja juu ya punguzo hilo." },
+      { title: "Pata marejesho yako", text: "Huingizwa kwa USDC kwenye pochi yako ya Spot; historia ya miamala inaonyesha kila muamala ulikugharimu ada kiasi gani." },
+      { title: "Angalia kazi za ukaribisho", text: "Fungua Rewards Hub ndani ya app: baadhi ya kazi za wanaoanza ni kazi za biashara zenye muda wa mwisho, hivyo zitazame mara baada ya amana yako ya kwanza." },
+    ],
+    note: "Tumia kwa biashara pesa ambazo unaweza kumudu kuzipoteza tu. Marejesho hupunguza ada zako, lakini hayakukingi na hasara zinazotokana na mabadiliko ya bei.",
+  },
   signupTip:
     "Kamilisha uthibitishaji wa utambulisho mara moja: Binance hairuhusu akaunti mpya kuweka pesa wala kufanya biashara bila huo, na kazi za ukaribisho hutolewa tu baada ya kuthibitishwa.",
   safety:
@@ -142,13 +155,13 @@ export const binance: ExchangeText = {
   faqs: [
     {
       topic: "referral",
-      q: "Je, REFCO888 ni msimbo wa rufaa wa Binance unaofanya kazi?",
-      a: "Ndiyo. Mnamo 16 Novemba 2026, kiungo binance.com/register?ref=REFCO888 kilifungua ukurasa wa usajili wa Binance yenyewe, ambao ulionyesha msimbo REFCO888 kando ya fomu ya usajili.",
+      q: "Je, TOPBINANCE ni msimbo wa rufaa wa Binance unaofanya kazi?",
+      a: "Ndiyo. Mnamo 2 Desemba 2026, kiungo binance.com/register?ref=TOPBINANCE kilifungua ukurasa wa usajili wa Binance yenyewe, ambao ulionyesha msimbo TOPBINANCE kando ya fomu ya usajili pamoja na “up to 20% trading fee rebates”.",
     },
     {
       topic: "referral",
       q: "Tofauti kati ya Binance Referral Pro na Referral Lite ni ipi?",
-      a: "Ni njia mbili tofauti, na mtumiaji mpya anaweza kuwa katika moja tu. Katika Referral Pro, mwalikaji anapata kamisheni kutoka kwenye ada zako za biashara na anaweza kukugawia sehemu yake kama marejesho yanayolipwa kwa USDC. Katika Referral Lite, pande zote mbili hupokea vocha za marejesho ya ada za biashara kwa kukamilisha kazi ndogo za ununuzi wa kwanza na biashara ya kwanza. REFCO888 ni msimbo wa Referral Pro, kwa hivyo vocha za Lite hazihusiki.",
+      a: "Ni njia mbili tofauti, na mtumiaji mpya anaweza kuwa katika moja tu. Katika Referral Pro, mwalikaji anapata kamisheni kutoka kwenye ada zako za biashara na anaweza kukugawia sehemu yake kama marejesho yanayolipwa kwa USDC. Katika Referral Lite, pande zote mbili hupokea vocha za marejesho ya ada za biashara kwa kukamilisha kazi ndogo za ununuzi wa kwanza na biashara ya kwanza. TOPBINANCE ni msimbo wa Referral Pro, kwa hivyo vocha za Lite hazihusiki.",
     },
     {
       topic: "referral",

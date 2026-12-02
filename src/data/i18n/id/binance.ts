@@ -7,12 +7,12 @@ export const binance: ExchangeText = {
     apply:
       "Masukkan kode ini di kolom “Referral ID (Optional)” pada langkah terakhir pendaftaran, atau buka tautan pendaftaran di halaman ini agar kode terisi secara otomatis.",
     whereToEnter:
-      "Binance meminta kode referral di langkah terakhir pendaftaran – setelah Anda mengonfirmasi alamat email atau nomor telepon dan membuat kata sandi – baik di situs maupun di aplikasi. Jika Anda datang lewat tautan referral, Binance mengisi kode secara otomatis dan menampilkan tanda centang hijau bertuliskan “Linked” di sebelahnya. Jika tidak, ketik REFCO888 di kolom “Referral ID (Optional)”. Langkah ini opsional dan bisa dilewati.",
+      "Binance meminta kode referral di langkah terakhir pendaftaran – setelah Anda mengonfirmasi alamat email atau nomor telepon dan membuat kata sandi – baik di situs maupun di aplikasi. Jika Anda datang lewat tautan referral, Binance mengisi kode secara otomatis dan menampilkan tanda centang hijau bertuliskan “Linked” di sebelahnya. Jika tidak, ketik TOPBINANCE di kolom “Referral ID (Optional)”. Langkah ini opsional dan bisa dilewati.",
     afterSignupShort: "Ya – dalam 30 hari, sebelum ada deposit atau transaksi",
     afterSignup:
       "Ya, dengan syarat. Binance mengizinkan Anda menautkan kode referral yang belum dimasukkan lewat halaman penautan referral (binance.com/en/activity/referral/bind-ref) jika usia akun Anda kurang dari 30 hari, akun belum memiliki deposit maupun aktivitas trading, belum memiliki referral, dan merupakan akun utama, jika verifikasi identitas Anda tidak dipakai untuk akun lain dalam 180 hari terakhir, serta jika akun tidak ditandai karena wash trading. Menurut Binance, referral yang sudah tertaut tidak bisa diubah atau dihapus.",
     inviteeReward:
-      "REFCO888 adalah kode Binance Referral Pro. Dalam mode Pro, pengguna yang diundang mendapatkan kembali sebagian biaya trading miliknya sendiri, dibayarkan dalam USDC, jika pengundang memilih untuk membagi komisinya – Binance menampilkan tarif yang berlaku saat pendaftaran. Terlepas dari kode ini, Binance memberi setiap pengguna baru yang terverifikasi tugas pemula senilai hingga 100 USD dalam bentuk voucher rebate biaya trading.",
+      "TOPBINANCE adalah kode Binance Referral Pro. Dalam mode Pro, pengguna yang diundang mendapatkan kembali sebagian biaya trading miliknya sendiri, dibayarkan dalam USDC. Dengan TOPBINANCE, bagian itu sebesar 20% dari biaya Spot dan 10% dari biaya Futures – halaman pendaftaran Binance untuk kode ini menampilkan “up to 20% trading fee rebates”. Terlepas dari kode ini, Binance memberi setiap pengguna baru yang terverifikasi tugas pemula senilai hingga 100 USD dalam bentuk voucher rebate biaya trading.",
     guide: [
       "Binance menjalankan dua mode referral, dan setiap pengguna baru hanya bisa tergabung di salah satunya. Tautan berformat binance.com/register?ref=… – seperti tautan di halaman ini – termasuk Referral Pro: pengundang mendapat komisi dari biaya trading Anda dan bisa mengembalikan sebagian kepada Anda sebagai rebate dalam USDC. Mode lainnya, Referral Lite, memakai voucher rebate biaya trading untuk pembelian pertama dan transaksi pertama yang bernilai kecil; Binance tidak menerbitkan voucher tersebut untuk kode Pro.",
       "Satu referral Pro berlaku untuk Spot, Margin, dan Futures. Saat nanti Anda membuka akun Futures, Binance menampilkan kolom kedua yang opsional, “Futures Referral ID”. Kolom ini hanya menerima kode dari pengundang yang sama dengan pengundang akun utama Anda, jadi Anda tidak bisa menggabungkan dua pengundang yang berbeda.",
@@ -24,7 +24,7 @@ export const binance: ExchangeText = {
     steps: [
       {
         title: "Buka halaman pendaftaran Binance",
-        text: "Gunakan tombol daftar di halaman ini. Tombol itu membuka accounts.binance.com dengan referral yang sudah terpasang – Binance menampilkan kode REFCO888 di samping formulir.",
+        text: "Gunakan tombol daftar di halaman ini. Tombol itu membuka accounts.binance.com dengan referral yang sudah terpasang – Binance menampilkan kode TOPBINANCE di samping formulir.",
       },
       {
         title: "Masukkan alamat email atau nomor telepon",
@@ -40,7 +40,7 @@ export const binance: ExchangeText = {
       },
       {
         title: "Periksa kode referral",
-        text: "Di langkah terakhir, kolom Referral ID seharusnya sudah terisi, lengkap dengan tanda centang hijau dan “Linked”. Jika kolom masih kosong, masukkan REFCO888 – atau lewati jika Anda tidak ingin memakai referral.",
+        text: "Di langkah terakhir, kolom Referral ID seharusnya sudah terisi, lengkap dengan tanda centang hijau dan “Linked”. Jika kolom masih kosong, masukkan TOPBINANCE – atau lewati jika Anda tidak ingin memakai referral.",
       },
       {
         title: "Verifikasi identitas",
@@ -105,7 +105,7 @@ export const binance: ExchangeText = {
   products: ["Spot", "Margin", "Futures USDⓈ-M & COIN-M", "Opsi", "Copy trading", "Bot trading", "Earn & Launchpool"],
   tagline: "Likuiditas terdalam di pasar derivatif kripto",
   quickAnswer:
-    "Kode referral Binance adalah REFCO888. Binance memintanya di langkah terakhir pendaftaran; lewat tombol di halaman ini, kode terisi secara otomatis. Satu kode berlaku untuk Spot, Margin, dan Futures. Jika lupa memasukkannya, Anda masih bisa menautkan kode dalam 30 hari setelah pendaftaran, selama belum melakukan deposit atau trading. Pengguna baru yang terverifikasi juga bisa mendapatkan voucher rebate biaya trading hingga 100 USD.",
+    "Kode referral Binance adalah TOPBINANCE. Binance memintanya di langkah terakhir pendaftaran; lewat tombol di halaman ini, kode terisi secara otomatis. Satu kode berlaku untuk Spot, Margin, dan Futures. Jika lupa memasukkannya, Anda masih bisa menautkan kode dalam 30 hari setelah pendaftaran, selama belum melakukan deposit atau trading. Pengguna baru yang terverifikasi juga bisa mendapatkan voucher rebate biaya trading hingga 100 USD.",
   about: [
     "Binance diluncurkan pada Juli 2017 dan, menurut Binance sendiri, dalam 180 hari sudah menjadi exchange kripto terbesar di dunia. Kini Binance melaporkan lebih dari 320 juta pengguna terdaftar di lebih dari 180 negara dan menyediakan lebih dari 600 aset kripto. Di pasar derivatif, Binance jelas nomor satu: pada tanggal data pasar kami, open interest di Binance lebih besar daripada gabungan tiga exchange berikutnya di peringkat derivatif CoinMarketCap. Bagi trader, hal ini penting karena order book yang dalam berarti spread lebih ketat dan slippage lebih kecil pada order berukuran besar.",
     "Satu login memberi akses ke trading spot dan margin, futures dengan margin USDⓈ dan margin koin, opsi, bot trading, dan copy trading, ditambah Earn dan Launchpool. Leverage futures USDⓈ-M bisa mencapai 150x pada kontrak perpetual BTCUSDT dan ETHUSDT untuk posisi hingga 300.000 USDT; kontrak dengan margin koin hingga 125x. Akun futures baru tidak bisa memakai lebih dari 20x selama 30 hari pertama.",
@@ -133,6 +133,19 @@ export const binance: ExchangeText = {
     "Trader yang menginginkan satu platform untuk semua kebutuhan",
     "Pengguna bervolume tinggi yang mendapat manfaat dari level VIP",
   ],
+  firstTrade: {
+    heading: "Sudah deposit tetapi rebate belum masuk? Lakukan transaksi pertama Anda",
+    intro:
+      "Rebate TOPBINANCE dihitung dari biaya trading yang Anda keluarkan. Menyetor dana sendiri tidak memotong biaya apa pun, sehingga rebate baru muncul setelah transaksi pertama – padahal banyak pengguna baru berhenti persis setelah menyetor dana.",
+    steps: [
+      { title: "Buka trading Spot", text: "Pilih Trade di aplikasi atau Trade → Spot di situs web, kemudian tentukan pasangan, misalnya BTC/USDT." },
+      { title: "Pasang order kecil", text: "Lakukan pembelian bernilai kecil lewat market order, atau lewat limit order yang dikenai biaya maker yang lebih murah. Nilai minimum yang diterima Binance untuk pasangan itu tertera di formulir order." },
+      { title: "Bayar biaya dengan BNB", text: "Jika ada BNB di dompet Spot Anda dan pembayaran biaya dengan BNB aktif, biaya spot 25% lebih rendah – rebate TOPBINANCE masih ditambahkan di atasnya." },
+      { title: "Temukan rebate-nya", text: "Binance membayarnya dalam USDC ke dompet Spot Anda; riwayat transaksi menunjukkan biaya setiap transaksi." },
+      { title: "Periksa tugas selamat datang", text: "Buka Rewards Hub di aplikasi: beberapa tugas pemula adalah tugas trading dengan batas waktu, jadi periksa segera setelah deposit pertama Anda." },
+    ],
+    note: "Gunakan untuk trading hanya uang yang sanggup Anda relakan hilang. Rebate menurunkan biaya Anda, tetapi tidak melindungi Anda dari kerugian akibat pergerakan harga.",
+  },
   signupTip:
     "Selesaikan verifikasi identitas sejak awal: tanpa verifikasi, Binance tidak mengizinkan akun baru melakukan deposit atau trading, dan tugas selamat datang baru diberikan setelah Anda terverifikasi.",
   safety:
@@ -142,13 +155,13 @@ export const binance: ExchangeText = {
   faqs: [
     {
       topic: "referral",
-      q: "Apakah REFCO888 kode referral Binance yang masih berlaku?",
-      a: "Ya. Pada 16 November 2026, tautan binance.com/register?ref=REFCO888 membuka halaman pendaftaran resmi Binance, yang menampilkan kode REFCO888 di samping formulir pendaftaran.",
+      q: "Apakah TOPBINANCE kode referral Binance yang masih berlaku?",
+      a: "Ya. Pada 2 Desember 2026, tautan binance.com/register?ref=TOPBINANCE membuka halaman pendaftaran resmi Binance, yang menampilkan kode TOPBINANCE di samping formulir pendaftaran beserta tulisan “up to 20% trading fee rebates”.",
     },
     {
       topic: "referral",
       q: "Apa bedanya Binance Referral Pro dan Referral Lite?",
-      a: "Keduanya adalah mode yang terpisah, dan pengguna baru hanya bisa berada di salah satunya. Di Referral Pro, pengundang mendapat komisi dari biaya trading Anda dan bisa membagikan sebagian kepada Anda sebagai rebate yang dibayarkan dalam USDC. Di Referral Lite, kedua pihak menerima voucher rebate biaya trading setelah menyelesaikan tugas kecil berupa pembelian pertama dan transaksi pertama. REFCO888 adalah kode Referral Pro, jadi voucher Lite tidak berlaku.",
+      a: "Keduanya adalah mode yang terpisah, dan pengguna baru hanya bisa berada di salah satunya. Di Referral Pro, pengundang mendapat komisi dari biaya trading Anda dan bisa membagikan sebagian kepada Anda sebagai rebate yang dibayarkan dalam USDC. Di Referral Lite, kedua pihak menerima voucher rebate biaya trading setelah menyelesaikan tugas kecil berupa pembelian pertama dan transaksi pertama. TOPBINANCE adalah kode Referral Pro, jadi voucher Lite tidak berlaku.",
     },
     {
       topic: "referral",

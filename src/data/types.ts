@@ -29,6 +29,9 @@ export type GuideLink = {
   byLocale?: Partial<Record<string, { language: string; hreflang: string; url: string }>>;
 };
 /** A short block of links to guides on another platform, e.g. Binance Square. */
+/** Optional "deposited but no rebate yet? make the first trade" block shown after the sign-up steps. */
+export type FirstTrade = { heading: string; intro: string; steps: { title: string; text: string }[]; note: string };
+
 export type ExternalGuides = {
   heading: string;
   intro: string;
@@ -92,6 +95,8 @@ export type ExchangeText = {
   pros: string[];
   cons: string[];
   bestFor: string[];
+  /** Texts of the `firstTrade` block; leave out if the English entry has none. */
+  firstTrade?: FirstTrade;
   signupTip: string;
   safety: string;
   restricted: string;
@@ -293,6 +298,7 @@ export type Exchange = {
   pros: string[];
   cons: string[];
   bestFor: string[];
+  firstTrade?: FirstTrade;
   signupTip: string;
   safety: string;
   restricted: string;

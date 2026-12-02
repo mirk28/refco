@@ -7,12 +7,12 @@ export const binance: ExchangeText = {
     apply:
       "Nhập mã vào ô “Referral ID (Optional)” (ID giới thiệu, không bắt buộc) ở bước cuối cùng khi đăng ký, hoặc mở liên kết đăng ký trên trang này – liên kết sẽ tự điền mã cho bạn.",
     whereToEnter:
-      "Trên cả trang web lẫn ứng dụng, Binance hỏi mã giới thiệu ở bước cuối cùng của quá trình đăng ký – sau khi bạn đã xác nhận email hoặc số điện thoại và đặt mật khẩu. Nếu bạn vào qua liên kết giới thiệu, Binance tự điền mã cho bạn và hiện dấu tích xanh kèm chữ “Linked” (đã liên kết) bên cạnh. Nếu không, nhập REFCO888 vào ô “Referral ID (Optional)” (ID giới thiệu, không bắt buộc). Bước này không bắt buộc, bạn có thể bỏ qua.",
+      "Trên cả trang web lẫn ứng dụng, Binance hỏi mã giới thiệu ở bước cuối cùng của quá trình đăng ký – sau khi bạn đã xác nhận email hoặc số điện thoại và đặt mật khẩu. Nếu bạn vào qua liên kết giới thiệu, Binance tự điền mã cho bạn và hiện dấu tích xanh kèm chữ “Linked” (đã liên kết) bên cạnh. Nếu không, nhập TOPBINANCE vào ô “Referral ID (Optional)” (ID giới thiệu, không bắt buộc). Bước này không bắt buộc, bạn có thể bỏ qua.",
     afterSignupShort: "Có – trong vòng 30 ngày, trước khi nạp tiền hoặc giao dịch",
     afterSignup:
       "Có, nhưng kèm điều kiện. Binance cho phép liên kết mã giới thiệu còn thiếu trên trang liên kết mã giới thiệu (binance.com/en/activity/referral/bind-ref) nếu tài khoản mở chưa đủ 30 ngày, chưa nạp tiền hay giao dịch, chưa có người giới thiệu và là tài khoản chính, nếu thông tin xác minh danh tính chưa được dùng cho tài khoản nào khác trong 180 ngày qua, và nếu tài khoản không bị gắn cờ wash trading. Theo Binance, mã giới thiệu đã liên kết thì không thể thay đổi hay gỡ bỏ.",
     inviteeReward:
-      "REFCO888 là mã Binance Referral Pro. Ở chế độ Pro, người được giới thiệu nhận lại một phần phí giao dịch của chính mình, trả bằng USDC, nếu người giới thiệu chọn chia sẻ hoa hồng – Binance hiển thị mức áp dụng ngay khi bạn đăng ký. Không liên quan đến mã này, Binance còn giao cho mọi người dùng mới đã xác minh nhiệm vụ tân thủ với voucher hoàn phí giao dịch trị giá lên đến 100 USD.",
+      "TOPBINANCE là mã Binance Referral Pro. Ở chế độ Pro, người được giới thiệu nhận lại một phần phí giao dịch của chính mình, trả bằng USDC. Với TOPBINANCE, phần đó là 20% phí Spot và 10% phí Futures – trang đăng ký Binance dành cho mã này ghi “up to 20% trading fee rebates”. Không liên quan đến mã này, Binance còn giao cho mọi người dùng mới đã xác minh nhiệm vụ tân thủ với voucher hoàn phí giao dịch trị giá lên đến 100 USD.",
     guide: [
       "Binance có hai chế độ giới thiệu, và mỗi người dùng mới chỉ thuộc một trong hai. Liên kết dạng binance.com/register?ref=… – như liên kết trên trang này – thuộc Referral Pro: người giới thiệu nhận hoa hồng trên phí giao dịch của bạn và có thể chia lại cho bạn một phần dưới dạng hoàn phí bằng USDC. Chế độ còn lại, Referral Lite, dùng voucher hoàn phí giao dịch cho lần mua và lần giao dịch đầu tiên với giá trị nhỏ; với mã Pro, Binance không phát loại voucher này.",
       "Một mã giới thiệu Pro áp dụng cho cả Spot, Margin và Futures. Khi bạn mở tài khoản Futures sau này, Binance hiện thêm ô thứ hai, không bắt buộc, tên “Futures Referral ID” (ID giới thiệu Futures). Ô này chỉ nhận mã của đúng người đã giới thiệu tài khoản chính của bạn, nên bạn không thể kết hợp hai người giới thiệu khác nhau.",
@@ -24,7 +24,7 @@ export const binance: ExchangeText = {
     steps: [
       {
         title: "Mở trang đăng ký Binance",
-        text: "Bấm nút đăng ký trên trang này. Nút mở accounts.binance.com với mã giới thiệu đã gắn sẵn – Binance hiển thị mã REFCO888 cạnh biểu mẫu.",
+        text: "Bấm nút đăng ký trên trang này. Nút mở accounts.binance.com với mã giới thiệu đã gắn sẵn – Binance hiển thị mã TOPBINANCE cạnh biểu mẫu.",
       },
       {
         title: "Nhập địa chỉ email hoặc số điện thoại",
@@ -40,7 +40,7 @@ export const binance: ExchangeText = {
       },
       {
         title: "Kiểm tra mã giới thiệu",
-        text: "Ở bước cuối, ô Referral ID sẽ có sẵn mã, kèm dấu tích xanh và chữ “Linked” (đã liên kết). Nếu ô còn trống, nhập REFCO888 – hoặc bỏ qua nếu bạn không muốn dùng mã giới thiệu.",
+        text: "Ở bước cuối, ô Referral ID sẽ có sẵn mã, kèm dấu tích xanh và chữ “Linked” (đã liên kết). Nếu ô còn trống, nhập TOPBINANCE – hoặc bỏ qua nếu bạn không muốn dùng mã giới thiệu.",
       },
       {
         title: "Xác minh danh tính",
@@ -105,7 +105,7 @@ export const binance: ExchangeText = {
   products: ["Spot", "Margin", "Futures USDⓈ-M & COIN-M", "Quyền chọn", "Copy trading", "Bot giao dịch", "Earn & Launchpool"],
   tagline: "Thanh khoản sâu nhất thị trường phái sinh tiền mã hóa",
   quickAnswer:
-    "Mã giới thiệu Binance là REFCO888. Binance hỏi mã này ở bước cuối cùng khi đăng ký; nút đăng ký trên trang này tự điền mã cho bạn. Một mã áp dụng cho cả giao dịch giao ngay (Spot), giao dịch ký quỹ (Margin) và hợp đồng tương lai (Futures). Nếu quên nhập mã, bạn vẫn có thể liên kết mã trong vòng 30 ngày sau khi đăng ký, miễn là chưa nạp tiền hoặc giao dịch. Người dùng mới đã xác minh còn có thể nhận voucher hoàn phí giao dịch trị giá lên đến 100 USD.",
+    "Mã giới thiệu Binance là TOPBINANCE. Binance hỏi mã này ở bước cuối cùng khi đăng ký; nút đăng ký trên trang này tự điền mã cho bạn. Một mã áp dụng cho cả giao dịch giao ngay (Spot), giao dịch ký quỹ (Margin) và hợp đồng tương lai (Futures). Nếu quên nhập mã, bạn vẫn có thể liên kết mã trong vòng 30 ngày sau khi đăng ký, miễn là chưa nạp tiền hoặc giao dịch. Người dùng mới đã xác minh còn có thể nhận voucher hoàn phí giao dịch trị giá lên đến 100 USD.",
   about: [
     "Binance ra mắt vào tháng 7 năm 2017 và, theo chính sàn cho biết, đã trở thành sàn giao dịch tiền mã hóa lớn nhất thế giới chỉ trong vòng 180 ngày. Hiện Binance công bố hơn 320 triệu người dùng đã đăng ký tại hơn 180 quốc gia và niêm yết hơn 600 loại tiền mã hóa. Ở mảng phái sinh, Binance dẫn đầu rõ rệt: vào ngày chúng tôi lấy dữ liệu thị trường, hợp đồng mở (Open Interest) trên Binance còn lớn hơn tổng của ba sàn xếp ngay sau trên bảng xếp hạng phái sinh của CoinMarketCap. Với nhà giao dịch, đây là yếu tố quan trọng: sổ lệnh sâu đồng nghĩa với spread hẹp hơn và ít trượt giá hơn khi đặt lệnh lớn.",
     "Chỉ với một tài khoản, bạn có thể giao dịch Spot và Margin, Futures ký quỹ bằng USDⓈ và ký quỹ bằng coin, quyền chọn (Options), dùng bot giao dịch và giao dịch sao chép (copy trading), cùng Earn và Launchpool. Với Futures USDⓈ-M, đòn bẩy tối đa là 150x trên hợp đồng tương lai vĩnh cửu BTCUSDT và ETHUSDT cho vị thế tối đa 300.000 USDT; hợp đồng ký quỹ bằng coin có đòn bẩy tối đa 125x. Tài khoản Futures mới không được dùng quá 20x trong 30 ngày đầu tiên.",
@@ -133,6 +133,19 @@ export const binance: ExchangeText = {
     "Nhà giao dịch muốn làm mọi thứ trên một nền tảng",
     "Người dùng có khối lượng giao dịch lớn, được hưởng lợi từ cấp VIP",
   ],
+  firstTrade: {
+    heading: "Đã nạp tiền mà chưa thấy hoàn phí? Hãy thực hiện giao dịch đầu tiên",
+    intro:
+      "Khoản hoàn phí TOPBINANCE là một phần phí giao dịch bạn trả. Chỉ nạp tiền thì không phát sinh phí, nên chưa có gì được hoàn lại cho đến giao dịch đầu tiên – và rất nhiều người dùng mới dừng lại ngay sau khi nạp tiền.",
+    steps: [
+      { title: "Mở giao dịch Spot", text: "Trong app, chạm vào Trade; trên website, mở Trade → Spot, rồi chọn một cặp như BTC/USDT." },
+      { title: "Đặt một lệnh nhỏ", text: "Mua một lượng nhỏ bằng lệnh thị trường, hoặc bằng lệnh giới hạn để trả mức phí maker thấp hơn. Khung đặt lệnh hiển thị số lượng tối thiểu Binance chấp nhận cho cặp đó." },
+      { title: "Trả phí bằng BNB", text: "Khi ví Spot có BNB và bạn bật trả phí bằng BNB, phí Spot giảm 25% – khoản hoàn phí TOPBINANCE được cộng thêm vào đó." },
+      { title: "Tìm khoản hoàn phí", text: "Binance trả bằng USDC vào ví Spot của bạn; lịch sử giao dịch cho biết mỗi lệnh tốn bao nhiêu phí." },
+      { title: "Xem nhiệm vụ chào mừng", text: "Mở Rewards Hub trong app: nhiều nhiệm vụ tân thủ là nhiệm vụ giao dịch có hạn chót, vì vậy hãy xem ngay sau lần nạp tiền đầu tiên." },
+    ],
+    note: "Chỉ giao dịch bằng số tiền bạn có thể chấp nhận mất. Khoản hoàn phí giúp giảm phí, nhưng không bảo vệ bạn khỏi thua lỗ do biến động giá.",
+  },
   signupTip:
     "Hãy xác minh danh tính ngay: Binance không cho tài khoản mới nạp tiền hay giao dịch khi chưa xác minh, và nhiệm vụ chào mừng chỉ xuất hiện sau khi bạn đã xác minh.",
   safety:
@@ -142,13 +155,13 @@ export const binance: ExchangeText = {
   faqs: [
     {
       topic: "referral",
-      q: "Mã giới thiệu Binance REFCO888 còn dùng được không?",
-      a: "Có. Ngày 16 tháng 11 năm 2026, liên kết binance.com/register?ref=REFCO888 mở đúng trang đăng ký chính thức của Binance, và trang này hiển thị mã REFCO888 bên cạnh biểu mẫu đăng ký.",
+      q: "Mã giới thiệu Binance TOPBINANCE còn dùng được không?",
+      a: "Có. Ngày 2 tháng 12 năm 2026, liên kết binance.com/register?ref=TOPBINANCE mở đúng trang đăng ký chính thức của Binance, và trang này hiển thị mã TOPBINANCE bên cạnh biểu mẫu đăng ký, kèm dòng “up to 20% trading fee rebates”.",
     },
     {
       topic: "referral",
       q: "Binance Referral Pro và Referral Lite khác nhau thế nào?",
-      a: "Đây là hai chế độ riêng biệt, và mỗi người dùng mới chỉ thuộc một chế độ. Với Referral Pro, người giới thiệu nhận hoa hồng trên phí giao dịch của bạn và có thể chia lại một phần cho bạn dưới dạng hoàn phí trả bằng USDC. Với Referral Lite, cả hai bên nhận voucher hoàn phí giao dịch khi hoàn thành nhiệm vụ nhỏ cho lần mua đầu tiên và lần giao dịch đầu tiên. REFCO888 là mã Referral Pro, nên voucher của Lite không áp dụng.",
+      a: "Đây là hai chế độ riêng biệt, và mỗi người dùng mới chỉ thuộc một chế độ. Với Referral Pro, người giới thiệu nhận hoa hồng trên phí giao dịch của bạn và có thể chia lại một phần cho bạn dưới dạng hoàn phí trả bằng USDC. Với Referral Lite, cả hai bên nhận voucher hoàn phí giao dịch khi hoàn thành nhiệm vụ nhỏ cho lần mua đầu tiên và lần giao dịch đầu tiên. TOPBINANCE là mã Referral Pro, nên voucher của Lite không áp dụng.",
     },
     {
       topic: "referral",

@@ -347,6 +347,8 @@ function lengthProblems(e: Exchange, t: ExchangeText): string[] {
     if (t.faqs[i] && (t.faqs[i].topic ?? "referral") !== (f.topic ?? "referral")) problems.push(`faqs[${i}]: topic differs`);
   });
   if (Boolean(e.guides) !== Boolean(t.guides)) problems.push("guides: present in one language only");
+  if (Boolean(e.firstTrade) !== Boolean(t.firstTrade)) problems.push("firstTrade: present in one language only");
+  if (e.firstTrade && t.firstTrade && e.firstTrade.steps.length !== t.firstTrade.steps.length) problems.push("firstTrade.steps: length differs");
   if (Boolean(e.feeDiscount) !== Boolean(t.feeDiscount)) problems.push("feeDiscount: set in one language only");
   if (Boolean(e.tokenDiscount) !== Boolean(t.tokenDiscount)) problems.push("tokenDiscount: set in one language only");
   return problems;

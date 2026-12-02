@@ -7,12 +7,12 @@ export const binance: ExchangeText = {
     apply:
       "Kodu kaydın son adımındaki “Referral ID (Optional)” alanına gir ya da bu sayfadaki kayıt bağlantısını aç; bağlantı kodu senin yerine otomatik olarak doldurur.",
     whereToEnter:
-      "Binance referans kodunu hem web sitesinde hem de uygulamada kaydın son adımında ister – yani e-posta adresini ya da telefon numaranı doğrulayıp şifreni belirledikten sonra. Bir referans bağlantısıyla gelirsen Binance kodu senin yerine doldurur ve yanında yeşil bir onay işaretiyle birlikte “Linked” ibaresini gösterir. Aksi halde “Referral ID (Optional)” alanına REFCO888 yaz. Bu adım isteğe bağlıdır ve atlanabilir.",
+      "Binance referans kodunu hem web sitesinde hem de uygulamada kaydın son adımında ister – yani e-posta adresini ya da telefon numaranı doğrulayıp şifreni belirledikten sonra. Bir referans bağlantısıyla gelirsen Binance kodu senin yerine doldurur ve yanında yeşil bir onay işaretiyle birlikte “Linked” ibaresini gösterir. Aksi halde “Referral ID (Optional)” alanına TOPBINANCE yaz. Bu adım isteğe bağlıdır ve atlanabilir.",
     afterSignupShort: "Evet – 30 gün içinde, ilk para yatırma veya işlemden önce",
     afterSignup:
       "Evet, ama belirli şartlarla. Binance, eksik bir referans kodunu kendi referans bağlama sayfasında (binance.com/en/activity/referral/bind-ref) sonradan bağlamana şu durumlarda izin verir: hesabının açılışının üzerinden henüz 30 gün geçmediyse, hesapta hiç para yatırma veya işlem hareketi yoksa, hesap henüz bir referansa bağlı değilse ve bir ana hesapsa; ayrıca kimlik doğrulaman son 180 gün içinde başka bir hesapta kullanılmadıysa ve hesap wash trading nedeniyle işaretlenmemişse. Binance'e göre referans bir kez bağlandıktan sonra değiştirilemez ve kaldırılamaz.",
     inviteeReward:
-      "REFCO888 bir Binance Referral Pro kodudur. Pro modunda davet eden kişi komisyonunu paylaşmayı seçtiyse, davet edilen kullanıcı kendi ödediği işlem ücretlerinin bir kısmını USDC olarak geri alır – geçerli oranı Binance kayıt sırasında gösterir. Koddan bağımsız olarak Binance, kimliğini doğrulamış her yeni kullanıcıya 100 USD'ye kadar komisyon iade kuponu kazandıran başlangıç görevleri sunar.",
+      "TOPBINANCE bir Binance Referral Pro kodudur. Pro modunda davet edilen kullanıcı, kendi ödediği işlem ücretlerinin bir kısmını USDC olarak geri alır. TOPBINANCE ile bu pay, Spot komisyonlarının %20'si ve vadeli işlem (Futures) komisyonlarının %10'udur – Binance'in bu koda ait kayıt sayfasında “up to 20% trading fee rebates” yazar. Koddan bağımsız olarak Binance, kimliğini doğrulamış her yeni kullanıcıya 100 USD'ye kadar komisyon iade kuponu kazandıran başlangıç görevleri sunar.",
     guide: [
       "Binance'te iki ayrı referans modu var ve yeni bir kullanıcı yalnızca birine dahil olabilir. Bu sayfadaki gibi binance.com/register?ref=… biçimindeki bağlantılar Referral Pro'ya aittir: davet eden kişi senin işlem ücretlerinden komisyon kazanır ve bunun bir kısmını sana USDC cinsinden iade olarak geri verebilir. Diğer mod olan Referral Lite ise küçük ilk alımlar ve ilk işlemler için komisyon iade kuponlarıyla çalışır; Binance bu kuponları Pro kodla yapılan kayıtlarda vermez.",
       "Tek bir Pro referansı Spot, Marjin ve Vadeli İşlemler için geçerlidir. Daha sonra bir Vadeli İşlemler hesabı açtığında Binance ikinci, isteğe bağlı bir “Futures Referral ID” alanı gösterir. Bu alan yalnızca ana hesabını davet eden kişinin kodunu kabul eder; yani iki farklı davet edeni bir araya getiremezsin.",
@@ -24,7 +24,7 @@ export const binance: ExchangeText = {
     steps: [
       {
         title: "Binance kayıt sayfasını aç",
-        text: "Bu sayfadaki kayıt butonunu kullan. Buton, referansın eklenmiş olduğu accounts.binance.com sayfasını açar – Binance formun yanında REFCO888 kodunu gösterir.",
+        text: "Bu sayfadaki kayıt butonunu kullan. Buton, referansın eklenmiş olduğu accounts.binance.com sayfasını açar – Binance formun yanında TOPBINANCE kodunu gösterir.",
       },
       {
         title: "E-posta adresini veya telefon numaranı gir",
@@ -40,7 +40,7 @@ export const binance: ExchangeText = {
       },
       {
         title: "Referans kodunu kontrol et",
-        text: "Son adımda Referral ID alanı yeşil bir onay işareti ve “Linked” ibaresiyle zaten dolu olmalı. Alan boşsa REFCO888 yaz – referans istemiyorsan bu adımı atla.",
+        text: "Son adımda Referral ID alanı yeşil bir onay işareti ve “Linked” ibaresiyle zaten dolu olmalı. Alan boşsa TOPBINANCE yaz – referans istemiyorsan bu adımı atla.",
       },
       {
         title: "Kimliğini doğrula",
@@ -113,7 +113,7 @@ export const binance: ExchangeText = {
   ],
   tagline: "Kripto türev piyasasında en derin likidite",
   quickAnswer:
-    "Binance referans kodu: REFCO888. Binance bu kodu kaydın son adımında ister; bu sayfadaki buton üzerinden kayıt olursan kod otomatik olarak doldurulur. Tek kod Spot, Marjin ve Vadeli İşlemler için geçerlidir. Kodu girmeyi unuttuysan, para yatırmadığın ve işlem yapmadığın sürece Binance kayıttan sonraki 30 gün içinde kod bağlamana izin verir. Kimliğini doğrulamış yeni kullanıcılar ayrıca 100 USD'ye kadar komisyon iade kuponu kazanabilir.",
+    "Binance referans kodu: TOPBINANCE. Binance bu kodu kaydın son adımında ister; bu sayfadaki buton üzerinden kayıt olursan kod otomatik olarak doldurulur. Tek kod Spot, Marjin ve Vadeli İşlemler için geçerlidir. Kodu girmeyi unuttuysan, para yatırmadığın ve işlem yapmadığın sürece Binance kayıttan sonraki 30 gün içinde kod bağlamana izin verir. Kimliğini doğrulamış yeni kullanıcılar ayrıca 100 USD'ye kadar komisyon iade kuponu kazanabilir.",
   about: [
     "Binance Temmuz 2017'de faaliyete geçti ve kendi açıklamasına göre 180 gün içinde dünyanın en büyük kripto para borsası oldu. Bugün 180'den fazla ülkede 320 milyonun üzerinde kayıtlı kullanıcısı olduğunu açıklıyor ve 600'den fazla kripto parayı listeliyor. Türev ürünlerde açık ara bir numara: piyasa verilerimizin tarihinde, CoinMarketCap türev sıralamasında kendisinden sonra gelen üç borsanın toplamından daha fazla açık pozisyona (open interest) sahipti. Bu, trader'lar için önemli; çünkü derin emir defterleri daha dar spread ve büyük emirlerde daha az kayma (slippage) anlamına gelir.",
     "Tek bir girişle Spot ve marjin işlemlerine, USDⓈ teminatlı ve coin teminatlı vadeli işlemlere, opsiyonlara, trading botlarına ve kopya işleme, ayrıca Earn ve Launchpool ürünlerine erişirsin. USDⓈ-M vadeli işlemlerde kaldıraç, 300.000 USDT'ye kadar olan pozisyonlarda BTCUSDT ve ETHUSDT sürekli vadeli kontratlarında (perpetual) 150x'e kadar çıkar; coin teminatlı kontratlarda üst sınır 125x. Yeni vadeli işlem hesapları ilk 30 gün boyunca 20x'ten fazla kaldıraç kullanamaz.",
@@ -141,6 +141,19 @@ export const binance: ExchangeText = {
     "Her şey için tek bir platform isteyen trader'lar",
     "VIP seviyelerinden yararlanan yüksek hacimli kullanıcılar",
   ],
+  firstTrade: {
+    heading: "Para yatırdın ama iade gelmedi mi? İlk işlemini yap",
+    intro:
+      "TOPBINANCE iadesi, ödediğin işlem komisyonlarının bir payıdır. Tek başına para yatırmak komisyon doğurmaz; bu yüzden ilk işlemine kadar geri bir şey gelmez – ve yeni kullanıcıların çoğu para yatırdıktan hemen sonra duruyor.",
+    steps: [
+      { title: "Spot işlem ekranını aç", text: "Uygulamada Trade'e dokun, web sitesinde Trade → Spot'u aç ve BTC/USDT gibi bir parite seç." },
+      { title: "Küçük bir emir ver", text: "Piyasa emriyle küçük bir miktar al ya da daha düşük maker komisyonu ödeyen limit emri kullan. Emir formu, Binance'in o parite için kabul ettiği en küçük tutarı gösterir." },
+      { title: "Komisyonu BNB ile öde", text: "Spot cüzdanında BNB varsa ve BNB ile komisyon ödeme açıksa Spot komisyonu %25 düşer – TOPBINANCE iadesi bunun üzerine eklenir." },
+      { title: "İadeyi bul", text: "Binance iadeyi USDC olarak Spot cüzdanına öder; işlem geçmişin her işlemin ne kadar komisyon tuttuğunu gösterir." },
+      { title: "Hoş geldin görevlerine bak", text: "Uygulamada Rewards Hub'ı aç: başlangıç görevlerinin birkaçı süreli işlem görevleridir, bu yüzden ilk para yatırma işleminin hemen ardından onlara göz at." },
+    ],
+    note: "Yalnızca kaybetmeyi göze alabileceğin parayla işlem yap. İade komisyonlarını düşürür; seni fiyat kayıplarına karşı korumaz.",
+  },
   signupTip:
     "Kimlik doğrulamayı hemen tamamla: Binance yeni hesapların doğrulama olmadan para yatırmasına veya işlem yapmasına izin vermiyor, hoş geldin görevleri de ancak doğrulandıktan sonra tanımlanıyor.",
   safety:
@@ -150,13 +163,13 @@ export const binance: ExchangeText = {
   faqs: [
     {
       topic: "referral",
-      q: "REFCO888 Binance referans kodu geçerli mi?",
-      a: "Evet. 16 Kasım 2026'da binance.com/register?ref=REFCO888 bağlantısı Binance'in kendi kayıt sayfasını açtı ve sayfa, kayıt formunun yanında REFCO888 kodunu gösterdi.",
+      q: "TOPBINANCE Binance referans kodu geçerli mi?",
+      a: "Evet. 2 Aralık 2026'da binance.com/register?ref=TOPBINANCE bağlantısı Binance'in kendi kayıt sayfasını açtı ve sayfa, kayıt formunun yanında TOPBINANCE kodunu “up to 20% trading fee rebates” ibaresiyle birlikte gösterdi.",
     },
     {
       topic: "referral",
       q: "Binance Referral Pro ile Referral Lite arasındaki fark nedir?",
-      a: "İkisi ayrı modlardır ve yeni bir kullanıcı yalnızca birinde yer alabilir. Referral Pro modunda davet eden kişi senin işlem ücretlerinden komisyon kazanır ve bunun bir kısmını USDC olarak ödenen bir iade şeklinde seninle paylaşabilir. Referral Lite modunda ise iki taraf da küçük ilk alım ve ilk işlem görevlerini tamamladığında komisyon iade kuponu alır. REFCO888 bir Referral Pro kodu olduğu için Lite kuponları geçerli değildir.",
+      a: "İkisi ayrı modlardır ve yeni bir kullanıcı yalnızca birinde yer alabilir. Referral Pro modunda davet eden kişi senin işlem ücretlerinden komisyon kazanır ve bunun bir kısmını USDC olarak ödenen bir iade şeklinde seninle paylaşabilir. Referral Lite modunda ise iki taraf da küçük ilk alım ve ilk işlem görevlerini tamamladığında komisyon iade kuponu alır. TOPBINANCE bir Referral Pro kodu olduğu için Lite kuponları geçerli değildir.",
     },
     {
       topic: "referral",

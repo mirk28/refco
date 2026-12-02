@@ -7,12 +7,12 @@ export const binance: ExchangeText = {
     apply:
       "Ilagay ito sa field na “Referral ID (Optional)” sa huling hakbang ng registration, o buksan ang sign-up link sa page na ito para awtomatiko itong mailagay para sa iyo.",
     whereToEnter:
-      "Sa huling hakbang ng registration, hinihingi ng Binance ang referral code – pagkatapos mong kumpirmahin ang email address o phone number mo at gumawa ng password – sa website man o sa app. Kung dumaan ka sa isang referral link, kusang inilalagay ng Binance ang code at may lumalabas na berdeng tsek at “Linked” sa tabi nito. Kung hindi, ilagay ang REFCO888 sa field na “Referral ID (Optional)”. Opsyonal ang hakbang na ito at puwedeng laktawan.",
+      "Sa huling hakbang ng registration, hinihingi ng Binance ang referral code – pagkatapos mong kumpirmahin ang email address o phone number mo at gumawa ng password – sa website man o sa app. Kung dumaan ka sa isang referral link, kusang inilalagay ng Binance ang code at may lumalabas na berdeng tsek at “Linked” sa tabi nito. Kung hindi, ilagay ang TOPBINANCE sa field na “Referral ID (Optional)”. Opsyonal ang hakbang na ito at puwedeng laktawan.",
     afterSignupShort: "Oo – sa loob ng 30 araw, bago ang anumang deposit o trade",
     afterSignup:
       "Oo, may mga kondisyon. Sa referral binding page ng Binance (binance.com/en/activity/referral/bind-ref), puwede mong i-link ang nawawalang referral code kung wala pang 30 araw ang account mo, wala pa itong deposit o trading activity, wala pa itong referral at main account ito, kung hindi nagamit sa ibang account ang identity verification mo sa nakaraang 180 araw, at kung hindi minarkahan ang account dahil sa wash trading. Kapag na-link na ang referral, ayon sa Binance, hindi na ito mababago o matatanggal.",
     inviteeReward:
-      "Binance Referral Pro code ang REFCO888. Sa Pro mode, ibinabalik sa inimbitahang user ang bahagi ng sarili niyang trading fees, bayad sa USDC, kung pinili ng referrer na ibahagi ang komisyon – ipinapakita ng Binance sa pag-sign up ang rate na naaangkop. Hiwalay sa code, binibigyan ng Binance ang bawat verified na bagong user ng mga beginner task na nagkakahalaga ng hanggang 100 USD na trading fee rebate voucher.",
+      "Binance Referral Pro code ang TOPBINANCE. Sa Pro mode, ibinabalik sa inimbitahang user ang bahagi ng sarili niyang trading fees, bayad sa USDC. Sa TOPBINANCE, 20% ng Spot fees at 10% ng Futures fees ang bahaging iyon – “up to 20% trading fee rebates” ang ipinapakita ng sign-up page ng Binance para sa code. Hiwalay sa code, binibigyan ng Binance ang bawat verified na bagong user ng mga beginner task na nagkakahalaga ng hanggang 100 USD na trading fee rebate voucher.",
     guide: [
       "May dalawang referral mode ang Binance, at sa isa lang puwedeng mapabilang ang bagong user. Kabilang sa Referral Pro ang mga link na may anyong binance.com/register?ref=… – gaya ng nasa page na ito: kumikita ang referrer ng komisyon mula sa trading fees mo at puwede niyang ibalik sa iyo ang bahagi nito bilang rebate sa USDC. Gumagamit naman ang isa pang mode, ang Referral Lite, ng mga trading fee rebate voucher para sa maliliit na unang pagbili at trade; hindi naglalabas ang Binance ng mga voucher na ito sa ilalim ng isang Pro code.",
       "Sakop ng iisang Pro referral ang Spot, Margin at Futures. Kapag nagbukas ka kalaunan ng Futures account, may ipapakitang pangalawa at opsyonal na field ang Binance, ang “Futures Referral ID”. Code lang mula sa parehong referrer na nag-imbita sa main account mo ang tinatanggap nito, kaya hindi mo puwedeng pagsamahin ang dalawang magkaibang referrer.",
@@ -24,7 +24,7 @@ export const binance: ExchangeText = {
     steps: [
       {
         title: "Buksan ang registration page ng Binance",
-        text: "Gamitin ang sign-up button sa page na ito. Binubuksan nito ang accounts.binance.com na may kasamang referral – ipinapakita ng Binance ang code na REFCO888 sa tabi ng form.",
+        text: "Gamitin ang sign-up button sa page na ito. Binubuksan nito ang accounts.binance.com na may kasamang referral – ipinapakita ng Binance ang code na TOPBINANCE sa tabi ng form.",
       },
       {
         title: "Ilagay ang email address o phone number mo",
@@ -40,7 +40,7 @@ export const binance: ExchangeText = {
       },
       {
         title: "Suriin ang referral code",
-        text: "Sa huling hakbang, dapat nakalagay na ang Referral ID, may berdeng tsek at “Linked”. Kung walang laman ang field, ilagay ang REFCO888 – o laktawan ito kung ayaw mo ng referral.",
+        text: "Sa huling hakbang, dapat nakalagay na ang Referral ID, may berdeng tsek at “Linked”. Kung walang laman ang field, ilagay ang TOPBINANCE – o laktawan ito kung ayaw mo ng referral.",
       },
       {
         title: "I-verify ang identity mo",
@@ -105,7 +105,7 @@ export const binance: ExchangeText = {
   products: ["Spot", "Margin", "USDⓈ-M at COIN-M futures", "Options", "Copy trading", "Trading bot", "Earn at Launchpool"],
   tagline: "Pinakamalalim na liquidity sa crypto derivatives",
   quickAnswer:
-    "Ang Binance referral code ay REFCO888. Hinihingi ito ng Binance sa huling hakbang ng registration; kapag ginamit mo ang button sa page na ito, awtomatiko na itong nakalagay. Sakop ng iisang code ang Spot, Margin at Futures. Kung nakalimutan mo ito, puwede mo pang i-link ang code sa Binance sa loob ng 30 araw mula sa registration, basta wala ka pang deposit o trade. Puwede ring makakuha ang mga verified na bagong user ng hanggang 100 USD na trading fee rebate voucher.",
+    "Ang Binance referral code ay TOPBINANCE. Hinihingi ito ng Binance sa huling hakbang ng registration; kapag ginamit mo ang button sa page na ito, awtomatiko na itong nakalagay. Sakop ng iisang code ang Spot, Margin at Futures. Kung nakalimutan mo ito, puwede mo pang i-link ang code sa Binance sa loob ng 30 araw mula sa registration, basta wala ka pang deposit o trade. Puwede ring makakuha ang mga verified na bagong user ng hanggang 100 USD na trading fee rebate voucher.",
   about: [
     "Inilunsad ang Binance noong Hulyo 2017, at ayon sa sarili nitong salaysay, naging pinakamalaking crypto exchange ito sa mundo sa loob ng 180 araw. Ngayon, mahigit 320 milyong rehistradong user sa mahigit 180 bansa ang iniuulat nito, at mahigit 600 cryptocurrency ang nakalista rito. Sa derivatives, malinaw na ito ang numero uno: sa petsa ng aming market data, mas malaki ang open interest nito kaysa sa pinagsamang open interest ng tatlong sumunod na exchange sa derivatives ranking ng CoinMarketCap. Mahalaga ito sa mga trader, dahil mas makitid na spread at mas kaunting slippage sa malalaking order ang dulot ng malalalim na order book.",
     "Sa iisang login, may access ka sa spot at margin trading, USDⓈ-margined at coin-margined futures, options, mga trading bot at copy trading, pati na sa Earn at Launchpool. Sa USDⓈ-M futures, umaabot ang leverage nang hanggang 150x sa BTCUSDT at ETHUSDT perpetual contract para sa mga posisyon na hanggang 300,000 USDT; hanggang 125x naman ang mga coin-margined na kontrata. Hindi puwedeng gumamit ng higit sa 20x ang mga bagong futures account sa unang 30 araw nila.",
@@ -133,6 +133,19 @@ export const binance: ExchangeText = {
     "Mga trader na gusto ng iisang platform para sa lahat",
     "Mga user na malaki ang volume at nakikinabang sa mga VIP level",
   ],
+  firstTrade: {
+    heading: "May deposit ka na pero wala pang rebate? Gawin ang unang trade mo",
+    intro:
+      "Bahagi ng trading fees na binabayaran mo ang TOPBINANCE rebate. Walang fee ang deposit lang, kaya walang babalik sa iyo hangga't wala ka pang unang trade – at maraming bagong user ang humihinto pagkatapos mismo mag-deposit.",
+    steps: [
+      { title: "Buksan ang Spot trading", text: "Sa app, i-tap ang Trade; sa website, buksan ang Trade → Spot, at pumili ng pair gaya ng BTC/USDT." },
+      { title: "Maglagay ng maliit na order", text: "Bumili ng maliit na halaga gamit ang market order, o gamit ang limit order, na mas mababang maker fee ang binabayaran. Ipinapakita ng order form ang pinakamaliit na halagang tinatanggap ng Binance para sa pair." },
+      { title: "Bayaran ang fee sa BNB", text: "Kapag may BNB ka sa Spot wallet at naka-on ang pagbabayad ng fee sa BNB, 25% na mas mababa ang spot fee – dagdag pa rito ang TOPBINANCE rebate." },
+      { title: "Hanapin ang rebate", text: "Ibinabayad ito ng Binance sa USDC sa Spot wallet mo; makikita sa trade history mo kung magkano ang fee ng bawat trade." },
+      { title: "Tingnan ang welcome tasks", text: "Buksan ang Rewards Hub sa app: trading task na may deadline ang ilan sa mga beginner task, kaya silipin agad ang mga ito pagkatapos ng unang deposit mo." },
+    ],
+    note: "Mag-trade lang ng perang kaya mong mawala. Pinapababa ng rebate ang fees mo; hindi ka nito pinoprotektahan sa pagkalugi dahil sa galaw ng presyo.",
+  },
   signupTip:
     "Tapusin agad ang identity verification: hindi pinapayagan ng Binance na mag-deposit o mag-trade ang mga bagong account kung wala ito, at ibinibigay lang ang mga welcome task kapag verified ka na.",
   safety:
@@ -142,13 +155,13 @@ export const binance: ExchangeText = {
   faqs: [
     {
       topic: "referral",
-      q: "Gumagana ba ang Binance referral code na REFCO888?",
-      a: "Oo. Noong Nobyembre 16, 2026, binuksan ng link na binance.com/register?ref=REFCO888 ang sariling registration page ng Binance, at ipinakita roon ang code na REFCO888 sa tabi ng sign-up form.",
+      q: "Gumagana ba ang Binance referral code na TOPBINANCE?",
+      a: "Oo. Noong Disyembre 2, 2026, binuksan ng link na binance.com/register?ref=TOPBINANCE ang sariling registration page ng Binance, at ipinakita roon ang code na TOPBINANCE sa tabi ng sign-up form, kasama ang “up to 20% trading fee rebates”.",
     },
     {
       topic: "referral",
       q: "Ano ang pagkakaiba ng Binance Referral Pro at Referral Lite?",
-      a: "Magkahiwalay na mode ang dalawa, at sa isa lang puwedeng mapabilang ang bagong user. Sa Referral Pro, kumikita ang referrer ng komisyon mula sa trading fees mo at puwede niyang ibahagi sa iyo ang bahagi nito bilang rebate na bayad sa USDC. Sa Referral Lite, parehong panig ang tumatanggap ng trading fee rebate voucher kapag natapos ang maliliit na task para sa unang pagbili at unang trade. Referral Pro code ang REFCO888, kaya hindi naaangkop dito ang mga Lite voucher.",
+      a: "Magkahiwalay na mode ang dalawa, at sa isa lang puwedeng mapabilang ang bagong user. Sa Referral Pro, kumikita ang referrer ng komisyon mula sa trading fees mo at puwede niyang ibahagi sa iyo ang bahagi nito bilang rebate na bayad sa USDC. Sa Referral Lite, parehong panig ang tumatanggap ng trading fee rebate voucher kapag natapos ang maliliit na task para sa unang pagbili at unang trade. Referral Pro code ang TOPBINANCE, kaya hindi naaangkop dito ang mga Lite voucher.",
     },
     {
       topic: "referral",

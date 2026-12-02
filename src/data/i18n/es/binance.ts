@@ -7,12 +7,12 @@ export const binance: ExchangeText = {
     apply:
       "Introdúcelo en el campo “Referral ID (Optional)” en el último paso del registro, o abre el enlace de registro de esta página, que lo completa por ti.",
     whereToEnter:
-      "Binance pide el código de referido en el último paso del registro – después de que hayas confirmado tu correo electrónico o tu número de teléfono y creado una contraseña – tanto en el sitio web como en la app. Si llegas a través de un enlace de referido, Binance completa el código por ti y muestra junto a él una marca de verificación verde con “Linked”. Si no, escribe REFCO888 en el campo “Referral ID (Optional)”. El paso es opcional y se puede omitir.",
+      "Binance pide el código de referido en el último paso del registro – después de que hayas confirmado tu correo electrónico o tu número de teléfono y creado una contraseña – tanto en el sitio web como en la app. Si llegas a través de un enlace de referido, Binance completa el código por ti y muestra junto a él una marca de verificación verde con “Linked”. Si no, escribe TOPBINANCE en el campo “Referral ID (Optional)”. El paso es opcional y se puede omitir.",
     afterSignupShort: "Sí – en un plazo de 30 días, antes de cualquier depósito u operación",
     afterSignup:
       "Sí, con condiciones. Binance te permite vincular un código de referido que falte en su página de vinculación de referidos (binance.com/en/activity/referral/bind-ref) si tu cuenta tiene menos de 30 días, no tiene depósitos ni actividad de trading, todavía no tiene una relación de referido y es una cuenta principal, si tu verificación de identidad no se usó en otra cuenta en los últimos 180 días y si la cuenta no está marcada por wash trading. Una vez vinculada la relación de referido, Binance indica que no se puede cambiar ni eliminar.",
     inviteeReward:
-      "REFCO888 es un código de Binance Referral Pro. En el modo Pro, el usuario invitado recibe de vuelta una parte de sus propias comisiones de trading, pagada en USDC, si quien lo refirió ha decidido compartir su comisión – Binance muestra durante el registro la tasa que se aplica. Aparte del código, Binance da a cada nuevo usuario verificado tareas para principiantes por un valor de hasta 100 USD en cupones de reembolso de comisiones de trading.",
+      "TOPBINANCE es un código de Binance Referral Pro. En el modo Pro, el usuario invitado recibe de vuelta una parte de sus propias comisiones de trading, pagada en USDC. Con TOPBINANCE esa parte es el 20% de las comisiones de Spot y el 10% de las de Futuros – la página de registro de Binance para el código muestra “up to 20% trading fee rebates”. Aparte del código, Binance da a cada nuevo usuario verificado tareas para principiantes por un valor de hasta 100 USD en cupones de reembolso de comisiones de trading.",
     guide: [
       "Binance tiene dos modos de referidos, y un usuario nuevo solo puede estar en uno de ellos. Los enlaces con la forma binance.com/register?ref=… – como el de esta página – pertenecen a Referral Pro: quien te refiere gana una comisión sobre tus comisiones de trading y puede devolverte una parte como reembolso en USDC. El otro modo, Referral Lite, funciona con cupones de reembolso de comisiones de trading para primeras compras y operaciones pequeñas; Binance no emite esos cupones con un código Pro.",
       "Un solo referido Pro cubre Spot, Margen y Futuros. Cuando más adelante abres una cuenta de Futuros, Binance muestra un segundo campo opcional, “Futures Referral ID”. Solo acepta un código de la misma persona que invitó a tu cuenta principal, así que no puedes combinar dos invitaciones de personas distintas.",
@@ -24,7 +24,7 @@ export const binance: ExchangeText = {
     steps: [
       {
         title: "Abre la página de registro de Binance",
-        text: "Usa el botón de registro de esta página. Abre accounts.binance.com con el referido ya incluido – Binance muestra el código REFCO888 junto al formulario.",
+        text: "Usa el botón de registro de esta página. Abre accounts.binance.com con el referido ya incluido – Binance muestra el código TOPBINANCE junto al formulario.",
       },
       {
         title: "Introduce tu correo electrónico o tu número de teléfono",
@@ -40,7 +40,7 @@ export const binance: ExchangeText = {
       },
       {
         title: "Revisa el código de referido",
-        text: "En el último paso, el Referral ID ya debería estar completado, con una marca de verificación verde y “Linked”. Si el campo está vacío, escribe REFCO888 – u omítelo si no quieres un referido.",
+        text: "En el último paso, el Referral ID ya debería estar completado, con una marca de verificación verde y “Linked”. Si el campo está vacío, escribe TOPBINANCE – u omítelo si no quieres un referido.",
       },
       {
         title: "Verifica tu identidad",
@@ -104,7 +104,7 @@ export const binance: ExchangeText = {
   products: ["Spot", "Margen", "Futuros USDⓈ-M y COIN-M", "Opciones", "Copy trading", "Bots de trading", "Earn y Launchpool"],
   tagline: "La liquidez más profunda en derivados cripto",
   quickAnswer:
-    "El código de referido de Binance es REFCO888. Binance lo pide en el último paso del registro; con el botón de esta página se completa automáticamente. Un solo código cubre Spot, Margen y Futuros. Si lo olvidaste, Binance te permite vincular un código en un plazo de 30 días desde el registro, siempre que no hayas depositado ni operado. Los nuevos usuarios verificados también pueden ganar hasta 100 USD en cupones de reembolso de comisiones de trading.",
+    "El código de referido de Binance es TOPBINANCE. Binance lo pide en el último paso del registro; con el botón de esta página se completa automáticamente. Un solo código cubre Spot, Margen y Futuros. Si lo olvidaste, Binance te permite vincular un código en un plazo de 30 días desde el registro, siempre que no hayas depositado ni operado. Los nuevos usuarios verificados también pueden ganar hasta 100 USD en cupones de reembolso de comisiones de trading.",
   about: [
     "Binance se lanzó en julio de 2017 y, según su propio relato, se convirtió en el mayor exchange de criptomonedas del mundo en 180 días. Hoy declara más de 320 millones de usuarios registrados en más de 180 países y lista más de 600 criptomonedas. En derivados es el claro número uno: en la fecha de nuestros datos de mercado tenía más interés abierto que los tres exchanges siguientes del ranking de derivados de CoinMarketCap juntos. Para los traders eso importa, porque unos libros de órdenes profundos significan spreads más ajustados y menos deslizamiento (slippage) en las órdenes grandes.",
     "Un solo inicio de sesión da acceso al trading spot y con margen, a los futuros con margen en USDⓈ y con margen en criptomonedas, a opciones, bots de trading y copy trading, además de Earn y Launchpool. El apalancamiento en los futuros USDⓈ-M llega hasta 150x en los perpetuos BTCUSDT y ETHUSDT para posiciones de hasta 300,000 USDT; los contratos con margen en criptomonedas llegan hasta 125x. Las cuentas de futuros nuevas no pueden usar más de 20x durante sus primeros 30 días.",
@@ -132,6 +132,19 @@ export const binance: ExchangeText = {
     "Traders que quieren una sola plataforma para todo",
     "Usuarios de alto volumen que se benefician de los niveles VIP",
   ],
+  firstTrade: {
+    heading: "¿Ya depositaste y no llega el reembolso? Haz tu primera operación",
+    intro:
+      "El reembolso de TOPBINANCE es una parte de las comisiones de trading que pagas. Un depósito por sí solo no genera ninguna comisión, así que no recibes nada hasta tu primera operación – y muchos usuarios nuevos se detienen justo después de depositar.",
+    steps: [
+      { title: "Abre el trading Spot", text: "En la app toca Trade; en el sitio web abre Trade → Spot y elige un par como BTC/USDT." },
+      { title: "Coloca una orden pequeña", text: "Compra una cantidad pequeña con una orden de mercado, o con una orden límite, que paga la comisión maker, más baja. El formulario de la orden muestra la cantidad mínima que Binance acepta para ese par." },
+      { title: "Paga la comisión en BNB", text: "Con BNB en tu billetera Spot y el pago de comisiones en BNB activado, la comisión spot baja un 25% – y el reembolso de TOPBINANCE se suma encima." },
+      { title: "Encuentra el reembolso", text: "Binance lo paga en USDC en tu billetera Spot; tu historial de operaciones muestra cuánto te costó cada operación en comisiones." },
+      { title: "Revisa las tareas de bienvenida", text: "Abre el Rewards Hub en la app: varias tareas para principiantes son tareas de trading con fecha límite, así que míralas justo después de tu primer depósito." },
+    ],
+    note: "Opera solo con dinero que puedas permitirte perder. El reembolso reduce tus comisiones; no te protege de las pérdidas por variaciones de precio.",
+  },
   signupTip:
     "Completa la verificación de identidad de inmediato: Binance no permite que las cuentas nuevas depositen ni operen sin ella, y las tareas de bienvenida solo se emiten una vez que estás verificado.",
   safety:
@@ -141,13 +154,13 @@ export const binance: ExchangeText = {
   faqs: [
     {
       topic: "referral",
-      q: "¿REFCO888 es un código de referido de Binance que funciona?",
-      a: "Sí. El 16 de noviembre de 2026, el enlace binance.com/register?ref=REFCO888 abrió la propia página de registro de Binance, que mostraba el código REFCO888 junto al formulario de registro.",
+      q: "¿TOPBINANCE es un código de referido de Binance que funciona?",
+      a: "Sí. El 2 de diciembre de 2026, el enlace binance.com/register?ref=TOPBINANCE abrió la propia página de registro de Binance, que mostraba el código TOPBINANCE junto al formulario de registro, acompañado de “up to 20% trading fee rebates”.",
     },
     {
       topic: "referral",
       q: "¿Cuál es la diferencia entre Binance Referral Pro y Referral Lite?",
-      a: "Son dos modos separados, y un usuario nuevo solo puede estar en uno. En Referral Pro, quien te refiere gana una comisión sobre tus comisiones de trading y puede compartir una parte contigo como reembolso pagado en USDC. En Referral Lite, ambas partes reciben cupones de reembolso de comisiones de trading por completar pequeñas tareas de primera compra y primera operación. REFCO888 es un código de Referral Pro, así que los cupones de Lite no se aplican.",
+      a: "Son dos modos separados, y un usuario nuevo solo puede estar en uno. En Referral Pro, quien te refiere gana una comisión sobre tus comisiones de trading y puede compartir una parte contigo como reembolso pagado en USDC. En Referral Lite, ambas partes reciben cupones de reembolso de comisiones de trading por completar pequeñas tareas de primera compra y primera operación. TOPBINANCE es un código de Referral Pro, así que los cupones de Lite no se aplican.",
     },
     {
       topic: "referral",
