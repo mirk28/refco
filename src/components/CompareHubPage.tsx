@@ -118,7 +118,7 @@ export function CompareHubPage({ locale }: { locale: Locale }) {
           <Breadcrumbs items={crumbs} locale={locale} />
           <div style={{ padding: "18px 0 48px", maxWidth: 860 }}>
             <span className="updated">
-              <span className="dot" aria-hidden="true" /> {t.updated(date)}
+              <span className="dot" aria-hidden="true" /> {t.updated(prettyDate(site.allPagesUpdated, locale))}
             </span>
             <h1 style={{ margin: "14px 0", fontSize: "clamp(1.9rem, 3.6vw, 2.7rem)" }}>
               {t.h1(pairs.length)} <span className="muted" style={{ fontWeight: 650 }}>({monthYear})</span>

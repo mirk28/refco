@@ -126,7 +126,7 @@ export function VersusPage({ pair, locale }: { pair: Pair; locale: Locale }) {
           <div className="lp-hero-inner">
             <div>
               <span className="updated">
-                <span className="dot" aria-hidden="true" /> {t.updated(date)}
+                <span className="dot" aria-hidden="true" /> {t.updated(prettyDate(site.allPagesUpdated, locale))}
               </span>
               <div className="lp-title-row">
                 <span className="vs-logos">

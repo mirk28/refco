@@ -212,7 +212,7 @@ export function AlternativesPage({ exchange: x, locale }: { exchange: Exchange; 
           <div className="lp-hero-inner">
             <div>
               <span className="updated">
-                <span className="dot" aria-hidden="true" /> {t.updated(date)}
+                <span className="dot" aria-hidden="true" /> {t.updated(prettyDate(site.allPagesUpdated, locale))}
               </span>
               <div className="lp-title-row">
                 <ExchangeLogo exchange={x} size={60} />
