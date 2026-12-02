@@ -7,7 +7,7 @@ import type { Locale } from "@/i18n/config";
 
 export const absoluteUrl = (path = "/") => new URL(path, site.url).toString();
 
-const reviewDate = new Date(`${site.lastReviewed}T00:00:00Z`);
+const reviewDate = new Date(`${site.titleMonth}T00:00:00Z`);
 
 /** e.g. "October 2026" (Spanish: "octubre de 2026") – used in titles/H1 for freshness signals. */
 export const monthYearFor = (locale: Locale) =>
