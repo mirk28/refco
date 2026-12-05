@@ -158,6 +158,13 @@ export const binance: Exchange = {
         hreflang: "en",
         url: "https://x.com/triballabsai/status/2129161367462552001",
       },
+      // The tutorial video on YouTube (channel Son of Nakamoto), published 2026-12-05.
+      {
+        label: "YouTube video: Binance Referral Code TOPBINANCE – How to Enter It (2026 Guide)",
+        language: "English",
+        hreflang: "en",
+        url: "https://www.youtube.com/watch?v=XR4vsqIADUo",
+      },
     ],
   },
   feeDiscount: "",
