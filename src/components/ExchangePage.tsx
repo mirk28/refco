@@ -235,7 +235,7 @@ export function ExchangePage({ exchange: e, locale = "en" }: { exchange: Exchang
               <div className="benefit-box">
                 <div className="benefit-head">
                   <span className="eyebrow" style={{ margin: 0 }}>
-                    {t.offerChecked(reviewed)}
+                    {t.offerChecked(e.tasksChecked ? prettyDate(e.tasksChecked, locale) : reviewed)}
                   </span>
                   <strong className="benefit-headline">{mainBenefit(e)}</strong>
                 </div>
