@@ -73,6 +73,9 @@ export function SiteShell({ locale, children, unknownPage = false }: { locale: L
         <main id="main">{children}</main>
         <Footer locale={locale} />
         <Analytics texts={{ label: consent.label, text: consent.text(`${pagePath("privacy", locale)}#analytics`), decline: consent.decline, allow: consent.allow }} />
+        {/* Browser proof for bothunter: /site.js is served with max-age=0, so every visit asks for it and it shows up
+            in the Vercel log. The Next chunks are cached for a year, so a returning visitor would otherwise load no script. */}
+        <script src="/site.js" async />
       </body>
     </html>
   );
