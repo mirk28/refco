@@ -27,6 +27,8 @@ export type GuideLink = {
    * own translation under /de/). Pages in a locale that is missing here use `url`.
    */
   byLocale?: Partial<Record<string, { language: string; hreflang: string; url: string }>>;
+  /** Fixed link text (e.g. the title of an article on another platform); used as it is in every language. */
+  label?: string;
 };
 /** A short block of links to guides on another platform, e.g. Binance Square. */
 /** Optional "deposited but no rebate yet? make the first trade" block shown after the sign-up steps. */

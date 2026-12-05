@@ -145,6 +145,19 @@ export const binance: Exchange = {
           vi: { language: "Tiếng Việt", hreflang: "vi", url: "https://www.binance.com/vi/square/post/392240953624239" },
         },
       },
+      // Our own article and post on X (English only), published 2026-12-05.
+      {
+        label: "X (Twitter) article: Binance's $19,800 welcome bonus – what each task costs in fees (code TOPBINANCE)",
+        language: "English",
+        hreflang: "en",
+        url: "https://x.com/triballabsai/status/2129162824458879193",
+      },
+      {
+        label: "X (Twitter) post: Binance referral code TOPBINANCE – new sign-up guide",
+        language: "English",
+        hreflang: "en",
+        url: "https://x.com/triballabsai/status/2129161367462552001",
+      },
     ],
   },
   feeDiscount: "",

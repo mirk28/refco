@@ -156,7 +156,7 @@ function profile(e: Exchange): string[] {
     "",
     ...faqs.flatMap((f) => [`Q: ${f.q}`, `A: ${f.a}`, ""]),
     ...(e.firstTrade ? [`#### ${e.name}: ${e.firstTrade.heading}`, "", e.firstTrade.intro, "", ...e.firstTrade.steps.map((s, i) => `${i + 1}. ${s.title}: ${s.text}`), "", e.firstTrade.note, ""] : []),
-    ...(e.guides ? [`#### ${e.name}: ${e.guides.heading}`, "", e.guides.intro, "", ...e.guides.links.map((g) => g.kind === "video" && e.guides!.videoLinkLabel ? `- ${e.guides!.videoLinkLabel}: ${g.url}` : `- ${e.guides!.linkLabel} – ${g.name ? `${g.name} (${g.language})` : g.language}: ${g.url}`), ""] : []),
+    ...(e.guides ? [`#### ${e.name}: ${e.guides.heading}`, "", e.guides.intro, "", ...e.guides.links.map((g) => g.label ? `- ${g.label}: ${g.url}` : g.kind === "video" && e.guides!.videoLinkLabel ? `- ${e.guides!.videoLinkLabel}: ${g.url}` : `- ${e.guides!.linkLabel} – ${g.name ? `${g.name} (${g.language})` : g.language}: ${g.url}`), ""] : []),
     `#### ${e.name} sources`,
     "",
     ...[...e.sources, ...a.sources].map((s) => `- ${s.label}: ${s.url}`),
