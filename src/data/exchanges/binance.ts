@@ -150,13 +150,13 @@ export const binance: Exchange = {
         label: "X (Twitter) article: Binance's $19,800 welcome bonus – what each task costs in fees (code TOPBINANCE)",
         language: "English",
         hreflang: "en",
-        url: "https://x.com/triballabsai/status/2129162824458879193",
+        url: "https://x.com/SonOfNakamotoTV/status/2129162824458879193",
       },
       {
         label: "X (Twitter) post: Binance referral code TOPBINANCE – new sign-up guide",
         language: "English",
         hreflang: "en",
-        url: "https://x.com/triballabsai/status/2129161367462552001",
+        url: "https://x.com/SonOfNakamotoTV/status/2129161367462552001",
       },
       // The tutorial video on YouTube (channel Son of Nakamoto), published 2026-12-05.
       {
