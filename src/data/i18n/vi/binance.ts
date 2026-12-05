@@ -12,7 +12,7 @@ export const binance: ExchangeText = {
     afterSignup:
       "Có, nhưng kèm điều kiện. Binance cho phép liên kết mã giới thiệu còn thiếu trên trang liên kết mã giới thiệu (binance.com/en/activity/referral/bind-ref) nếu tài khoản mở chưa đủ 30 ngày, chưa nạp tiền hay giao dịch, chưa có người giới thiệu và là tài khoản chính, nếu thông tin xác minh danh tính chưa được dùng cho tài khoản nào khác trong 180 ngày qua, và nếu tài khoản không bị gắn cờ wash trading. Theo Binance, mã giới thiệu đã liên kết thì không thể thay đổi hay gỡ bỏ.",
     inviteeReward:
-      "TOPBINANCE là mã Binance Referral Pro. Ở chế độ Pro, người được giới thiệu nhận lại một phần phí giao dịch của chính mình, trả bằng USDC. Với TOPBINANCE, phần đó là 20% phí Spot và 10% phí Futures – trang đăng ký Binance dành cho mã này ghi “up to 20% trading fee rebates”. Không liên quan đến mã này, Binance còn giao cho mọi người dùng mới đã xác minh nhiệm vụ tân thủ với voucher hoàn phí giao dịch trị giá lên đến 100 USD.",
+      "TOPBINANCE là mã Binance Referral Pro. Ở chế độ Pro, người được giới thiệu nhận lại một phần phí giao dịch của chính mình, trả bằng USDC. Với TOPBINANCE, phần đó là 20% phí Spot và 10% phí Futures – trang đăng ký Binance dành cho mã này ghi “up to 20% trading fee rebates”. Ngoài ra, TOPBINANCE là mã affiliate (đối tác) nên đi kèm Affiliate-Boosted Welcome Bonus của Binance: nhiệm vụ trị giá lên đến 100 USD ngay sau khi đăng ký và, khi bạn đã xác minh danh tính, thêm bảy cấp nạp tiền và giao dịch trị giá lên đến 19.700 USD – tổng cộng lên đến 19.800 USD bằng voucher.",
     guide: [
       "Binance có hai chế độ giới thiệu, và mỗi người dùng mới chỉ thuộc một trong hai. Liên kết dạng binance.com/register?ref=… – như liên kết trên trang này – thuộc Referral Pro: người giới thiệu nhận hoa hồng trên phí giao dịch của bạn và có thể chia lại cho bạn một phần dưới dạng hoàn phí bằng USDC. Chế độ còn lại, Referral Lite, dùng voucher hoàn phí giao dịch cho lần mua và lần giao dịch đầu tiên với giá trị nhỏ; với mã Pro, Binance không phát loại voucher này.",
       "Một mã giới thiệu Pro áp dụng cho cả Spot, Margin và Futures. Khi bạn mở tài khoản Futures sau này, Binance hiện thêm ô thứ hai, không bắt buộc, tên “Futures Referral ID” (ID giới thiệu Futures). Ô này chỉ nhận mã của đúng người đã giới thiệu tài khoản chính của bạn, nên bạn không thể kết hợp hai người giới thiệu khác nhau.",
@@ -53,7 +53,16 @@ export const binance: ExchangeText = {
       "Phần lớn người dùng có thể xác minh bằng hộ chiếu, thẻ căn cước hoặc bằng lái xe, sau đó là bước xác minh khuôn mặt.",
     minAge: "18 tuổi (Điều khoản sử dụng của Binance)",
   },
-  welcomeTasks: [],
+  welcomeTasks: [
+    { task: "Sau khi đăng ký: nhiệm vụ tân thủ", reward: "Lên đến 100 USD" },
+    { task: "Sau khi xác minh danh tính, cấp 1: nạp ròng 100 USD và khối lượng giao dịch Spot 3.000 USD trong 7 ngày", reward: "Lên đến 100 USD" },
+    { task: "Cấp 2: nạp ròng 200 USD và khối lượng giao dịch Spot 10.000 USD trong 7 ngày", reward: "Lên đến 200 USD" },
+    { task: "Cấp 3: nạp ròng 500 USD và khối lượng giao dịch Spot 30.000 USD trong 7 ngày", reward: "Lên đến 400 USD" },
+    { task: "Cấp 4: nạp ròng 2.000 USD và khối lượng giao dịch Spot hoặc Futures 500.000 USD trong 14 ngày", reward: "Lên đến 1.000 USD" },
+    { task: "Cấp 5: nạp ròng 5.000 USD và khối lượng giao dịch Spot hoặc Futures 5.000.000 USD trong 14 ngày", reward: "Lên đến 3.000 USD" },
+    { task: "Cấp 6: nạp ròng 10.000 USD và khối lượng giao dịch Spot hoặc Futures 20.000.000 USD trong 30 ngày", reward: "Lên đến 5.000 USD" },
+    { task: "Cấp 7: nạp ròng 20.000 USD và khối lượng giao dịch Spot hoặc Futures 50.000.000 USD trong 30 ngày", reward: "Lên đến 10.000 USD" },
+  ],
   tokenDiscount:
     "Trả phí bằng BNB giúp giảm 25% phí Spot (0,075% thay vì 0,10%) và giảm 10% phí Futures USDⓈ-M (maker 0,018% / taker 0,045% thay vì 0,02% / 0,05%).",
   extraFeeMarkets: ["Futures COIN-M"],
@@ -64,6 +73,7 @@ export const binance: ExchangeText = {
     "Binance: Hai chế độ Referral Pro và Referral Lite",
     "Binance: Điều khoản chương trình giới thiệu và hạn chế theo khu vực",
     "Binance: Phần thưởng chào mừng cho người dùng mới (voucher hoàn phí giao dịch)",
+    "Binance: Affiliate-Boosted Welcome Bonus (nhiệm vụ và các cấp)",
     "Binance: Mức phí giao dịch Spot",
     "Binance: Mức phí Futures USDⓈ-M",
     "Binance: Mức phí Futures COIN-M",
@@ -86,15 +96,16 @@ export const binance: ExchangeText = {
   },
   feeDiscount: "",
   referralCovers: ["Spot", "Margin", "Futures"],
-  bonusHeadline: "Voucher hoàn phí giao dịch lên đến 100 USD",
+  bonusHeadline: "Thưởng chào mừng lên đến 19.800 USD",
+  titleOffer: "Đến 19.800 USD",
   benefits: [
-    "Nhiệm vụ tân thủ với voucher hoàn phí giao dịch trị giá lên đến 100 USD sau khi bạn xác minh tài khoản",
+    "Thưởng chào mừng affiliate: nhiệm vụ trị giá lên đến 100 USD sau khi đăng ký, rồi thêm lên đến 19.700 USD qua bảy cấp sau khi xác minh danh tính",
     "Một mã giới thiệu dùng cho cả Spot, Margin và Futures – không cần mã thứ hai",
     "Giảm 25% phí Spot và 10% phí Futures USDⓈ-M khi trả phí bằng BNB",
     "Vẫn liên kết được mã trong vòng 30 ngày sau khi đăng ký nếu bạn chưa nạp tiền hay giao dịch",
   ],
   benefitNote:
-    "Voucher chào mừng là ưu đãi chung của Binance cho người dùng mới, không phải phần thưởng của mã giới thiệu. Binance phát voucher sau khi bạn xác minh danh tính; voucher hoàn phí giao dịch Spot, không dùng để bù phí cho giao dịch qua API và chỉ dùng được trong ứng dụng Binance. Binance loại cả một danh sách dài quốc gia khỏi ưu đãi này, trong đó có Vương quốc Anh, Mỹ, Canada, Hà Lan, Na Uy, Serbia, Nhật Bản, Singapore và Hồng Kông.",
+    "Thưởng chào mừng ở đây là Affiliate-Boosted Welcome Bonus của Binance. Chương trình chỉ áp dụng cho tài khoản đăng ký qua liên kết Referral Pro của một affiliate được Binance duyệt, như TOPBINANCE (kiểm tra ngày 5 tháng 12 năm 2026). Binance trả phần thưởng bằng voucher trong Rewards Hub. Các nhiệm vụ trị giá lên đến 19.700 USD được giao trong vòng 2 giờ sau khi xác minh danh tính, và chỉ khi bạn xác minh trong vòng 30 ngày kể từ khi đăng ký. Mỗi cấp yêu cầu một khoản nạp ròng và một khối lượng giao dịch trong 7 đến 30 ngày – cấp đầu là 100 USD và 3.000 USD, cấp cuối là 20.000 USD và 50.000.000 USD – nên phần lớn người dùng mới chỉ đạt được các cấp đầu, không phải toàn bộ số tiền. Binance chỉ giao các nhiệm vụ này cho 1.000 người dùng mới đầu tiên của mỗi affiliate trong mỗi chu kỳ 30 ngày, có thể hiển thị nhiệm vụ khác nhau tùy người dùng và khu vực, và có thể thay đổi chương trình mà không báo trước. Ở nơi chương trình giới thiệu không áp dụng, ví dụ EEA, thưởng này cũng không áp dụng.",
   headquarters: "Vận hành qua các pháp nhân được ADGM cấp phép tại Abu Dhabi",
   regulation:
     "Chịu sự quản lý của ADGM FSRA (Abu Dhabi); có thêm giấy phép và đăng ký khác, trong đó có Dubai (VARA), Bahrain, Kazakhstan, Úc và Nhật Bản",
@@ -105,7 +116,7 @@ export const binance: ExchangeText = {
   products: ["Spot", "Margin", "Futures USDⓈ-M & COIN-M", "Quyền chọn", "Copy trading", "Bot giao dịch", "Earn & Launchpool"],
   tagline: "Thanh khoản sâu nhất thị trường phái sinh tiền mã hóa",
   quickAnswer:
-    "Mã giới thiệu Binance là TOPBINANCE. Binance hỏi mã này ở bước cuối cùng khi đăng ký; nút đăng ký trên trang này tự điền mã cho bạn. Một mã áp dụng cho cả giao dịch giao ngay (Spot), giao dịch ký quỹ (Margin) và hợp đồng tương lai (Futures). Nếu quên nhập mã, bạn vẫn có thể liên kết mã trong vòng 30 ngày sau khi đăng ký, miễn là chưa nạp tiền hoặc giao dịch. Người dùng mới đã xác minh còn có thể nhận voucher hoàn phí giao dịch trị giá lên đến 100 USD.",
+    "Mã giới thiệu Binance là TOPBINANCE. Binance hỏi mã này ở bước cuối cùng khi đăng ký; nút đăng ký trên trang này tự điền mã cho bạn. Một mã áp dụng cho cả giao dịch giao ngay (Spot), giao dịch ký quỹ (Margin) và hợp đồng tương lai (Futures). Nếu quên nhập mã, bạn vẫn có thể liên kết mã trong vòng 30 ngày sau khi đăng ký, miễn là chưa nạp tiền hoặc giao dịch. Qua mã affiliate này, người dùng mới còn có thể mở khóa thưởng chào mừng của Binance lên đến 19.800 USD bằng voucher: lên đến 100 USD sau khi đăng ký và lên đến 19.700 USD qua các nhiệm vụ nạp tiền và giao dịch sau khi xác minh danh tính.",
   about: [
     "Binance ra mắt vào tháng 7 năm 2017 và, theo chính sàn cho biết, đã trở thành sàn giao dịch tiền mã hóa lớn nhất thế giới chỉ trong vòng 180 ngày. Hiện Binance công bố hơn 320 triệu người dùng đã đăng ký tại hơn 180 quốc gia và niêm yết hơn 600 loại tiền mã hóa. Ở mảng phái sinh, Binance dẫn đầu rõ rệt: vào ngày chúng tôi lấy dữ liệu thị trường, hợp đồng mở (Open Interest) trên Binance còn lớn hơn tổng của ba sàn xếp ngay sau trên bảng xếp hạng phái sinh của CoinMarketCap. Với nhà giao dịch, đây là yếu tố quan trọng: sổ lệnh sâu đồng nghĩa với spread hẹp hơn và ít trượt giá hơn khi đặt lệnh lớn.",
     "Chỉ với một tài khoản, bạn có thể giao dịch Spot và Margin, Futures ký quỹ bằng USDⓈ và ký quỹ bằng coin, quyền chọn (Options), dùng bot giao dịch và giao dịch sao chép (copy trading), cùng Earn và Launchpool. Với Futures USDⓈ-M, đòn bẩy tối đa là 150x trên hợp đồng tương lai vĩnh cửu BTCUSDT và ETHUSDT cho vị thế tối đa 300.000 USDT; hợp đồng ký quỹ bằng coin có đòn bẩy tối đa 125x. Tài khoản Futures mới không được dùng quá 20x trong 30 ngày đầu tiên.",
@@ -206,17 +217,17 @@ export const binance: ExchangeText = {
     {
       topic: "bonus",
       q: "Thưởng chào mừng Binance cho người dùng mới là gì?",
-      a: "Binance giao cho người dùng mới ba nhiệm vụ tân thủ để mở khóa voucher hoàn phí giao dịch trị giá lên đến 100 USD. Bạn chỉ nhận nhiệm vụ sau khi hoàn tất xác minh tài khoản, và mỗi voucher hoàn lại một tỷ lệ phần trăm cố định của phí giao dịch Spot.",
+      a: "Với mã affiliate như TOPBINANCE, đó là Affiliate-Boosted Welcome Bonus của Binance, trị giá lên đến 19.800 USD bằng voucher. Nhiệm vụ trị giá lên đến 100 USD xuất hiện sau khi đăng ký. Trong vòng 2 giờ sau khi bạn xác minh danh tính, Binance thêm bảy cấp trị giá lên đến 19.700 USD; mỗi cấp yêu cầu nạp ròng và khối lượng giao dịch trong 7 đến 30 ngày, từ 100 USD và 3.000 USD ở cấp đầu đến 20.000 USD và 50.000.000 USD ở cấp cuối. Hãy xác minh trong vòng 30 ngày kể từ khi đăng ký, nếu không phần thứ hai sẽ không được giao.",
     },
     {
       topic: "bonus",
       q: "Có rút được thưởng chào mừng Binance không?",
-      a: "Không. Phần thưởng là voucher hoàn phí giao dịch, không phải tiền mặt: voucher hoàn phí giao dịch Spot, không dùng được cho lệnh đặt qua API và chỉ dùng được trong ứng dụng Binance.",
+      a: "Không phải dưới dạng tiền mặt. Binance trả phần thưởng bằng voucher trong Rewards Hub, không cộng vào số dư tiền mặt. Rewards Hub cho biết mỗi voucher dùng được cho việc gì và khi nào hết hạn.",
     },
     {
       topic: "bonus",
       q: "Quốc gia nào không được nhận voucher chào mừng của Binance?",
-      a: "Điều khoản của Binance loại trừ nhiều quốc gia, trong đó có Vương quốc Anh, Mỹ, Canada, Hà Lan, Croatia, Na Uy, Iceland, Liechtenstein, Serbia, Albania, Nga, Nhật Bản, Singapore và Hồng Kông. Danh sách đầy đủ nằm trong bài viết của trung tâm trợ giúp Binance về phần thưởng chào mừng.",
+      a: "Thưởng này cần một liên kết giới thiệu hợp lệ, nên không áp dụng ở nơi chương trình giới thiệu của Binance đã đóng, như EEA từ ngày 1 tháng 7 năm 2026. Với voucher chào mừng, điều khoản của Binance còn loại trừ nhiều quốc gia, trong đó có Vương quốc Anh, Mỹ, Canada, Hà Lan, Croatia, Na Uy, Iceland, Liechtenstein, Serbia, Albania, Nga, Nhật Bản, Singapore và Hồng Kông. Danh sách đầy đủ nằm trong bài viết của trung tâm trợ giúp Binance về phần thưởng chào mừng.",
     },
     {
       topic: "fees",

@@ -12,7 +12,7 @@ export const binance: ExchangeText = {
     afterSignup:
       "Ndiyo, kwa masharti. Binance inakuruhusu kuunganisha msimbo wa rufaa uliokosekana kwenye ukurasa wake wa kuunganisha rufaa (binance.com/en/activity/referral/bind-ref) ikiwa akaunti yako ina umri wa chini ya siku 30, haina amana wala shughuli yoyote ya biashara, bado haina rufaa na ni akaunti kuu; ikiwa uthibitishaji wa utambulisho wako haukutumika kwenye akaunti nyingine katika siku 180 zilizopita; na ikiwa akaunti haijawekewa alama ya wash trading. Rufaa ikishaunganishwa, Binance inasema haiwezi kubadilishwa wala kuondolewa.",
     inviteeReward:
-      "TOPBINANCE ni msimbo wa Binance Referral Pro. Katika njia ya Pro, mwalikwa hurudishiwa sehemu ya ada zake mwenyewe za biashara, ikilipwa kwa USDC. Kwa TOPBINANCE, sehemu hiyo ni 20% ya ada za Spot na 10% ya ada za Futures – ukurasa wa usajili wa Binance kwa msimbo huu unaonyesha “up to 20% trading fee rebates”. Mbali na msimbo huu, Binance inampa kila mtumiaji mpya aliyethibitishwa kazi za wanaoanza zenye thamani ya hadi 100 USD katika vocha za marejesho ya ada za biashara.",
+      "TOPBINANCE ni msimbo wa Binance Referral Pro. Katika njia ya Pro, mwalikwa hurudishiwa sehemu ya ada zake mwenyewe za biashara, ikilipwa kwa USDC. Kwa TOPBINANCE, sehemu hiyo ni 20% ya ada za Spot na 10% ya ada za Futures – ukurasa wa usajili wa Binance kwa msimbo huu unaonyesha “up to 20% trading fee rebates”. Zaidi ya hayo, TOPBINANCE ni msimbo wa affiliate unaokupa Affiliate-Boosted Welcome Bonus ya Binance: kazi zenye thamani ya hadi 100 USD mara baada ya usajili na, utambulisho wako ukishathibitishwa, ngazi saba za kuweka pesa na kufanya biashara zenye thamani ya hadi 19,700 USD zaidi – jumla ya hadi 19,800 USD katika vocha.",
     guide: [
       "Binance ina njia mbili za rufaa, na mtumiaji mpya anaweza kuwa katika moja tu kati ya hizo. Viungo vya muundo binance.com/register?ref=… – kama kile kilicho kwenye ukurasa huu – ni vya Referral Pro: mwalikaji anapata kamisheni kutoka kwenye ada zako za biashara na anaweza kukurudishia sehemu yake kama marejesho kwa USDC. Njia nyingine, Referral Lite, inatumia vocha za marejesho ya ada za biashara kwa ununuzi na biashara ndogo za kwanza; Binance haitoi vocha hizo chini ya msimbo wa Pro.",
       "Rufaa moja ya Pro inahusu spot, margin na futures. Ukifungua akaunti ya futures baadaye, Binance inaonyesha sehemu ya pili ya hiari, “Futures Referral ID”. Sehemu hiyo inakubali msimbo wa mwalikaji yule yule aliyealika akaunti yako kuu pekee, kwa hivyo huwezi kuchanganya waalikaji wawili tofauti.",
@@ -53,7 +53,16 @@ export const binance: ExchangeText = {
       "Watumiaji wengi wanaweza kuthibitisha kwa pasipoti, kitambulisho cha taifa au leseni ya udereva, kisha hufuata ukaguzi wa uso (liveness check).",
     minAge: "Miaka 18 (Masharti ya Matumizi ya Binance)",
   },
-  welcomeTasks: [],
+  welcomeTasks: [
+    { task: "Baada ya usajili: kazi za wanaoanza", reward: "Hadi 100 USD" },
+    { task: "Baada ya uthibitishaji wa utambulisho, ngazi ya 1: amana halisi ya 100 USD na kiasi cha biashara ya spot cha 3,000 USD ndani ya siku 7", reward: "Hadi 100 USD" },
+    { task: "Ngazi ya 2: amana halisi ya 200 USD na kiasi cha biashara ya spot cha 10,000 USD ndani ya siku 7", reward: "Hadi 200 USD" },
+    { task: "Ngazi ya 3: amana halisi ya 500 USD na kiasi cha biashara ya spot cha 30,000 USD ndani ya siku 7", reward: "Hadi 400 USD" },
+    { task: "Ngazi ya 4: amana halisi ya 2,000 USD na kiasi cha biashara ya spot au futures cha 500,000 USD ndani ya siku 14", reward: "Hadi 1,000 USD" },
+    { task: "Ngazi ya 5: amana halisi ya 5,000 USD na kiasi cha biashara ya spot au futures cha 5,000,000 USD ndani ya siku 14", reward: "Hadi 3,000 USD" },
+    { task: "Ngazi ya 6: amana halisi ya 10,000 USD na kiasi cha biashara ya spot au futures cha 20,000,000 USD ndani ya siku 30", reward: "Hadi 5,000 USD" },
+    { task: "Ngazi ya 7: amana halisi ya 20,000 USD na kiasi cha biashara ya spot au futures cha 50,000,000 USD ndani ya siku 30", reward: "Hadi 10,000 USD" },
+  ],
   tokenDiscount:
     "Kulipa ada kwa BNB kunapunguza ada za spot kwa 25% (0.075% badala ya 0.10%) na ada za futures za USDⓈ-M kwa 10% (0.018% maker / 0.045% taker badala ya 0.02% / 0.05%).",
   extraFeeMarkets: ["Futures za COIN-M"],
@@ -64,6 +73,7 @@ export const binance: ExchangeText = {
     "Binance: Njia za Referral Pro na Referral Lite",
     "Binance: Masharti ya mpango wa rufaa na vizuizi vya kikanda",
     "Binance: Zawadi za ukaribisho kwa watumiaji wapya (vocha za marejesho ya ada)",
+    "Binance: Affiliate-Boosted Welcome Bonus (kazi na ngazi)",
     "Binance: Viwango vya ada za biashara ya spot",
     "Binance: Viwango vya ada za futures za USDⓈ-M",
     "Binance: Viwango vya ada za futures za COIN-M",
@@ -86,15 +96,16 @@ export const binance: ExchangeText = {
   },
   feeDiscount: "",
   referralCovers: ["Spot", "Margin", "Futures"],
-  bonusHeadline: "Vocha za marejesho ya ada za hadi 100 USD",
+  bonusHeadline: "Bonasi ya ukaribisho ya hadi 19,800 USD",
+  titleOffer: "Hadi $19,800",
   benefits: [
-    "Kazi za wanaoanza zenye thamani ya hadi 100 USD katika vocha za marejesho ya ada za biashara, mara akaunti yako inapothibitishwa",
+    "Bonasi ya ukaribisho ya affiliate: kazi zenye thamani ya hadi 100 USD baada ya usajili, kisha hadi 19,700 USD zaidi katika ngazi saba baada ya uthibitishaji wa utambulisho",
     "Rufaa moja inahusu spot, margin na futures – hakuna haja ya msimbo wa pili",
     "Punguzo la 25% kwenye ada za spot na la 10% kwenye ada za futures za USDⓈ-M unapolipa ada kwa BNB",
     "Msimbo bado unaweza kuunganishwa hadi siku 30 baada ya usajili ikiwa hujaweka pesa wala kufanya biashara",
   ],
   benefitNote:
-    "Vocha za ukaribisho ni ofa ya jumla ya Binance kwa watumiaji wapya, si zawadi ya msimbo wa rufaa. Zinatolewa baada ya uthibitishaji wa utambulisho, zinarejesha ada za biashara ya spot, haziwezi kufidia biashara zinazofanywa kupitia API na zinatumika ndani ya app ya Binance pekee. Binance inaziweka nchi nyingi nje ya ofa hii; orodha yake ndefu inajumuisha Uingereza, Marekani, Kanada, Uholanzi, Norwei, Serbia, Japani, Singapore na Hong Kong.",
+    "Bonasi hii ya ukaribisho ni Affiliate-Boosted Welcome Bonus ya Binance. Inahusu tu usajili unaofanywa kupitia kiungo cha Referral Pro cha affiliate aliyeidhinishwa, kama TOPBINANCE (tumekagua tarehe 5 Desemba 2026). Binance hulipa zawadi kama vocha ndani ya Rewards Hub. Kazi zenye thamani ya hadi 19,700 USD hutolewa ndani ya saa 2 baada ya uthibitishaji wa utambulisho, na ni pale tu unapothibitisha ndani ya siku 30 tangu usajili. Kila ngazi inahitaji amana halisi na kiasi cha biashara ndani ya siku 7 hadi 30 – ngazi ya kwanza 100 USD na 3,000 USD, ngazi ya mwisho 20,000 USD na 50,000,000 USD – kwa hiyo watumiaji wapya wengi hufikia ngazi za mwanzo, si kiasi chote. Binance inatoa kazi hizi kwa watumiaji wapya 1,000 wa kwanza wa kila affiliate katika kila kipindi cha siku 30, inaweza kuonyesha kazi tofauti kulingana na mtumiaji na eneo, na inaweza kubadilisha mpango bila taarifa. Pale ambapo mpango wa rufaa hautumiki, kwa mfano katika EEA, bonasi hii haitumiki pia.",
   headquarters: "Inaendeshwa kupitia kampuni zenye leseni ya ADGM mjini Abu Dhabi",
   regulation:
     "Inasimamiwa na ADGM FSRA (Abu Dhabi); leseni na usajili mwingine ikiwemo Dubai (VARA), Bahrain, Kazakhstan, Australia na Japani",
@@ -105,7 +116,7 @@ export const binance: ExchangeText = {
   products: ["Spot", "Margin", "Futures za USDⓈ-M na COIN-M", "Options", "Copy trading", "Roboti za biashara", "Earn na Launchpool"],
   tagline: "Ukwasi mkubwa zaidi kwenye derivatives za crypto",
   quickAnswer:
-    "Msimbo wa rufaa wa Binance ni TOPBINANCE. Binance inauomba katika hatua ya mwisho ya usajili; ukitumia kitufe kilicho kwenye ukurasa huu, unajazwa moja kwa moja. Msimbo mmoja unahusu spot, margin na futures. Ikiwa ulisahau kuuweka, Binance inakuruhusu kuunganisha msimbo ndani ya siku 30 baada ya usajili, ilimradi hujaweka pesa wala kufanya biashara. Watumiaji wapya waliothibitishwa wanaweza pia kupata hadi 100 USD katika vocha za marejesho ya ada za biashara.",
+    "Msimbo wa rufaa wa Binance ni TOPBINANCE. Binance inauomba katika hatua ya mwisho ya usajili; ukitumia kitufe kilicho kwenye ukurasa huu, unajazwa moja kwa moja. Msimbo mmoja unahusu spot, margin na futures. Ikiwa ulisahau kuuweka, Binance inakuruhusu kuunganisha msimbo ndani ya siku 30 baada ya usajili, ilimradi hujaweka pesa wala kufanya biashara. Kupitia msimbo huu wa affiliate, watumiaji wapya wanaweza pia kufungua bonasi ya ukaribisho ya Binance ya hadi 19,800 USD katika vocha: hadi 100 USD baada ya usajili na hadi 19,700 USD katika kazi za kuweka pesa na kufanya biashara baada ya uthibitishaji wa utambulisho.",
   about: [
     "Binance ilianzishwa Julai 2017 na, kwa maelezo yake yenyewe, ndani ya siku 180 ikawa jukwaa kubwa zaidi la crypto (exchange) duniani. Leo inaripoti kuwa na watumiaji waliosajiliwa zaidi ya milioni 320 katika nchi zaidi ya 180, na inaorodhesha sarafu za kidijitali (crypto) zaidi ya 600. Kwenye derivatives ndiyo namba moja bila ubishi: katika tarehe ya takwimu zetu za soko, ilikuwa na open interest (jumla ya mikataba iliyo wazi) kubwa kuliko majukwaa matatu yanayoifuata kwenye orodha ya derivatives ya CoinMarketCap yakijumlishwa. Hili ni muhimu kwa wafanyabiashara, kwa sababu vitabu vya oda vyenye kina humaanisha spread ndogo zaidi na slippage ndogo kwenye oda kubwa.",
     "Kwa akaunti moja unapata biashara ya spot na margin, futures zenye margin ya USDⓈ na zenye margin ya sarafu, options, roboti za biashara (trading bots) na copy trading, pamoja na Earn na Launchpool. Kwenye futures za USDⓈ-M, leverage inafika hadi 150x kwenye mikataba ya perpetual ya BTCUSDT na ETHUSDT kwa nafasi za hadi 300,000 USDT; mikataba yenye margin ya sarafu inafika hadi 125x. Akaunti mpya za futures haziwezi kutumia zaidi ya 20x katika siku 30 za kwanza.",
@@ -206,17 +217,17 @@ export const binance: ExchangeText = {
     {
       topic: "bonus",
       q: "Bonasi ya ukaribisho ya Binance kwa watumiaji wapya ni ipi?",
-      a: "Binance inawapa watumiaji wapya kazi tatu za wanaoanza ambazo hufungua vocha za marejesho ya ada za biashara zenye thamani ya hadi 100 USD. Kazi hizo hutolewa tu baada ya kukamilisha uthibitishaji wa akaunti, na kila vocha inarejesha asilimia maalum ya ada zako za biashara ya spot.",
+      a: "Ukiwa na msimbo wa affiliate kama TOPBINANCE, ni Affiliate-Boosted Welcome Bonus ya Binance, yenye thamani ya hadi 19,800 USD katika vocha. Kazi zenye thamani ya hadi 100 USD huonekana baada ya usajili. Ndani ya saa 2 baada ya uthibitishaji wa utambulisho, Binance huongeza ngazi saba zenye thamani ya hadi 19,700 USD; kila moja inahitaji amana halisi na kiasi cha biashara ndani ya siku 7 hadi 30, kuanzia 100 USD na 3,000 USD katika ngazi ya kwanza hadi 20,000 USD na 50,000,000 USD katika ya mwisho. Thibitisha ndani ya siku 30 tangu usajili, la sivyo sehemu ya pili haitolewi.",
     },
     {
       topic: "bonus",
       q: "Je, naweza kutoa bonasi ya ukaribisho ya Binance?",
-      a: "Hapana. Zawadi hii ni vocha ya marejesho ya ada za biashara, si pesa taslimu: inarejesha ada za biashara ya spot, haiwezi kutumika kwa biashara zinazofanywa kupitia API na inatumika ndani ya app ya Binance pekee.",
+      a: "Si kama pesa taslimu. Binance hulipa zawadi kama vocha ndani ya Rewards Hub, si kama salio la pesa. Rewards Hub inaonyesha kila vocha inaweza kutumika kwa nini na inaisha lini.",
     },
     {
       topic: "bonus",
       q: "Nchi zilizoondolewa kwenye vocha za ukaribisho za Binance ni zipi?",
-      a: "Masharti ya Binance yanaziondoa, miongoni mwa nyingine, Uingereza, Marekani, Kanada, Uholanzi, Kroatia, Norwei, Iceland, Liechtenstein, Serbia, Albania, Urusi, Japani, Singapore na Hong Kong. Orodha kamili iko kwenye makala ya msaada ya Binance kuhusu zawadi za ukaribisho.",
+      a: "Bonasi inahitaji rufaa halali, kwa hiyo haitumiki pale ambapo mpango wa rufaa wa Binance umefungwa, kama EEA tangu 1 Julai 2026. Kwa vocha za ukaribisho, masharti ya Binance pia yanaziondoa, miongoni mwa nyingine, Uingereza, Marekani, Kanada, Uholanzi, Kroatia, Norwei, Iceland, Liechtenstein, Serbia, Albania, Urusi, Japani, Singapore na Hong Kong. Orodha kamili iko kwenye makala ya msaada ya Binance kuhusu zawadi za ukaribisho.",
     },
     {
       topic: "fees",

@@ -322,10 +322,10 @@ export const id: Dictionary = {
     title: (e, shortMonthYear) => {
       const n = e.name, c = e.referralCode, b = benefit(e), y = yearOf(shortMonthYear);
       return [
-        () => fit(TITLE_MAX, `Kode Referral ${n} ${c} (${shortMonthYear}): ${b}`, `Kode Referral ${n} ${c} (${shortMonthYear}) – Bonus Pengguna Baru`, `Kode Referral ${n} ${c} (${shortMonthYear}) & Bonus`, `Kode Referral ${n} ${c} (${shortMonthYear})`),
-        () => fit(TITLE_MAX, `${c}: Kode Referral ${n} – ${b}`, `${c}: Kode Referral ${n} & Bonus (${shortMonthYear})`, `${c}: Kode Referral ${n} (${shortMonthYear})`),
-        () => fit(TITLE_MAX, `${b}: Kode Referral ${n} ${c}`, `Bonus Pengguna Baru ${y}: Kode Referral ${n} ${c}`, `Kode Referral ${n} ${c} (${y})`),
-        () => fit(TITLE_MAX, `Cara Menggunakan Kode Referral ${n} ${c} (${shortMonthYear})`, `Cara Menggunakan Kode Referral ${n} ${c}`, `Kode Referral ${n} ${c}`),
+        () => fit(TITLE_MAX, ...(e.titleOffer ? [`Kode Referral ${n} ${c}: ${e.titleOffer} (${shortMonthYear})`] : []), `Kode Referral ${n} ${c} (${shortMonthYear}): ${b}`, `Kode Referral ${n} ${c} (${shortMonthYear}) – Bonus Pengguna Baru`, `Kode Referral ${n} ${c} (${shortMonthYear}) & Bonus`, `Kode Referral ${n} ${c} (${shortMonthYear})`),
+        () => fit(TITLE_MAX, ...(e.titleOffer ? [`Kode Referral ${n} ${c}: ${e.titleOffer} (${shortMonthYear})`] : []), `${c}: Kode Referral ${n} – ${b}`, `${c}: Kode Referral ${n} & Bonus (${shortMonthYear})`, `${c}: Kode Referral ${n} (${shortMonthYear})`),
+        () => fit(TITLE_MAX, ...(e.titleOffer ? [`Kode Referral ${n} ${c}: ${e.titleOffer} (${shortMonthYear})`] : []), `${b}: Kode Referral ${n} ${c}`, `Bonus Pengguna Baru ${y}: Kode Referral ${n} ${c}`, `Kode Referral ${n} ${c} (${y})`),
+        () => fit(TITLE_MAX, ...(e.titleOffer ? [`Kode Referral ${n} ${c}: ${e.titleOffer} (${shortMonthYear})`] : []), `Cara Menggunakan Kode Referral ${n} ${c} (${shortMonthYear})`, `Cara Menggunakan Kode Referral ${n} ${c}`, `Kode Referral ${n} ${c}`),
       ][variant(4, e.slug)]();
     },
     description: (e, monthYear) =>

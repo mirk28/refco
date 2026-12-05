@@ -332,10 +332,10 @@ export const sw: Dictionary = {
     title: (e, shortMonthYear) => {
       const n = e.name, c = e.referralCode, m = shortMonthYear, y = yearOf(shortMonthYear);
       return [
-        () => fit(TITLE_MAX, `Msimbo wa Rufaa ${n} ${c} (${m}): bonasi ya kujisajili`, `Msimbo wa Rufaa ${n} ${c} (${m})`, `Msimbo wa Rufaa ${n} ${c}`),
-        () => fit(TITLE_MAX, `${c} – Msimbo wa Rufaa ${n} na bonasi (${m})`, `${c} – Msimbo wa Rufaa ${n} (${m})`, `${c} – Msimbo wa Rufaa ${n}`),
-        () => fit(TITLE_MAX, `Bonasi kwa watumiaji wapya: Msimbo wa Rufaa ${n} ${c}`, `Bonasi ya ${y}: Msimbo wa Rufaa ${n} ${c}`, `Msimbo wa Rufaa ${n} ${c} (${y})`),
-        () => fit(TITLE_MAX, `Jinsi ya kutumia Msimbo wa Rufaa ${n} ${c} (${m})`, `Jinsi ya kutumia Msimbo wa Rufaa ${n} ${c}`, `Msimbo wa Rufaa ${n} ${c}`),
+        () => fit(TITLE_MAX, ...(e.titleOffer ? [`Msimbo wa Rufaa ${n} ${c}: ${e.titleOffer} (${m})`, `Msimbo wa Rufaa ${n} ${c}: ${e.titleOffer} (${y})`] : []), `Msimbo wa Rufaa ${n} ${c} (${m}): bonasi ya kujisajili`, `Msimbo wa Rufaa ${n} ${c} (${m})`, `Msimbo wa Rufaa ${n} ${c}`),
+        () => fit(TITLE_MAX, ...(e.titleOffer ? [`Msimbo wa Rufaa ${n} ${c}: ${e.titleOffer} (${m})`, `Msimbo wa Rufaa ${n} ${c}: ${e.titleOffer} (${y})`] : []), `${c} – Msimbo wa Rufaa ${n} na bonasi (${m})`, `${c} – Msimbo wa Rufaa ${n} (${m})`, `${c} – Msimbo wa Rufaa ${n}`),
+        () => fit(TITLE_MAX, ...(e.titleOffer ? [`Msimbo wa Rufaa ${n} ${c}: ${e.titleOffer} (${m})`, `Msimbo wa Rufaa ${n} ${c}: ${e.titleOffer} (${y})`] : []), `Bonasi kwa watumiaji wapya: Msimbo wa Rufaa ${n} ${c}`, `Bonasi ya ${y}: Msimbo wa Rufaa ${n} ${c}`, `Msimbo wa Rufaa ${n} ${c} (${y})`),
+        () => fit(TITLE_MAX, ...(e.titleOffer ? [`Msimbo wa Rufaa ${n} ${c}: ${e.titleOffer} (${m})`, `Msimbo wa Rufaa ${n} ${c}: ${e.titleOffer} (${y})`] : []), `Jinsi ya kutumia Msimbo wa Rufaa ${n} ${c} (${m})`, `Jinsi ya kutumia Msimbo wa Rufaa ${n} ${c}`, `Msimbo wa Rufaa ${n} ${c}`),
       ][variant(4, e.slug)]();
     },
     description: (e, monthYear) =>

@@ -18,7 +18,7 @@ export const binance: Exchange = {
     afterSignup:
       "Yes, under conditions. Binance lets you bind a missing referral code on its referral binding page (binance.com/en/activity/referral/bind-ref) if your account is less than 30 days old, has no deposit or trading activity, has no referral yet and is a main account, if your identity verification was not used on another account in the past 180 days, and if the account is not flagged for wash trading. Once a referral is linked, Binance states that it cannot be changed or removed.",
     inviteeReward:
-      "TOPBINANCE is a Binance Referral Pro code. In Pro mode the invited user receives a share of their own trading fees back, paid in USDC. With TOPBINANCE that share is 20% of Spot and 10% of Futures fees – Binance's sign-up page for the code shows “up to 20% trading fee rebates”. Separately from the code, Binance gives every verified new user beginner tasks worth up to 100 USD in trading-fee rebate vouchers.",
+      "TOPBINANCE is a Binance Referral Pro code. In Pro mode the invited user receives a share of their own trading fees back, paid in USDC. With TOPBINANCE that share is 20% of Spot and 10% of Futures fees – Binance's sign-up page for the code shows “up to 20% trading fee rebates”. On top of that, TOPBINANCE is an affiliate code with Binance's Affiliate-Boosted Welcome Bonus: tasks worth up to 100 USD right after registration and, once your identity is verified, seven deposit-and-trading tiers worth up to 19,700 USD more – up to 19,800 USD in vouchers in total.",
     guide: [
       "Binance runs two referral modes, and a new user can only be in one of them. Links of the form binance.com/register?ref=… – like the one on this page – belong to Referral Pro: the referrer earns a commission on your trading fees and can pass part of it back to you as a rebate in USDC. The other mode, Referral Lite, works with trading-fee rebate vouchers for small first purchases and trades; Binance does not issue those vouchers under a Pro code.",
       "One Pro referral covers Spot, Margin and Futures. When you later open a Futures account, Binance shows a second, optional “Futures Referral ID” field. It only accepts a code from the same referrer who invited your main account, so you cannot combine two different inviters.",
@@ -58,7 +58,17 @@ export const binance: Exchange = {
     documents: "Most users can verify with a passport, a national ID card or a driver's licence, followed by a liveness (face) check.",
     minAge: "18 years (Binance Terms of Use)",
   },
-  welcomeTasks: [],
+  tasksChecked: "2026-12-05",
+  welcomeTasks: [
+    { task: "After registration: beginner tasks", reward: "Up to 100 USD" },
+    { task: "After identity verification, tier 1: net deposit of 100 USD and 3,000 USD spot trading volume within 7 days", reward: "Up to 100 USD" },
+    { task: "Tier 2: net deposit of 200 USD and 10,000 USD spot trading volume within 7 days", reward: "Up to 200 USD" },
+    { task: "Tier 3: net deposit of 500 USD and 30,000 USD spot trading volume within 7 days", reward: "Up to 400 USD" },
+    { task: "Tier 4: net deposit of 2,000 USD and 500,000 USD spot or futures trading volume within 14 days", reward: "Up to 1,000 USD" },
+    { task: "Tier 5: net deposit of 5,000 USD and 5,000,000 USD spot or futures trading volume within 14 days", reward: "Up to 3,000 USD" },
+    { task: "Tier 6: net deposit of 10,000 USD and 20,000,000 USD spot or futures trading volume within 30 days", reward: "Up to 5,000 USD" },
+    { task: "Tier 7: net deposit of 20,000 USD and 50,000,000 USD spot or futures trading volume within 30 days", reward: "Up to 10,000 USD" },
+  ],
   tokenDiscount:
     "Paying fees in BNB takes 25% off spot fees (0.075% instead of 0.10%) and 10% off USDⓈ-M futures fees (0.018% maker / 0.045% taker instead of 0.02% / 0.05%).",
   extraFees: [{ market: "COIN-M futures", maker: "0.02%", taker: "0.05%" }],
@@ -69,6 +79,7 @@ export const binance: Exchange = {
     { label: "Binance: Referral Pro and Referral Lite modes", url: "https://www.binance.com/en/support/faq/detail/d10f95a5ac8847bdb6f422a26921745d" },
     { label: "Binance: Referral programme terms and regional restrictions", url: "https://www.binance.com/en/support/faq/detail/d06a66559cdd4185aea360752405633e" },
     { label: "Binance: New-user welcome rewards (fee rebate vouchers)", url: "https://www.binance.com/en/support/faq/detail/cfb6e84202c54687b1b639228b56f59e" },
+    { label: "Binance: Affiliate-Boosted Welcome Bonus (tasks and tiers)", url: "https://www.binance.com/en/events/welcomebonussignup" },
     { label: "Binance: Spot trading fee rates", url: "https://www.binance.com/en/fee/trading" },
     { label: "Binance: USDⓈ-M futures fee rates", url: "https://www.binance.com/en/fee/futureFee" },
     { label: "Binance: COIN-M futures fee rates", url: "https://www.binance.com/en/fee/deliveryFee" },
@@ -138,15 +149,16 @@ export const binance: Exchange = {
   },
   feeDiscount: "",
   referralCovers: ["Spot", "Margin", "Futures"],
-  bonusHeadline: "Up to 100 USD in fee rebate vouchers",
+  bonusHeadline: "Up to 19,800 USD welcome bonus",
+  titleOffer: "Up to $19,800",
   benefits: [
-    "Beginner tasks worth up to 100 USD in trading-fee rebate vouchers once your account is verified",
+    "Affiliate welcome bonus: tasks worth up to 100 USD after registration, then up to 19,700 USD more in seven tiers after identity verification",
     "One referral covers Spot, Margin and Futures – no second code needed",
     "25% off spot fees and 10% off USDⓈ-M futures fees when you pay fees in BNB",
     "The code can still be linked up to 30 days after registration if you have not deposited or traded",
   ],
   benefitNote:
-    "The welcome vouchers are Binance's general new-user offer, not a reward of the referral code. They are issued after identity verification, refund spot trading fees, cannot offset API trades and can only be used in the Binance app. Binance excludes a long list of countries from them, among them the United Kingdom, the United States, Canada, the Netherlands, Norway, Serbia, Japan, Singapore and Hong Kong.",
+    "The welcome bonus is Binance's Affiliate-Boosted Welcome Bonus. It only applies to sign-ups through an approved affiliate's Referral Pro link such as TOPBINANCE (checked 5 December 2026). Binance pays the rewards as vouchers in the Rewards Hub. The tasks worth up to 19,700 USD are assigned within 2 hours of identity verification, and only if you verify within 30 days of registration. Each tier needs a net deposit and a trading volume within 7 to 30 days – the first tier 100 USD and 3,000 USD, the last tier 20,000 USD and 50,000,000 USD – so most new users reach the first tiers, not the full amount. Binance gives these tasks to the first 1,000 new users per affiliate in each 30-day period, may show different tasks per user and region, and can change the programme without notice. Where the referral programme does not apply, for example in the EEA, the bonus does not apply either.",
   feesUrl: "https://www.binance.com/en/fee/trading",
   brandColor: "#F0B90B",
   brandInk: "#1E2026",
@@ -164,7 +176,7 @@ export const binance: Exchange = {
   market: { rank: 1, openInterestBn: 34.09, volume24hBn: 27.59, markets: 819 },
   tagline: "The deepest liquidity in crypto derivatives",
   quickAnswer:
-    "The Binance referral code is TOPBINANCE. Binance asks for it on the last step of registration; through the button on this page it is filled in automatically. One code covers Spot, Margin and Futures. If you forgot it, Binance lets you bind a code within 30 days of registration as long as you have not deposited or traded. Verified new users can also earn up to 100 USD in trading-fee rebate vouchers.",
+    "The Binance referral code is TOPBINANCE. Binance asks for it on the last step of registration; through the button on this page it is filled in automatically. One code covers Spot, Margin and Futures. If you forgot it, Binance lets you bind a code within 30 days of registration as long as you have not deposited or traded. Through this affiliate code new users can also unlock Binance's welcome bonus of up to 19,800 USD in vouchers: up to 100 USD after registration and up to 19,700 USD in deposit-and-trading tasks after identity verification.",
   about: [
     "Binance launched in July 2017 and, by its own account, became the largest crypto exchange in the world within 180 days. Today it reports more than 320 million registered users in over 180 countries and lists more than 600 cryptocurrencies. In derivatives it is the clear number one: on our market-data date it held more open interest than the next three exchanges on CoinMarketCap's derivatives ranking combined. For traders that matters, because deep order books mean tighter spreads and less slippage on large orders.",
     "One login gives access to spot and margin trading, USDⓈ-margined and coin-margined futures, options, trading bots and copy trading, plus Earn and Launchpool. Leverage on USDⓈ-M futures goes up to 150x on the BTCUSDT and ETHUSDT perpetuals for positions of up to 300,000 USDT; coin-margined contracts go up to 125x. New futures accounts cannot use more than 20x during their first 30 days.",
@@ -261,17 +273,17 @@ export const binance: Exchange = {
     {
       topic: "bonus",
       q: "What is the Binance welcome bonus for new users?",
-      a: "Binance gives new users three beginner tasks that unlock up to 100 USD worth of trading-fee rebate vouchers. The tasks are issued only after you complete account verification, and each voucher refunds a set percentage of your spot trading fees.",
+      a: "With an affiliate code such as TOPBINANCE it is Binance's Affiliate-Boosted Welcome Bonus, worth up to 19,800 USD in vouchers. Tasks worth up to 100 USD appear after registration. Within 2 hours of identity verification Binance adds seven tiers worth up to 19,700 USD; each asks for a net deposit and a trading volume within 7 to 30 days, from 100 USD and 3,000 USD in the first tier to 20,000 USD and 50,000,000 USD in the last. Verify within 30 days of registration, or the second part is not assigned.",
     },
     {
       topic: "bonus",
       q: "Can I withdraw the Binance welcome bonus?",
-      a: "No. The reward is a trading-fee rebate voucher, not cash: it refunds spot trading fees, cannot be used for trades placed through the API and can only be used in the Binance app.",
+      a: "Not as cash. Binance pays the rewards as vouchers in the Rewards Hub, not as a cash balance. The Rewards Hub shows what each voucher can be used for and when it expires.",
     },
     {
       topic: "bonus",
       q: "Which countries are excluded from the Binance welcome vouchers?",
-      a: "Binance's terms exclude, among others, the United Kingdom, the United States, Canada, the Netherlands, Croatia, Norway, Iceland, Liechtenstein, Serbia, Albania, Russia, Japan, Singapore and Hong Kong. The full list is in Binance's help article on the welcome rewards.",
+      a: "The bonus needs a valid referral, so it does not apply where Binance's referral programme is closed, such as the EEA since 1 July 2026. For the welcome vouchers Binance's terms also exclude, among others, the United Kingdom, the United States, Canada, the Netherlands, Croatia, Norway, Iceland, Liechtenstein, Serbia, Albania, Russia, Japan, Singapore and Hong Kong. The full list is in Binance's help article on the welcome rewards.",
     },
     {
       topic: "fees",

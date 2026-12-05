@@ -79,6 +79,8 @@ export type ExchangeText = {
   feeDiscount: string;
   referralCovers: string[];
   bonusHeadline: string;
+  /** Translation of the English `titleOffer`; leave out if the English entry has none. */
+  titleOffer?: string;
   benefits: string[];
   benefitNote: string;
   headquarters: string;
@@ -270,6 +272,10 @@ export type Exchange = {
   referralCovers: string[];
   /** Short benefit headline used in titles, cards and hero (verified at review date). */
   bonusHeadline: string;
+  /** Optional short offer for the page title, e.g. "Up to $19,800"; tried first when set. */
+  titleOffer?: string;
+  /** ISO date the welcome tasks were read, when later than site.lastReviewed. */
+  tasksChecked?: string;
   /** Concrete new-user benefits (verified at review date). */
   benefits: string[];
   /** Small print for the benefits (conditions). */

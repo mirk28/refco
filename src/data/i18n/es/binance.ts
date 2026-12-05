@@ -12,7 +12,7 @@ export const binance: ExchangeText = {
     afterSignup:
       "Sí, con condiciones. Binance te permite vincular un código de referido que falte en su página de vinculación de referidos (binance.com/en/activity/referral/bind-ref) si tu cuenta tiene menos de 30 días, no tiene depósitos ni actividad de trading, todavía no tiene una relación de referido y es una cuenta principal, si tu verificación de identidad no se usó en otra cuenta en los últimos 180 días y si la cuenta no está marcada por wash trading. Una vez vinculada la relación de referido, Binance indica que no se puede cambiar ni eliminar.",
     inviteeReward:
-      "TOPBINANCE es un código de Binance Referral Pro. En el modo Pro, el usuario invitado recibe de vuelta una parte de sus propias comisiones de trading, pagada en USDC. Con TOPBINANCE esa parte es el 20% de las comisiones de Spot y el 10% de las de Futuros – la página de registro de Binance para el código muestra “up to 20% trading fee rebates”. Aparte del código, Binance da a cada nuevo usuario verificado tareas para principiantes por un valor de hasta 100 USD en cupones de reembolso de comisiones de trading.",
+      "TOPBINANCE es un código de Binance Referral Pro. En el modo Pro, el usuario invitado recibe de vuelta una parte de sus propias comisiones de trading, pagada en USDC. Con TOPBINANCE esa parte es el 20% de las comisiones de Spot y el 10% de las de Futuros – la página de registro de Binance para el código muestra “up to 20% trading fee rebates”. Además, TOPBINANCE es un código de afiliado con el Affiliate-Boosted Welcome Bonus de Binance: tareas por valor de hasta 100 USD nada más registrarte y, una vez verificada tu identidad, siete niveles de depósito y trading por valor de hasta 19,700 USD más; en total, hasta 19,800 USD en cupones.",
     guide: [
       "Binance tiene dos modos de referidos, y un usuario nuevo solo puede estar en uno de ellos. Los enlaces con la forma binance.com/register?ref=… – como el de esta página – pertenecen a Referral Pro: quien te refiere gana una comisión sobre tus comisiones de trading y puede devolverte una parte como reembolso en USDC. El otro modo, Referral Lite, funciona con cupones de reembolso de comisiones de trading para primeras compras y operaciones pequeñas; Binance no emite esos cupones con un código Pro.",
       "Un solo referido Pro cubre Spot, Margen y Futuros. Cuando más adelante abres una cuenta de Futuros, Binance muestra un segundo campo opcional, “Futures Referral ID”. Solo acepta un código de la misma persona que invitó a tu cuenta principal, así que no puedes combinar dos invitaciones de personas distintas.",
@@ -53,7 +53,16 @@ export const binance: ExchangeText = {
       "La mayoría de los usuarios puede verificarse con un pasaporte, un documento nacional de identidad o una licencia de conducir, seguido de una prueba de vida (facial).",
     minAge: "18 años (Términos de uso de Binance)",
   },
-  welcomeTasks: [],
+  welcomeTasks: [
+    { task: "Tras el registro: tareas para principiantes", reward: "Hasta 100 USD" },
+    { task: "Tras la verificación de identidad, nivel 1: depósito neto de 100 USD y 3,000 USD de volumen de trading spot en 7 días", reward: "Hasta 100 USD" },
+    { task: "Nivel 2: depósito neto de 200 USD y 10,000 USD de volumen de trading spot en 7 días", reward: "Hasta 200 USD" },
+    { task: "Nivel 3: depósito neto de 500 USD y 30,000 USD de volumen de trading spot en 7 días", reward: "Hasta 400 USD" },
+    { task: "Nivel 4: depósito neto de 2,000 USD y 500,000 USD de volumen de trading en spot o futuros en 14 días", reward: "Hasta 1,000 USD" },
+    { task: "Nivel 5: depósito neto de 5,000 USD y 5,000,000 USD de volumen de trading en spot o futuros en 14 días", reward: "Hasta 3,000 USD" },
+    { task: "Nivel 6: depósito neto de 10,000 USD y 20,000,000 USD de volumen de trading en spot o futuros en 30 días", reward: "Hasta 5,000 USD" },
+    { task: "Nivel 7: depósito neto de 20,000 USD y 50,000,000 USD de volumen de trading en spot o futuros en 30 días", reward: "Hasta 10,000 USD" },
+  ],
   tokenDiscount:
     "Pagar las comisiones en BNB reduce un 25% las comisiones spot (0.075% en lugar de 0.10%) y un 10% las comisiones de futuros USDⓈ-M (0.018% maker / 0.045% taker en lugar de 0.02% / 0.05%).",
   extraFeeMarkets: ["Futuros COIN-M"],
@@ -64,6 +73,7 @@ export const binance: ExchangeText = {
     "Binance: Modos Referral Pro y Referral Lite",
     "Binance: Términos del programa de referidos y restricciones regionales",
     "Binance: Recompensas de bienvenida para nuevos usuarios (cupones de reembolso de comisiones)",
+    "Binance: Affiliate-Boosted Welcome Bonus (tareas y niveles)",
     "Binance: Tasas de comisión del trading spot",
     "Binance: Tasas de comisión de los futuros USDⓈ-M",
     "Binance: Tasas de comisión de los futuros COIN-M",
@@ -86,15 +96,16 @@ export const binance: ExchangeText = {
   },
   feeDiscount: "",
   referralCovers: ["Spot", "Margen", "Futuros"],
-  bonusHeadline: "Hasta 100 USD en cupones de reembolso de comisiones",
+  bonusHeadline: "Bono de bienvenida de hasta 19,800 USD",
+  titleOffer: "hasta $19,800",
   benefits: [
-    "Tareas para principiantes por un valor de hasta 100 USD en cupones de reembolso de comisiones de trading una vez que tu cuenta está verificada",
+    "Bono de bienvenida de afiliado: tareas por valor de hasta 100 USD tras el registro y después hasta 19,700 USD más en siete niveles tras la verificación de identidad",
     "Un solo referido cubre Spot, Margen y Futuros – no hace falta un segundo código",
     "25% de descuento en las comisiones spot y 10% en las comisiones de futuros USDⓈ-M si pagas las comisiones en BNB",
     "El código todavía se puede vincular hasta 30 días después del registro si no has depositado ni operado",
   ],
   benefitNote:
-    "Los cupones de bienvenida son la oferta general de Binance para nuevos usuarios, no una recompensa del código de referido. Se emiten después de la verificación de identidad, reembolsan comisiones de trading spot, no pueden compensar operaciones hechas por API y solo se pueden usar en la app de Binance. Binance excluye de ellos a una larga lista de países, entre ellos el Reino Unido, Estados Unidos, Canadá, los Países Bajos, Noruega, Serbia, Japón, Singapur y Hong Kong.",
+    "El bono de bienvenida es el Affiliate-Boosted Welcome Bonus de Binance. Solo se aplica a los registros hechos con el enlace de Referral Pro de un afiliado aprobado, como TOPBINANCE (comprobado el 5 de diciembre de 2026). Binance paga las recompensas como cupones en el Rewards Hub. Las tareas por valor de hasta 19,700 USD se asignan en las 2 horas siguientes a la verificación de identidad, y solo si te verificas en los 30 días posteriores al registro. Cada nivel exige un depósito neto y un volumen de trading en un plazo de 7 a 30 días – el primero, 100 USD y 3,000 USD; el último, 20,000 USD y 50,000,000 USD –, así que la mayoría de los nuevos usuarios llega a los primeros niveles, no al importe completo. Binance da estas tareas a los primeros 1,000 nuevos usuarios por afiliado en cada periodo de 30 días, puede mostrar tareas distintas según el usuario y la región, y puede cambiar el programa sin previo aviso. Donde el programa de referidos no se aplica, por ejemplo en el EEE, tampoco se aplica el bono.",
   headquarters: "Operado a través de entidades con licencia del ADGM en Abu Dabi",
   regulation: "Regulado por la FSRA del ADGM (Abu Dabi); otras licencias y registros, entre ellos Dubái (VARA), Baréin, Kazajistán, Australia y Japón",
   users: "320M+ usuarios registrados (según Binance)",
@@ -104,7 +115,7 @@ export const binance: ExchangeText = {
   products: ["Spot", "Margen", "Futuros USDⓈ-M y COIN-M", "Opciones", "Copy trading", "Bots de trading", "Earn y Launchpool"],
   tagline: "La liquidez más profunda en derivados cripto",
   quickAnswer:
-    "El código de referido de Binance es TOPBINANCE. Binance lo pide en el último paso del registro; con el botón de esta página se completa automáticamente. Un solo código cubre Spot, Margen y Futuros. Si lo olvidaste, Binance te permite vincular un código en un plazo de 30 días desde el registro, siempre que no hayas depositado ni operado. Los nuevos usuarios verificados también pueden ganar hasta 100 USD en cupones de reembolso de comisiones de trading.",
+    "El código de referido de Binance es TOPBINANCE. Binance lo pide en el último paso del registro; con el botón de esta página se completa automáticamente. Un solo código cubre Spot, Margen y Futuros. Si lo olvidaste, Binance te permite vincular un código en un plazo de 30 días desde el registro, siempre que no hayas depositado ni operado. Con este código de afiliado, los nuevos usuarios también pueden desbloquear el bono de bienvenida de Binance de hasta 19,800 USD en cupones: hasta 100 USD tras el registro y hasta 19,700 USD en tareas de depósito y trading tras la verificación de identidad.",
   about: [
     "Binance se lanzó en julio de 2017 y, según su propio relato, se convirtió en el mayor exchange de criptomonedas del mundo en 180 días. Hoy declara más de 320 millones de usuarios registrados en más de 180 países y lista más de 600 criptomonedas. En derivados es el claro número uno: en la fecha de nuestros datos de mercado tenía más interés abierto que los tres exchanges siguientes del ranking de derivados de CoinMarketCap juntos. Para los traders eso importa, porque unos libros de órdenes profundos significan spreads más ajustados y menos deslizamiento (slippage) en las órdenes grandes.",
     "Un solo inicio de sesión da acceso al trading spot y con margen, a los futuros con margen en USDⓈ y con margen en criptomonedas, a opciones, bots de trading y copy trading, además de Earn y Launchpool. El apalancamiento en los futuros USDⓈ-M llega hasta 150x en los perpetuos BTCUSDT y ETHUSDT para posiciones de hasta 300,000 USDT; los contratos con margen en criptomonedas llegan hasta 125x. Las cuentas de futuros nuevas no pueden usar más de 20x durante sus primeros 30 días.",
@@ -205,17 +216,17 @@ export const binance: ExchangeText = {
     {
       topic: "bonus",
       q: "¿Cuál es el bono de bienvenida de Binance para nuevos usuarios?",
-      a: "Binance da a los nuevos usuarios tres tareas para principiantes que desbloquean hasta 100 USD en cupones de reembolso de comisiones de trading. Las tareas solo se emiten después de que completas la verificación de la cuenta, y cada cupón reembolsa un porcentaje fijo de tus comisiones de trading spot.",
+      a: "Con un código de afiliado como TOPBINANCE, es el Affiliate-Boosted Welcome Bonus de Binance, que vale hasta 19,800 USD en cupones. Las tareas por valor de hasta 100 USD aparecen tras el registro. En las 2 horas siguientes a la verificación de identidad, Binance añade siete niveles por valor de hasta 19,700 USD; cada uno pide un depósito neto y un volumen de trading en un plazo de 7 a 30 días, desde 100 USD y 3,000 USD en el primer nivel hasta 20,000 USD y 50,000,000 USD en el último. Verifícate en los 30 días siguientes al registro; si no, la segunda parte no se asigna.",
     },
     {
       topic: "bonus",
       q: "¿Puedo retirar el bono de bienvenida de Binance?",
-      a: "No. La recompensa es un cupón de reembolso de comisiones de trading, no dinero en efectivo: reembolsa comisiones de trading spot, no se puede usar para operaciones realizadas a través de la API y solo se puede usar en la app de Binance.",
+      a: "No como dinero en efectivo. Binance paga las recompensas como cupones en el Rewards Hub, no como saldo en efectivo. El Rewards Hub muestra para qué sirve cada cupón y cuándo caduca.",
     },
     {
       topic: "bonus",
       q: "¿Qué países están excluidos de los cupones de bienvenida de Binance?",
-      a: "Los términos de Binance excluyen, entre otros, al Reino Unido, Estados Unidos, Canadá, los Países Bajos, Croacia, Noruega, Islandia, Liechtenstein, Serbia, Albania, Rusia, Japón, Singapur y Hong Kong. La lista completa está en el artículo de ayuda de Binance sobre las recompensas de bienvenida.",
+      a: "El bono requiere un referido válido, así que no se aplica donde el programa de referidos de Binance está cerrado, como en el EEE desde el 1 de julio de 2026. Para los cupones de bienvenida, los términos de Binance excluyen además, entre otros, al Reino Unido, Estados Unidos, Canadá, los Países Bajos, Croacia, Noruega, Islandia, Liechtenstein, Serbia, Albania, Rusia, Japón, Singapur y Hong Kong. La lista completa está en el artículo de ayuda de Binance sobre las recompensas de bienvenida.",
     },
     {
       topic: "fees",

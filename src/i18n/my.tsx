@@ -364,11 +364,12 @@ export const my: Dictionary = {
     // Four wordings, chosen per exchange, so the seven pages do not all start with "<Exchange> Referral Code".
     title: (e, shortMonthYear) => {
       const n = e.name, c = e.referralCode, b = benefit(e), m = fullMonth(shortMonthYear), y = yearOf(shortMonthYear);
+      const o = e.titleOffer, offer = o ? [`${n} Referral Code ${c}: ${o} (${m})`, `${n} Referral Code ${c}: ${o}`] : [];
       return [
-        () => fit(TITLE_MAX, `${n} Referral Code ${c} (${m}): ${b}`, `${n} Referral Code ${c} (${m})`, `${n} Referral Code ${c}`),
-        () => fit(TITLE_MAX, `${c} – ${n} Referral Code နှင့် ဘောနပ်စ် (${m})`, `${c} – ${n} Referral Code (${m})`, `${c} – ${n} Referral Code`),
-        () => fit(TITLE_MAX, `${b}: ${n} Referral Code ${c}`, `${n} ကြိုဆိုဘောနပ်စ် ${y}: Referral Code ${c}`, `${n} Referral Code ${c} (${y})`),
-        () => fit(TITLE_MAX, `${n} Referral Code ${c} အသုံးပြုနည်း (${m})`, `${n} Referral Code ${c} အသုံးပြုနည်း`, `${n} Referral Code ${c}`),
+        () => fit(TITLE_MAX, ...offer, `${n} Referral Code ${c} (${m}): ${b}`, `${n} Referral Code ${c} (${m})`, `${n} Referral Code ${c}`),
+        () => fit(TITLE_MAX, ...offer, `${c} – ${n} Referral Code နှင့် ဘောနပ်စ် (${m})`, `${c} – ${n} Referral Code (${m})`, `${c} – ${n} Referral Code`),
+        () => fit(TITLE_MAX, ...offer, `${b}: ${n} Referral Code ${c}`, `${n} ကြိုဆိုဘောနပ်စ် ${y}: Referral Code ${c}`, `${n} Referral Code ${c} (${y})`),
+        () => fit(TITLE_MAX, ...offer, `${n} Referral Code ${c} အသုံးပြုနည်း (${m})`, `${n} Referral Code ${c} အသုံးပြုနည်း`, `${n} Referral Code ${c}`),
       ][variant(4, e.slug)]();
     },
     description: (e, monthYear) =>

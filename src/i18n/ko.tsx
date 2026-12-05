@@ -325,11 +325,13 @@ export const ko: Dictionary = {
     // Four wordings, chosen per exchange, so the seven pages do not all start with "<거래소> 레퍼럴 코드".
     title: (e, shortMonthYear) => {
       const n = e.name, h = withHangul(e), c = e.referralCode, y = yearOf(shortMonthYear);
+      // The offer first (Binance: titleOffer); with the Hangul name only, so it fits TITLE_KO.
+      const offer = e.titleOffer ? [`${h} 레퍼럴 코드 ${c}: ${e.titleOffer} (${shortMonthYear})`, `${h} 레퍼럴 코드 ${c}: ${e.titleOffer}`, `${hangulName[e.slug] ?? n} 레퍼럴 코드 ${c} ${e.titleOffer}`] : [];
       return [
-        () => fit(TITLE_KO, `${h} 레퍼럴 코드 ${c} (${shortMonthYear})`, `${h} 레퍼럴 코드 ${c} (${y})`, `${h} 레퍼럴 코드 ${c}`, `${n} 레퍼럴 코드 ${c}`),
-        () => fit(TITLE_KO, `${c} – ${n} 레퍼럴 코드 (${shortMonthYear})`, `${c} – ${n} 레퍼럴 코드·추천인 코드`, `${c} – ${h} 레퍼럴 코드`, `${c} – ${n} 레퍼럴 코드`),
-        () => fit(TITLE_KO, `${benefit(e)}: ${n} 레퍼럴 코드 ${c}`, `${y} 가입 보너스: ${n} 레퍼럴 코드 ${c}`, `가입 보너스: ${n} 레퍼럴 코드 ${c}`, `${n} 레퍼럴 코드 ${c}`),
-        () => fit(TITLE_KO, `${n} 레퍼럴 코드 ${c} 사용법 (${shortMonthYear})`, `${n} 레퍼럴 코드 ${c} 사용법 (${y})`, `${n} 레퍼럴 코드 ${c} 사용법`, `${n} 레퍼럴 코드 ${c}`),
+        () => fit(TITLE_KO, ...offer, `${h} 레퍼럴 코드 ${c} (${shortMonthYear})`, `${h} 레퍼럴 코드 ${c} (${y})`, `${h} 레퍼럴 코드 ${c}`, `${n} 레퍼럴 코드 ${c}`),
+        () => fit(TITLE_KO, ...offer, `${c} – ${n} 레퍼럴 코드 (${shortMonthYear})`, `${c} – ${n} 레퍼럴 코드·추천인 코드`, `${c} – ${h} 레퍼럴 코드`, `${c} – ${n} 레퍼럴 코드`),
+        () => fit(TITLE_KO, ...offer, `${benefit(e)}: ${n} 레퍼럴 코드 ${c}`, `${y} 가입 보너스: ${n} 레퍼럴 코드 ${c}`, `가입 보너스: ${n} 레퍼럴 코드 ${c}`, `${n} 레퍼럴 코드 ${c}`),
+        () => fit(TITLE_KO, ...offer, `${n} 레퍼럴 코드 ${c} 사용법 (${shortMonthYear})`, `${n} 레퍼럴 코드 ${c} 사용법 (${y})`, `${n} 레퍼럴 코드 ${c} 사용법`, `${n} 레퍼럴 코드 ${c}`),
       ][variant(4, e.slug)]();
     },
     description: (e, monthYear) =>

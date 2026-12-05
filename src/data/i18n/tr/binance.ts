@@ -12,7 +12,7 @@ export const binance: ExchangeText = {
     afterSignup:
       "Evet, ama belirli şartlarla. Binance, eksik bir referans kodunu kendi referans bağlama sayfasında (binance.com/en/activity/referral/bind-ref) sonradan bağlamana şu durumlarda izin verir: hesabının açılışının üzerinden henüz 30 gün geçmediyse, hesapta hiç para yatırma veya işlem hareketi yoksa, hesap henüz bir referansa bağlı değilse ve bir ana hesapsa; ayrıca kimlik doğrulaman son 180 gün içinde başka bir hesapta kullanılmadıysa ve hesap wash trading nedeniyle işaretlenmemişse. Binance'e göre referans bir kez bağlandıktan sonra değiştirilemez ve kaldırılamaz.",
     inviteeReward:
-      "TOPBINANCE bir Binance Referral Pro kodudur. Pro modunda davet edilen kullanıcı, kendi ödediği işlem ücretlerinin bir kısmını USDC olarak geri alır. TOPBINANCE ile bu pay, Spot komisyonlarının %20'si ve vadeli işlem (Futures) komisyonlarının %10'udur – Binance'in bu koda ait kayıt sayfasında “up to 20% trading fee rebates” yazar. Koddan bağımsız olarak Binance, kimliğini doğrulamış her yeni kullanıcıya 100 USD'ye kadar komisyon iade kuponu kazandıran başlangıç görevleri sunar.",
+      "TOPBINANCE bir Binance Referral Pro kodudur. Pro modunda davet edilen kullanıcı, kendi ödediği işlem ücretlerinin bir kısmını USDC olarak geri alır. TOPBINANCE ile bu pay, Spot komisyonlarının %20'si ve vadeli işlem (Futures) komisyonlarının %10'udur – Binance'in bu koda ait kayıt sayfasında “up to 20% trading fee rebates” yazar. Bunun yanında TOPBINANCE, Binance'in Affiliate-Boosted Welcome Bonus kampanyasına bağlı bir affiliate (iş ortağı) kodudur: kayıttan hemen sonra 100 USD'ye kadar değerinde görevler, kimliğini doğruladıktan sonra da 19.700 USD'ye kadar değerinde yedi para yatırma ve işlem kademesi – toplamda 19.800 USD'ye kadar kupon.",
     guide: [
       "Binance'te iki ayrı referans modu var ve yeni bir kullanıcı yalnızca birine dahil olabilir. Bu sayfadaki gibi binance.com/register?ref=… biçimindeki bağlantılar Referral Pro'ya aittir: davet eden kişi senin işlem ücretlerinden komisyon kazanır ve bunun bir kısmını sana USDC cinsinden iade olarak geri verebilir. Diğer mod olan Referral Lite ise küçük ilk alımlar ve ilk işlemler için komisyon iade kuponlarıyla çalışır; Binance bu kuponları Pro kodla yapılan kayıtlarda vermez.",
       "Tek bir Pro referansı Spot, Marjin ve Vadeli İşlemler için geçerlidir. Daha sonra bir Vadeli İşlemler hesabı açtığında Binance ikinci, isteğe bağlı bir “Futures Referral ID” alanı gösterir. Bu alan yalnızca ana hesabını davet eden kişinin kodunu kabul eder; yani iki farklı davet edeni bir araya getiremezsin.",
@@ -53,7 +53,16 @@ export const binance: ExchangeText = {
       "Çoğu kullanıcı pasaport, ulusal kimlik kartı veya sürücü belgesiyle doğrulama yapabilir; ardından bir canlılık (yüz) kontrolü gelir.",
     minAge: "18 yaş (Binance Kullanım Koşulları)",
   },
-  welcomeTasks: [],
+  welcomeTasks: [
+    { task: "Kayıttan sonra: başlangıç görevleri", reward: "100 USD'ye kadar" },
+    { task: "Kimlik doğrulamasından sonra, 1. kademe: 7 gün içinde 100 USD net para yatırma ve 3.000 USD Spot işlem hacmi", reward: "100 USD'ye kadar" },
+    { task: "2. kademe: 7 gün içinde 200 USD net para yatırma ve 10.000 USD Spot işlem hacmi", reward: "200 USD'ye kadar" },
+    { task: "3. kademe: 7 gün içinde 500 USD net para yatırma ve 30.000 USD Spot işlem hacmi", reward: "400 USD'ye kadar" },
+    { task: "4. kademe: 14 gün içinde 2.000 USD net para yatırma ve 500.000 USD Spot veya vadeli işlem hacmi", reward: "1.000 USD'ye kadar" },
+    { task: "5. kademe: 14 gün içinde 5.000 USD net para yatırma ve 5.000.000 USD Spot veya vadeli işlem hacmi", reward: "3.000 USD'ye kadar" },
+    { task: "6. kademe: 30 gün içinde 10.000 USD net para yatırma ve 20.000.000 USD Spot veya vadeli işlem hacmi", reward: "5.000 USD'ye kadar" },
+    { task: "7. kademe: 30 gün içinde 20.000 USD net para yatırma ve 50.000.000 USD Spot veya vadeli işlem hacmi", reward: "10.000 USD'ye kadar" },
+  ],
   tokenDiscount:
     "Komisyonları BNB ile ödersen Spot komisyonlarında %25 (%0,10 yerine %0,075), USDⓈ-M vadeli işlem komisyonlarında ise %10 indirim alırsın (%0,02 / %0,05 yerine %0,018 maker / %0,045 taker).",
   extraFeeMarkets: ["COIN-M vadeli işlemler"],
@@ -64,6 +73,7 @@ export const binance: ExchangeText = {
     "Binance: Referral Pro ve Referral Lite modları",
     "Binance: Referans programı koşulları ve bölgesel kısıtlamalar",
     "Binance: Yeni kullanıcı hoş geldin ödülleri (komisyon iade kuponları)",
+    "Binance: Affiliate-Boosted Welcome Bonus (görevler ve kademeler)",
     "Binance: Spot işlem komisyon oranları",
     "Binance: USDⓈ-M vadeli işlem komisyon oranları",
     "Binance: COIN-M vadeli işlem komisyon oranları",
@@ -86,15 +96,16 @@ export const binance: ExchangeText = {
   },
   feeDiscount: "",
   referralCovers: ["Spot", "Marjin", "Vadeli İşlemler"],
-  bonusHeadline: "100 USD'ye kadar komisyon iade kuponu",
+  bonusHeadline: "19.800 USD'ye kadar hoş geldin bonusu",
+  titleOffer: "19.800 USD'ye Kadar",
   benefits: [
-    "Hesabın doğrulandıktan sonra 100 USD'ye kadar komisyon iade kuponu kazandıran başlangıç görevleri",
+    "Affiliate hoş geldin bonusu: kayıttan sonra 100 USD'ye kadar görevler, kimlik doğrulamasının ardından yedi kademede 19.700 USD'ye kadar daha",
     "Tek referans Spot, Marjin ve Vadeli İşlemler için geçerli – ikinci bir koda gerek yok",
     "Komisyonları BNB ile ödediğinde Spot komisyonlarında %25, USDⓈ-M vadeli işlem komisyonlarında %10 indirim",
     "Para yatırmadıysan ve işlem yapmadıysan kod, kayıttan sonraki 30 güne kadar hâlâ bağlanabilir",
   ],
   benefitNote:
-    "Hoş geldin kuponları referans kodunun bir ödülü değil, Binance'in genel yeni kullanıcı kampanyasıdır. Kimlik doğrulamasından sonra verilir, Spot işlem ücretlerini iade eder, API üzerinden yapılan işlemlerin ücretlerini karşılamaz ve yalnızca Binance uygulamasında kullanılabilir. Binance uzun bir ülke listesini bu kampanyanın dışında tutar; bunlar arasında Birleşik Krallık, ABD, Kanada, Hollanda, Norveç, Sırbistan, Japonya, Singapur ve Hong Kong da var.",
+    "Hoş geldin bonusu, Binance'in Affiliate-Boosted Welcome Bonus kampanyasıdır. Yalnızca TOPBINANCE gibi onaylı bir affiliate'in Referral Pro bağlantısıyla yapılan kayıtlarda geçerlidir (5 Aralık 2026'da kontrol edildi). Binance ödülleri Rewards Hub'da kupon olarak verir. 19.700 USD'ye kadar değerindeki görevler kimlik doğrulamasından sonraki 2 saat içinde tanımlanır; bunun için kimliğini kayıttan sonraki 30 gün içinde doğrulaman gerekir. Her kademe 7 ila 30 gün içinde net para yatırma ve işlem hacmi ister – ilk kademede 100 USD ve 3.000 USD, son kademede 20.000 USD ve 50.000.000 USD – bu yüzden yeni kullanıcıların çoğu tam tutara değil, ilk kademelere ulaşır. Binance bu görevleri her affiliate için her 30 günlük dönemde ilk 1.000 yeni kullanıcıya verir, kullanıcıya ve bölgeye göre farklı görevler gösterebilir ve kampanyayı önceden haber vermeden değiştirebilir. Referans programının geçerli olmadığı yerlerde, örneğin AEA'da, bonus da geçerli olmaz.",
   headquarters: "Abu Dabi'deki ADGM lisanslı şirketler üzerinden işletiliyor",
   regulation:
     "ADGM FSRA (Abu Dabi) tarafından düzenleniyor; Dubai (VARA), Bahreyn, Kazakistan, Avustralya ve Japonya dahil başka lisans ve kayıtlar",
@@ -113,7 +124,7 @@ export const binance: ExchangeText = {
   ],
   tagline: "Kripto türev piyasasında en derin likidite",
   quickAnswer:
-    "Binance referans kodu: TOPBINANCE. Binance bu kodu kaydın son adımında ister; bu sayfadaki buton üzerinden kayıt olursan kod otomatik olarak doldurulur. Tek kod Spot, Marjin ve Vadeli İşlemler için geçerlidir. Kodu girmeyi unuttuysan, para yatırmadığın ve işlem yapmadığın sürece Binance kayıttan sonraki 30 gün içinde kod bağlamana izin verir. Kimliğini doğrulamış yeni kullanıcılar ayrıca 100 USD'ye kadar komisyon iade kuponu kazanabilir.",
+    "Binance referans kodu: TOPBINANCE. Binance bu kodu kaydın son adımında ister; bu sayfadaki buton üzerinden kayıt olursan kod otomatik olarak doldurulur. Tek kod Spot, Marjin ve Vadeli İşlemler için geçerlidir. Kodu girmeyi unuttuysan, para yatırmadığın ve işlem yapmadığın sürece Binance kayıttan sonraki 30 gün içinde kod bağlamana izin verir. Bu affiliate kodu sayesinde yeni kullanıcılar Binance'in 19.800 USD'ye kadar kupon değerindeki hoş geldin bonusunun da kilidini açabilir: kayıttan sonra 100 USD'ye kadar, kimlik doğrulamasından sonra da para yatırma ve işlem görevleriyle 19.700 USD'ye kadar.",
   about: [
     "Binance Temmuz 2017'de faaliyete geçti ve kendi açıklamasına göre 180 gün içinde dünyanın en büyük kripto para borsası oldu. Bugün 180'den fazla ülkede 320 milyonun üzerinde kayıtlı kullanıcısı olduğunu açıklıyor ve 600'den fazla kripto parayı listeliyor. Türev ürünlerde açık ara bir numara: piyasa verilerimizin tarihinde, CoinMarketCap türev sıralamasında kendisinden sonra gelen üç borsanın toplamından daha fazla açık pozisyona (open interest) sahipti. Bu, trader'lar için önemli; çünkü derin emir defterleri daha dar spread ve büyük emirlerde daha az kayma (slippage) anlamına gelir.",
     "Tek bir girişle Spot ve marjin işlemlerine, USDⓈ teminatlı ve coin teminatlı vadeli işlemlere, opsiyonlara, trading botlarına ve kopya işleme, ayrıca Earn ve Launchpool ürünlerine erişirsin. USDⓈ-M vadeli işlemlerde kaldıraç, 300.000 USDT'ye kadar olan pozisyonlarda BTCUSDT ve ETHUSDT sürekli vadeli kontratlarında (perpetual) 150x'e kadar çıkar; coin teminatlı kontratlarda üst sınır 125x. Yeni vadeli işlem hesapları ilk 30 gün boyunca 20x'ten fazla kaldıraç kullanamaz.",
@@ -214,17 +225,17 @@ export const binance: ExchangeText = {
     {
       topic: "bonus",
       q: "Binance yeni kullanıcı hoş geldin bonusu nedir?",
-      a: "Binance yeni kullanıcılara, 100 USD'ye varan komisyon iade kuponlarının kilidini açan üç başlangıç görevi verir. Görevler ancak hesap doğrulamasını tamamladıktan sonra tanımlanır ve her kupon, Spot işlem ücretlerinin belirli bir yüzdesini iade eder.",
+      a: "TOPBINANCE gibi bir affiliate koduyla bu, Binance'in 19.800 USD'ye kadar kupon değerindeki Affiliate-Boosted Welcome Bonus kampanyasıdır. Kayıttan sonra 100 USD'ye kadar değerinde görevler görünür. Kimlik doğrulamasından sonraki 2 saat içinde Binance 19.700 USD'ye kadar değerinde yedi kademe ekler; her biri 7 ila 30 gün içinde net para yatırma ve işlem hacmi ister – ilk kademede 100 USD ve 3.000 USD'den son kademede 20.000 USD ve 50.000.000 USD'ye kadar. Kimliğini kayıttan sonraki 30 gün içinde doğrula, aksi halde ikinci kısım tanımlanmaz.",
     },
     {
       topic: "bonus",
       q: "Binance hoş geldin bonusu çekilebilir mi?",
-      a: "Hayır. Ödül nakit değil, bir komisyon iade kuponudur: Spot işlem ücretlerini iade eder, API üzerinden verilen emirlerde kullanılamaz ve yalnızca Binance uygulamasında kullanılabilir.",
+      a: "Nakit olarak değil. Binance ödülleri nakit bakiye olarak değil, Rewards Hub'da kupon olarak verir. Her kuponun ne için kullanılabileceği ve ne zaman sona ereceği Rewards Hub'da görünür.",
     },
     {
       topic: "bonus",
       q: "Binance hoş geldin kuponlarından hangi ülkeler yararlanamaz?",
-      a: "Binance'in koşulları, diğerlerinin yanı sıra şu ülkeleri kapsam dışında bırakıyor: Birleşik Krallık, ABD, Kanada, Hollanda, Hırvatistan, Norveç, İzlanda, Lihtenştayn, Sırbistan, Arnavutluk, Rusya, Japonya, Singapur ve Hong Kong. Tam liste, Binance'in hoş geldin ödülleriyle ilgili yardım makalesinde yer alıyor.",
+      a: "Bonus geçerli bir referans gerektirdiği için Binance referans programının kapalı olduğu yerlerde, örneğin 1 Temmuz 2026'dan bu yana AEA'da geçerli değildir. Hoş geldin kuponları için Binance'in koşulları ayrıca, diğerlerinin yanı sıra şu ülkeleri kapsam dışında bırakıyor: Birleşik Krallık, ABD, Kanada, Hollanda, Hırvatistan, Norveç, İzlanda, Lihtenştayn, Sırbistan, Arnavutluk, Rusya, Japonya, Singapur ve Hong Kong. Tam liste, Binance'in hoş geldin ödülleriyle ilgili yardım makalesinde yer alıyor.",
     },
     {
       topic: "fees",

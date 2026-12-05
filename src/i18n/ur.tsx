@@ -317,10 +317,10 @@ export const ur: Dictionary = {
     title: (e, shortMonthYear) => {
       const n = e.name, c = e.referralCode, m = shortMonthYear, y = yearOf(shortMonthYear);
       return [
-        () => fit(TITLE_MAX, `${n} ریفرل کوڈ ${c} (${m}): سائن اپ بونس`, `${n} ریفرل کوڈ ${c} (${m})`, `${n} ریفرل کوڈ ${c}`),
-        () => fit(TITLE_MAX, `${c} – ${n} ریفرل کوڈ اور بونس (${m})`, `${c} – ${n} ریفرل کوڈ (${m})`, `${c} – ${n} ریفرل کوڈ`),
-        () => fit(TITLE_MAX, `نئے یوزرز کا بونس: ${n} ریفرل کوڈ ${c} (${y})`, `سائن اپ بونس: ${n} ریفرل کوڈ ${c}`, `${n} ریفرل کوڈ ${c} (${y})`),
-        () => fit(TITLE_MAX, `${n} ریفرل کوڈ ${c} کیسے استعمال کریں (${m})`, `${n} ریفرل کوڈ ${c} کیسے استعمال کریں`, `${n} ریفرل کوڈ ${c}`),
+        () => fit(TITLE_MAX, ...(e.titleOffer ? [`${n} ریفرل کوڈ ${c}: ${e.titleOffer} (${m})`, `${n} ریفرل کوڈ ${c}: ${e.titleOffer} (${y})`] : []), `${n} ریفرل کوڈ ${c} (${m}): سائن اپ بونس`, `${n} ریفرل کوڈ ${c} (${m})`, `${n} ریفرل کوڈ ${c}`),
+        () => fit(TITLE_MAX, ...(e.titleOffer ? [`${n} ریفرل کوڈ ${c}: ${e.titleOffer} (${m})`, `${n} ریفرل کوڈ ${c}: ${e.titleOffer} (${y})`] : []), `${c} – ${n} ریفرل کوڈ اور بونس (${m})`, `${c} – ${n} ریفرل کوڈ (${m})`, `${c} – ${n} ریفرل کوڈ`),
+        () => fit(TITLE_MAX, ...(e.titleOffer ? [`${n} ریفرل کوڈ ${c}: ${e.titleOffer} (${m})`, `${n} ریفرل کوڈ ${c}: ${e.titleOffer} (${y})`] : []), `نئے یوزرز کا بونس: ${n} ریفرل کوڈ ${c} (${y})`, `سائن اپ بونس: ${n} ریفرل کوڈ ${c}`, `${n} ریفرل کوڈ ${c} (${y})`),
+        () => fit(TITLE_MAX, ...(e.titleOffer ? [`${n} ریفرل کوڈ ${c}: ${e.titleOffer} (${m})`, `${n} ریفرل کوڈ ${c}: ${e.titleOffer} (${y})`] : []), `${n} ریفرل کوڈ ${c} کیسے استعمال کریں (${m})`, `${n} ریفرل کوڈ ${c} کیسے استعمال کریں`, `${n} ریفرل کوڈ ${c}`),
       ][variant(4, e.slug)]();
     },
     description: (e, monthYear) =>

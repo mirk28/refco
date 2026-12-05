@@ -12,7 +12,7 @@ export const binance: ExchangeText = {
     afterSignup:
       "Sim, com condições. A Binance permite vincular depois um código de indicação que ficou faltando, pela página de vínculo de indicação (binance.com/en/activity/referral/bind-ref), se a sua conta tiver menos de 30 dias, não tiver nenhum depósito nem atividade de negociação, ainda não tiver indicação e for uma conta principal, se a sua verificação de identidade não tiver sido usada em outra conta nos últimos 180 dias e se a conta não estiver sinalizada por wash trading. Depois que a indicação é vinculada, a Binance afirma que ela não pode ser alterada nem removida.",
     inviteeReward:
-      "TOPBINANCE é um código do Binance Referral Pro. No modo Pro, o usuário indicado recebe de volta parte das próprias taxas de negociação, em USDC. Com o TOPBINANCE, essa parte é de 20% das taxas de Spot e 10% das de Futuros – a página de cadastro da Binance para o código mostra “up to 20% trading fee rebates”. À parte do código, a Binance dá a todo novo usuário verificado tarefas para iniciantes que valem até 100 USD em vouchers de reembolso de taxas de negociação.",
+      "TOPBINANCE é um código do Binance Referral Pro. No modo Pro, o usuário indicado recebe de volta parte das próprias taxas de negociação, em USDC. Com o TOPBINANCE, essa parte é de 20% das taxas de Spot e 10% das de Futuros – a página de cadastro da Binance para o código mostra “up to 20% trading fee rebates”. Além disso, o TOPBINANCE é um código de afiliado com o Affiliate-Boosted Welcome Bonus da Binance: tarefas que valem até 100 USD logo após o cadastro e, depois que sua identidade for verificada, sete níveis de depósito e negociação que valem até mais 19.700 USD – até 19.800 USD em vouchers no total.",
     guide: [
       "A Binance trabalha com dois modos de indicação, e cada novo usuário só pode estar em um deles. Links no formato binance.com/register?ref=… – como o desta página – pertencem ao Referral Pro: quem indica ganha uma comissão sobre as suas taxas de negociação e pode devolver parte dela a você como reembolso em USDC. O outro modo, o Referral Lite, funciona com vouchers de reembolso de taxas de negociação para primeiras compras e operações de valor baixo; a Binance não emite esses vouchers com um código Pro.",
       "Uma única indicação Pro vale para Spot, Margem e Futuros. Quando você abre mais tarde uma conta de Futuros, a Binance mostra um segundo campo, opcional: “Futures Referral ID”. Ele só aceita um código do mesmo indicador que convidou a sua conta principal, então não dá para combinar dois indicadores diferentes.",
@@ -53,7 +53,16 @@ export const binance: ExchangeText = {
       "A maioria dos usuários pode se verificar com passaporte, carteira de identidade ou de motorista e, depois, uma prova de vida (facial).",
     minAge: "18 anos (Termos de Uso da Binance)",
   },
-  welcomeTasks: [],
+  welcomeTasks: [
+    { task: "Após o cadastro: tarefas para iniciantes", reward: "Até 100 USD" },
+    { task: "Após a verificação de identidade, nível 1: depósito líquido de 100 USD e 3.000 USD de volume de negociação no Spot em 7 dias", reward: "Até 100 USD" },
+    { task: "Nível 2: depósito líquido de 200 USD e 10.000 USD de volume de negociação no Spot em 7 dias", reward: "Até 200 USD" },
+    { task: "Nível 3: depósito líquido de 500 USD e 30.000 USD de volume de negociação no Spot em 7 dias", reward: "Até 400 USD" },
+    { task: "Nível 4: depósito líquido de 2.000 USD e 500.000 USD de volume de negociação no Spot ou em Futuros em 14 dias", reward: "Até 1.000 USD" },
+    { task: "Nível 5: depósito líquido de 5.000 USD e 5.000.000 USD de volume de negociação no Spot ou em Futuros em 14 dias", reward: "Até 3.000 USD" },
+    { task: "Nível 6: depósito líquido de 10.000 USD e 20.000.000 USD de volume de negociação no Spot ou em Futuros em 30 dias", reward: "Até 5.000 USD" },
+    { task: "Nível 7: depósito líquido de 20.000 USD e 50.000.000 USD de volume de negociação no Spot ou em Futuros em 30 dias", reward: "Até 10.000 USD" },
+  ],
   tokenDiscount:
     "Pagar as taxas em BNB dá 25% de desconto no Spot (0,075% em vez de 0,10%) e 10% nos Futuros USDⓈ-M (0,018% maker / 0,045% taker em vez de 0,02% / 0,05%).",
   extraFeeMarkets: ["Futuros COIN-M"],
@@ -64,6 +73,7 @@ export const binance: ExchangeText = {
     "Binance: Modos Referral Pro e Referral Lite",
     "Binance: Termos do programa de indicação e restrições regionais",
     "Binance: Recompensas de boas-vindas para novos usuários (vouchers de reembolso de taxas)",
+    "Binance: Affiliate-Boosted Welcome Bonus (tarefas e níveis)",
     "Binance: Taxas de negociação no Spot",
     "Binance: Taxas dos Futuros USDⓈ-M",
     "Binance: Taxas dos Futuros COIN-M",
@@ -86,15 +96,16 @@ export const binance: ExchangeText = {
   },
   feeDiscount: "",
   referralCovers: ["Spot", "Margem", "Futuros"],
-  bonusHeadline: "Até 100 USD em vouchers de reembolso de taxas",
+  bonusHeadline: "Bônus de boas-vindas de até 19.800 USD",
+  titleOffer: "até US$ 19.800",
   benefits: [
-    "Tarefas para iniciantes que valem até 100 USD em vouchers de reembolso de taxas assim que sua conta for verificada",
+    "Bônus de boas-vindas de afiliado: tarefas que valem até 100 USD após o cadastro e depois até mais 19.700 USD em sete níveis após a verificação de identidade",
     "Uma indicação vale para Spot, Margem e Futuros – sem segundo código",
     "25% de desconto no Spot e 10% nos Futuros USDⓈ-M pagando as taxas em BNB",
     "O código ainda pode ser vinculado até 30 dias após o cadastro, se você não tiver feito depósitos nem operações",
   ],
   benefitNote:
-    "Os vouchers de boas-vindas fazem parte da oferta geral da Binance para novos usuários e não são uma recompensa do código de indicação. Eles são liberados após a verificação de identidade, reembolsam taxas de negociação no Spot, não cobrem operações feitas via API e só podem ser usados no app da Binance. A Binance exclui dessa oferta uma longa lista de países, entre eles o Reino Unido, os Estados Unidos, o Canadá, a Holanda, a Noruega, a Sérvia, o Japão, Singapura e Hong Kong.",
+    "O bônus de boas-vindas é o Affiliate-Boosted Welcome Bonus da Binance. Ele só vale para cadastros feitos pelo link Referral Pro de um afiliado aprovado, como o TOPBINANCE (verificado em 5 de dezembro de 2026). A Binance paga as recompensas como vouchers no Rewards Hub. As tarefas que valem até 19.700 USD são atribuídas em até 2 horas após a verificação de identidade, e só se você se verificar em até 30 dias após o cadastro. Cada nível exige um depósito líquido e um volume de negociação em 7 a 30 dias – o primeiro, 100 USD e 3.000 USD; o último, 20.000 USD e 50.000.000 USD –, por isso a maioria dos novos usuários chega aos primeiros níveis, não ao valor total. A Binance dá essas tarefas aos primeiros 1.000 novos usuários por afiliado a cada período de 30 dias, pode mostrar tarefas diferentes conforme o usuário e a região e pode alterar o programa sem aviso prévio. Onde o programa de indicação não vale, por exemplo no EEE, o bônus também não vale.",
   headquarters: "Opera por meio de entidades licenciadas pelo ADGM em Abu Dhabi",
   regulation:
     "Regulada pela FSRA do ADGM (Abu Dhabi); outras licenças e registros, incluindo Dubai (VARA), Bahrein, Cazaquistão, Austrália e Japão",
@@ -105,7 +116,7 @@ export const binance: ExchangeText = {
   products: ["Spot", "Margem", "Futuros USDⓈ-M e COIN-M", "Opções", "Copy trading", "Robôs de trading", "Earn e Launchpool"],
   tagline: "A maior liquidez em derivativos de cripto",
   quickAnswer:
-    "O código de indicação da Binance é TOPBINANCE. A Binance pede o código na última etapa do cadastro; pelo botão desta página, ele é preenchido automaticamente. Um único código vale para Spot, Margem e Futuros. Se você esqueceu de usá-lo, a Binance permite vincular um código em até 30 dias após o cadastro, desde que você não tenha feito depósitos nem operações. Novos usuários verificados também podem ganhar até 100 USD em vouchers de reembolso de taxas de negociação.",
+    "O código de indicação da Binance é TOPBINANCE. A Binance pede o código na última etapa do cadastro; pelo botão desta página, ele é preenchido automaticamente. Um único código vale para Spot, Margem e Futuros. Se você esqueceu de usá-lo, a Binance permite vincular um código em até 30 dias após o cadastro, desde que você não tenha feito depósitos nem operações. Por este código de afiliado, novos usuários também podem liberar o bônus de boas-vindas da Binance de até 19.800 USD em vouchers: até 100 USD após o cadastro e até 19.700 USD em tarefas de depósito e negociação após a verificação de identidade.",
   about: [
     "A Binance foi lançada em julho de 2017 e, segundo a própria empresa, tornou-se a maior exchange de criptomoedas do mundo em 180 dias. Hoje ela informa ter mais de 320 milhões de usuários cadastrados em mais de 180 países e lista mais de 600 criptomoedas. Em derivativos, é com folga a número um: na data dos nossos dados de mercado, tinha mais open interest (contratos em aberto) do que as três corretoras seguintes do ranking de derivativos da CoinMarketCap somadas. Para traders, isso faz diferença, porque livros de ofertas profundos significam spreads menores e menos slippage em ordens grandes.",
     "Com um único login, você acessa a negociação Spot (mercado à vista) e com margem, Futuros com margem em USDⓈ e com margem em moeda, opções, robôs de trading e copy trading, além de Earn e Launchpool. A alavancagem nos Futuros USDⓈ-M chega a 150x nos contratos perpétuos BTCUSDT e ETHUSDT para posições de até 300.000 USDT; os contratos com margem em moeda vão até 125x. Contas de Futuros novas não podem usar mais de 20x nos primeiros 30 dias.",
@@ -206,17 +217,17 @@ export const binance: ExchangeText = {
     {
       topic: "bonus",
       q: "Qual é o bônus de boas-vindas da Binance para novos usuários?",
-      a: "A Binance dá aos novos usuários três tarefas para iniciantes que liberam até 100 USD em vouchers de reembolso de taxas de negociação. As tarefas só aparecem depois da verificação da conta, e cada voucher reembolsa uma porcentagem fixa das suas taxas de negociação no Spot.",
+      a: "Com um código de afiliado como o TOPBINANCE, é o Affiliate-Boosted Welcome Bonus da Binance, que vale até 19.800 USD em vouchers. Tarefas que valem até 100 USD aparecem após o cadastro. Em até 2 horas após a verificação de identidade, a Binance adiciona sete níveis que valem até 19.700 USD; cada um pede um depósito líquido e um volume de negociação em 7 a 30 dias, de 100 USD e 3.000 USD no primeiro nível a 20.000 USD e 50.000.000 USD no último. Faça a verificação em até 30 dias após o cadastro, ou a segunda parte não é atribuída.",
     },
     {
       topic: "bonus",
       q: "Posso sacar o bônus de boas-vindas da Binance?",
-      a: "Não. A recompensa é um voucher de reembolso de taxas de negociação, não dinheiro: ele reembolsa taxas de negociação no Spot, não pode ser usado em operações feitas via API e só funciona no app da Binance.",
+      a: "Não em dinheiro. A Binance paga as recompensas como vouchers no Rewards Hub, não como saldo em dinheiro. O Rewards Hub mostra para que serve cada voucher e quando ele expira.",
     },
     {
       topic: "bonus",
       q: "Quais países estão excluídos dos vouchers de boas-vindas da Binance?",
-      a: "Os termos da Binance excluem, entre outros, o Reino Unido, os Estados Unidos, o Canadá, a Holanda, a Croácia, a Noruega, a Islândia, Liechtenstein, a Sérvia, a Albânia, a Rússia, o Japão, Singapura e Hong Kong. A lista completa está no artigo de ajuda da Binance sobre as recompensas de boas-vindas.",
+      a: "O bônus exige uma indicação válida, então não vale onde o programa de indicação da Binance está fechado, como no EEE desde 1º de julho de 2026. Para os vouchers de boas-vindas, os termos da Binance também excluem, entre outros, o Reino Unido, os Estados Unidos, o Canadá, a Holanda, a Croácia, a Noruega, a Islândia, Liechtenstein, a Sérvia, a Albânia, a Rússia, o Japão, Singapura e Hong Kong. A lista completa está no artigo de ajuda da Binance sobre as recompensas de boas-vindas.",
     },
     {
       topic: "fees",

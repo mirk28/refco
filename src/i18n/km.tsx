@@ -330,11 +330,12 @@ export const km: Dictionary = {
     // Four wordings, chosen per exchange, so the seven pages do not all start with "កូដណែនាំ <វេទិកា>".
     title: (e, shortMonthYear) => {
       const n = e.name, r = withReading(e, "km"), c = e.referralCode, b = noStop(benefit(e)), y = yearOf(shortMonthYear);
+      const o = e.titleOffer, offer = o ? [`កូដណែនាំ ${r} ${c}៖ ${o} (${shortMonthYear})`, `កូដណែនាំ ${r} ${c}៖ ${o}`, `កូដណែនាំ ${n} ${c}៖ ${o}`] : [];
       return [
-        () => fit(TITLE_MAX, `កូដណែនាំ ${r} ${c} (${shortMonthYear})៖ ${b}`, `កូដណែនាំ ${r} ${c} (${shortMonthYear})`, `កូដណែនាំ ${n} ${c} (${shortMonthYear})`, `កូដណែនាំ ${n} ${c}`),
-        () => fit(TITLE_MAX, `${c} – កូដណែនាំ ${r} (${shortMonthYear})`, `${c} – កូដណែនាំ ${n} (${shortMonthYear})`, `${c} – កូដណែនាំ ${n}`),
-        () => fit(TITLE_MAX, `${b}៖ កូដណែនាំ ${n} ${c}`, `ប្រាក់រង្វាន់ស្វាគមន៍ ${n} ${y}៖ កូដណែនាំ ${c}`, `កូដណែនាំ ${n} ${c} (${y})`),
-        () => fit(TITLE_MAX, `របៀបប្រើកូដណែនាំ ${r} ${c} (${shortMonthYear})`, `របៀបប្រើកូដណែនាំ ${n} ${c} (${shortMonthYear})`, `របៀបប្រើកូដណែនាំ ${n} ${c}`, `កូដណែនាំ ${n} ${c}`),
+        () => fit(TITLE_MAX, ...offer, `កូដណែនាំ ${r} ${c} (${shortMonthYear})៖ ${b}`, `កូដណែនាំ ${r} ${c} (${shortMonthYear})`, `កូដណែនាំ ${n} ${c} (${shortMonthYear})`, `កូដណែនាំ ${n} ${c}`),
+        () => fit(TITLE_MAX, ...offer, `${c} – កូដណែនាំ ${r} (${shortMonthYear})`, `${c} – កូដណែនាំ ${n} (${shortMonthYear})`, `${c} – កូដណែនាំ ${n}`),
+        () => fit(TITLE_MAX, ...offer, `${b}៖ កូដណែនាំ ${n} ${c}`, `ប្រាក់រង្វាន់ស្វាគមន៍ ${n} ${y}៖ កូដណែនាំ ${c}`, `កូដណែនាំ ${n} ${c} (${y})`),
+        () => fit(TITLE_MAX, ...offer, `របៀបប្រើកូដណែនាំ ${r} ${c} (${shortMonthYear})`, `របៀបប្រើកូដណែនាំ ${n} ${c} (${shortMonthYear})`, `របៀបប្រើកូដណែនាំ ${n} ${c}`, `កូដណែនាំ ${n} ${c}`),
       ][variant(4, e.slug)]();
     },
     description: (e, monthYear) =>

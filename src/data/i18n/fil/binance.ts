@@ -12,7 +12,7 @@ export const binance: ExchangeText = {
     afterSignup:
       "Oo, may mga kondisyon. Sa referral binding page ng Binance (binance.com/en/activity/referral/bind-ref), puwede mong i-link ang nawawalang referral code kung wala pang 30 araw ang account mo, wala pa itong deposit o trading activity, wala pa itong referral at main account ito, kung hindi nagamit sa ibang account ang identity verification mo sa nakaraang 180 araw, at kung hindi minarkahan ang account dahil sa wash trading. Kapag na-link na ang referral, ayon sa Binance, hindi na ito mababago o matatanggal.",
     inviteeReward:
-      "Binance Referral Pro code ang TOPBINANCE. Sa Pro mode, ibinabalik sa inimbitahang user ang bahagi ng sarili niyang trading fees, bayad sa USDC. Sa TOPBINANCE, 20% ng Spot fees at 10% ng Futures fees ang bahaging iyon – “up to 20% trading fee rebates” ang ipinapakita ng sign-up page ng Binance para sa code. Hiwalay sa code, binibigyan ng Binance ang bawat verified na bagong user ng mga beginner task na nagkakahalaga ng hanggang 100 USD na trading fee rebate voucher.",
+      "Binance Referral Pro code ang TOPBINANCE. Sa Pro mode, ibinabalik sa inimbitahang user ang bahagi ng sarili niyang trading fees, bayad sa USDC. Sa TOPBINANCE, 20% ng Spot fees at 10% ng Futures fees ang bahaging iyon – “up to 20% trading fee rebates” ang ipinapakita ng sign-up page ng Binance para sa code. Bukod diyan, affiliate code ang TOPBINANCE na may kasamang Affiliate-Boosted Welcome Bonus ng Binance: mga task na nagkakahalaga ng hanggang 100 USD pagkatapos mismo ng registration at, kapag verified na ang identity mo, pitong deposit-and-trading tier na nagkakahalaga ng hanggang 19,700 USD pa – hanggang 19,800 USD na voucher sa kabuuan.",
     guide: [
       "May dalawang referral mode ang Binance, at sa isa lang puwedeng mapabilang ang bagong user. Kabilang sa Referral Pro ang mga link na may anyong binance.com/register?ref=… – gaya ng nasa page na ito: kumikita ang referrer ng komisyon mula sa trading fees mo at puwede niyang ibalik sa iyo ang bahagi nito bilang rebate sa USDC. Gumagamit naman ang isa pang mode, ang Referral Lite, ng mga trading fee rebate voucher para sa maliliit na unang pagbili at trade; hindi naglalabas ang Binance ng mga voucher na ito sa ilalim ng isang Pro code.",
       "Sakop ng iisang Pro referral ang Spot, Margin at Futures. Kapag nagbukas ka kalaunan ng Futures account, may ipapakitang pangalawa at opsyonal na field ang Binance, ang “Futures Referral ID”. Code lang mula sa parehong referrer na nag-imbita sa main account mo ang tinatanggap nito, kaya hindi mo puwedeng pagsamahin ang dalawang magkaibang referrer.",
@@ -53,7 +53,16 @@ export const binance: ExchangeText = {
       "Sa karamihan ng user, puwedeng gamitin sa verification ang passport, national ID card o driver's license, at susundan ito ng liveness check (pagsusuri ng mukha).",
     minAge: "18 taong gulang (Terms of Use ng Binance)",
   },
-  welcomeTasks: [],
+  welcomeTasks: [
+    { task: "Pagkatapos ng registration: mga beginner task", reward: "Hanggang 100 USD" },
+    { task: "Pagkatapos ng identity verification, tier 1: net deposit na 100 USD at 3,000 USD na spot trading volume sa loob ng 7 araw", reward: "Hanggang 100 USD" },
+    { task: "Tier 2: net deposit na 200 USD at 10,000 USD na spot trading volume sa loob ng 7 araw", reward: "Hanggang 200 USD" },
+    { task: "Tier 3: net deposit na 500 USD at 30,000 USD na spot trading volume sa loob ng 7 araw", reward: "Hanggang 400 USD" },
+    { task: "Tier 4: net deposit na 2,000 USD at 500,000 USD na spot o futures trading volume sa loob ng 14 araw", reward: "Hanggang 1,000 USD" },
+    { task: "Tier 5: net deposit na 5,000 USD at 5,000,000 USD na spot o futures trading volume sa loob ng 14 araw", reward: "Hanggang 3,000 USD" },
+    { task: "Tier 6: net deposit na 10,000 USD at 20,000,000 USD na spot o futures trading volume sa loob ng 30 araw", reward: "Hanggang 5,000 USD" },
+    { task: "Tier 7: net deposit na 20,000 USD at 50,000,000 USD na spot o futures trading volume sa loob ng 30 araw", reward: "Hanggang 10,000 USD" },
+  ],
   tokenDiscount:
     "Kapag sa BNB mo binayaran ang fees, may 25% diskwento sa spot fees (0.075% sa halip na 0.10%) at 10% diskwento sa USDⓈ-M futures fees (0.018% maker / 0.045% taker sa halip na 0.02% / 0.05%).",
   extraFeeMarkets: ["COIN-M futures"],
@@ -64,6 +73,7 @@ export const binance: ExchangeText = {
     "Binance: Ang Referral Pro at Referral Lite mode",
     "Binance: Mga tuntunin ng referral program at mga restriction sa rehiyon",
     "Binance: Welcome reward para sa bagong user (fee rebate voucher)",
+    "Binance: Affiliate-Boosted Welcome Bonus (mga task at tier)",
     "Binance: Mga rate ng spot trading fees",
     "Binance: Mga rate ng USDⓈ-M futures fees",
     "Binance: Mga rate ng COIN-M futures fees",
@@ -86,15 +96,16 @@ export const binance: ExchangeText = {
   },
   feeDiscount: "",
   referralCovers: ["Spot", "Margin", "Futures"],
-  bonusHeadline: "Hanggang 100 USD na fee rebate voucher",
+  bonusHeadline: "Hanggang 19,800 USD na welcome bonus",
+  titleOffer: "Hanggang $19,800",
   benefits: [
-    "Mga beginner task na nagkakahalaga ng hanggang 100 USD na trading fee rebate voucher kapag na-verify na ang account mo",
+    "Affiliate welcome bonus: mga task na hanggang 100 USD pagkatapos ng registration, at hanggang 19,700 USD pa sa pitong tier pagkatapos ng identity verification",
     "Sakop ng iisang referral ang Spot, Margin at Futures – hindi na kailangan ng pangalawang code",
     "25% diskwento sa spot fees at 10% diskwento sa USDⓈ-M futures fees kapag sa BNB mo binayaran ang fees",
     "Puwede pang i-link ang code hanggang 30 araw pagkatapos ng registration kung wala ka pang deposit o trade",
   ],
   benefitNote:
-    "Pangkalahatang offer ng Binance para sa bagong user ang mga welcome voucher, hindi reward ng referral code. Ibinibigay ang mga ito pagkatapos ng identity verification, ibinabalik nila ang spot trading fees, hindi magagamit sa mga trade sa API at sa Binance app lang puwedeng gamitin. Mahaba ang listahan ng mga bansang hindi isinasama ng Binance sa mga ito, kabilang ang United Kingdom, United States, Canada, Netherlands, Norway, Serbia, Japan, Singapore at Hong Kong.",
+    "Ang welcome bonus ay ang Affiliate-Boosted Welcome Bonus ng Binance. Para lang ito sa mga sign-up gamit ang Referral Pro link ng aprubadong affiliate gaya ng TOPBINANCE (sinuri noong Disyembre 5, 2026). Ibinibigay ng Binance ang mga reward bilang voucher sa Rewards Hub. Lumalabas ang mga task na nagkakahalaga ng hanggang 19,700 USD sa loob ng 2 oras pagkatapos ng identity verification, basta nakapag-verify ka sa loob ng 30 araw mula sa registration. Bawat tier ay nangangailangan ng net deposit at trading volume sa loob ng 7 hanggang 30 araw – 100 USD at 3,000 USD sa unang tier, 20,000 USD at 50,000,000 USD sa huling tier – kaya karamihan ng bagong user ay umaabot lang sa mga unang tier, hindi sa buong halaga. Ibinibigay ng Binance ang mga task na ito sa unang 1,000 bagong user ng bawat affiliate kada 30 araw, puwedeng magpakita ng ibang task depende sa user at rehiyon, at puwedeng baguhin ang programa nang walang abiso. Kung saan hindi sakop ng referral program, halimbawa sa EEA, hindi rin sakop ang bonus.",
   headquarters: "Pinapatakbo ng mga entity sa Abu Dhabi na may lisensya mula sa ADGM",
   regulation:
     "Nasa ilalim ng regulasyon ng ADGM FSRA (Abu Dhabi); may iba pang lisensya at rehistro, kabilang ang Dubai (VARA), Bahrain, Kazakhstan, Australia at Japan",
@@ -105,7 +116,7 @@ export const binance: ExchangeText = {
   products: ["Spot", "Margin", "USDⓈ-M at COIN-M futures", "Options", "Copy trading", "Trading bot", "Earn at Launchpool"],
   tagline: "Pinakamalalim na liquidity sa crypto derivatives",
   quickAnswer:
-    "Ang Binance referral code ay TOPBINANCE. Hinihingi ito ng Binance sa huling hakbang ng registration; kapag ginamit mo ang button sa page na ito, awtomatiko na itong nakalagay. Sakop ng iisang code ang Spot, Margin at Futures. Kung nakalimutan mo ito, puwede mo pang i-link ang code sa Binance sa loob ng 30 araw mula sa registration, basta wala ka pang deposit o trade. Puwede ring makakuha ang mga verified na bagong user ng hanggang 100 USD na trading fee rebate voucher.",
+    "Ang Binance referral code ay TOPBINANCE. Hinihingi ito ng Binance sa huling hakbang ng registration; kapag ginamit mo ang button sa page na ito, awtomatiko na itong nakalagay. Sakop ng iisang code ang Spot, Margin at Futures. Kung nakalimutan mo ito, puwede mo pang i-link ang code sa Binance sa loob ng 30 araw mula sa registration, basta wala ka pang deposit o trade. Sa affiliate code na ito, puwede ring ma-unlock ng mga bagong user ang welcome bonus ng Binance na hanggang 19,800 USD na voucher: hanggang 100 USD pagkatapos ng registration at hanggang 19,700 USD sa mga deposit-and-trading task pagkatapos ng identity verification.",
   about: [
     "Inilunsad ang Binance noong Hulyo 2017, at ayon sa sarili nitong salaysay, naging pinakamalaking crypto exchange ito sa mundo sa loob ng 180 araw. Ngayon, mahigit 320 milyong rehistradong user sa mahigit 180 bansa ang iniuulat nito, at mahigit 600 cryptocurrency ang nakalista rito. Sa derivatives, malinaw na ito ang numero uno: sa petsa ng aming market data, mas malaki ang open interest nito kaysa sa pinagsamang open interest ng tatlong sumunod na exchange sa derivatives ranking ng CoinMarketCap. Mahalaga ito sa mga trader, dahil mas makitid na spread at mas kaunting slippage sa malalaking order ang dulot ng malalalim na order book.",
     "Sa iisang login, may access ka sa spot at margin trading, USDⓈ-margined at coin-margined futures, options, mga trading bot at copy trading, pati na sa Earn at Launchpool. Sa USDⓈ-M futures, umaabot ang leverage nang hanggang 150x sa BTCUSDT at ETHUSDT perpetual contract para sa mga posisyon na hanggang 300,000 USDT; hanggang 125x naman ang mga coin-margined na kontrata. Hindi puwedeng gumamit ng higit sa 20x ang mga bagong futures account sa unang 30 araw nila.",
@@ -206,17 +217,17 @@ export const binance: ExchangeText = {
     {
       topic: "bonus",
       q: "Ano ang Binance welcome bonus para sa bagong user?",
-      a: "Binibigyan ng Binance ang mga bagong user ng tatlong beginner task na nagbubukas ng hanggang 100 USD na halaga ng trading fee rebate voucher. Ibinibigay lang ang mga task pagkatapos mong tapusin ang account verification, at nagbabalik ang bawat voucher ng takdang porsyento ng spot trading fees mo.",
+      a: "Sa affiliate code gaya ng TOPBINANCE, ito ang Affiliate-Boosted Welcome Bonus ng Binance na nagkakahalaga ng hanggang 19,800 USD na voucher. Lumalabas ang mga task na hanggang 100 USD pagkatapos ng registration. Sa loob ng 2 oras pagkatapos ng identity verification, nagdadagdag ang Binance ng pitong tier na nagkakahalaga ng hanggang 19,700 USD; bawat isa ay humihingi ng net deposit at trading volume sa loob ng 7 hanggang 30 araw, mula 100 USD at 3,000 USD sa unang tier hanggang 20,000 USD at 50,000,000 USD sa huli. Mag-verify sa loob ng 30 araw mula sa registration, kung hindi ay hindi ibibigay ang ikalawang bahagi.",
     },
     {
       topic: "bonus",
       q: "Puwede ko bang i-withdraw ang Binance welcome bonus?",
-      a: "Hindi. Trading fee rebate voucher ang reward, hindi cash: ibinabalik nito ang spot trading fees, hindi ito magagamit sa mga trade na ginawa sa API at sa Binance app lang ito magagamit.",
+      a: "Hindi bilang cash. Ibinibigay ng Binance ang mga reward bilang voucher sa Rewards Hub, hindi bilang cash balance. Makikita sa Rewards Hub kung saan magagamit ang bawat voucher at kailan ito mag-e-expire.",
     },
     {
       topic: "bonus",
       q: "Aling mga bansa ang hindi kasama sa Binance welcome voucher?",
-      a: "Kabilang sa mga hindi isinasama ng mga tuntunin ng Binance ang United Kingdom, United States, Canada, Netherlands, Croatia, Norway, Iceland, Liechtenstein, Serbia, Albania, Russia, Japan, Singapore at Hong Kong. Nasa help article ng Binance tungkol sa welcome reward ang buong listahan.",
+      a: "Kailangan ng bonus ang valid na referral, kaya hindi ito sakop kung saan sarado ang referral program ng Binance, gaya ng EEA mula Hulyo 1, 2026. Para sa mga welcome voucher, kabilang din sa mga hindi isinasama ng mga tuntunin ng Binance ang United Kingdom, United States, Canada, Netherlands, Croatia, Norway, Iceland, Liechtenstein, Serbia, Albania, Russia, Japan, Singapore at Hong Kong. Nasa help article ng Binance tungkol sa welcome reward ang buong listahan.",
     },
     {
       topic: "fees",

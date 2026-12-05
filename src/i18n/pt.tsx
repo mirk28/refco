@@ -324,10 +324,10 @@ export const pt: Dictionary = {
     title: (e, shortMonthYear) => {
       const n = e.name, c = e.referralCode, b = benefit(e), y = yearOf(shortMonthYear);
       return [
-        () => fit(TITLE_MAX, `Código de indicação ${n} ${c} (${shortMonthYear}): ${b}`, `Código de indicação ${n} ${c} (${shortMonthYear}) com bônus`, `Código de indicação ${n} ${c} (${shortMonthYear})`),
-        () => fit(TITLE_MAX, `${c}: código de indicação ${n} – ${b}`, `${c}: código de indicação ${n} com bônus (${shortMonthYear})`, `${c}: código de indicação ${n} (${shortMonthYear})`),
-        () => fit(TITLE_MAX, `${b}: código de indicação ${n} ${c}`, `Bônus de boas-vindas ${y}: código de indicação ${n} ${c}`, `Código de indicação ${n} ${c} (${y})`),
-        () => fit(TITLE_MAX, `Como usar o código de indicação ${n} ${c} (${shortMonthYear})`, `Como usar o código de indicação ${n} ${c}`, `Código de indicação ${n} ${c}`),
+        () => fit(TITLE_MAX, ...(e.titleOffer ? [`Código de indicação ${n} ${c}: ${e.titleOffer} (${shortMonthYear})`, `Código de indicação ${n} ${y}: ${c}, ${e.titleOffer}`, `Código de indicação ${n} ${c}: ${e.titleOffer}`] : []), `Código de indicação ${n} ${c} (${shortMonthYear}): ${b}`, `Código de indicação ${n} ${c} (${shortMonthYear}) com bônus`, `Código de indicação ${n} ${c} (${shortMonthYear})`),
+        () => fit(TITLE_MAX, ...(e.titleOffer ? [`Código de indicação ${n} ${c}: ${e.titleOffer} (${shortMonthYear})`, `Código de indicação ${n} ${y}: ${c}, ${e.titleOffer}`, `Código de indicação ${n} ${c}: ${e.titleOffer}`] : []), `${c}: código de indicação ${n} – ${b}`, `${c}: código de indicação ${n} com bônus (${shortMonthYear})`, `${c}: código de indicação ${n} (${shortMonthYear})`),
+        () => fit(TITLE_MAX, ...(e.titleOffer ? [`Código de indicação ${n} ${c}: ${e.titleOffer} (${shortMonthYear})`, `Código de indicação ${n} ${y}: ${c}, ${e.titleOffer}`, `Código de indicação ${n} ${c}: ${e.titleOffer}`] : []), `${b}: código de indicação ${n} ${c}`, `Bônus de boas-vindas ${y}: código de indicação ${n} ${c}`, `Código de indicação ${n} ${c} (${y})`),
+        () => fit(TITLE_MAX, ...(e.titleOffer ? [`Código de indicação ${n} ${c}: ${e.titleOffer} (${shortMonthYear})`, `Código de indicação ${n} ${y}: ${c}, ${e.titleOffer}`, `Código de indicação ${n} ${c}: ${e.titleOffer}`] : []), `Como usar o código de indicação ${n} ${c} (${shortMonthYear})`, `Como usar o código de indicação ${n} ${c}`, `Código de indicação ${n} ${c}`),
       ][variant(4, e.slug)]();
     },
     description: (e, monthYear) =>

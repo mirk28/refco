@@ -337,11 +337,13 @@ export const ru: Dictionary = {
     // The Cyrillic spelling in brackets stays where it fits and is dropped first.
     title: (e, shortMonthYear) => {
       const r = withReading(e, "ru"), n = e.name, c = e.referralCode, b = lcCyr(benefit(e)), y = yearOf(shortMonthYear);
+      // An offer in the title (e.g. Binance's affiliate welcome bonus) comes first when it fits.
+      const o = e.titleOffer ? [`Реферальный код ${r} ${c}: ${e.titleOffer} (${shortMonthYear})`, `Реферальный код ${n} ${c}: ${e.titleOffer} (${shortMonthYear})`, `Реферальный код ${n} ${c}: ${e.titleOffer} (${y})`] : [];
       return [
-        () => fit(TITLE_MAX, `Реферальный код ${r} ${c}: ${b}`, `Реферальный код ${r} ${c} (${shortMonthYear})`, `Реферальный код ${n} ${c} (${shortMonthYear})`, `Реферальный код ${n} ${c}`),
-        () => fit(TITLE_MAX, `${c} — реферальный код ${r}: ${b}`, `${c} — реферальный код ${r} и бонус (${shortMonthYear})`, `${c} — реферальный код ${n} и бонус (${shortMonthYear})`, `${c} — реферальный код ${n}`),
-        () => fit(TITLE_MAX, `${benefit(e)}: реферальный код ${r} ${c}`, `Бонус за регистрацию ${y}: реферальный код ${r} ${c}`, `Бонус за регистрацию ${y}: реферальный код ${n} ${c}`, `Реферальный код ${n} ${c} (${y})`),
-        () => fit(TITLE_MAX, `Как ввести реферальный код ${r} ${c} (${y})`, `Как ввести реферальный код ${n} ${c} (${y})`, `Как ввести реферальный код ${n} ${c}`, `Реферальный код ${n} ${c}`),
+        () => fit(TITLE_MAX, ...o, `Реферальный код ${r} ${c}: ${b}`, `Реферальный код ${r} ${c} (${shortMonthYear})`, `Реферальный код ${n} ${c} (${shortMonthYear})`, `Реферальный код ${n} ${c}`),
+        () => fit(TITLE_MAX, ...o, `${c} — реферальный код ${r}: ${b}`, `${c} — реферальный код ${r} и бонус (${shortMonthYear})`, `${c} — реферальный код ${n} и бонус (${shortMonthYear})`, `${c} — реферальный код ${n}`),
+        () => fit(TITLE_MAX, ...o, `${benefit(e)}: реферальный код ${r} ${c}`, `Бонус за регистрацию ${y}: реферальный код ${r} ${c}`, `Бонус за регистрацию ${y}: реферальный код ${n} ${c}`, `Реферальный код ${n} ${c} (${y})`),
+        () => fit(TITLE_MAX, ...o, `Как ввести реферальный код ${r} ${c} (${y})`, `Как ввести реферальный код ${n} ${c} (${y})`, `Как ввести реферальный код ${n} ${c}`, `Реферальный код ${n} ${c}`),
       ][variant(4, e.slug)]();
     },
     description: (e, monthYear) =>

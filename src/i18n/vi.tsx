@@ -326,11 +326,13 @@ export const vi: Dictionary = {
     // Four wordings, chosen per exchange, so the seven pages do not all start with "Mã giới thiệu <sàn>".
     title: (e, shortMonthYear) => {
       const n = e.name, c = e.referralCode, b = benefit(e), m = numericMonth(shortMonthYear), y = yearOf(shortMonthYear);
+      // An offer in the title (e.g. Binance's affiliate welcome bonus) comes first when it fits.
+      const o = e.titleOffer ? [`Mã giới thiệu ${n} ${c}: ${e.titleOffer} (${m})`, `Mã giới thiệu ${n} ${c}: ${e.titleOffer} (${y})`] : [];
       return [
-        () => fit(TITLE_MAX, `Mã giới thiệu ${n} ${c} (${m}): ${b}`, `Mã giới thiệu ${n} ${c} (${m}) – Thưởng đăng ký`, `Mã giới thiệu ${n} ${c} (${m})`),
-        () => fit(TITLE_MAX, `${c} – Mã giới thiệu ${n}: ${b}`, `${c} – Mã giới thiệu ${n} và ưu đãi (${m})`, `${c} – Mã giới thiệu ${n} (${m})`),
-        () => fit(TITLE_MAX, `${b}: Mã giới thiệu ${n} ${c}`, `Thưởng đăng ký ${y}: Mã giới thiệu ${n} ${c}`, `Mã giới thiệu ${n} ${c} (${y})`),
-        () => fit(TITLE_MAX, `Cách dùng mã giới thiệu ${n} ${c} (${m})`, `Cách dùng mã giới thiệu ${n} ${c}`, `Mã giới thiệu ${n} ${c}`),
+        () => fit(TITLE_MAX, ...o, `Mã giới thiệu ${n} ${c} (${m}): ${b}`, `Mã giới thiệu ${n} ${c} (${m}) – Thưởng đăng ký`, `Mã giới thiệu ${n} ${c} (${m})`),
+        () => fit(TITLE_MAX, ...o, `${c} – Mã giới thiệu ${n}: ${b}`, `${c} – Mã giới thiệu ${n} và ưu đãi (${m})`, `${c} – Mã giới thiệu ${n} (${m})`),
+        () => fit(TITLE_MAX, ...o, `${b}: Mã giới thiệu ${n} ${c}`, `Thưởng đăng ký ${y}: Mã giới thiệu ${n} ${c}`, `Mã giới thiệu ${n} ${c} (${y})`),
+        () => fit(TITLE_MAX, ...o, `Cách dùng mã giới thiệu ${n} ${c} (${m})`, `Cách dùng mã giới thiệu ${n} ${c}`, `Mã giới thiệu ${n} ${c}`),
       ][variant(4, e.slug)]();
     },
     description: (e, monthYear) =>

@@ -295,7 +295,7 @@ export function ExchangePage({ exchange: e, locale = "en" }: { exchange: Exchang
                     </table>
                   </div>
                   <p className="small muted" style={{ marginTop: 10 }}>
-                    {t.tasksNote(e, reviewed)}
+                    {t.tasksNote(e, e.tasksChecked ? prettyDate(e.tasksChecked, locale) : reviewed)}
                   </p>
                 </>
               ) : null}

@@ -12,7 +12,7 @@ export const binance: ExchangeText = {
     afterSignup:
       "Ja, unter bestimmten Voraussetzungen. Auf der Binance-Seite zum Verknüpfen von Empfehlungen (binance.com/en/activity/referral/bind-ref) kannst du einen fehlenden Empfehlungscode nachtragen, wenn dein Konto jünger als 30 Tage ist, weder Einzahlungen noch Handelsaktivität aufweist, noch keine Empfehlung hat und ein Hauptkonto ist, wenn deine Identitätsprüfung in den letzten 180 Tagen nicht für ein anderes Konto verwendet wurde und wenn das Konto nicht wegen Wash Trading markiert ist. Ist eine Empfehlung einmal verknüpft, lässt sie sich laut Binance weder ändern noch entfernen.",
     inviteeReward:
-      "TOPBINANCE ist ein Code für Binance Referral Pro. Im Pro-Modus bekommt der eingeladene Nutzer einen Teil seiner eigenen Handelsgebühren in USDC zurück. Mit TOPBINANCE sind das 20 % der Spot- und 10 % der Futures-Gebühren – die Registrierungsseite von Binance für den Code zeigt “up to 20% trading fee rebates”. Unabhängig vom Code gibt Binance jedem verifizierten Neukunden Einsteigeraufgaben, die bis zu 100 USD in Rabattgutscheinen für Handelsgebühren wert sind.",
+      "TOPBINANCE ist ein Code für Binance Referral Pro. Im Pro-Modus bekommt der eingeladene Nutzer einen Teil seiner eigenen Handelsgebühren in USDC zurück. Mit TOPBINANCE sind das 20 % der Spot- und 10 % der Futures-Gebühren – die Registrierungsseite von Binance für den Code zeigt “up to 20% trading fee rebates”. Dazu kommt: TOPBINANCE ist ein Affiliate-Code mit dem Affiliate-Boosted Welcome Bonus von Binance – Aufgaben im Wert von bis zu 100 USD direkt nach der Registrierung und, sobald deine Identität verifiziert ist, sieben Einzahlungs- und Handelsstufen im Wert von bis zu weiteren 19.700 USD, insgesamt also bis zu 19.800 USD in Gutscheinen.",
     guide: [
       "Binance betreibt zwei Empfehlungsmodi, und jeder Neukunde kann nur einem davon angehören. Links der Form binance.com/register?ref=… – wie der auf dieser Seite – gehören zu Referral Pro: Der Werber erhält eine Provision auf deine Handelsgebühren und kann dir einen Teil davon als Rückvergütung in USDC weitergeben. Der andere Modus, Referral Lite, arbeitet mit Rabattgutscheinen für Handelsgebühren bei kleinen ersten Käufen und Trades; unter einem Pro-Code gibt Binance diese Gutscheine nicht aus.",
       "Eine Pro-Empfehlung gilt für Spot, Margin und Futures. Eröffnest du später ein Futures-Konto, zeigt Binance ein zweites, optionales Feld “Futures Referral ID” an. Es akzeptiert nur einen Code desselben Werbers, der auch dein Hauptkonto eingeladen hat – zwei verschiedene Werber lassen sich also nicht kombinieren.",
@@ -53,7 +53,16 @@ export const binance: ExchangeText = {
       "Die meisten Nutzer können sich mit Reisepass, Personalausweis oder Führerschein verifizieren; danach folgt ein Liveness-Check, bei dem dein Gesicht geprüft wird.",
     minAge: "18 Jahre (Nutzungsbedingungen von Binance)",
   },
-  welcomeTasks: [],
+  welcomeTasks: [
+    { task: "Nach der Registrierung: Einsteigeraufgaben", reward: "Bis zu 100 USD" },
+    { task: "Nach der Identitätsprüfung, Stufe 1: Nettoeinzahlung von 100 USD und 3.000 USD Spot-Handelsvolumen innerhalb von 7 Tagen", reward: "Bis zu 100 USD" },
+    { task: "Stufe 2: Nettoeinzahlung von 200 USD und 10.000 USD Spot-Handelsvolumen innerhalb von 7 Tagen", reward: "Bis zu 200 USD" },
+    { task: "Stufe 3: Nettoeinzahlung von 500 USD und 30.000 USD Spot-Handelsvolumen innerhalb von 7 Tagen", reward: "Bis zu 400 USD" },
+    { task: "Stufe 4: Nettoeinzahlung von 2.000 USD und 500.000 USD Handelsvolumen in Spot oder Futures innerhalb von 14 Tagen", reward: "Bis zu 1.000 USD" },
+    { task: "Stufe 5: Nettoeinzahlung von 5.000 USD und 5.000.000 USD Handelsvolumen in Spot oder Futures innerhalb von 14 Tagen", reward: "Bis zu 3.000 USD" },
+    { task: "Stufe 6: Nettoeinzahlung von 10.000 USD und 20.000.000 USD Handelsvolumen in Spot oder Futures innerhalb von 30 Tagen", reward: "Bis zu 5.000 USD" },
+    { task: "Stufe 7: Nettoeinzahlung von 20.000 USD und 50.000.000 USD Handelsvolumen in Spot oder Futures innerhalb von 30 Tagen", reward: "Bis zu 10.000 USD" },
+  ],
   tokenDiscount:
     "Zahlst du die Gebühren in BNB, sparst du 25 % bei den Spot-Gebühren (0,075 % statt 0,10 %) und 10 % bei den Gebühren für USDⓈ-M-Futures (0,018 % Maker / 0,045 % Taker statt 0,02 % / 0,05 %).",
   extraFeeMarkets: ["COIN-M-Futures"],
@@ -64,6 +73,7 @@ export const binance: ExchangeText = {
     "Binance: Die Modi Referral Pro und Referral Lite",
     "Binance: Bedingungen des Empfehlungsprogramms und regionale Einschränkungen",
     "Binance: Willkommensprämien für Neukunden (Rabattgutscheine für Gebühren)",
+    "Binance: Affiliate-Boosted Welcome Bonus (Aufgaben und Stufen)",
     "Binance: Gebührensätze im Spot-Handel",
     "Binance: Gebührensätze für USDⓈ-M-Futures",
     "Binance: Gebührensätze für COIN-M-Futures",
@@ -86,15 +96,16 @@ export const binance: ExchangeText = {
   },
   feeDiscount: "",
   referralCovers: ["Spot", "Margin", "Futures"],
-  bonusHeadline: "Bis zu 100 USD in Rabattgutscheinen für Gebühren",
+  bonusHeadline: "Willkommensbonus von bis zu 19.800 USD",
+  titleOffer: "Bis 19.800 $",
   benefits: [
-    "Einsteigeraufgaben im Wert von bis zu 100 USD in Rabattgutscheinen für Handelsgebühren, sobald dein Konto verifiziert ist",
+    "Affiliate-Willkommensbonus: Aufgaben im Wert von bis zu 100 USD nach der Registrierung, danach bis zu 19.700 USD mehr in sieben Stufen nach der Identitätsprüfung",
     "Eine Empfehlung gilt für Spot, Margin und Futures – ein zweiter Code ist nicht nötig",
     "25 % Rabatt auf Spot-Gebühren und 10 % auf Gebühren für USDⓈ-M-Futures, wenn du die Gebühren in BNB zahlst",
     "Der Code lässt sich bis zu 30 Tage nach der Registrierung noch verknüpfen, solange du weder eingezahlt noch gehandelt hast",
   ],
   benefitNote:
-    "Die Willkommensgutscheine sind das allgemeine Neukundenangebot von Binance, keine Prämie des Empfehlungscodes. Sie werden nach der Identitätsprüfung ausgegeben, erstatten Spot-Handelsgebühren, lassen sich nicht mit API-Trades verrechnen und können nur in der Binance-App eingelöst werden. Binance schließt eine lange Liste von Ländern davon aus, darunter das Vereinigte Königreich, die USA, Kanada, die Niederlande, Norwegen, Serbien, Japan, Singapur und Hongkong.",
+    "Der Willkommensbonus ist der Affiliate-Boosted Welcome Bonus von Binance. Er gilt nur für Registrierungen über den Referral-Pro-Link eines zugelassenen Affiliates wie TOPBINANCE (geprüft am 5. Dezember 2026). Binance zahlt die Prämien als Gutscheine im Rewards Hub aus. Die Aufgaben im Wert von bis zu 19.700 USD werden innerhalb von 2 Stunden nach der Identitätsprüfung zugewiesen – und nur, wenn du dich innerhalb von 30 Tagen nach der Registrierung verifizierst. Jede Stufe verlangt eine Nettoeinzahlung und ein Handelsvolumen innerhalb von 7 bis 30 Tagen – in der ersten Stufe 100 USD und 3.000 USD, in der letzten 20.000 USD und 50.000.000 USD –, deshalb erreichen die meisten Neukunden die ersten Stufen, nicht den vollen Betrag. Binance vergibt diese Aufgaben an die ersten 1.000 Neukunden pro Affiliate in jedem Zeitraum von 30 Tagen, kann je nach Nutzer und Region andere Aufgaben anzeigen und das Programm ohne Vorankündigung ändern. Wo das Empfehlungsprogramm nicht gilt, etwa im EWR, gilt auch der Bonus nicht.",
   headquarters: "Betrieb über ADGM-lizenzierte Gesellschaften in Abu Dhabi",
   regulation:
     "Reguliert durch die ADGM FSRA (Abu Dhabi); weitere Lizenzen und Registrierungen u. a. in Dubai (VARA), Bahrain, Kasachstan, Australien und Japan",
@@ -105,7 +116,7 @@ export const binance: ExchangeText = {
   products: ["Spot", "Margin", "USDⓈ-M- und COIN-M-Futures", "Optionen", "Copy Trading", "Trading-Bots", "Earn & Launchpool"],
   tagline: "Die tiefste Liquidität bei Krypto-Derivaten",
   quickAnswer:
-    "Der Binance Empfehlungscode lautet TOPBINANCE. Binance fragt ihn im letzten Schritt der Registrierung ab; über den Button auf dieser Seite wird er automatisch eingetragen. Ein Code gilt für Spot, Margin und Futures. Hast du ihn vergessen, kannst du bei Binance innerhalb von 30 Tagen nach der Registrierung noch einen Code verknüpfen, solange du weder eingezahlt noch gehandelt hast. Verifizierte Neukunden können außerdem bis zu 100 USD in Rabattgutscheinen für Handelsgebühren erhalten.",
+    "Der Binance Empfehlungscode lautet TOPBINANCE. Binance fragt ihn im letzten Schritt der Registrierung ab; über den Button auf dieser Seite wird er automatisch eingetragen. Ein Code gilt für Spot, Margin und Futures. Hast du ihn vergessen, kannst du bei Binance innerhalb von 30 Tagen nach der Registrierung noch einen Code verknüpfen, solange du weder eingezahlt noch gehandelt hast. Über diesen Affiliate-Code können Neukunden außerdem den Willkommensbonus von Binance von bis zu 19.800 USD in Gutscheinen freischalten: bis zu 100 USD nach der Registrierung und bis zu 19.700 USD über Einzahlungs- und Handelsaufgaben nach der Identitätsprüfung.",
   about: [
     "Binance ging im Juli 2017 an den Start und wurde nach eigenen Angaben innerhalb von 180 Tagen zur größten Kryptobörse der Welt. Heute meldet die Börse mehr als 320 Millionen registrierte Nutzer in über 180 Ländern und listet mehr als 600 Kryptowährungen. Bei Derivaten ist sie die klare Nummer eins: Zum Stichtag unserer Marktdaten hatte Binance mehr Open Interest als die drei nächstplatzierten Börsen im Derivate-Ranking von CoinMarketCap zusammen. Für Trader zählt das, denn tiefe Orderbücher bedeuten engere Spreads und weniger Slippage bei großen Orders.",
     "Mit einem Login hast du Zugriff auf Spot- und Margin-Handel, Futures mit USDⓈ-Margin und mit Coin-Margin, Optionen, Trading-Bots und Copy Trading sowie auf Earn und Launchpool. Der Hebel bei USDⓈ-M-Futures reicht bei den Perpetuals BTCUSDT und ETHUSDT bis 150x für Positionen bis 300.000 USDT; Kontrakte mit Coin-Margin gehen bis 125x. Neue Futures-Konten können in den ersten 30 Tagen höchstens 20x nutzen.",
@@ -206,17 +217,17 @@ export const binance: ExchangeText = {
     {
       topic: "bonus",
       q: "Welchen Willkommensbonus bekommen Neukunden bei Binance?",
-      a: "Binance gibt Neukunden drei Einsteigeraufgaben, die Rabattgutscheine für Handelsgebühren im Wert von bis zu 100 USD freischalten. Die Aufgaben gibt es erst, wenn du die Kontoverifizierung abgeschlossen hast, und jeder Gutschein erstattet einen festen Prozentsatz deiner Spot-Handelsgebühren.",
+      a: "Mit einem Affiliate-Code wie TOPBINANCE ist es der Affiliate-Boosted Welcome Bonus von Binance im Wert von bis zu 19.800 USD in Gutscheinen. Aufgaben im Wert von bis zu 100 USD erscheinen nach der Registrierung. Innerhalb von 2 Stunden nach der Identitätsprüfung fügt Binance sieben Stufen im Wert von bis zu 19.700 USD hinzu; jede verlangt eine Nettoeinzahlung und ein Handelsvolumen innerhalb von 7 bis 30 Tagen, von 100 USD und 3.000 USD in der ersten bis zu 20.000 USD und 50.000.000 USD in der letzten Stufe. Verifiziere dich innerhalb von 30 Tagen nach der Registrierung, sonst wird der zweite Teil nicht zugewiesen.",
     },
     {
       topic: "bonus",
       q: "Kann ich mir den Binance Willkommensbonus auszahlen lassen?",
-      a: "Nein. Die Prämie ist ein Rabattgutschein für Handelsgebühren, kein Bargeld: Er erstattet Spot-Handelsgebühren, gilt nicht für Trades über die API und lässt sich nur in der Binance-App nutzen.",
+      a: "Nicht als Bargeld. Binance zahlt die Prämien als Gutscheine im Rewards Hub aus, nicht als Guthaben, das du abheben kannst. Im Rewards Hub siehst du, wofür sich jeder Gutschein nutzen lässt und wann er verfällt.",
     },
     {
       topic: "bonus",
       q: "Welche Länder sind von den Binance Willkommensgutscheinen ausgeschlossen?",
-      a: "Die Bedingungen von Binance schließen unter anderem das Vereinigte Königreich, die USA, Kanada, die Niederlande, Kroatien, Norwegen, Island, Liechtenstein, Serbien, Albanien, Russland, Japan, Singapur und Hongkong aus. Die vollständige Liste steht im Hilfeartikel von Binance zu den Willkommensprämien.",
+      a: "Der Bonus setzt eine gültige Empfehlung voraus und gilt deshalb nicht dort, wo das Empfehlungsprogramm von Binance geschlossen ist – etwa im EWR seit dem 1. Juli 2026. Für die Willkommensgutscheine schließen die Bedingungen von Binance außerdem unter anderem das Vereinigte Königreich, die USA, Kanada, die Niederlande, Kroatien, Norwegen, Island, Liechtenstein, Serbien, Albanien, Russland, Japan, Singapur und Hongkong aus. Die vollständige Liste steht im Hilfeartikel von Binance zu den Willkommensprämien.",
     },
     {
       topic: "fees",

@@ -326,7 +326,7 @@ export const en = {
     title: (e: Exchange, shortMonthYear: string) => {
       const n = e.name, c = e.referralCode, b = benefit(e), y = yearOf(shortMonthYear);
       return [
-        () => fit(TITLE_MAX, `${n} Referral Code ${c} (${shortMonthYear}): ${b}`, `${n} Referral Code ${c} (${shortMonthYear}) – Sign-up Bonus`, `${n} Referral Code ${c} (${shortMonthYear})`),
+        () => fit(TITLE_MAX, ...(e.titleOffer ? [`${n} Referral Code ${c}: ${e.titleOffer} (${shortMonthYear})`] : []), `${n} Referral Code ${c} (${shortMonthYear}): ${b}`, `${n} Referral Code ${c} (${shortMonthYear}) – Sign-up Bonus`, `${n} Referral Code ${c} (${shortMonthYear})`),
         () => fit(TITLE_MAX, `${c} – ${n} Referral Code: ${b}`, `${c} – ${n} Referral Code & Bonus (${shortMonthYear})`, `${c} – ${n} Referral Code (${shortMonthYear})`),
         () => fit(TITLE_MAX, `${b}: ${n} Referral Code ${c}`, `${n} Sign-up Bonus ${y}: Referral Code ${c}`, `${n} Referral Code ${c} (${y})`),
         () => fit(TITLE_MAX, `How to Use the ${n} Referral Code ${c} (${shortMonthYear})`, `${n} Referral Code ${c}: How to Use It`, `${n} Referral Code ${c}`),

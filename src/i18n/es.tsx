@@ -337,10 +337,10 @@ export const es: Dictionary = {
     title: (e, shortMonthYear) => {
       const n = e.name, c = e.referralCode, b = benefit(e), y = yearOf(shortMonthYear);
       return [
-        () => fit(TITLE_MAX, `Código de referido de ${n}: ${c} (${shortMonthYear}) – ${b}`, `Código de referido de ${n}: ${c} (${shortMonthYear}) con bono`, `Código de referido de ${n}: ${c} (${shortMonthYear})`),
-        () => fit(TITLE_MAX, `${c}: código de referido de ${n} – ${b}`, `${c}: código de referido de ${n} y bono (${shortMonthYear})`, `${c}: código de referido de ${n} (${shortMonthYear})`),
-        () => fit(TITLE_MAX, `${b}: código de referido de ${n} ${c}`, `Bono de bienvenida ${y}: código de referido de ${n} ${c}`, `Código de referido de ${n} ${c} (${y})`),
-        () => fit(TITLE_MAX, `Cómo usar el código de referido de ${n} ${c} (${shortMonthYear})`, `Cómo usar el código de referido de ${n} ${c}`, `Código de referido de ${n} ${c}`),
+        () => fit(TITLE_MAX, ...(e.titleOffer ? [`Código de referido de ${n} ${c}: ${e.titleOffer} (${shortMonthYear})`, `Código de referido de ${n} ${c} ${y}: ${e.titleOffer}`, `Código de referido de ${n} ${c}: ${e.titleOffer}`] : []), `Código de referido de ${n}: ${c} (${shortMonthYear}) – ${b}`, `Código de referido de ${n}: ${c} (${shortMonthYear}) con bono`, `Código de referido de ${n}: ${c} (${shortMonthYear})`),
+        () => fit(TITLE_MAX, ...(e.titleOffer ? [`Código de referido de ${n} ${c}: ${e.titleOffer} (${shortMonthYear})`, `Código de referido de ${n} ${c} ${y}: ${e.titleOffer}`, `Código de referido de ${n} ${c}: ${e.titleOffer}`] : []), `${c}: código de referido de ${n} – ${b}`, `${c}: código de referido de ${n} y bono (${shortMonthYear})`, `${c}: código de referido de ${n} (${shortMonthYear})`),
+        () => fit(TITLE_MAX, ...(e.titleOffer ? [`Código de referido de ${n} ${c}: ${e.titleOffer} (${shortMonthYear})`, `Código de referido de ${n} ${c} ${y}: ${e.titleOffer}`, `Código de referido de ${n} ${c}: ${e.titleOffer}`] : []), `${b}: código de referido de ${n} ${c}`, `Bono de bienvenida ${y}: código de referido de ${n} ${c}`, `Código de referido de ${n} ${c} (${y})`),
+        () => fit(TITLE_MAX, ...(e.titleOffer ? [`Código de referido de ${n} ${c}: ${e.titleOffer} (${shortMonthYear})`, `Código de referido de ${n} ${c} ${y}: ${e.titleOffer}`, `Código de referido de ${n} ${c}: ${e.titleOffer}`] : []), `Cómo usar el código de referido de ${n} ${c} (${shortMonthYear})`, `Cómo usar el código de referido de ${n} ${c}`, `Código de referido de ${n} ${c}`),
       ][variant(4, e.slug)]();
     },
     description: (e, monthYear) =>

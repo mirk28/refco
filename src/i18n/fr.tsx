@@ -359,10 +359,10 @@ export const fr: Dictionary = {
     title: (e, shortMonthYear) => {
       const n = e.name, c = e.referralCode, b = benefit(e), y = yearOf(shortMonthYear);
       return [
-        () => fit(TITLE_MAX, `Code de parrainage ${n} ${c} (${shortMonthYear}) : ${lcStart(b)}`, `Code de parrainage ${n} ${c} (${shortMonthYear}) avec bonus`, `Code de parrainage ${n} ${c} (${shortMonthYear})`),
-        () => fit(TITLE_MAX, `${c} : code de parrainage ${n}, ${lcStart(b)}`, `${c} : code de parrainage ${n} et bonus (${shortMonthYear})`, `${c} : code de parrainage ${n} (${shortMonthYear})`),
-        () => fit(TITLE_MAX, `${b} : code de parrainage ${n} ${c}`, `Bonus de bienvenue ${y} : code de parrainage ${n} ${c}`, `Code de parrainage ${n} ${c} (${y})`),
-        () => fit(TITLE_MAX, `Comment utiliser le code de parrainage ${n} ${c} (${shortMonthYear})`, `Comment utiliser le code de parrainage ${n} ${c}`, `Code de parrainage ${n} ${c}`),
+        () => fit(TITLE_MAX, ...(e.titleOffer ? [`Code de parrainage ${n} ${c} : ${e.titleOffer} (${shortMonthYear})`, `Code de parrainage ${n} ${y} : ${c}, ${e.titleOffer}`, `Code de parrainage ${n} ${c} : ${e.titleOffer}`] : []), `Code de parrainage ${n} ${c} (${shortMonthYear}) : ${lcStart(b)}`, `Code de parrainage ${n} ${c} (${shortMonthYear}) avec bonus`, `Code de parrainage ${n} ${c} (${shortMonthYear})`),
+        () => fit(TITLE_MAX, ...(e.titleOffer ? [`Code de parrainage ${n} ${c} : ${e.titleOffer} (${shortMonthYear})`, `Code de parrainage ${n} ${y} : ${c}, ${e.titleOffer}`, `Code de parrainage ${n} ${c} : ${e.titleOffer}`] : []), `${c} : code de parrainage ${n}, ${lcStart(b)}`, `${c} : code de parrainage ${n} et bonus (${shortMonthYear})`, `${c} : code de parrainage ${n} (${shortMonthYear})`),
+        () => fit(TITLE_MAX, ...(e.titleOffer ? [`Code de parrainage ${n} ${c} : ${e.titleOffer} (${shortMonthYear})`, `Code de parrainage ${n} ${y} : ${c}, ${e.titleOffer}`, `Code de parrainage ${n} ${c} : ${e.titleOffer}`] : []), `${b} : code de parrainage ${n} ${c}`, `Bonus de bienvenue ${y} : code de parrainage ${n} ${c}`, `Code de parrainage ${n} ${c} (${y})`),
+        () => fit(TITLE_MAX, ...(e.titleOffer ? [`Code de parrainage ${n} ${c} : ${e.titleOffer} (${shortMonthYear})`, `Code de parrainage ${n} ${y} : ${c}, ${e.titleOffer}`, `Code de parrainage ${n} ${c} : ${e.titleOffer}`] : []), `Comment utiliser le code de parrainage ${n} ${c} (${shortMonthYear})`, `Comment utiliser le code de parrainage ${n} ${c}`, `Code de parrainage ${n} ${c}`),
       ][variant(4, e.slug)]();
     },
     description: (e, monthYear) =>

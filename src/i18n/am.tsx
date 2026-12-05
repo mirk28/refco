@@ -317,11 +317,12 @@ export const am: Dictionary = {
     // Four wordings, chosen per exchange, so the seven pages do not all start with "<Exchange> ሪፈራል ኮድ".
     title: (e, shortMonthYear) => {
       const n = e.name, r = named(e), c = e.referralCode, b = benefit(e), y = yearOf(shortMonthYear);
+      const o = e.titleOffer, offer = o ? [`${r} ሪፈራል ኮድ ${c}፦ ${o} (${shortMonthYear})`, `${r} ሪፈራል ኮድ ${c}፦ ${o}`, `${n} ሪፈራል ኮድ ${c}፦ ${o}`] : [];
       return [
-        () => fit(TITLE_MAX, `${r} ሪፈራል ኮድ ${c} (${shortMonthYear})፦ ${b}`, `${r} ሪፈራል ኮድ ${c} (${shortMonthYear})`, `${n} ሪፈራል ኮድ ${c} (${shortMonthYear})`, `${n} ሪፈራል ኮድ ${c}`),
-        () => fit(TITLE_MAX, `${c} – ${r} ሪፈራል ኮድ እና ቦነስ (${shortMonthYear})`, `${c} – ${n} ሪፈራል ኮድ እና ቦነስ (${shortMonthYear})`, `${c} – ${n} ሪፈራል ኮድ`),
-        () => fit(TITLE_MAX, `${b}፦ ${n} ሪፈራል ኮድ ${c}`, `የ${n} የምዝገባ ቦነስ ${y}፦ ሪፈራል ኮድ ${c}`, `${n} ሪፈራል ኮድ ${c} (${y})`),
-        () => fit(TITLE_MAX, `የአጠቃቀም መመሪያ፦ ${r} ሪፈራል ኮድ ${c} (${shortMonthYear})`, `የአጠቃቀም መመሪያ፦ ${n} ሪፈራል ኮድ ${c} (${shortMonthYear})`, `የአጠቃቀም መመሪያ፦ ${n} ሪፈራል ኮድ ${c}`, `${n} ሪፈራል ኮድ ${c}`),
+        () => fit(TITLE_MAX, ...offer, `${r} ሪፈራል ኮድ ${c} (${shortMonthYear})፦ ${b}`, `${r} ሪፈራል ኮድ ${c} (${shortMonthYear})`, `${n} ሪፈራል ኮድ ${c} (${shortMonthYear})`, `${n} ሪፈራል ኮድ ${c}`),
+        () => fit(TITLE_MAX, ...offer, `${c} – ${r} ሪፈራል ኮድ እና ቦነስ (${shortMonthYear})`, `${c} – ${n} ሪፈራል ኮድ እና ቦነስ (${shortMonthYear})`, `${c} – ${n} ሪፈራል ኮድ`),
+        () => fit(TITLE_MAX, ...offer, `${b}፦ ${n} ሪፈራል ኮድ ${c}`, `የ${n} የምዝገባ ቦነስ ${y}፦ ሪፈራል ኮድ ${c}`, `${n} ሪፈራል ኮድ ${c} (${y})`),
+        () => fit(TITLE_MAX, ...offer, `የአጠቃቀም መመሪያ፦ ${r} ሪፈራል ኮድ ${c} (${shortMonthYear})`, `የአጠቃቀም መመሪያ፦ ${n} ሪፈራል ኮድ ${c} (${shortMonthYear})`, `የአጠቃቀም መመሪያ፦ ${n} ሪፈራል ኮድ ${c}`, `${n} ሪፈራል ኮድ ${c}`),
       ][variant(4, e.slug)]();
     },
     description: (e, monthYear) =>

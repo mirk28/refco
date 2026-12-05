@@ -12,7 +12,7 @@ export const binance: ExchangeText = {
     afterSignup:
       "Ya, dengan syarat. Binance mengizinkan Anda menautkan kode referral yang belum dimasukkan lewat halaman penautan referral (binance.com/en/activity/referral/bind-ref) jika usia akun Anda kurang dari 30 hari, akun belum memiliki deposit maupun aktivitas trading, belum memiliki referral, dan merupakan akun utama, jika verifikasi identitas Anda tidak dipakai untuk akun lain dalam 180 hari terakhir, serta jika akun tidak ditandai karena wash trading. Menurut Binance, referral yang sudah tertaut tidak bisa diubah atau dihapus.",
     inviteeReward:
-      "TOPBINANCE adalah kode Binance Referral Pro. Dalam mode Pro, pengguna yang diundang mendapatkan kembali sebagian biaya trading miliknya sendiri, dibayarkan dalam USDC. Dengan TOPBINANCE, bagian itu sebesar 20% dari biaya Spot dan 10% dari biaya Futures – halaman pendaftaran Binance untuk kode ini menampilkan “up to 20% trading fee rebates”. Terlepas dari kode ini, Binance memberi setiap pengguna baru yang terverifikasi tugas pemula senilai hingga 100 USD dalam bentuk voucher rebate biaya trading.",
+      "TOPBINANCE adalah kode Binance Referral Pro. Dalam mode Pro, pengguna yang diundang mendapatkan kembali sebagian biaya trading miliknya sendiri, dibayarkan dalam USDC. Dengan TOPBINANCE, bagian itu sebesar 20% dari biaya Spot dan 10% dari biaya Futures – halaman pendaftaran Binance untuk kode ini menampilkan “up to 20% trading fee rebates”. Selain itu, TOPBINANCE adalah kode afiliasi dengan Affiliate-Boosted Welcome Bonus dari Binance: tugas senilai hingga 100 USD segera setelah pendaftaran dan, setelah identitas Anda terverifikasi, tujuh tingkat deposit dan trading senilai hingga 19.700 USD lagi – total hingga 19.800 USD dalam bentuk voucher.",
     guide: [
       "Binance menjalankan dua mode referral, dan setiap pengguna baru hanya bisa tergabung di salah satunya. Tautan berformat binance.com/register?ref=… – seperti tautan di halaman ini – termasuk Referral Pro: pengundang mendapat komisi dari biaya trading Anda dan bisa mengembalikan sebagian kepada Anda sebagai rebate dalam USDC. Mode lainnya, Referral Lite, memakai voucher rebate biaya trading untuk pembelian pertama dan transaksi pertama yang bernilai kecil; Binance tidak menerbitkan voucher tersebut untuk kode Pro.",
       "Satu referral Pro berlaku untuk Spot, Margin, dan Futures. Saat nanti Anda membuka akun Futures, Binance menampilkan kolom kedua yang opsional, “Futures Referral ID”. Kolom ini hanya menerima kode dari pengundang yang sama dengan pengundang akun utama Anda, jadi Anda tidak bisa menggabungkan dua pengundang yang berbeda.",
@@ -53,7 +53,16 @@ export const binance: ExchangeText = {
       "Sebagian besar pengguna bisa melakukan verifikasi dengan paspor, kartu identitas nasional, atau surat izin mengemudi (SIM), lalu menjalani pemeriksaan liveness (wajah).",
     minAge: "18 tahun (Ketentuan Penggunaan Binance)",
   },
-  welcomeTasks: [],
+  welcomeTasks: [
+    { task: "Setelah pendaftaran: tugas pemula", reward: "Hingga 100 USD" },
+    { task: "Setelah verifikasi identitas, tingkat 1: deposit bersih 100 USD dan volume trading spot 3.000 USD dalam 7 hari", reward: "Hingga 100 USD" },
+    { task: "Tingkat 2: deposit bersih 200 USD dan volume trading spot 10.000 USD dalam 7 hari", reward: "Hingga 200 USD" },
+    { task: "Tingkat 3: deposit bersih 500 USD dan volume trading spot 30.000 USD dalam 7 hari", reward: "Hingga 400 USD" },
+    { task: "Tingkat 4: deposit bersih 2.000 USD dan volume trading spot atau futures 500.000 USD dalam 14 hari", reward: "Hingga 1.000 USD" },
+    { task: "Tingkat 5: deposit bersih 5.000 USD dan volume trading spot atau futures 5.000.000 USD dalam 14 hari", reward: "Hingga 3.000 USD" },
+    { task: "Tingkat 6: deposit bersih 10.000 USD dan volume trading spot atau futures 20.000.000 USD dalam 30 hari", reward: "Hingga 5.000 USD" },
+    { task: "Tingkat 7: deposit bersih 20.000 USD dan volume trading spot atau futures 50.000.000 USD dalam 30 hari", reward: "Hingga 10.000 USD" },
+  ],
   tokenDiscount:
     "Membayar biaya dengan BNB memberi diskon 25% untuk biaya spot (0,075%, turun dari 0,10%) dan diskon 10% untuk biaya futures USDⓈ-M (maker 0,018% / taker 0,045%, turun dari 0,02% / 0,05%).",
   extraFeeMarkets: ["Futures COIN-M"],
@@ -64,6 +73,7 @@ export const binance: ExchangeText = {
     "Binance: Mode Referral Pro dan Referral Lite",
     "Binance: Ketentuan program referral dan pembatasan regional",
     "Binance: Hadiah selamat datang untuk pengguna baru (voucher rebate biaya)",
+    "Binance: Affiliate-Boosted Welcome Bonus (tugas dan tingkat)",
     "Binance: Tarif biaya trading spot",
     "Binance: Tarif biaya futures USDⓈ-M",
     "Binance: Tarif biaya futures COIN-M",
@@ -86,15 +96,16 @@ export const binance: ExchangeText = {
   },
   feeDiscount: "",
   referralCovers: ["Spot", "Margin", "Futures"],
-  bonusHeadline: "Voucher rebate biaya hingga 100 USD",
+  bonusHeadline: "Bonus selamat datang hingga 19.800 USD",
+  titleOffer: "Hingga $19.800",
   benefits: [
-    "Tugas pemula senilai hingga 100 USD dalam bentuk voucher rebate biaya trading setelah akun Anda terverifikasi",
+    "Bonus selamat datang afiliasi: tugas senilai hingga 100 USD setelah pendaftaran, lalu hingga 19.700 USD lagi dalam tujuh tingkat setelah verifikasi identitas",
     "Satu referral berlaku untuk Spot, Margin, dan Futures – tidak perlu kode kedua",
     "Diskon 25% untuk biaya spot dan 10% untuk biaya futures USDⓈ-M saat Anda membayar biaya dengan BNB",
     "Kode masih bisa ditautkan hingga 30 hari setelah pendaftaran, selama Anda belum melakukan deposit atau trading",
   ],
   benefitNote:
-    "Voucher selamat datang adalah penawaran pengguna baru yang umum dari Binance, bukan hadiah dari kode referral. Voucher ini diterbitkan setelah verifikasi identitas, mengembalikan biaya trading spot, tidak bisa memotong biaya transaksi lewat API, dan hanya bisa dipakai di aplikasi Binance. Binance mengecualikan banyak negara dari penawaran ini, di antaranya Inggris, Amerika Serikat, Kanada, Belanda, Norwegia, Serbia, Jepang, Singapura, dan Hong Kong.",
+    "Bonus selamat datang ini adalah Affiliate-Boosted Welcome Bonus dari Binance. Bonus ini hanya berlaku untuk pendaftaran lewat tautan Referral Pro milik afiliasi yang disetujui, seperti TOPBINANCE (diperiksa 5 Desember 2026). Binance membayarkan hadiahnya sebagai voucher di Rewards Hub. Tugas senilai hingga 19.700 USD diberikan dalam 2 jam setelah verifikasi identitas, dan hanya jika Anda terverifikasi dalam 30 hari setelah pendaftaran. Setiap tingkat mensyaratkan deposit bersih dan volume trading dalam 7 hingga 30 hari – tingkat pertama 100 USD dan 3.000 USD, tingkat terakhir 20.000 USD dan 50.000.000 USD – sehingga sebagian besar pengguna baru hanya mencapai tingkat-tingkat awal, bukan jumlah penuhnya. Binance memberikan tugas ini kepada 1.000 pengguna baru pertama per afiliasi dalam setiap periode 30 hari, dapat menampilkan tugas yang berbeda per pengguna dan wilayah, serta dapat mengubah program ini tanpa pemberitahuan. Di tempat program referral tidak berlaku, misalnya di EEA, bonus ini juga tidak berlaku.",
   headquarters: "Beroperasi lewat entitas berlisensi ADGM di Abu Dhabi",
   regulation:
     "Diatur oleh ADGM FSRA (Abu Dhabi); lisensi dan pendaftaran lain, antara lain di Dubai (VARA), Bahrain, Kazakhstan, Australia, dan Jepang",
@@ -105,7 +116,7 @@ export const binance: ExchangeText = {
   products: ["Spot", "Margin", "Futures USDⓈ-M & COIN-M", "Opsi", "Copy trading", "Bot trading", "Earn & Launchpool"],
   tagline: "Likuiditas terdalam di pasar derivatif kripto",
   quickAnswer:
-    "Kode referral Binance adalah TOPBINANCE. Binance memintanya di langkah terakhir pendaftaran; lewat tombol di halaman ini, kode terisi secara otomatis. Satu kode berlaku untuk Spot, Margin, dan Futures. Jika lupa memasukkannya, Anda masih bisa menautkan kode dalam 30 hari setelah pendaftaran, selama belum melakukan deposit atau trading. Pengguna baru yang terverifikasi juga bisa mendapatkan voucher rebate biaya trading hingga 100 USD.",
+    "Kode referral Binance adalah TOPBINANCE. Binance memintanya di langkah terakhir pendaftaran; lewat tombol di halaman ini, kode terisi secara otomatis. Satu kode berlaku untuk Spot, Margin, dan Futures. Jika lupa memasukkannya, Anda masih bisa menautkan kode dalam 30 hari setelah pendaftaran, selama belum melakukan deposit atau trading. Lewat kode afiliasi ini, pengguna baru juga bisa membuka bonus selamat datang Binance hingga 19.800 USD dalam bentuk voucher: hingga 100 USD setelah pendaftaran dan hingga 19.700 USD dari tugas deposit dan trading setelah verifikasi identitas.",
   about: [
     "Binance diluncurkan pada Juli 2017 dan, menurut Binance sendiri, dalam 180 hari sudah menjadi exchange kripto terbesar di dunia. Kini Binance melaporkan lebih dari 320 juta pengguna terdaftar di lebih dari 180 negara dan menyediakan lebih dari 600 aset kripto. Di pasar derivatif, Binance jelas nomor satu: pada tanggal data pasar kami, open interest di Binance lebih besar daripada gabungan tiga exchange berikutnya di peringkat derivatif CoinMarketCap. Bagi trader, hal ini penting karena order book yang dalam berarti spread lebih ketat dan slippage lebih kecil pada order berukuran besar.",
     "Satu login memberi akses ke trading spot dan margin, futures dengan margin USDⓈ dan margin koin, opsi, bot trading, dan copy trading, ditambah Earn dan Launchpool. Leverage futures USDⓈ-M bisa mencapai 150x pada kontrak perpetual BTCUSDT dan ETHUSDT untuk posisi hingga 300.000 USDT; kontrak dengan margin koin hingga 125x. Akun futures baru tidak bisa memakai lebih dari 20x selama 30 hari pertama.",
@@ -206,17 +217,17 @@ export const binance: ExchangeText = {
     {
       topic: "bonus",
       q: "Apa bonus selamat datang Binance untuk pengguna baru?",
-      a: "Binance memberi pengguna baru tiga tugas pemula yang membuka voucher rebate biaya trading senilai hingga 100 USD. Tugas ini baru diberikan setelah Anda menyelesaikan verifikasi akun, dan setiap voucher mengembalikan persentase tertentu dari biaya trading spot Anda.",
+      a: "Dengan kode afiliasi seperti TOPBINANCE, bonusnya adalah Affiliate-Boosted Welcome Bonus dari Binance, senilai hingga 19.800 USD dalam bentuk voucher. Tugas senilai hingga 100 USD muncul setelah pendaftaran. Dalam 2 jam setelah verifikasi identitas, Binance menambahkan tujuh tingkat senilai hingga 19.700 USD; masing-masing meminta deposit bersih dan volume trading dalam 7 hingga 30 hari, mulai dari 100 USD dan 3.000 USD di tingkat pertama sampai 20.000 USD dan 50.000.000 USD di tingkat terakhir. Selesaikan verifikasi dalam 30 hari setelah pendaftaran; jika tidak, bagian kedua tidak diberikan.",
     },
     {
       topic: "bonus",
       q: "Bisakah saya menarik bonus selamat datang Binance?",
-      a: "Tidak. Hadiah ini berupa voucher rebate biaya trading, bukan uang tunai: voucher mengembalikan biaya trading spot, tidak bisa dipakai untuk transaksi yang dilakukan lewat API, dan hanya bisa digunakan di aplikasi Binance.",
+      a: "Tidak dalam bentuk uang tunai. Binance membayarkan hadiahnya sebagai voucher di Rewards Hub, bukan sebagai saldo tunai. Rewards Hub menampilkan kegunaan setiap voucher dan kapan masa berlakunya habis.",
     },
     {
       topic: "bonus",
       q: "Negara mana saja yang dikecualikan dari voucher selamat datang Binance?",
-      a: "Ketentuan Binance mengecualikan, antara lain, Inggris, Amerika Serikat, Kanada, Belanda, Kroasia, Norwegia, Islandia, Liechtenstein, Serbia, Albania, Rusia, Jepang, Singapura, dan Hong Kong. Daftar lengkapnya ada di artikel bantuan Binance tentang hadiah selamat datang.",
+      a: "Bonus ini memerlukan referral yang sah, jadi tidak berlaku di tempat program referral Binance ditutup, seperti di EEA sejak 1 Juli 2026. Untuk voucher selamat datang, ketentuan Binance juga mengecualikan, antara lain, Inggris, Amerika Serikat, Kanada, Belanda, Kroasia, Norwegia, Islandia, Liechtenstein, Serbia, Albania, Rusia, Jepang, Singapura, dan Hong Kong. Daftar lengkapnya ada di artikel bantuan Binance tentang hadiah selamat datang.",
     },
     {
       topic: "fees",

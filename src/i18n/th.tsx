@@ -320,11 +320,12 @@ export const th: Dictionary = {
     // Four wordings, chosen per exchange, so the seven pages do not all start with "รหัสแนะนำ <กระดานเทรด>".
     title: (e, shortMonthYear) => {
       const n = e.name, r = withReading(e, "th"), c = e.referralCode, b = benefit(e), y = yearOf(shortMonthYear);
+      const o = e.titleOffer, offer = o ? [`รหัสแนะนำ ${r} ${c}: ${o} (${shortMonthYear})`, `รหัสแนะนำ ${r} ${c}: ${o}`, `รหัสแนะนำ ${n} ${c}: ${o}`] : [];
       return [
-        () => fit(TITLE_MAX, `รหัสแนะนำ ${r} ${c} (${shortMonthYear}): ${b}`, `รหัสแนะนำ ${r} ${c} (${shortMonthYear})`, `รหัสแนะนำ ${n} ${c} (${shortMonthYear})`, `รหัสแนะนำ ${n} ${c}`),
-        () => fit(TITLE_MAX, `${c} – รหัสแนะนำ ${r} และโบนัส (${shortMonthYear})`, `${c} – รหัสแนะนำ ${r} (${shortMonthYear})`, `${c} – รหัสแนะนำ ${n} (${shortMonthYear})`, `${c} – รหัสแนะนำ ${n}`),
-        () => fit(TITLE_MAX, `${b}: รหัสแนะนำ ${n} ${c}`, `โบนัสสมัคร ${r} ปี ${y}: รหัสแนะนำ ${c}`, `โบนัสสมัคร ${n} ปี ${y}: รหัสแนะนำ ${c}`, `รหัสแนะนำ ${n} ${c} (${y})`),
-        () => fit(TITLE_MAX, `วิธีใช้รหัสแนะนำ ${r} ${c} (${shortMonthYear})`, `วิธีใช้รหัสแนะนำ ${n} ${c} (${shortMonthYear})`, `วิธีใช้รหัสแนะนำ ${n} ${c}`, `รหัสแนะนำ ${n} ${c}`),
+        () => fit(TITLE_MAX, ...offer, `รหัสแนะนำ ${r} ${c} (${shortMonthYear}): ${b}`, `รหัสแนะนำ ${r} ${c} (${shortMonthYear})`, `รหัสแนะนำ ${n} ${c} (${shortMonthYear})`, `รหัสแนะนำ ${n} ${c}`),
+        () => fit(TITLE_MAX, ...offer, `${c} – รหัสแนะนำ ${r} และโบนัส (${shortMonthYear})`, `${c} – รหัสแนะนำ ${r} (${shortMonthYear})`, `${c} – รหัสแนะนำ ${n} (${shortMonthYear})`, `${c} – รหัสแนะนำ ${n}`),
+        () => fit(TITLE_MAX, ...offer, `${b}: รหัสแนะนำ ${n} ${c}`, `โบนัสสมัคร ${r} ปี ${y}: รหัสแนะนำ ${c}`, `โบนัสสมัคร ${n} ปี ${y}: รหัสแนะนำ ${c}`, `รหัสแนะนำ ${n} ${c} (${y})`),
+        () => fit(TITLE_MAX, ...offer, `วิธีใช้รหัสแนะนำ ${r} ${c} (${shortMonthYear})`, `วิธีใช้รหัสแนะนำ ${n} ${c} (${shortMonthYear})`, `วิธีใช้รหัสแนะนำ ${n} ${c}`, `รหัสแนะนำ ${n} ${c}`),
       ][variant(4, e.slug)]();
     },
     description: (e, monthYear) =>

@@ -331,11 +331,13 @@ export const fil: Dictionary = {
     // Four wordings, chosen per exchange, so the seven pages do not all start with "<Exchange> Referral Code".
     title: (e, shortMonthYear) => {
       const n = e.name, c = e.referralCode, b = benefit(e), y = yearOf(shortMonthYear);
+      // An offer in the title (e.g. Binance's affiliate welcome bonus) comes first when it fits.
+      const o = e.titleOffer ? [`${n} Referral Code ${c}: ${e.titleOffer} (${shortMonthYear})`, `${n} Referral Code ${c}: ${e.titleOffer} (${y})`] : [];
       return [
-        () => fit(TITLE_MAX, `${n} Referral Code ${c} (${shortMonthYear}): ${b}`, `${n} Referral Code ${c}: Bonus sa Bagong User (${y})`, `${n} Referral Code ${c} (${shortMonthYear})`),
-        () => fit(TITLE_MAX, `${c} – ${n} Referral Code: ${b}`, `${c}: ${n} Referral Code at Bonus (${shortMonthYear})`, `${c}: ${n} Referral Code (${shortMonthYear})`),
-        () => fit(TITLE_MAX, `${b}: ${n} Referral Code ${c}`, `Bonus sa Pag-sign Up ${y}: ${n} Referral Code ${c}`, `${n} Referral Code ${c} (${y})`),
-        () => fit(TITLE_MAX, `Paano Gamitin ang ${n} Referral Code ${c} (${shortMonthYear})`, `Paano Gamitin ang ${n} Referral Code ${c}`, `${n} Referral Code ${c}`),
+        () => fit(TITLE_MAX, ...o, `${n} Referral Code ${c} (${shortMonthYear}): ${b}`, `${n} Referral Code ${c}: Bonus sa Bagong User (${y})`, `${n} Referral Code ${c} (${shortMonthYear})`),
+        () => fit(TITLE_MAX, ...o, `${c} – ${n} Referral Code: ${b}`, `${c}: ${n} Referral Code at Bonus (${shortMonthYear})`, `${c}: ${n} Referral Code (${shortMonthYear})`),
+        () => fit(TITLE_MAX, ...o, `${b}: ${n} Referral Code ${c}`, `Bonus sa Pag-sign Up ${y}: ${n} Referral Code ${c}`, `${n} Referral Code ${c} (${y})`),
+        () => fit(TITLE_MAX, ...o, `Paano Gamitin ang ${n} Referral Code ${c} (${shortMonthYear})`, `Paano Gamitin ang ${n} Referral Code ${c}`, `${n} Referral Code ${c}`),
       ][variant(4, e.slug)]();
     },
     description: (e, monthYear) =>

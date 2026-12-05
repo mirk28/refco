@@ -12,7 +12,7 @@ export const binance: ExchangeText = {
     afterSignup:
       "Oui, sous conditions. Binance permet de lier un code de parrainage manquant sur sa page dédiée (binance.com/en/activity/referral/bind-ref) si votre compte a moins de 30 jours, n'a enregistré ni dépôt ni activité de trading, n'est encore rattaché à aucun parrain et est un compte principal, si votre vérification d'identité n'a pas servi pour un autre compte au cours des 180 derniers jours et si le compte n'est pas signalé pour du wash trading. Selon Binance, un parrainage lié ne peut ensuite être ni modifié ni supprimé.",
     inviteeReward:
-      "TOPBINANCE est un code Binance Referral Pro. En mode Pro, le filleul récupère une partie de ses propres frais de trading, versée en USDC. Avec TOPBINANCE, cette part est de 20 % des frais Spot et de 10 % des frais Futures – la page d'inscription de Binance pour ce code affiche “up to 20% trading fee rebates”. Indépendamment du code, Binance propose à chaque nouvel utilisateur vérifié des tâches pour débutants qui rapportent jusqu'à 100 USD de bons de remise sur les frais de trading.",
+      "TOPBINANCE est un code Binance Referral Pro. En mode Pro, le filleul récupère une partie de ses propres frais de trading, versée en USDC. Avec TOPBINANCE, cette part est de 20 % des frais Spot et de 10 % des frais Futures – la page d'inscription de Binance pour ce code affiche “up to 20% trading fee rebates”. En plus, TOPBINANCE est un code affilié qui donne accès à l'Affiliate-Boosted Welcome Bonus de Binance : des tâches d'une valeur maximale de 100 USD dès l'inscription puis, une fois votre identité vérifiée, sept paliers de dépôt et de trading qui rapportent jusqu'à 19 700 USD de plus – soit jusqu'à 19 800 USD de bons au total.",
     guide: [
       "Binance fonctionne avec deux modes de parrainage, et un nouvel utilisateur ne peut relever que de l'un d'eux. Les liens de la forme binance.com/register?ref=…, comme celui de cette page, relèvent de Referral Pro : le parrain touche une commission sur vos frais de trading et peut vous en reverser une partie sous forme de remise en USDC. L'autre mode, Referral Lite, repose sur des bons de remise sur les frais de trading pour de petits premiers achats et premiers trades ; Binance n'émet pas ces bons avec un code Pro.",
       "Un seul parrainage Pro couvre le spot, la marge et les futures. Si vous ouvrez plus tard un compte Futures, Binance affiche un second champ facultatif, “Futures Referral ID”. Il n'accepte que le code du parrain qui a invité votre compte principal : impossible, donc, de combiner deux parrains différents.",
@@ -53,7 +53,16 @@ export const binance: ExchangeText = {
       "La plupart des utilisateurs peuvent faire vérifier leur identité avec un passeport, une carte nationale d'identité ou un permis de conduire, puis passent une vérification faciale.",
     minAge: "18 ans (conditions d'utilisation de Binance)",
   },
-  welcomeTasks: [],
+  welcomeTasks: [
+    { task: "Après l'inscription : tâches pour débutants", reward: "Jusqu'à 100 USD" },
+    { task: "Après la vérification d'identité, palier 1 : dépôt net de 100 USD et 3 000 USD de volume de trading spot en 7 jours", reward: "Jusqu'à 100 USD" },
+    { task: "Palier 2 : dépôt net de 200 USD et 10 000 USD de volume de trading spot en 7 jours", reward: "Jusqu'à 200 USD" },
+    { task: "Palier 3 : dépôt net de 500 USD et 30 000 USD de volume de trading spot en 7 jours", reward: "Jusqu'à 400 USD" },
+    { task: "Palier 4 : dépôt net de 2 000 USD et 500 000 USD de volume de trading spot ou futures en 14 jours", reward: "Jusqu'à 1 000 USD" },
+    { task: "Palier 5 : dépôt net de 5 000 USD et 5 000 000 USD de volume de trading spot ou futures en 14 jours", reward: "Jusqu'à 3 000 USD" },
+    { task: "Palier 6 : dépôt net de 10 000 USD et 20 000 000 USD de volume de trading spot ou futures en 30 jours", reward: "Jusqu'à 5 000 USD" },
+    { task: "Palier 7 : dépôt net de 20 000 USD et 50 000 000 USD de volume de trading spot ou futures en 30 jours", reward: "Jusqu'à 10 000 USD" },
+  ],
   tokenDiscount:
     "En payant les frais en BNB, vous obtenez 25 % de réduction sur les frais spot (0,075 % au lieu de 0,10 %) et 10 % sur les frais des futures USDⓈ-M (0,018 % maker / 0,045 % taker au lieu de 0,02 % / 0,05 %).",
   extraFeeMarkets: ["Futures COIN-M"],
@@ -64,6 +73,7 @@ export const binance: ExchangeText = {
     "Binance : les modes Referral Pro et Referral Lite",
     "Binance : conditions du programme de parrainage et restrictions régionales",
     "Binance : récompenses de bienvenue des nouveaux utilisateurs (bons de remise sur les frais)",
+    "Binance : Affiliate-Boosted Welcome Bonus (tâches et paliers)",
     "Binance : barème des frais de trading spot",
     "Binance : barème des frais des futures USDⓈ-M",
     "Binance : barème des frais des futures COIN-M",
@@ -86,15 +96,16 @@ export const binance: ExchangeText = {
   },
   feeDiscount: "",
   referralCovers: ["Spot", "Marge", "Futures"],
-  bonusHeadline: "Jusqu'à 100 USD de bons de remise sur les frais",
+  bonusHeadline: "Bonus de bienvenue jusqu'à 19 800 USD",
+  titleOffer: "jusqu'à 19 800 $",
   benefits: [
-    "Des tâches pour débutants qui rapportent jusqu'à 100 USD de bons de remise sur les frais de trading, une fois votre compte vérifié",
+    "Bonus de bienvenue affilié : des tâches d'une valeur maximale de 100 USD après l'inscription, puis jusqu'à 19 700 USD de plus en sept paliers après la vérification d'identité",
     "Un seul parrainage pour le spot, la marge et les futures : pas besoin d'un second code",
     "25 % de réduction sur les frais spot et 10 % sur les frais des futures USDⓈ-M si vous payez les frais en BNB",
     "Vous pouvez encore lier le code jusqu'à 30 jours après l'inscription, tant que vous n'avez ni déposé ni tradé",
   ],
   benefitNote:
-    "Les bons de bienvenue relèvent de l'offre générale de Binance pour les nouveaux utilisateurs, pas d'une récompense liée au code de parrainage. Binance les attribue après la vérification d'identité ; ils remboursent des frais de trading spot, ne couvrent pas les trades passés via l'API et ne s'utilisent que dans l'application Binance. Binance en exclut une longue liste de pays, dont le Royaume-Uni, les États-Unis, le Canada, les Pays-Bas, la Norvège, la Serbie, le Japon, Singapour et Hong Kong.",
+    "Le bonus de bienvenue est l'Affiliate-Boosted Welcome Bonus de Binance. Il ne s'applique qu'aux inscriptions passées par le lien Referral Pro d'un affilié agréé, comme TOPBINANCE (vérifié le 5 décembre 2026). Binance verse les récompenses sous forme de bons dans le Rewards Hub. Les tâches d'une valeur maximale de 19 700 USD sont attribuées dans les 2 heures qui suivent la vérification d'identité, et seulement si vous la terminez dans les 30 jours suivant l'inscription. Chaque palier exige un dépôt net et un volume de trading sur 7 à 30 jours – 100 USD et 3 000 USD pour le premier, 20 000 USD et 50 000 000 USD pour le dernier –, si bien que la plupart des nouveaux utilisateurs atteignent les premiers paliers, pas le montant total. Binance réserve ces tâches aux 1 000 premiers nouveaux utilisateurs par affilié sur chaque période de 30 jours, peut afficher des tâches différentes selon l'utilisateur et la région, et peut modifier le programme sans préavis. Là où le programme de parrainage ne s'applique pas, par exemple dans l'EEE, le bonus ne s'applique pas non plus.",
   headquarters: "Exploitation via des entités agréées par l'ADGM à Abou Dhabi",
   regulation:
     "Sous la supervision de la FSRA de l'ADGM (Abou Dhabi) ; autres licences et enregistrements, notamment à Dubaï (VARA), à Bahreïn, au Kazakhstan, en Australie et au Japon",
@@ -105,7 +116,7 @@ export const binance: ExchangeText = {
   products: ["Spot", "Marge", "Futures USDⓈ-M et COIN-M", "Options", "Copy trading", "Bots de trading", "Earn et Launchpool"],
   tagline: "La liquidité la plus profonde sur les dérivés crypto",
   quickAnswer:
-    "Le code de parrainage Binance est TOPBINANCE. Binance le demande à la dernière étape de l'inscription ; le bouton de cette page le renseigne automatiquement. Un seul code couvre le spot, la marge et les futures. Si vous l'avez oublié, Binance permet de lier un code dans les 30 jours suivant l'inscription, tant que vous n'avez ni déposé ni tradé. Les nouveaux utilisateurs vérifiés peuvent aussi obtenir jusqu'à 100 USD de bons de remise sur les frais de trading.",
+    "Le code de parrainage Binance est TOPBINANCE. Binance le demande à la dernière étape de l'inscription ; le bouton de cette page le renseigne automatiquement. Un seul code couvre le spot, la marge et les futures. Si vous l'avez oublié, Binance permet de lier un code dans les 30 jours suivant l'inscription, tant que vous n'avez ni déposé ni tradé. Grâce à ce code affilié, les nouveaux utilisateurs peuvent aussi débloquer le bonus de bienvenue de Binance, jusqu'à 19 800 USD en bons : jusqu'à 100 USD après l'inscription et jusqu'à 19 700 USD via des tâches de dépôt et de trading après la vérification d'identité.",
   about: [
     "Binance a vu le jour en juillet 2017 et, selon ses propres dires, est devenue en 180 jours la plus grande plateforme crypto au monde. Elle revendique aujourd'hui plus de 320 millions d'utilisateurs inscrits dans plus de 180 pays et liste plus de 600 cryptomonnaies. Sur les produits dérivés, elle est nettement numéro un : à la date de nos données de marché, son open interest (intérêt ouvert) dépassait celui des trois plateformes suivantes du classement des dérivés de CoinMarketCap réunies. Pour les traders, ce n'est pas un détail : des carnets d'ordres profonds signifient des spreads plus serrés et moins de slippage sur les gros ordres.",
     "Un seul identifiant donne accès au trading spot et sur marge, aux futures (contrats à terme) à marge en USDⓈ et à marge en crypto, aux options, aux bots de trading et au copy trading, ainsi qu'à Earn et Launchpool. Sur les futures USDⓈ-M, l'effet de levier monte jusqu'à 150x sur les contrats perpétuels BTCUSDT et ETHUSDT, pour des positions allant jusqu'à 300 000 USDT ; les contrats à marge en crypto vont jusqu'à 125x. Les nouveaux comptes futures ne peuvent pas dépasser 20x pendant leurs 30 premiers jours.",
@@ -206,17 +217,17 @@ export const binance: ExchangeText = {
     {
       topic: "bonus",
       q: "Quel est le bonus de bienvenue Binance pour les nouveaux utilisateurs ?",
-      a: "Binance propose aux nouveaux utilisateurs trois tâches pour débutants qui débloquent jusqu'à 100 USD de bons de remise sur les frais de trading. Binance n'attribue ces tâches qu'une fois la vérification du compte terminée, et chaque bon rembourse un pourcentage fixe de vos frais de trading spot.",
+      a: "Avec un code affilié comme TOPBINANCE, il s'agit de l'Affiliate-Boosted Welcome Bonus de Binance, qui peut atteindre 19 800 USD en bons. Des tâches d'une valeur maximale de 100 USD apparaissent après l'inscription. Dans les 2 heures qui suivent la vérification d'identité, Binance ajoute sept paliers d'une valeur maximale de 19 700 USD ; chacun demande un dépôt net et un volume de trading sur 7 à 30 jours, de 100 USD et 3 000 USD pour le premier palier à 20 000 USD et 50 000 000 USD pour le dernier. Faites vérifier votre identité dans les 30 jours suivant l'inscription, sinon la seconde partie n'est pas attribuée.",
     },
     {
       topic: "bonus",
       q: "Peut-on retirer le bonus de bienvenue Binance ?",
-      a: "Non. La récompense est un bon de remise sur les frais de trading, pas de l'argent : il rembourse des frais de trading spot, ne s'applique pas aux trades passés via l'API et ne s'utilise que dans l'application Binance.",
+      a: "Pas en espèces. Binance verse les récompenses sous forme de bons dans le Rewards Hub, pas sous forme de solde en argent. Le Rewards Hub indique à quoi sert chaque bon et quand il expire.",
     },
     {
       topic: "bonus",
       q: "Quels pays sont exclus des bons de bienvenue Binance ?",
-      a: "Les conditions de Binance excluent notamment le Royaume-Uni, les États-Unis, le Canada, les Pays-Bas, la Croatie, la Norvège, l'Islande, le Liechtenstein, la Serbie, l'Albanie, la Russie, le Japon, Singapour et Hong Kong. La liste complète figure dans l'article d'aide de Binance consacré aux récompenses de bienvenue.",
+      a: "Le bonus suppose un parrainage valide : il ne s'applique donc pas là où le programme de parrainage de Binance est fermé, comme dans l'EEE depuis le 1er juillet 2026. Pour les bons de bienvenue, les conditions de Binance excluent en outre notamment le Royaume-Uni, les États-Unis, le Canada, les Pays-Bas, la Croatie, la Norvège, l'Islande, le Liechtenstein, la Serbie, l'Albanie, la Russie, le Japon, Singapour et Hong Kong. La liste complète figure dans l'article d'aide de Binance consacré aux récompenses de bienvenue.",
     },
     {
       topic: "fees",
