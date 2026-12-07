@@ -75,7 +75,7 @@ const exchangeSlugs = ["binance", "okx", "bybit", "bitget", "gate", "kucoin", "m
 const languageFolders = ["", "/es", "/pt", "/tr", "/de", "/hi", "/ur", "/ko", "/ar", "/vi", "/bn", "/id", "/uk", "/am", "/my", "/sw", "/fil", "/th", "/ru", "/fr", "/km"];
 const reverseVersus = languageFolders.flatMap((folder) =>
   exchangeSlugs.flatMap((a, i) =>
-    exchangeSlugs.slice(i + 1).map((b) => ({ source: `${folder}/${b}-vs-${a}`, destination: `${folder}/${a}-vs-${b}`, permanent: true })),
+    exchangeSlugs.slice(i + 1).map((b) => ({ source: `${folder}/${b}-vs-${a}`, destination: `${folder}/${a}-vs-${b}/`, permanent: true })),
   ),
 );
 
@@ -107,11 +107,14 @@ const nextConfig = {
       { source: "/llms-full.txt", headers: [{ key: "X-Robots-Tag", value: "noindex" }] },
     ];
   },
+  // Destinations end with "/" (trailingSlash), so every old URL reaches its page in one redirect.
   async redirects() {
     return [
-      { source: "/impressum", destination: "/imprint", permanent: true },
-      { source: "/datenschutz", destination: "/privacy", permanent: true },
-      { source: "/comparisons", destination: "/compare", permanent: true },
+      // /home/ was never a page; it goes to the home page (Marko, 2026-12-08).
+      { source: "/home", destination: "/", permanent: true },
+      { source: "/impressum", destination: "/imprint/", permanent: true },
+      { source: "/datenschutz", destination: "/privacy/", permanent: true },
+      { source: "/comparisons", destination: "/compare/", permanent: true },
       ...reverseVersus,
     ];
   },
