@@ -13,7 +13,7 @@ import { dashFor, homeAnchor, homePath, languageAlternates, localeInfo, pagePath
 import type { Locale } from "@/i18n/config";
 import { QrCode } from "@/components/QrCode";
 import { ExchangeLogo } from "@/components/ExchangeLogo";
-import { Breadcrumbs, CtaLink, ExchangeCard, FaqList } from "@/components/Blocks";
+import { Breadcrumbs, CtaLink, ExchangeCard, FaqList, featuredGuideOf } from "@/components/Blocks";
 import { CopyCode } from "@/components/CopyCode";
 import { JsonLd } from "@/components/JsonLd";
 import { CheckIcon, MinusIcon } from "@/components/Icons";
@@ -103,6 +103,8 @@ export function ExchangePage({ exchange: e, locale = "en" }: { exchange: Exchang
   const faqs = [...buildFaqs(e, locale), compareText(locale).alternativesTeaserFaq(e)];
   const faqGroups = groupFaqs(e, faqs, locale);
   const guides = e.guides;
+  // The main guide (e.g. on Binance Square) sits in the hero; the guides block further down has the rest.
+  const featured = featuredGuideOf(e, locale);
   // The guides block is optional; when present it sits between the FAQ and the sources.
   const tocItems = tocOrder.flatMap((id): (readonly [string, string])[] =>
     guides && id === "sources"
@@ -147,6 +149,14 @@ export function ExchangePage({ exchange: e, locale = "en" }: { exchange: Exchang
                 <strong>{t.quickAnswer}</strong>
                 <p>{e.quickAnswer}</p>
               </div>
+              {featured ? (
+                <p className="featured-guide">
+                  <strong>{featured.lead}</strong>{" "}
+                  <a href={featured.url} hrefLang={featured.hreflang} lang={featured.hreflang} target="_blank" rel="noopener">
+                    {featured.title}
+                  </a>
+                </p>
+              ) : null}
               <ul className="chips" style={{ marginTop: 18 }} aria-label={t.highlights}>
                 {t.chips(e).map((c) => (
                   <li key={c}>{c}</li>

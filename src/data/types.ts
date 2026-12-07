@@ -30,7 +30,16 @@ export type GuideLink = {
   /** Fixed link text (e.g. the title of an article on another platform); used as it is in every language. */
   label?: string;
 };
-/** A short block of links to guides on another platform, e.g. Binance Square. */
+/**
+ * The main guide on another platform, linked near the top of the page (hero) and on the home page card.
+ * `title` is the title as the platform shows it; `byLocale` has the platform's own translation where it exists.
+ */
+export type FeaturedGuide = {
+  title: string;
+  hreflang: string;
+  url: string;
+  byLocale?: Partial<Record<string, { title: string; hreflang: string; url: string }>>;
+};
 /** Optional "deposited but no rebate yet? make the first trade" block shown after the sign-up steps. */
 export type FirstTrade = { heading: string; intro: string; steps: { title: string; text: string }[]; note: string };
 
@@ -41,6 +50,10 @@ export type ExternalGuides = {
   linkLabel: string;
   /** Link text for links of kind "video". */
   videoLinkLabel?: string;
+  /** Text in front of the featured guide's title, e.g. "Full guide on Binance Square:". */
+  featuredLead?: string;
+  /** Shown at the top of the page, not repeated in `links`. */
+  featured?: FeaturedGuide;
   links: GuideLink[];
 };
 
@@ -77,7 +90,7 @@ export type ExchangeText = {
   /** Labels of `sources`, same order. The linked pages stay the official (English) ones. */
   sourceLabels: string[];
   /** Texts of the `guides` block; leave out if the English entry has none. */
-  guides?: { heading: string; intro: string; linkLabel: string; videoLinkLabel?: string };
+  guides?: { heading: string; intro: string; linkLabel: string; videoLinkLabel?: string; featuredLead?: string };
   feeDiscount: string;
   referralCovers: string[];
   bonusHeadline: string;

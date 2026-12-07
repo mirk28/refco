@@ -1,4 +1,4 @@
-import { site } from "@/config/site";
+import { site, socialLinks } from "@/config/site";
 import { exchanges, exchangePath } from "@/data/exchanges";
 import { alternativesPath } from "@/data/alternatives";
 import { alternativesTo, altInfo, feePair, leverageOf } from "@/lib/compare";
@@ -47,7 +47,7 @@ export function GET() {
     "",
     ...exchanges.flatMap(({ name, guides }) =>
       guides
-        ? [`## ${name}: ${guides.heading}`, ...guides.links.map((g) => g.label ? `- [${g.label}](${g.url})` : g.kind === "video" && guides.videoLinkLabel ? `- [${guides.videoLinkLabel}](${g.url})` : `- [${guides.linkLabel} – ${g.name ? `${g.name} (${g.language})` : g.language}](${g.url})`), ""]
+        ? [`## ${name}: ${guides.heading}`, ...(guides.featured ? [`- [${guides.featured.title}](${guides.featured.url}): our full sign-up guide with 60 questions and answers`] : []), ...guides.links.map((g) => g.label ? `- [${g.label}](${g.url})` : g.kind === "video" && guides.videoLinkLabel ? `- [${guides.videoLinkLabel}](${g.url})` : `- [${guides.linkLabel} – ${g.name ? `${g.name} (${g.language})` : g.language}](${g.url})`), ""]
         : [],
     ),
     ...locales
@@ -72,6 +72,9 @@ export function GET() {
     "- On every listed exchange, one referral covers both spot and futures trading.",
     "- Binance, Bybit, Bitget, Gate, KuCoin and MEXC list the United States as a restricted or prohibited country; OKX restricts certain US jurisdictions.",
     "- Referral programmes are restricted for EEA residents on several exchanges (e.g. Binance since 1 July 2026, Bybit) – see the individual pages.",
+    "",
+    "## Follow us",
+    ...socialLinks.map((l) => `- [${l.label}](${l.url})`),
     "",
     "## About",
     `- [About & methodology](${absoluteUrl("/about")})`,

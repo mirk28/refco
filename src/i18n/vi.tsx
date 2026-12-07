@@ -75,6 +75,7 @@ export const vi: Dictionary = {
     privacy: "Chính sách bảo mật",
     disclosure: "Công bố liên kết tiếp thị",
     cookieSettings: "Cài đặt cookie",
+    follow: "Theo dõi chúng tôi",
     risk: (
       <>
         <strong>Cảnh báo rủi ro:</strong> Giao dịch phái sinh tiền mã hóa có đòn bẩy có rủi ro rất cao và có thể khiến bạn mất toàn bộ số tiền đã nạp.

@@ -90,9 +90,10 @@ export const binance: ExchangeText = {
   guides: {
     heading: "Panduan di Binance Square",
     intro:
-      "Di Binance Square, platform konten milik Binance sendiri, ada panduan lengkap dengan checklist untuk mendaftar dengan kode referral Binance dan FAQ video singkat tentang topik yang sama. Binance Square menampilkan keduanya dalam bahasa Indonesia:",
+      "Di Binance Square, platform konten milik Binance sendiri, juga ada video singkat kami tentang di mana memasukkan kode saat mendaftar. Topik yang sama juga kami bahas di X dan YouTube:",
     linkLabel: "FAQ kode referral Binance",
-    videoLinkLabel: "Kode referral Binance: FAQ video",
+    videoLinkLabel: "Video: di mana memasukkan kode referral Binance saat mendaftar",
+    featuredLead: "Panduan lengkap di Binance Square:",
   },
   feeDiscount: "",
   referralCovers: ["Spot", "Margin", "Futures"],

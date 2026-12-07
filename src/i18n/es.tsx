@@ -63,6 +63,7 @@ export const es: Dictionary = {
     privacy: "Política de privacidad",
     disclosure: "Divulgación de afiliación",
     cookieSettings: "Configuración de cookies",
+    follow: "Síguenos",
     risk: (
       <>
         <strong>Advertencia de riesgo:</strong> Operar derivados de criptomonedas con apalancamiento es muy arriesgado y puede suponer la pérdida de todo

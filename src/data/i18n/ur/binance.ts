@@ -90,9 +90,10 @@ export const binance: ExchangeText = {
   guides: {
     heading: "Binance Square پر گائیڈز",
     intro:
-      "Binance کے اپنے کنٹینٹ پلیٹ فارم Binance Square پر Binance ریفرل کوڈ کے ساتھ سائن اپ کرنے کی چیک لسٹ والی تفصیلی گائیڈ اور اسی موضوع پر ایک مختصر ویڈیو FAQ موجود ہے۔ دونوں انگریزی میں دستیاب ہیں:",
+      "Binance کے اپنے کنٹینٹ پلیٹ فارم Binance Square پر ہماری ایک مختصر ویڈیو بھی ہے کہ سائن اپ کے وقت کوڈ کہاں درج کریں۔ اسی موضوع پر ہم X اور YouTube پر بھی موجود ہیں:",
     linkLabel: "Binance ریفرل کوڈ کے سوال و جواب",
-    videoLinkLabel: "Binance ریفرل کوڈ ویڈیو FAQ",
+    videoLinkLabel: "ویڈیو: سائن اپ کے وقت Binance ریفرل کوڈ کہاں درج کریں",
+    featuredLead: "Binance Square پر مکمل گائیڈ:",
   },
   feeDiscount: "",
   referralCovers: ["Spot", "Margin", "Futures"],

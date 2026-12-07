@@ -250,6 +250,9 @@ td.offer-cell { white-space: normal; min-width: 200px; font-weight: 650; color: 
 .answer { background: var(--surface); border: 1px solid var(--line); border-inline-start: 4px solid var(--brand); border-radius: var(--radius); padding: 18px 20px; margin: 18px 0 0; }
 .answer strong:first-child { display: block; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--brand); margin-bottom: 6px; }
 .answer p { margin: 0; color: var(--ink-2); }
+.featured-guide { margin: 14px 0 0; max-width: 680px; font-size: 0.95rem; color: var(--ink-2); }
+.featured-guide strong { color: var(--brand); }
+.featured-guide a { font-weight: 650; }
 
 .code-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg); padding: 24px; box-shadow: var(--shadow-lg); position: sticky; top: 92px; }
 .code-card h2 { font-size: 1.1rem; margin-bottom: 4px; }
@@ -321,6 +324,7 @@ td.offer-cell { white-space: normal; min-width: 200px; font-weight: 650; color: 
 .benefit-cta { margin-top: 18px; }
 .x-card-bonus { display: flex; gap: 8px; align-items: flex-start; font-size: 0.9rem; font-weight: 700; color: var(--accent-hover); background: var(--accent-soft); border-radius: 10px; padding: 10px 12px; }
 .x-card-bonus .check { margin-top: 2px; }
+.x-card-guide { margin: 0; font-size: 0.9rem; font-weight: 650; }
 
 /* ---------- FAQ ---------- */
 .faq { display: grid; gap: 10px; }
@@ -354,6 +358,7 @@ td.offer-cell { white-space: normal; min-width: 200px; font-weight: 650; color: 
 .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr 1fr; gap: 32px; }
 .footer-grid h3 { color: #fff; font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 12px; }
 .footer-grid ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.footer-social { margin-top: 22px; }
 .site-footer .brand-name { color: #fff; }
 .site-footer .brand-name span { color: #7aa2ff; }
 .site-footer .brand-domain { color: #8b9ab3; }

@@ -89,9 +89,10 @@ export const binance: ExchangeText = {
   guides: {
     heading: "Binance Square 가이드",
     intro:
-      "Binance의 자체 콘텐츠 플랫폼인 Binance Square에는 Binance 레퍼럴 코드로 가입하는 방법을 체크리스트로 정리한 자세한 가이드와 같은 주제의 짧은 동영상 FAQ가 있습니다. 두 콘텐츠 모두 영어로 제공됩니다:",
+      "Binance의 자체 콘텐츠 플랫폼인 Binance Square에는 가입할 때 코드를 어디에 입력하는지 보여 주는 짧은 동영상도 있습니다. 같은 주제를 X와 YouTube에서도 다룹니다:",
     linkLabel: "Binance 레퍼럴 코드 FAQ",
-    videoLinkLabel: "Binance 레퍼럴 코드 동영상 FAQ",
+    videoLinkLabel: "동영상: 가입할 때 Binance 레퍼럴 코드를 입력하는 곳",
+    featuredLead: "Binance Square의 전체 가이드:",
   },
   feeDiscount: "",
   referralCovers: ["현물", "마진", "선물"],

@@ -90,9 +90,10 @@ export const binance: ExchangeText = {
   guides: {
     heading: "Binance Square-এর গাইড",
     intro:
-      "Binance-এর নিজস্ব কনটেন্ট প্ল্যাটফর্ম Binance Square-এ Binance রেফারেল কোড দিয়ে সাইন আপ করার একটি বিস্তারিত চেকলিস্ট গাইড এবং একই বিষয়ে একটি ছোট ভিডিও FAQ আছে। দুটিই ইংরেজিতে পাওয়া যায়:",
+      "Binance-এর নিজস্ব কনটেন্ট প্ল্যাটফর্ম Binance Square-এ আমাদের একটি ছোট ভিডিওও আছে, সাইন আপের সময় কোড কোথায় দিতে হয় তা নিয়ে। একই বিষয়ে আমরা X ও YouTube-এও লিখি:",
     linkLabel: "Binance রেফারেল কোড নিয়ে প্রশ্নোত্তর",
-    videoLinkLabel: "Binance রেফারেল কোড ভিডিও FAQ",
+    videoLinkLabel: "ভিডিও: সাইন আপের সময় Binance রেফারেল কোড কোথায় দেবেন",
+    featuredLead: "Binance Square-এ পূর্ণ গাইড:",
   },
   feeDiscount: "",
   referralCovers: ["স্পট", "মার্জিন", "ফিউচার্স"],

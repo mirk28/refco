@@ -16,9 +16,9 @@ export const site = {
   /** Month shown in titles, H1s and "updated" lines (ISO date in that month). Kept apart from lastReviewed, which stays the fact-check date. */
   titleMonth: "2026-12-02",
   /** Date the exchange pages were last edited (ISO): visible "updated" line, dateModified, sitemap lastmod. Facts keep lastReviewed. */
-  pagesUpdated: "2026-12-05",
+  pagesUpdated: "2026-12-07",
   /** Date of the last edit that touched every page (ISO; 2026-11-26: new titles and descriptions, URLs with trailing slash). dateModified and sitemap lastmod of all pages except the exchange pages. */
-  allPagesUpdated: "2026-12-05",
+  allPagesUpdated: "2026-12-07",
   /** Day the translated pages went live (ISO, fixed): datePublished of every page that is not English. */
   translationsPublished: "2026-11-17",
   /** Snapshot date of the CoinMarketCap market data shown on the pages. */
@@ -31,11 +31,25 @@ export const site = {
   analyticsId: "G-95BQH69LCJ",
   themeColor: "#0B1B33",
   social: {
-    // Add profiles when they exist – they are used in Organization schema (sameAs).
-    x: "",
+    // Our channels (Son of Nakamoto, since 2026-12-07): Organization schema (sameAs), footer of every page, llms files.
+    x: "https://x.com/SonOfNakamotoTV",
+    youtube: "https://www.youtube.com/@SonOfNakamotoTV",
+    binanceSquare: "https://www.binance.com/en/square/profile/SonOfNakamoto",
     telegram: "",
   },
+  /** Link text of each profile in `social`, the same in every language. */
+  socialLabels: {
+    x: "X (Twitter) – @SonOfNakamotoTV",
+    youtube: "YouTube – Son of Nakamoto",
+    binanceSquare: "Binance Square – Son of Nakamoto",
+    telegram: "Telegram",
+  },
 } as const;
+
+/** The profiles in `site.social` that are set, with their link text. */
+export const socialLinks = (Object.keys(site.social) as (keyof typeof site.social)[])
+  .filter((k) => site.social[k])
+  .map((k) => ({ label: site.socialLabels[k], url: site.social[k] as string }));
 
 /**
  * Operator shown in the imprint (Impressum) and named as controller in the privacy policy.

@@ -81,6 +81,7 @@ export const ko: Dictionary = {
     privacy: "개인정보 처리방침",
     disclosure: "제휴 고지",
     cookieSettings: "쿠키 설정",
+    follow: "팔로우하기",
     risk: (
       <>
         <strong>위험 경고:</strong> 레버리지를 이용한 암호화폐 파생상품 거래는 위험이 매우 높으며, 입금한 자금을 모두 잃을 수 있습니다. 잃어도 감당할 수

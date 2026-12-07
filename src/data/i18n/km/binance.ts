@@ -90,9 +90,10 @@ export const binance: ExchangeText = {
   guides: {
     heading: "មគ្គុទ្ទេសក៍លើ Binance Square",
     intro:
-      "នៅលើ Binance Square ដែលជាវេទិកាមាតិកាផ្ទាល់របស់ Binance មានការណែនាំលម្អិតជាមួយបញ្ជីត្រួតពិនិត្យសម្រាប់ការចុះឈ្មោះដោយប្រើកូដណែនាំ Binance និង FAQ វីដេអូខ្លីមួយអំពីប្រធានបទដូចគ្នា។ ទាំងពីរមានជាភាសាអង់គ្លេស៖",
+      "នៅលើ Binance Square ដែលជាវេទិកាមាតិកាផ្ទាល់របស់ Binance ក៏មានវីដេអូខ្លីរបស់យើងអំពីកន្លែងបញ្ចូលកូដពេលចុះឈ្មោះដែរ។ យើងក៏និយាយអំពីប្រធានបទដូចគ្នានៅលើ X និង YouTube ផងដែរ៖",
     linkLabel: "សំណួរដែលសួរញឹកញាប់អំពីកូដណែនាំ Binance",
-    videoLinkLabel: "កូដណែនាំ Binance – FAQ វីដេអូ",
+    videoLinkLabel: "វីដេអូ៖ កន្លែងបញ្ចូលកូដណែនាំ Binance ពេលចុះឈ្មោះ",
+    featuredLead: "មគ្គុទ្ទេសក៍ពេញលេញនៅលើ Binance Square៖",
   },
   feeDiscount: "",
   referralCovers: ["Spot", "Margin", "Futures"],

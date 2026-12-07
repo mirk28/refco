@@ -65,6 +65,7 @@ export const fil: Dictionary = {
     privacy: "Patakaran sa privacy",
     disclosure: "Pagsisiwalat ng affiliate",
     cookieSettings: "Mga setting ng cookie",
+    follow: "I-follow kami",
     risk: (
       <>
         <strong>Babala sa panganib:</strong> Napakataas ng panganib ng trading ng crypto derivatives na may leverage, at puwedeng mawala ang buong deposit

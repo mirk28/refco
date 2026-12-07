@@ -73,6 +73,7 @@ export const de: Dictionary = {
     privacy: "Datenschutzerklärung",
     disclosure: "Affiliate-Hinweis",
     cookieSettings: "Cookie-Einstellungen",
+    follow: "Folge uns",
     risk: (
       <>
         <strong>Risikohinweis:</strong> Der Handel mit Krypto-Derivaten mit Hebel ist hochriskant und kann zum Verlust deiner gesamten Einzahlung führen.

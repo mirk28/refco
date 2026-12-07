@@ -69,6 +69,7 @@ export const am: Dictionary = {
     privacy: "የግላዊነት ፖሊሲ",
     disclosure: "የአፊሊዬት መግለጫ",
     cookieSettings: "የኩኪ ቅንብሮች",
+    follow: "ይከተሉን",
     risk: (
       <>
         <strong>የስጋት ማስጠንቀቂያ፦</strong> የክሪፕቶ ዴሪቬቲቭስን በሌቨሬጅ መገበያየት ከፍተኛ ስጋት ያለው ሲሆን ዲፖዚትዎን በሙሉ እስከማጣት ሊያደርስዎ ይችላል። ቢያጡት

@@ -7,7 +7,7 @@
  * of being repeated. Everything is read from the data files, so this file cannot differ from the pages.
  */
 import { pagePath } from "@/i18n/config";
-import { site } from "@/config/site";
+import { site, socialLinks } from "@/config/site";
 import type { Exchange } from "@/data/exchanges";
 import { exchanges, exchangePath, outboundUrl } from "@/data/exchanges";
 import { alternativesPath, countryList, countryStatusLabel, featureList } from "@/data/alternatives";
@@ -156,7 +156,7 @@ function profile(e: Exchange): string[] {
     "",
     ...faqs.flatMap((f) => [`Q: ${f.q}`, `A: ${f.a}`, ""]),
     ...(e.firstTrade ? [`#### ${e.name}: ${e.firstTrade.heading}`, "", e.firstTrade.intro, "", ...e.firstTrade.steps.map((s, i) => `${i + 1}. ${s.title}: ${s.text}`), "", e.firstTrade.note, ""] : []),
-    ...(e.guides ? [`#### ${e.name}: ${e.guides.heading}`, "", e.guides.intro, "", ...e.guides.links.map((g) => g.label ? `- ${g.label}: ${g.url}` : g.kind === "video" && e.guides!.videoLinkLabel ? `- ${e.guides!.videoLinkLabel}: ${g.url}` : `- ${e.guides!.linkLabel} – ${g.name ? `${g.name} (${g.language})` : g.language}: ${g.url}`), ""] : []),
+    ...(e.guides ? [`#### ${e.name}: ${e.guides.heading}`, "", ...(e.guides.featured ? [`${e.guides.featuredLead ?? "Full guide:"} ${e.guides.featured.title}: ${e.guides.featured.url}`, ""] : []), e.guides.intro, "", ...e.guides.links.map((g) => g.label ? `- ${g.label}: ${g.url}` : g.kind === "video" && e.guides!.videoLinkLabel ? `- ${e.guides!.videoLinkLabel}: ${g.url}` : `- ${e.guides!.linkLabel} – ${g.name ? `${g.name} (${g.language})` : g.language}: ${g.url}`), ""] : []),
     `#### ${e.name} sources`,
     "",
     ...[...e.sources, ...a.sources].map((s) => `- ${s.label}: ${s.url}`),
@@ -283,6 +283,7 @@ export function buildLlmsFull(): string {
     `- Affiliate disclosure: ${absoluteUrl(pagePath("affiliateDisclosure"))} – links and referral codes that lead to an exchange are advertising; the exchange may pay the operator a commission, and the user never pays more because of it.`,
     `- Imprint (operator and legal notice): ${absoluteUrl(pagePath("imprint"))}`,
     `- Privacy policy: ${absoluteUrl(pagePath("privacy"))}`,
+    ...socialLinks.map((l) => `- Follow us: ${l.label}: ${l.url}`),
     "",
   ];
   return lines.join("\n");

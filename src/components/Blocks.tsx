@@ -58,8 +58,22 @@ export function Breadcrumbs({ items, locale = "en" }: { items: { name: string; p
   );
 }
 
-export function ExchangeCard({ exchange: e, locale = "en" }: { exchange: Exchange; locale?: Locale }) {
+/**
+ * The exchange's main guide on another platform (e.g. Binance Square), in the language of the page where the
+ * platform has its own translation; null if the entry has none.
+ */
+export function featuredGuideOf(e: Exchange, locale: Locale = "en") {
+  const f = e.guides?.featured;
+  const lead = e.guides?.featuredLead;
+  if (!f || !lead) return null;
+  const g = f.byLocale?.[locale] ?? f;
+  return { lead, title: g.title, url: g.url, hreflang: g.hreflang };
+}
+
+/** `guide`: also link the exchange's featured guide (home page). */
+export function ExchangeCard({ exchange: e, locale = "en", guide = false }: { exchange: Exchange; locale?: Locale; guide?: boolean }) {
   const t = getDictionary(locale).blocks;
+  const featured = guide ? featuredGuideOf(e, locale) : null;
   return (
     <article className="card x-card">
       <div className="x-card-head">
@@ -98,6 +112,13 @@ export function ExchangeCard({ exchange: e, locale = "en" }: { exchange: Exchang
           <dd>{e.founded}</dd>
         </div>
       </dl>
+      {featured ? (
+        <p className="x-card-guide">
+          <a href={featured.url} hrefLang={featured.hreflang} target="_blank" rel="noopener">
+            {featured.lead.replace(/\s*[:：፦៖-]\s*$/u, "")}
+          </a>
+        </p>
+      ) : null}
       <div className="x-card-actions">
         <Link href={exchangePath(e.slug, locale)} className="btn btn-secondary btn-sm">
           {t.details} <ArrowIcon size={16} />

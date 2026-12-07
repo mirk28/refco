@@ -75,6 +75,7 @@ export const id: Dictionary = {
     privacy: "Kebijakan privasi",
     disclosure: "Pengungkapan afiliasi",
     cookieSettings: "Pengaturan cookie",
+    follow: "Ikuti kami",
     risk: (
       <>
         <strong>Peringatan risiko:</strong> Trading derivatif kripto dengan leverage berisiko tinggi dan bisa membuat Anda kehilangan seluruh deposit.

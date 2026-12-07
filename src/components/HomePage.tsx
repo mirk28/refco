@@ -269,7 +269,7 @@ export function HomePage({ locale = "en" }: { locale?: Locale }) {
           </div>
           <div className="grid grid-3">
             {ranked.map((e) => (
-              <ExchangeCard key={e.slug} exchange={e} locale={locale} />
+              <ExchangeCard key={e.slug} exchange={e} locale={locale} guide />
             ))}
             <div className="card x-card x-card-more">
               <span className="eyebrow" style={{ margin: 0 }}>

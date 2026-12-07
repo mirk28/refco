@@ -72,6 +72,7 @@ export const en = {
     privacy: "Privacy policy",
     disclosure: "Affiliate disclosure",
     cookieSettings: "Cookie settings",
+    follow: "Follow us",
     risk: (
       <>
         <strong>Risk warning:</strong> Trading crypto derivatives with leverage is highly risky and can result in the loss of your entire deposit. Only

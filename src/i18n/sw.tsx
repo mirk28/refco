@@ -67,6 +67,7 @@ export const sw: Dictionary = {
     privacy: "Sera ya faragha",
     disclosure: "Ufichuzi wa ushirika",
     cookieSettings: "Mipangilio ya vidakuzi",
+    follow: "Tufuate",
     risk: (
       <>
         <strong>Tahadhari ya hatari:</strong> Biashara ya derivatives za crypto kwa kutumia leverage ina hatari kubwa na inaweza kukufanya upoteze pesa

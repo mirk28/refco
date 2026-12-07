@@ -90,9 +90,10 @@ export const binance: ExchangeText = {
   guides: {
     heading: "Hướng dẫn trên Binance Square",
     intro:
-      "Trên Binance Square, nền tảng nội dung của chính Binance, có một hướng dẫn chi tiết kèm checklist về cách đăng ký bằng mã giới thiệu Binance và một FAQ video ngắn về cùng chủ đề. Binance Square hiển thị cả hai bằng tiếng Việt:",
+      "Trên Binance Square, nền tảng nội dung của chính Binance, còn có video ngắn của chúng tôi về chỗ nhập mã khi đăng ký. Chúng tôi cũng nói về chủ đề này trên X và YouTube:",
     linkLabel: "Hỏi đáp về mã giới thiệu Binance",
-    videoLinkLabel: "Mã giới thiệu Binance: FAQ video",
+    videoLinkLabel: "Video: nhập mã giới thiệu Binance ở đâu khi đăng ký",
+    featuredLead: "Hướng dẫn đầy đủ trên Binance Square:",
   },
   feeDiscount: "",
   referralCovers: ["Spot", "Margin", "Futures"],

@@ -65,6 +65,7 @@ export const pt: Dictionary = {
     privacy: "Política de privacidade",
     disclosure: "Divulgação de afiliados",
     cookieSettings: "Configurações de cookies",
+    follow: "Siga-nos",
     risk: (
       <>
         <strong>Aviso de risco:</strong> Negociar derivativos de criptomoedas com alavancagem é altamente arriscado e pode levar à perda de todo o seu

@@ -80,6 +80,7 @@ export const fr: Dictionary = {
     privacy: "Politique de confidentialité",
     disclosure: "Divulgation d'affiliation",
     cookieSettings: "Paramètres des cookies",
+    follow: "Suivez-nous",
     risk: (
       <>
         <strong>Avertissement sur les risques :</strong> le trading de produits dérivés crypto avec effet de levier est très risqué et peut entraîner la

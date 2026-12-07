@@ -90,9 +90,10 @@ export const binance: ExchangeText = {
   guides: {
     heading: "Руководства на Binance Square",
     intro:
-      "На Binance Square, собственной контент-платформе Binance, есть подробное руководство с чек-листом по регистрации с реферальным кодом Binance и короткий видео-FAQ на ту же тему. Binance Square показывает оба материала на русском языке:",
+      "На Binance Square, собственной контент-платформе Binance, есть и наше короткое видео о том, где ввести код при регистрации. Ту же тему мы освещаем в X и на YouTube:",
     linkLabel: "Реферальный код Binance: частые вопросы",
-    videoLinkLabel: "Реферальный код Binance: видео-FAQ",
+    videoLinkLabel: "Видео: где ввести реферальный код Binance при регистрации",
+    featuredLead: "Полное руководство на Binance Square:",
   },
   feeDiscount: "",
   referralCovers: ["Спот", "Маржа", "Фьючерсы"],

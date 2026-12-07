@@ -70,6 +70,7 @@ export const th: Dictionary = {
     privacy: "นโยบายความเป็นส่วนตัว",
     disclosure: "การเปิดเผยลิงก์ Affiliate",
     cookieSettings: "ตั้งค่าคุกกี้",
+    follow: "ติดตามเรา",
     risk: (
       <>
         <strong>คำเตือนความเสี่ยง:</strong> การเทรดอนุพันธ์คริปโตด้วยเลเวอเรจมีความเสี่ยงสูงมาก และอาจสูญเสียเงินฝากทั้งหมด

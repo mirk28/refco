@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Logo } from "./Logo";
-import { site } from "@/config/site";
+import { site, socialLinks } from "@/config/site";
 import { exchanges, exchangePath } from "@/data/exchanges";
 import { alternativesPath } from "@/data/alternatives";
 import { comparePathFor } from "@/data/versus";
@@ -52,6 +52,20 @@ export function Footer({ locale = "en" }: { locale?: Locale }) {
           <div>
             <Logo locale={locale} />
             <p style={{ marginTop: 16, maxWidth: 320 }}>{t.footerAbout}</p>
+            {socialLinks.length ? (
+              <div className="footer-social">
+                <h3>{t.follow}</h3>
+                <ul>
+                  {socialLinks.map((l) => (
+                    <li key={l.url}>
+                      <a href={l.url} target="_blank" rel="me noopener">
+                        {l.label}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ) : null}
           </div>
           <div>
             <h3>{t.referralCodes}</h3>

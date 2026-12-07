@@ -107,42 +107,45 @@ export const binance: Exchange = {
   guides: {
     heading: "Guides on Binance Square",
     intro:
-      "Binance Square, Binance's own content platform, has a longer checklist-style guide to signing up with a Binance referral code and a short video FAQ on the same topic:",
+      "Binance Square, Binance's own content platform, also has our short video on where to enter the code at sign-up. We cover the same topic on X and YouTube:",
     linkLabel: "Binance referral code FAQ",
-    videoLinkLabel: "Binance Referral Code Video FAQ",
-    links: [
-      {
-        language: "English",
-        hreflang: "en",
-        url: "https://www.binance.com/en/square/post/395568729860575",
-        // Binance Square has its own translation in these languages; the other pages link the English view.
-        byLocale: {
-          ar: { language: "العربية", hreflang: "ar", url: "https://www.binance.com/ar/square/post/395568729860575" },
-          de: { language: "Deutsch", hreflang: "de", url: "https://www.binance.com/de/square/post/395568729860575" },
-          es: { language: "Español", hreflang: "es", url: "https://www.binance.com/es/square/post/395568729860575" },
-          fr: { language: "Français", hreflang: "fr", url: "https://www.binance.com/fr/square/post/395568729860575" },
-          id: { language: "Bahasa Indonesia", hreflang: "id", url: "https://www.binance.com/id/square/post/395568729860575" },
-          pt: { language: "Português, Brasil", hreflang: "pt-BR", url: "https://www.binance.com/pt-BR/square/post/395568729860575" },
-          ru: { language: "Русский", hreflang: "ru", url: "https://www.binance.com/ru/square/post/395568729860575" },
-          uk: { language: "Українська", hreflang: "uk", url: "https://www.binance.com/uk-UA/square/post/395568729860575" },
-          vi: { language: "Tiếng Việt", hreflang: "vi", url: "https://www.binance.com/vi/square/post/395568729860575" },
-        },
+    videoLinkLabel: "Video: where to enter the Binance referral code at sign-up",
+    featuredLead: "Full guide on Binance Square:",
+    // Our main guide on Binance Square (published 2026-12-05): linked in the page hero and on the home page card.
+    // Titles as Binance Square shows them in its own translations (read 2026-12-05); other pages link the English view.
+    featured: {
+      title: "Binance Referral Code TOPBINANCE (2026): Sign-Up Guide, Welcome Bonus and 60 FAQ",
+      hreflang: "en",
+      url: "https://www.binance.com/en/square/post/395568729860575",
+      byLocale: {
+          ar: { title: "رمز إحالة بينانس TOPBINANCE (2026): دليل التسجيل، ومكافأة الترحيب، و60 سؤالًا شائعًا", hreflang: "ar", url: "https://www.binance.com/ar/square/post/395568729860575" },
+          de: { title: "Binance-Empfehlungscode TOPBINANCE (2026): Registrierungsanleitung, Willkommensbonus und 60 FAQ", hreflang: "de", url: "https://www.binance.com/de/square/post/395568729860575" },
+          es: { title: "Código de referido de Binance TOPBINANCE (2026): guía de registro, bono de bienvenida y 60 preguntas frecuentes", hreflang: "es", url: "https://www.binance.com/es/square/post/395568729860575" },
+          fr: { title: "Code de parrainage Binance TOPBINANCE (2026) : guide d’inscription, bonus de bienvenue et 60 FAQ", hreflang: "fr", url: "https://www.binance.com/fr/square/post/395568729860575" },
+          id: { title: "Kode Referral Binance TOPBINANCE (2026): Panduan Pendaftaran, Bonus Sambutan, dan 60 FAQ", hreflang: "id", url: "https://www.binance.com/id/square/post/395568729860575" },
+          pt: { title: "Código de Indicação da Binance TOPBINANCE (2026): Guia de Cadastro, Bônus de Boas-Vindas e 60 Perguntas Frequentes", hreflang: "pt-BR", url: "https://www.binance.com/pt-BR/square/post/395568729860575" },
+          ru: { title: "Реферальный код Binance TOPBINANCE (2026): руководство по регистрации, приветственный бонус и 60 ответов на часто задаваемые вопросы", hreflang: "ru", url: "https://www.binance.com/ru/square/post/395568729860575" },
+          uk: { title: "Реферальний код Binance TOPBINANCE (2026): Посібник із реєстрації, вітальний бонус і 60 запитань та відповідей", hreflang: "uk", url: "https://www.binance.com/uk-UA/square/post/395568729860575" },
+          vi: { title: "Mã giới thiệu Binance TOPBINANCE (2026): Hướng dẫn đăng ký, tiền thưởng chào mừng và 60 câu hỏi thường gặp", hreflang: "vi", url: "https://www.binance.com/vi/square/post/395568729860575" },
       },
+    },
+    links: [
+      // Our sign-up video on Binance Square (published 2026-12-07; replaces post 392240953624239, which Square removed).
       {
         kind: "video",
         language: "English",
         hreflang: "en",
-        url: "https://www.binance.com/en/square/post/392240953624239",
+        url: "https://www.binance.com/en/square/post/396451559531670",
         byLocale: {
-          ar: { language: "العربية", hreflang: "ar", url: "https://www.binance.com/ar/square/post/392240953624239" },
-          de: { language: "Deutsch", hreflang: "de", url: "https://www.binance.com/de/square/post/392240953624239" },
-          es: { language: "Español", hreflang: "es", url: "https://www.binance.com/es/square/post/392240953624239" },
-          fr: { language: "Français", hreflang: "fr", url: "https://www.binance.com/fr/square/post/392240953624239" },
-          id: { language: "Bahasa Indonesia", hreflang: "id", url: "https://www.binance.com/id/square/post/392240953624239" },
-          pt: { language: "Português, Brasil", hreflang: "pt-BR", url: "https://www.binance.com/pt-BR/square/post/392240953624239" },
-          ru: { language: "Русский", hreflang: "ru", url: "https://www.binance.com/ru/square/post/392240953624239" },
-          uk: { language: "Українська", hreflang: "uk", url: "https://www.binance.com/uk-UA/square/post/392240953624239" },
-          vi: { language: "Tiếng Việt", hreflang: "vi", url: "https://www.binance.com/vi/square/post/392240953624239" },
+          ar: { language: "العربية", hreflang: "ar", url: "https://www.binance.com/ar/square/post/396451559531670" },
+          de: { language: "Deutsch", hreflang: "de", url: "https://www.binance.com/de/square/post/396451559531670" },
+          es: { language: "Español", hreflang: "es", url: "https://www.binance.com/es/square/post/396451559531670" },
+          fr: { language: "Français", hreflang: "fr", url: "https://www.binance.com/fr/square/post/396451559531670" },
+          id: { language: "Bahasa Indonesia", hreflang: "id", url: "https://www.binance.com/id/square/post/396451559531670" },
+          pt: { language: "Português, Brasil", hreflang: "pt-BR", url: "https://www.binance.com/pt-BR/square/post/396451559531670" },
+          ru: { language: "Русский", hreflang: "ru", url: "https://www.binance.com/ru/square/post/396451559531670" },
+          uk: { language: "Українська", hreflang: "uk", url: "https://www.binance.com/uk-UA/square/post/396451559531670" },
+          vi: { language: "Tiếng Việt", hreflang: "vi", url: "https://www.binance.com/vi/square/post/396451559531670" },
         },
       },
       // Our own article and post on X (English only), published 2026-12-05.

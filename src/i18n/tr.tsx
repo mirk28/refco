@@ -94,6 +94,7 @@ export const tr: Dictionary = {
     privacy: "Gizlilik politikası",
     disclosure: "Satış ortaklığı açıklaması",
     cookieSettings: "Çerez ayarları",
+    follow: "Bizi takip edin",
     risk: (
       <>
         <strong>Risk uyarısı:</strong> Kripto türev ürünlerinde kaldıraçlı işlem yapmak son derece risklidir ve yatırdığın paranın tamamını kaybetmene yol

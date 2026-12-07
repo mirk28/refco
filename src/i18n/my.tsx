@@ -84,6 +84,7 @@ export const my: Dictionary = {
     privacy: "ကိုယ်ရေးအချက်အလက် မူဝါဒ",
     disclosure: "Affiliate ထုတ်ဖော်ချက်",
     cookieSettings: "Cookie ဆက်တင်များ",
+    follow: "ကျွန်ုပ်တို့ကို Follow လုပ်ပါ",
     risk: (
       <>
         <strong>ဆုံးရှုံးနိုင်ခြေ သတိပေးချက်:</strong> Leverage ဖြင့် ခရစ်တို Derivatives အရောင်းအဝယ်လုပ်ခြင်းသည် အလွန် အန္တရာယ်များပြီး
