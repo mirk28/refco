@@ -124,7 +124,7 @@ export const binance: Exchange = {
         label: "X (Twitter) post: Binance referral code TOPBINANCE – new sign-up guide",
         language: "English",
         hreflang: "en",
-        url: "https://x.com/SonOfNakamotoTV/status/2130347690286338197",
+        url: "https://x.com/SonOfNakamotoTV/status/2130360986477461653",
       },
       // The tutorial video on YouTube (channel Son of Nakamoto), published 2026-12-05.
       {
