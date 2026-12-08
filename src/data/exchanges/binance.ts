@@ -106,18 +106,12 @@ export const binance: Exchange = {
     transcript: "A referral code on Binance only works if you enter it at the right moment. Here are the four steps, and then the three mistakes that make a code count for nothing. First, on binance.com, choose register and enter your email or phone number. Confirm it is you with the 6-digit code Binance sends. Choose a password with at least eight characters, a number and an uppercase letter. Now the final screen. Find the optional field called Referral ID and type TOPBINANCE, spelled T-O-P-B-I-N-A-N-C-E. If you used the sign-up link on referral-code.org, the field is already filled in for you. So why use a code at all? First, TOPBINANCE is a Referral Pro code, so 20% of your spot fees and 10% of your futures fees come back to you, paid in USDC. Second, one code covers spot, margin and futures. Third, it costs you nothing. Your fee rate stays the same, and the rebate comes back on top. Mistake one. Depositing before the code is linked. After your first deposit or trade, a code can no longer be added. Mistake two. Typing a different code into the Futures Referral ID field. It only accepts the code from whoever referred your main account. Mistake three. Not checking your region. Since July 2026, users registered in EEA countries cannot take part in the referral programme. The code is TOPBINANCE. The full rules and answers are on referral-code.org.",
   },
   guides: {
-    heading: "Guides on Binance Square",
+    heading: "Guides on X and YouTube",
     intro:
       "We cover the same topic on X and YouTube:",
     linkLabel: "Binance referral code FAQ",
     featuredLead: "Full guide on Binance Square:",
-    // Our short guide on Binance Square (published 2026-12-08, replaces 395568729860575 which Square delisted that day):
-    // linked in the page hero and on the home page card. Square showed only the English title, so every page links the English view.
-    featured: {
-      title: "Binance Referral Code TOPBINANCE: How to Enter It and Check It",
-      hreflang: "en",
-      url: "https://www.binance.com/en/square/post/396652608722434",
-    },
+    // No featured Square guide since 2026-12-08: Square delisted every TOPBINANCE article that day. Add `featured` again when one is live.
     links: [
       // Our own article and post on X (English only), published 2026-12-05.
       {

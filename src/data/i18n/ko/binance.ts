@@ -87,7 +87,7 @@ export const binance: ExchangeText = {
     "Binance: 회사 소개",
   ],
   guides: {
-    heading: "Binance Square 가이드",
+    heading: "X와 YouTube 가이드",
     intro:
       "같은 주제를 X와 YouTube에서도 다룹니다:",
     linkLabel: "Binance 레퍼럴 코드 FAQ",

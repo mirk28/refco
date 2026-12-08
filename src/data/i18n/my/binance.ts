@@ -88,7 +88,7 @@ export const binance: ExchangeText = {
     "Binance: Binance အကြောင်း",
   ],
   guides: {
-    heading: "Binance Square ရှိ လမ်းညွှန်များ",
+    heading: "X နှင့် YouTube ရှိ လမ်းညွှန်များ",
     intro:
       "အလားတူ အကြောင်းအရာကို X နှင့် YouTube တွင်လည်း တင်ထားသည် -",
     linkLabel: "Binance Referral Code အမေးအဖြေ",

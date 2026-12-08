@@ -88,7 +88,7 @@ export const binance: ExchangeText = {
     "Binance: เกี่ยวกับ Binance",
   ],
   guides: {
-    heading: "คู่มือบน Binance Square",
+    heading: "คู่มือบน X และ YouTube",
     intro:
       "เรายังพูดถึงหัวข้อเดียวกันบน X และ YouTube:",
     linkLabel: "คำถามที่พบบ่อยเรื่องรหัสแนะนำ Binance",

@@ -88,7 +88,7 @@ export const binance: ExchangeText = {
     "Binance: Hakkında",
   ],
   guides: {
-    heading: "Binance Square rehberleri",
+    heading: "X ve YouTube rehberleri",
     intro:
       "Aynı konuyu X ve YouTube'da da ele alıyoruz:",
     linkLabel: "Binance referans kodu SSS",

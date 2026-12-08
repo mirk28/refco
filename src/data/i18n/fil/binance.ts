@@ -88,7 +88,7 @@ export const binance: ExchangeText = {
     "Binance: Tungkol sa Binance",
   ],
   guides: {
-    heading: "Mga gabay sa Binance Square",
+    heading: "Mga gabay sa X at YouTube",
     intro:
       "Tinatalakay din namin ang parehong paksa sa X at YouTube:",
     linkLabel: "Binance referral code FAQ",

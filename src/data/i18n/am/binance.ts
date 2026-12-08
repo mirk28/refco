@@ -88,7 +88,7 @@ export const binance: ExchangeText = {
     "Binance፦ ስለ Binance",
   ],
   guides: {
-    heading: "በBinance Square ላይ ያሉ መመሪያዎች",
+    heading: "በX እና በYouTube ላይ ያሉ መመሪያዎች",
     intro:
       "ይህንኑ ርዕስ በX እና በYouTube ላይም እናቀርባለን፦",
     linkLabel: "Binance ሪፈራል ኮድ ተደጋጋሚ ጥያቄዎች",
