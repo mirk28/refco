@@ -90,9 +90,8 @@ export const binance: ExchangeText = {
   guides: {
     heading: "Miongozo kwenye Binance Square",
     intro:
-      "Kwenye Binance Square, jukwaa la maudhui la Binance yenyewe, pia kuna video yetu fupi kuhusu mahali pa kuweka msimbo unapojisajili. Tunazungumzia mada hiyo hiyo kwenye X na YouTube:",
+      "Tunazungumzia mada hiyo hiyo kwenye X na YouTube:",
     linkLabel: "Msimbo wa rufaa wa Binance: maswali na majibu",
-    videoLinkLabel: "Video: mahali pa kuweka msimbo wa rufaa wa Binance unapojisajili",
     featuredLead: "Mwongozo kamili kwenye Binance Square:",
   },
   feeDiscount: "",

@@ -90,9 +90,8 @@ export const binance: ExchangeText = {
   guides: {
     heading: "Binance Square ရှိ လမ်းညွှန်များ",
     intro:
-      "Binance ၏ ကိုယ်ပိုင် content platform ဖြစ်သော Binance Square တွင် စာရင်းသွင်းစဉ် ကုဒ်ကို ဘယ်နေရာမှာ ထည့်ရမလဲဆိုတာ ပြသသည့် ကျွန်ုပ်တို့၏ ဗီဒီယိုတိုလည်း ရှိသည်။ အလားတူ အကြောင်းအရာကို X နှင့် YouTube တွင်လည်း တင်ထားသည် -",
+      "အလားတူ အကြောင်းအရာကို X နှင့် YouTube တွင်လည်း တင်ထားသည် -",
     linkLabel: "Binance Referral Code အမေးအဖြေ",
-    videoLinkLabel: "ဗီဒီယို - စာရင်းသွင်းစဉ် Binance Referral Code ကို ဘယ်နေရာမှာ ထည့်ရမလဲ",
     featuredLead: "Binance Square ရှိ လမ်းညွှန်အပြည့်အစုံ -",
   },
   feeDiscount: "",

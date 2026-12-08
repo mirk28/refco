@@ -90,9 +90,8 @@ export const binance: ExchangeText = {
   guides: {
     heading: "Binance Square पर गाइड",
     intro:
-      "Binance के अपने कंटेंट प्लेटफ़ॉर्म Binance Square पर हमारा एक छोटा वीडियो भी है, जिसमें बताया गया है कि साइन अप के समय कोड कहाँ डालें। इसी विषय पर हम X और YouTube पर भी लिखते हैं:",
+      "इसी विषय पर हम X और YouTube पर भी लिखते हैं:",
     linkLabel: "Binance रेफरल कोड FAQ",
-    videoLinkLabel: "वीडियो: साइन अप के समय Binance रेफरल कोड कहाँ डालें",
     featuredLead: "Binance Square पर पूरी गाइड:",
   },
   feeDiscount: "",

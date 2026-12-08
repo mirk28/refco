@@ -90,9 +90,8 @@ export const binance: ExchangeText = {
   guides: {
     heading: "Binance Square rehberleri",
     intro:
-      "Binance'in kendi içerik platformu Binance Square'de, kayıt sırasında kodun nereye girileceğini anlatan kısa videomuz da var. Aynı konuyu X ve YouTube'da da ele alıyoruz:",
+      "Aynı konuyu X ve YouTube'da da ele alıyoruz:",
     linkLabel: "Binance referans kodu SSS",
-    videoLinkLabel: "Video: Binance referans kodu kayıt sırasında nereye girilir",
     featuredLead: "Binance Square'deki kapsamlı rehber:",
   },
   feeDiscount: "",

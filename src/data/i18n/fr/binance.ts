@@ -90,9 +90,8 @@ export const binance: ExchangeText = {
   guides: {
     heading: "Guides sur Binance Square",
     intro:
-      "Sur Binance Square, la plateforme de contenu de Binance, se trouve aussi notre courte vidéo sur l’endroit où saisir le code à l’inscription. Nous traitons le même sujet sur X et YouTube :",
+      "Nous traitons le même sujet sur X et YouTube :",
     linkLabel: "FAQ du code de parrainage Binance",
-    videoLinkLabel: "Vidéo : où saisir le code de parrainage Binance à l’inscription",
     featuredLead: "Guide complet sur Binance Square :",
   },
   feeDiscount: "",

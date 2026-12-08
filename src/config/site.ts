@@ -16,7 +16,7 @@ export const site = {
   /** Month shown in titles, H1s and "updated" lines (ISO date in that month). Kept apart from lastReviewed, which stays the fact-check date. */
   titleMonth: "2026-12-02",
   /** Date the exchange pages were last edited (ISO): visible "updated" line, dateModified, sitemap lastmod. Facts keep lastReviewed. */
-  pagesUpdated: "2026-12-07",
+  pagesUpdated: "2026-12-08",
   /** Date of the last edit that touched every page (ISO; 2026-11-26: new titles and descriptions, URLs with trailing slash). dateModified and sitemap lastmod of all pages except the exchange pages. */
   allPagesUpdated: "2026-12-07",
   /** Day the translated pages went live (ISO, fixed): datePublished of every page that is not English. */

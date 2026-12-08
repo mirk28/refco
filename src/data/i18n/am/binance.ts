@@ -90,9 +90,8 @@ export const binance: ExchangeText = {
   guides: {
     heading: "በBinance Square ላይ ያሉ መመሪያዎች",
     intro:
-      "በBinance የራሱ የይዘት መድረክ Binance Square ላይ፣ ሲመዘገቡ ኮዱን የት እንደሚያስገቡ የሚያሳይ አጭር ቪዲዮአችንም አለ። ይህንኑ ርዕስ በX እና በYouTube ላይም እናቀርባለን፦",
+      "ይህንኑ ርዕስ በX እና በYouTube ላይም እናቀርባለን፦",
     linkLabel: "Binance ሪፈራል ኮድ ተደጋጋሚ ጥያቄዎች",
-    videoLinkLabel: "ቪዲዮ፦ ሲመዘገቡ የBinance ሪፈራል ኮድ የት እንደሚያስገቡ",
     featuredLead: "በBinance Square ላይ ያለው ሙሉ መመሪያ፦",
   },
   feeDiscount: "",

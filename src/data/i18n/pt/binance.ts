@@ -90,9 +90,8 @@ export const binance: ExchangeText = {
   guides: {
     heading: "Guias no Binance Square",
     intro:
-      "No Binance Square, a plataforma de conteúdo da própria Binance, também está o nosso vídeo curto sobre onde inserir o código no cadastro. Falamos do mesmo tema no X e no YouTube:",
+      "Falamos do mesmo tema no X e no YouTube:",
     linkLabel: "Perguntas frequentes sobre o código de indicação da Binance",
-    videoLinkLabel: "Vídeo: onde inserir o código de indicação da Binance no cadastro",
     featuredLead: "Guia completo no Binance Square:",
   },
   feeDiscount: "",
