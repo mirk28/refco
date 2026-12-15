@@ -3,10 +3,12 @@ import { site } from "@/config/site";
 import { exchanges, exchangePath } from "@/data/exchanges";
 import { alternativesPath } from "@/data/alternatives";
 import { versusPairs, versusPath } from "@/data/versus";
-import { homePath, languageAlternates, locales, pagePath } from "@/i18n/config";
+import { homePath, languageAlternates, localeInfo, locales, pagePath } from "@/i18n/config";
 import type { Locale } from "@/i18n/config";
 import { absoluteUrl } from "@/lib/seo";
 import { bannerFiles } from "@/data/banners";
+import { summary } from "@/data/coin-db/summary";
+import { coinListLocales, coinListPath } from "@/i18n/coins";
 
 type Row = { path: (locale: Locale) => string; changeFrequency: "weekly" | "monthly" | "yearly"; priority: number; updated?: string; image?: (locale: Locale) => string | undefined; video?: (locale: Locale) => VideoEntry | undefined };
 type VideoEntry = NonNullable<MetadataRoute.Sitemap[number]["videos"]>[number];
@@ -47,8 +49,21 @@ const rows: Row[] = [
 /** The English pages first, then the same pages of every other language. Each entry names all its language versions (hreflang). */
 export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date(`${site.allPagesUpdated}T00:00:00Z`);
-  return locales.flatMap((locale) =>
-    rows.map((row) => ({
+  // The coin listing page exists in the languages of `coinListLocales` only; it follows the other pages of its language.
+  const coinList = (locale: Locale): MetadataRoute.Sitemap =>
+    coinListLocales.includes(locale)
+      ? [
+          {
+            url: absoluteUrl(coinListPath(locale)),
+            lastModified: new Date(summary.generated),
+            changeFrequency: "daily",
+            priority: locale === "en" ? 0.8 : 0.7,
+            alternates: { languages: Object.fromEntries(coinListLocales.map((l) => [localeInfo[l].htmlLang, absoluteUrl(coinListPath(l))])) },
+          },
+        ]
+      : [];
+  return locales.flatMap((locale) => [
+    ...rows.map((row) => ({
       url: absoluteUrl(row.path(locale)),
       lastModified: row.updated ? new Date(`${row.updated}T00:00:00Z`) : lastModified,
       changeFrequency: row.changeFrequency,
@@ -61,5 +76,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
         languages: Object.fromEntries(Object.entries(languageAlternates(row.path)).map(([lang, path]) => [lang, absoluteUrl(path)])),
       },
     })),
-  );
+    ...coinList(locale),
+  ]);
 }

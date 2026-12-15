@@ -4,6 +4,7 @@ import { site, socialLinks } from "@/config/site";
 import { exchanges, exchangePath } from "@/data/exchanges";
 import { alternativesPath } from "@/data/alternatives";
 import { comparePathFor } from "@/data/versus";
+import { coinListPath, coinsText, hasCoinList } from "@/i18n/coins";
 import { getDictionary } from "@/i18n";
 import { homeAnchor, homePath, localeInfo, locales, pagePath } from "@/i18n/config";
 import type { Locale } from "@/i18n/config";
@@ -18,6 +19,7 @@ export function Header({ locale = "en", unknownPage = false }: { locale?: Locale
     { href: homeAnchor(locale, "exchanges"), label: t.nav.exchanges },
     { href: homeAnchor(locale, "benefits"), label: t.nav.benefits },
     { href: comparePathFor(locale), label: t.nav.compare },
+    ...(hasCoinList(locale) ? [{ href: coinListPath(locale), label: coinsText(locale).navLabel }] : []),
     { href: homeAnchor(locale, "how-it-works"), label: t.nav.howItWorks },
     { href: pagePath("about", locale), label: t.nav.about },
   ];
@@ -91,6 +93,7 @@ export function Footer({ locale = "en" }: { locale?: Locale }) {
             <h3>{t.guides}</h3>
             <ul>
               <li><Link href={comparePathFor(locale)}>{t.comparisons}</Link></li>
+              {hasCoinList(locale) ? <li><Link href={coinListPath(locale)}>{coinsText(locale).crumbPage}</Link></li> : null}
               <li><Link href={homeAnchor(locale, "how-it-works")}>{t.howCodesWork}</Link></li>
               <li><Link href={homeAnchor(locale, "faq")}>{t.faq}</Link></li>
               <li><Link href={pagePath("about", locale)}>{t.about}</Link></li>

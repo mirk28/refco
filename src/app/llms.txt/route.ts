@@ -1,6 +1,8 @@
 import { site, socialLinks } from "@/config/site";
 import { exchanges, exchangePath } from "@/data/exchanges";
 import { alternativesPath } from "@/data/alternatives";
+import { summary as coinSummary } from "@/data/coin-db/summary";
+import { coinListPath } from "@/i18n/coins";
 import { alternativesTo, altInfo, feePair, leverageOf } from "@/lib/compare";
 import { comparePath, comparePathFor, versusLabel, versusPairs, versusPath } from "@/data/versus";
 import { scoreSummary } from "@/lib/versus";
@@ -44,6 +46,9 @@ export function GET() {
       const s = scoreSummary(a, b);
       return `- [${versusLabel(a, b)}](${absoluteUrl(versusPath(a, b))}): ${a.name} charges ${feePair(a.futuresFees)} on futures and ${feePair(a.spotFees)} on spot (maker / taker), ${b.name} ${feePair(b.futuresFees)} and ${feePair(b.spotFees)}. Maximum leverage: ${leverageOf(a)}x against ${leverageOf(b)}x. Of ${s.measurable} measurable points ${a.name} is ahead on ${s.a.length}, ${b.name} on ${s.b.length} and ${s.tie.length} are level. Also compared: products, country availability, identity verification, regulation, proof of reserves and referral codes.`;
     }),
+    "",
+    "## Coin and stock listings",
+    `- [Coin & stock listings on ${exchanges.length} exchanges](${absoluteUrl(coinListPath("en"))}): which of ${exchanges.map((e) => e.name).join(", ")} lists which of ${coinSummary.total.toLocaleString("en-US")} assets (${coinSummary.byType.c.toLocaleString("en-US")} crypto assets, plus tokenized shares, share and ETF perpetuals, commodities and FX), on spot, margin and futures with max. leverage, price, market cap and category; filterable, data of ${coinSummary.generated.slice(0, 10)}. Raw data: ${absoluteUrl("/data/coin-db.json")}.`,
     "",
     ...exchanges.flatMap(({ name, guides }) =>
       guides
