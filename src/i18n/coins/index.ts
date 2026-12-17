@@ -14,5 +14,5 @@ const coinListSegments: Partial<Record<Locale, string>> = { en: "coin-listings" 
 export const coinListLocales = Object.keys(texts) as Locale[];
 export const hasCoinList = (locale: Locale) => Boolean(texts[locale]);
 export const coinsText = (locale: Locale): CoinsText => texts[locale] ?? en;
-/** `/coin-listings/`, in other languages `/<locale>/<segment>/`. */
-export const coinListPath = (locale: Locale = "en") => (locale === "en" ? `/${coinListSegments.en}/` : `/${locale}/${coinListSegments[locale] ?? coinListSegments.en}/`);
+/** `/coin-listings`, in other languages `/<locale>/<segment>`. */
+export const coinListPath = (locale: Locale = "en") => (locale === "en" ? `/${coinListSegments.en}` : `/${locale}/${coinListSegments[locale] ?? coinListSegments.en}`);

@@ -344,7 +344,7 @@ export const tr: Dictionary = {
     title: (e, shortMonthYear) => {
       const n = e.name, c = e.referralCode, b = benefit(e), y = yearOf(shortMonthYear);
       // An offer in the title (e.g. Binance's affiliate welcome bonus) comes first when it fits.
-      const o = e.titleOffer ? [`${n} Referans Kodu ${c}: ${e.titleOffer} (${shortMonthYear})`, `${n} Referans Kodu ${c}: ${e.titleOffer} (${y})`] : [];
+      const o = e.titleOffer ? [`${n} Referans Kodu ${c}: ${e.titleOffer} (${shortMonthYear})`, `${n} Referans Kodu ${c}: ${e.titleOffer} (${y})`, `${n} Referans Kodu ${c}: ${e.titleOffer}`] : [];
       return [
         () => fit(TITLE_MAX, ...o, `${n} Referans Kodu ${c} (${shortMonthYear}): ${b}`, `${n} Referans Kodu ${c} (${shortMonthYear}) – Kayıt Bonusu`, `${n} Referans Kodu ${c} (${shortMonthYear})`),
         () => fit(TITLE_MAX, ...o, `${c} – ${n} Referans Kodu: ${b}`, `${c}: ${n} Referans Kodu ve Bonusu (${shortMonthYear})`, `${c}: ${n} Referans Kodu (${shortMonthYear})`),

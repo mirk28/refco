@@ -65,7 +65,7 @@ export function GET() {
           `- [${t.referralCodes}](${absoluteUrl(homePath(l))}): the home page in ${englishName[l]}.`,
           ...exchanges.map((e) => `- [${t.referralCodeOf(e.name)}](${absoluteUrl(exchangePath(e.slug, l))}): ${englishName[l]} version of the ${e.name} referral code page (code ${e.referralCode}).`),
           ...exchanges.map((e) => `- [${t.alternativesOf(e.name)}](${absoluteUrl(alternativesPath(e.slug, l))}): ${englishName[l]} version of the ${e.name} alternatives page.`),
-          `- [${t.comparisons}](${absoluteUrl(comparePathFor(l))}): ${englishName[l]} version of the overview of all comparisons; the ${versusPairs.length} head-to-head pages have the same addresses as in English below ${absoluteUrl(homePath(l))}/, e.g. ${absoluteUrl(versusPath(versusPairs[0].a, versusPairs[0].b, l))}.`,
+          `- [${t.comparisons}](${absoluteUrl(comparePathFor(l))}): ${englishName[l]} version of the overview of all comparisons; the ${versusPairs.length} head-to-head pages have the same addresses as in English with ${homePath(l)} in front, e.g. ${absoluteUrl(versusPath(versusPairs[0].a, versusPairs[0].b, l))}.`,
           `- [${t.about}](${absoluteUrl(pagePath("about", l))})`,
           "",
         ];

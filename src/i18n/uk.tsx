@@ -342,7 +342,7 @@ export const uk: Dictionary = {
     title: (e, shortMonthYear) => {
       const r = withReading(e, "uk"), n = e.name, c = e.referralCode, b = lcCyr(benefit(e)), y = yearOf(shortMonthYear);
       // An offer in the title (e.g. Binance's affiliate welcome bonus) comes first when it fits.
-      const o = e.titleOffer ? [`Реферальний код ${r} ${c}: ${e.titleOffer} (${shortMonthYear})`, `Реферальний код ${n} ${c}: ${e.titleOffer} (${shortMonthYear})`, `Реферальний код ${n} ${c}: ${e.titleOffer} (${y})`] : [];
+      const o = e.titleOffer ? [`Реферальний код ${r} ${c}: ${e.titleOffer} (${shortMonthYear})`, `Реферальний код ${n} ${c}: ${e.titleOffer} (${shortMonthYear})`, `Реферальний код ${n} ${c}: ${e.titleOffer} (${y})`, `Реферальний код ${n} ${c}: ${e.titleOffer}`] : [];
       return [
         () => fit(TITLE_MAX, ...o, `Реферальний код ${r} ${c}: ${b}`, `Реферальний код ${r} ${c} (${shortMonthYear})`, `Реферальний код ${n} ${c} (${shortMonthYear})`, `Реферальний код ${n} ${c}`),
         () => fit(TITLE_MAX, ...o, `${c} – реферальний код ${r}: ${b}`, `${c} – реферальний код ${r} і бонус (${shortMonthYear})`, `${c} – реферальний код ${n} і бонус (${shortMonthYear})`, `${c} – реферальний код ${n}`),

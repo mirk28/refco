@@ -1,0 +1,4 @@
+{
+  "tr/binance/benefitNote": "The English interface label “Up to $19,800 new user bonus” stays verbatim; this language writes decimals with a comma, so the check reads its 19,800 as 19.8 (added 2026-12-17)",
+  "tr/binance/faqs[0].a": "The English interface label “Up to $19,800 new user bonus” stays verbatim; this language writes decimals with a comma, so the check reads its 19,800 as 19.8 (added 2026-12-17)"
+}

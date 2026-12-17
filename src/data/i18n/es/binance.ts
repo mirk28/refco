@@ -7,15 +7,15 @@ export const binance: ExchangeText = {
     apply:
       "Introdúcelo en el campo “Referral ID (Optional)” en el último paso del registro, o abre el enlace de registro de esta página, que lo completa por ti.",
     whereToEnter:
-      "Binance pide el código de referido en el último paso del registro – después de que hayas confirmado tu correo electrónico o tu número de teléfono y creado una contraseña – tanto en el sitio web como en la app. Si llegas a través de un enlace de referido, Binance completa el código por ti y muestra junto a él una marca de verificación verde con “Linked”. Si no, escribe TOPBINANCE en el campo “Referral ID (Optional)”. El paso es opcional y se puede omitir.",
+      "Binance pide el código de referido en el último paso del registro – después de que hayas confirmado tu correo electrónico o tu número de teléfono y creado una contraseña – tanto en el sitio web como en la app. Si llegas a través de un enlace de referido, Binance completa el código por ti y muestra junto a él una marca de verificación verde con “Linked”. Si no, escribe NAKAMOTOS en el campo “Referral ID (Optional)”. El paso es opcional y se puede omitir.",
     afterSignupShort: "Sí – en un plazo de 30 días, antes de cualquier depósito u operación",
     afterSignup:
       "Sí, con condiciones. Binance te permite vincular un código de referido que falte en su página de vinculación de referidos (binance.com/en/activity/referral/bind-ref) si tu cuenta tiene menos de 30 días, no tiene depósitos ni actividad de trading, todavía no tiene una relación de referido y es una cuenta principal, si tu verificación de identidad no se usó en otra cuenta en los últimos 180 días y si la cuenta no está marcada por wash trading. Una vez vinculada la relación de referido, Binance indica que no se puede cambiar ni eliminar.",
     inviteeReward:
-      "TOPBINANCE es un código de Binance Referral Pro. En el modo Pro, el usuario invitado recibe de vuelta una parte de sus propias comisiones de trading, pagada en USDC. Con TOPBINANCE esa parte es el 20% de las comisiones de Spot y el 10% de las de Futuros – la página de registro de Binance para el código muestra “up to 20% trading fee rebates”. Además, TOPBINANCE es un código de afiliado con el Affiliate-Boosted Welcome Bonus de Binance: tareas por valor de hasta 100 USD nada más registrarte y, una vez verificada tu identidad, siete niveles de depósito y trading por valor de hasta 19,700 USD más; en total, hasta 19,800 USD en cupones.",
+      "NAKAMOTOS te devuelve el 20% de tus comisiones de trading, lo máximo que Binance permite para cualquier código: el 17 de diciembre de 2026, la página de registro de Binance para el código mostraba “Son of Nakamoto (Code: NAKAMOTOS)” con “Up to 20% trade rebates”. Binance abona el reembolso en tu cuenta después de cada operación que haya generado una comisión. Además, NAKAMOTOS es un código de afiliado con el Affiliate-Boosted Welcome Bonus de Binance: tareas por valor de hasta 100 USD nada más registrarte y, una vez verificada tu identidad en un plazo de 30 días, siete niveles de depósito y trading por valor de hasta 19,700 USD más; en total, hasta 19,800 USD en cupones.",
     guide: [
-      "Binance tiene dos modos de referidos, y un usuario nuevo solo puede estar en uno de ellos. Los enlaces con la forma binance.com/register?ref=… – como el de esta página – pertenecen a Referral Pro: quien te refiere gana una comisión sobre tus comisiones de trading y puede devolverte una parte como reembolso en USDC. El otro modo, Referral Lite, funciona con cupones de reembolso de comisiones de trading para primeras compras y operaciones pequeñas; Binance no emite esos cupones con un código Pro.",
-      "Un solo referido Pro cubre Spot, Margen y Futuros. Cuando más adelante abres una cuenta de Futuros, Binance muestra un segundo campo opcional, “Futures Referral ID”. Solo acepta un código de la misma persona que invitó a tu cuenta principal, así que no puedes combinar dos invitaciones de personas distintas.",
+      "Binance tiene dos modos de referidos, y un usuario nuevo solo puede estar en uno de ellos. Un enlace con reparto de comisiones como binance.com/join?ref=NAKAMOTOS – el de esta página – funciona en el lado Pro: quien te refiere gana una comisión sobre tus comisiones de trading y te devuelve una parte como reembolso. El otro modo, Referral Lite, funciona con cupones de reembolso de comisiones de trading para primeras compras y operaciones pequeñas; Binance no emite esos cupones con un código con reparto de comisiones como NAKAMOTOS.",
+      "Un solo referido cubre Spot, Margen y Futuros. Cuando más adelante abres una cuenta de Futuros, Binance muestra un segundo campo opcional, “Futures Referral ID”. Solo acepta un código de la misma persona que invitó a tu cuenta principal: con NAKAMOTOS, vuelve a escribir NAKAMOTOS o deja el campo vacío.",
       "Importa dónde vives. Desde el 1 de julio de 2026, los usuarios registrados en países del Espacio Económico Europeo (EEE) ya no pueden participar de ninguna forma en el programa de referidos de Binance, y los términos de referidos de Binance también enumeran restricciones para el Reino Unido, Singapur, Japón, Turquía, Hong Kong e Israel. Aun así puedes abrir una cuenta desde los países en los que Binance presta servicio, pero entonces el referido no tiene ningún efecto.",
     ],
   },
@@ -24,7 +24,7 @@ export const binance: ExchangeText = {
     steps: [
       {
         title: "Abre la página de registro de Binance",
-        text: "Usa el botón de registro de esta página. Abre accounts.binance.com con el referido ya incluido – Binance muestra el código TOPBINANCE junto al formulario.",
+        text: "Usa el botón de registro de esta página. Abre la página de registro de Binance con el referido ya incluido – Binance muestra “Son of Nakamoto (Code: NAKAMOTOS)” junto al formulario.",
       },
       {
         title: "Introduce tu correo electrónico o tu número de teléfono",
@@ -40,7 +40,7 @@ export const binance: ExchangeText = {
       },
       {
         title: "Revisa el código de referido",
-        text: "En el último paso, el Referral ID ya debería estar completado, con una marca de verificación verde y “Linked”. Si el campo está vacío, escribe TOPBINANCE – u omítelo si no quieres un referido.",
+        text: "En el último paso, el Referral ID ya debería estar completado, con una marca de verificación verde y “Linked”. Si el campo está vacío, escribe NAKAMOTOS – u omítelo si no quieres un referido.",
       },
       {
         title: "Verifica tu identidad",
@@ -87,25 +87,19 @@ export const binance: ExchangeText = {
     "Binance: Fondo SAFU",
     "Binance: Acerca de",
   ],
-  guides: {
-    heading: "Guías en X y YouTube",
-    intro:
-      "Tratamos el mismo tema en X y YouTube:",
-    linkLabel: "Preguntas frecuentes sobre el código de referido de Binance",
-    featuredLead: "Guía completa en Binance Square:",
-  },
   feeDiscount: "",
   referralCovers: ["Spot", "Margen", "Futuros"],
-  bonusHeadline: "Bono de bienvenida de hasta 19,800 USD",
-  titleOffer: "hasta $19,800",
+  bonusHeadline: "Reembolso del 20% en comisiones más bono de bienvenida de hasta 19,800 USD",
+  titleOffer: "20% y hasta $19,800",
   benefits: [
-    "Bono de bienvenida de afiliado: tareas por valor de hasta 100 USD tras el registro y después hasta 19,700 USD más en siete niveles tras la verificación de identidad",
+    "20% de tus comisiones de trading de vuelta – lo máximo que Binance permite para cualquier código",
+    "Bono de bienvenida de afiliado: tareas por valor de hasta 100 USD tras el registro y después hasta 19,700 USD más en siete niveles tras la verificación de identidad en un plazo de 30 días",
     "Un solo referido cubre Spot, Margen y Futuros – no hace falta un segundo código",
     "25% de descuento en las comisiones spot y 10% en las comisiones de futuros USDⓈ-M si pagas las comisiones en BNB",
     "El código todavía se puede vincular hasta 30 días después del registro si no has depositado ni operado",
   ],
   benefitNote:
-    "El bono de bienvenida es el Affiliate-Boosted Welcome Bonus de Binance. Solo se aplica a los registros hechos con el enlace de Referral Pro de un afiliado aprobado, como TOPBINANCE (comprobado el 5 de diciembre de 2026). Binance paga las recompensas como cupones en el Rewards Hub. Las tareas por valor de hasta 19,700 USD se asignan en las 2 horas siguientes a la verificación de identidad, y solo si te verificas en los 30 días posteriores al registro. Cada nivel exige un depósito neto y un volumen de trading en un plazo de 7 a 30 días – el primero, 100 USD y 3,000 USD; el último, 20,000 USD y 50,000,000 USD –, así que la mayoría de los nuevos usuarios llega a los primeros niveles, no al importe completo. Binance da estas tareas a los primeros 1,000 nuevos usuarios por afiliado en cada periodo de 30 días, puede mostrar tareas distintas según el usuario y la región, y puede cambiar el programa sin previo aviso. Donde el programa de referidos no se aplica, por ejemplo en el EEE, tampoco se aplica el bono.",
+    "El bono de bienvenida es el Affiliate-Boosted Welcome Bonus de Binance. Solo se aplica a los registros hechos con el enlace de un afiliado aprobado, como NAKAMOTOS (comprobado el 5 de diciembre de 2026; el 17 de diciembre de 2026, la página de registro de NAKAMOTOS mostraba “Up to $19,800 new user bonus”). Binance paga las recompensas como cupones en el Rewards Hub. Las tareas por valor de hasta 19,700 USD se asignan en las 2 horas siguientes a la verificación de identidad, y solo si te verificas en los 30 días posteriores al registro. Cada nivel exige un depósito neto y un volumen de trading en un plazo de 7 a 30 días – el primero, 100 USD y 3,000 USD; el último, 20,000 USD y 50,000,000 USD –, así que la mayoría de los nuevos usuarios llega a los primeros niveles, no al importe completo. Binance da estas tareas a los primeros 1,000 nuevos usuarios por afiliado en cada periodo de 30 días, puede mostrar tareas distintas según el usuario y la región, y puede cambiar el programa sin previo aviso. Donde el programa de referidos no se aplica, por ejemplo en el EEE, tampoco se aplica el bono.",
   headquarters: "Operado a través de entidades con licencia del ADGM en Abu Dabi",
   regulation: "Regulado por la FSRA del ADGM (Abu Dabi); otras licencias y registros, entre ellos Dubái (VARA), Baréin, Kazajistán, Australia y Japón",
   users: "320M+ usuarios registrados (según Binance)",
@@ -115,7 +109,7 @@ export const binance: ExchangeText = {
   products: ["Spot", "Margen", "Futuros USDⓈ-M y COIN-M", "Opciones", "Copy trading", "Bots de trading", "Earn y Launchpool"],
   tagline: "La liquidez más profunda en derivados cripto",
   quickAnswer:
-    "El código de referido de Binance es TOPBINANCE. Binance lo pide en el último paso del registro; con el botón de esta página se completa automáticamente. Un solo código cubre Spot, Margen y Futuros. Si lo olvidaste, Binance te permite vincular un código en un plazo de 30 días desde el registro, siempre que no hayas depositado ni operado. Con este código de afiliado, los nuevos usuarios también pueden desbloquear el bono de bienvenida de Binance de hasta 19,800 USD en cupones: hasta 100 USD tras el registro y hasta 19,700 USD en tareas de depósito y trading tras la verificación de identidad.",
+    "El código de referido de Binance es NAKAMOTOS. Te devuelve el 20% de tus comisiones de trading – lo máximo que Binance permite para cualquier código – y desbloquea el bono de bienvenida de Binance de hasta 19,800 USD en cupones: hasta 100 USD tras el registro y el resto en tareas de depósito y trading tras la verificación de identidad. Introdúcelo en el campo “Referral ID (Optional)” en el último paso del registro; el botón de esta página lo completa por ti. ¿Lo olvidaste? Puedes vincularlo en un plazo de 30 días, antes de cualquier depósito u operación. Los residentes del EEE están excluidos desde el 1 de julio de 2026. Código comprobado el 17 de diciembre de 2026. NAKAMOTOS es nuestro código: Binance nos paga una comisión, sin coste adicional para ti.",
   about: [
     "Binance se lanzó en julio de 2017 y, según su propio relato, se convirtió en el mayor exchange de criptomonedas del mundo en 180 días. Hoy declara más de 320 millones de usuarios registrados en más de 180 países y lista más de 600 criptomonedas. En derivados es el claro número uno: en la fecha de nuestros datos de mercado tenía más interés abierto que los tres exchanges siguientes del ranking de derivados de CoinMarketCap juntos. Para los traders eso importa, porque unos libros de órdenes profundos significan spreads más ajustados y menos deslizamiento (slippage) en las órdenes grandes.",
     "Un solo inicio de sesión da acceso al trading spot y con margen, a los futuros con margen en USDⓈ y con margen en criptomonedas, a opciones, bots de trading y copy trading, además de Earn y Launchpool. El apalancamiento en los futuros USDⓈ-M llega hasta 150x en los perpetuos BTCUSDT y ETHUSDT para posiciones de hasta 300,000 USDT; los contratos con margen en criptomonedas llegan hasta 125x. Las cuentas de futuros nuevas no pueden usar más de 20x durante sus primeros 30 días.",
@@ -146,12 +140,12 @@ export const binance: ExchangeText = {
   firstTrade: {
     heading: "¿Ya depositaste y no llega el reembolso? Haz tu primera operación",
     intro:
-      "El reembolso de TOPBINANCE es una parte de las comisiones de trading que pagas. Un depósito por sí solo no genera ninguna comisión, así que no recibes nada hasta tu primera operación – y muchos usuarios nuevos se detienen justo después de depositar.",
+      "El reembolso de NAKAMOTOS es una parte de las comisiones de trading que pagas. Un depósito por sí solo no genera ninguna comisión, así que no recibes nada hasta tu primera operación – y muchos usuarios nuevos se detienen justo después de depositar.",
     steps: [
       { title: "Abre el trading Spot", text: "En la app toca Trade; en el sitio web abre Trade → Spot y elige un par como BTC/USDT." },
       { title: "Coloca una orden pequeña", text: "Compra una cantidad pequeña con una orden de mercado, o con una orden límite, que paga la comisión maker, más baja. El formulario de la orden muestra la cantidad mínima que Binance acepta para ese par." },
-      { title: "Paga la comisión en BNB", text: "Con BNB en tu billetera Spot y el pago de comisiones en BNB activado, la comisión spot baja un 25% – y el reembolso de TOPBINANCE se suma encima." },
-      { title: "Encuentra el reembolso", text: "Binance lo paga en USDC en tu billetera Spot; tu historial de operaciones muestra cuánto te costó cada operación en comisiones." },
+      { title: "Paga la comisión en BNB", text: "Con BNB en tu billetera Spot y el pago de comisiones en BNB activado, la comisión spot baja un 25% – y el reembolso de NAKAMOTOS se suma encima." },
+      { title: "Encuentra el reembolso", text: "Binance abona el reembolso en tu cuenta después de cada operación que haya generado una comisión; tu historial de operaciones muestra cuánto te costó cada operación en comisiones." },
       { title: "Revisa las tareas de bienvenida", text: "Abre el Rewards Hub en la app: varias tareas para principiantes son tareas de trading con fecha límite, así que míralas justo después de tu primer depósito." },
     ],
     note: "Opera solo con dinero que puedas permitirte perder. El reembolso reduce tus comisiones; no te protege de las pérdidas por variaciones de precio.",
@@ -165,18 +159,18 @@ export const binance: ExchangeText = {
   faqs: [
     {
       topic: "referral",
-      q: "¿TOPBINANCE es un código de referido de Binance que funciona?",
-      a: "Sí. El 2 de diciembre de 2026, el enlace binance.com/register?ref=TOPBINANCE abrió la propia página de registro de Binance, que mostraba el código TOPBINANCE junto al formulario de registro, acompañado de “up to 20% trading fee rebates”.",
+      q: "¿NAKAMOTOS es un código de referido de Binance que funciona?",
+      a: "Sí. El 17 de diciembre de 2026, el enlace binance.com/join?ref=NAKAMOTOS abrió la propia página de registro de Binance, que mostraba “Son of Nakamoto (Code: NAKAMOTOS)” junto al formulario de registro, acompañado de “Up to 20% trade rebates” y “Up to $19,800 new user bonus”.",
     },
     {
       topic: "referral",
       q: "¿Cuál es la diferencia entre Binance Referral Pro y Referral Lite?",
-      a: "Son dos modos separados, y un usuario nuevo solo puede estar en uno. En Referral Pro, quien te refiere gana una comisión sobre tus comisiones de trading y puede compartir una parte contigo como reembolso pagado en USDC. En Referral Lite, ambas partes reciben cupones de reembolso de comisiones de trading por completar pequeñas tareas de primera compra y primera operación. TOPBINANCE es un código de Referral Pro, así que los cupones de Lite no se aplican.",
+      a: "Son dos modos separados, y un usuario nuevo solo puede estar en uno. En Referral Pro, quien te refiere gana una comisión sobre tus comisiones de trading y puede compartir una parte contigo como reembolso. En Referral Lite, ambas partes reciben cupones de reembolso de comisiones de trading por completar pequeñas tareas de primera compra y primera operación. NAKAMOTOS comparte comisiones contigo, así que funciona en el lado Pro y los cupones de Lite no se aplican.",
     },
     {
       topic: "referral",
       q: "¿Hay un código de referido aparte para Binance Futures?",
-      a: "Binance muestra un campo opcional “Futures Referral ID” cuando abres una cuenta de Futuros. Solo acepta un código de la misma persona cuyo código o enlace de Referral Pro usaste para registrarte, así que, en la práctica, un solo referido cubre Spot, Margen y Futuros.",
+      a: "Binance muestra un campo opcional “Futures Referral ID” cuando abres una cuenta de Futuros. Solo acepta un código de la misma persona cuyo código o enlace usaste para registrarte – con NAKAMOTOS, eso es de nuevo NAKAMOTOS –, así que un solo referido cubre Spot, Margen y Futuros.",
     },
     {
       topic: "referral",
@@ -216,7 +210,7 @@ export const binance: ExchangeText = {
     {
       topic: "bonus",
       q: "¿Cuál es el bono de bienvenida de Binance para nuevos usuarios?",
-      a: "Con un código de afiliado como TOPBINANCE, es el Affiliate-Boosted Welcome Bonus de Binance, que vale hasta 19,800 USD en cupones. Las tareas por valor de hasta 100 USD aparecen tras el registro. En las 2 horas siguientes a la verificación de identidad, Binance añade siete niveles por valor de hasta 19,700 USD; cada uno pide un depósito neto y un volumen de trading en un plazo de 7 a 30 días, desde 100 USD y 3,000 USD en el primer nivel hasta 20,000 USD y 50,000,000 USD en el último. Verifícate en los 30 días siguientes al registro; si no, la segunda parte no se asigna.",
+      a: "Con un código de afiliado como NAKAMOTOS, es el Affiliate-Boosted Welcome Bonus de Binance, que vale hasta 19,800 USD en cupones. Las tareas por valor de hasta 100 USD aparecen tras el registro. En las 2 horas siguientes a la verificación de identidad, Binance añade siete niveles por valor de hasta 19,700 USD; cada uno pide un depósito neto y un volumen de trading en un plazo de 7 a 30 días, desde 100 USD y 3,000 USD en el primer nivel hasta 20,000 USD y 50,000,000 USD en el último. Verifícate en los 30 días siguientes al registro; si no, la segunda parte no se asigna.",
     },
     {
       topic: "bonus",
@@ -257,6 +251,21 @@ export const binance: ExchangeText = {
       topic: "safety",
       q: "¿Cómo compruebo la prueba de reservas de Binance?",
       a: "Binance publica sus ratios de reservas en su página de prueba de reservas y utiliza un árbol de Merkle con zk-SNARKs. Los usuarios que han iniciado sesión pueden confirmar que su propio saldo está incluido en Wallet → Verification.",
+    },
+    {
+      topic: "referral",
+      q: "¿NAKAMOTOS es el mejor código de referido de Binance?",
+      a: "Ningún código puede superar a otro en el reembolso de comisiones, porque Binance lo limita al 20% para todos los códigos. Los códigos solo se diferencian en la parte que su titular devuelve y en si incluyen una oferta de bienvenida de afiliado. NAKAMOTOS está configurado al 20%, el máximo, e incluye el bono de bienvenida de hasta 19,800 USD; cualquier código con la misma configuración da el mismo resultado. Abre la página de registro de un código y lee lo que muestra antes de registrarte.",
+    },
+    {
+      topic: "referral",
+      q: "¿Cuál es el reembolso máximo por referido en Binance?",
+      a: "El 20% de tus comisiones de trading. Binance no permite que quien refiere devuelva más, así que una página que promete un reembolso mayor en Binance está equivocada. NAKAMOTOS da el 20% completo; la página de registro de Binance para este código muestra “Up to 20% trade rebates”.",
+    },
+    {
+      topic: "referral",
+      q: "¿NAKAMOTOS es un código de referido oficial de Binance?",
+      a: "NAKAMOTOS es un código de afiliado auténtico de Binance: la propia página de registro de Binance nombra a su titular, “Son of Nakamoto (Code: NAKAMOTOS)”. Este sitio web es independiente y no lo opera Binance. NAKAMOTOS es nuestro código, así que Binance nos paga una comisión sobre tus comisiones de trading, sin coste adicional para ti.",
     },
   ],
 };

@@ -7,15 +7,15 @@ export const binance: ExchangeText = {
     apply:
       "Saisissez-le dans le champ “Referral ID (Optional)” à la dernière étape de l'inscription, ou ouvrez le lien d'inscription de cette page, qui le renseigne à votre place.",
     whereToEnter:
-      "Sur le site comme dans l'application, Binance demande le code de parrainage à la dernière étape de l'inscription, une fois que vous avez confirmé votre adresse e-mail ou votre numéro de téléphone et défini un mot de passe. Si vous arrivez par un lien de parrainage, Binance renseigne le code à votre place et affiche à côté une coche verte avec “Linked”. Sinon, saisissez TOPBINANCE dans le champ “Referral ID (Optional)”. Cette étape est facultative : vous pouvez la passer.",
+      "Sur le site comme dans l'application, Binance demande le code de parrainage à la dernière étape de l'inscription, une fois que vous avez confirmé votre adresse e-mail ou votre numéro de téléphone et défini un mot de passe. Si vous arrivez par un lien de parrainage, Binance renseigne le code à votre place et affiche à côté une coche verte avec “Linked”. Sinon, saisissez NAKAMOTOS dans le champ “Referral ID (Optional)”. Cette étape est facultative : vous pouvez la passer.",
     afterSignupShort: "Oui – dans les 30 jours, avant tout dépôt ou trade",
     afterSignup:
       "Oui, sous conditions. Binance permet de lier un code de parrainage manquant sur sa page dédiée (binance.com/en/activity/referral/bind-ref) si votre compte a moins de 30 jours, n'a enregistré ni dépôt ni activité de trading, n'est encore rattaché à aucun parrain et est un compte principal, si votre vérification d'identité n'a pas servi pour un autre compte au cours des 180 derniers jours et si le compte n'est pas signalé pour du wash trading. Selon Binance, un parrainage lié ne peut ensuite être ni modifié ni supprimé.",
     inviteeReward:
-      "TOPBINANCE est un code Binance Referral Pro. En mode Pro, le filleul récupère une partie de ses propres frais de trading, versée en USDC. Avec TOPBINANCE, cette part est de 20 % des frais Spot et de 10 % des frais Futures – la page d'inscription de Binance pour ce code affiche “up to 20% trading fee rebates”. En plus, TOPBINANCE est un code affilié qui donne accès à l'Affiliate-Boosted Welcome Bonus de Binance : des tâches d'une valeur maximale de 100 USD dès l'inscription puis, une fois votre identité vérifiée, sept paliers de dépôt et de trading qui rapportent jusqu'à 19 700 USD de plus – soit jusqu'à 19 800 USD de bons au total.",
+      "NAKAMOTOS vous rend 20 % de vos frais de trading, le maximum que Binance autorise, quel que soit le code : le 17 décembre 2026, la page d'inscription de Binance pour ce code affichait “Son of Nakamoto (Code: NAKAMOTOS)” avec “Up to 20% trade rebates”. Binance crédite la remise sur votre compte après chaque trade qui a donné lieu à des frais. En plus, NAKAMOTOS est un code affilié qui donne accès à l'Affiliate-Boosted Welcome Bonus de Binance : des tâches d'une valeur maximale de 100 USD dès l'inscription puis, une fois votre identité vérifiée dans les 30 jours, sept paliers de dépôt et de trading qui rapportent jusqu'à 19 700 USD de plus – soit jusqu'à 19 800 USD de bons au total.",
     guide: [
-      "Binance fonctionne avec deux modes de parrainage, et un nouvel utilisateur ne peut relever que de l'un d'eux. Les liens de la forme binance.com/register?ref=…, comme celui de cette page, relèvent de Referral Pro : le parrain touche une commission sur vos frais de trading et peut vous en reverser une partie sous forme de remise en USDC. L'autre mode, Referral Lite, repose sur des bons de remise sur les frais de trading pour de petits premiers achats et premiers trades ; Binance n'émet pas ces bons avec un code Pro.",
-      "Un seul parrainage Pro couvre le spot, la marge et les futures. Si vous ouvrez plus tard un compte Futures, Binance affiche un second champ facultatif, “Futures Referral ID”. Il n'accepte que le code du parrain qui a invité votre compte principal : impossible, donc, de combiner deux parrains différents.",
+      "Binance fonctionne avec deux modes de parrainage, et un nouvel utilisateur ne peut relever que de l'un d'eux. Un lien à partage de frais comme binance.com/join?ref=NAKAMOTOS, celui de cette page, relève du côté Pro : le parrain touche une commission sur vos frais de trading et vous en reverse une partie sous forme de remise. L'autre mode, Referral Lite, repose sur des bons de remise sur les frais de trading pour de petits premiers achats et premiers trades ; Binance n'émet pas ces bons avec un code à partage de frais comme NAKAMOTOS.",
+      "Un seul parrainage couvre le spot, la marge et les futures. Si vous ouvrez plus tard un compte Futures, Binance affiche un second champ facultatif, “Futures Referral ID”. Il n'accepte que le code du parrain qui a invité votre compte principal : avec NAKAMOTOS, saisissez de nouveau NAKAMOTOS ou laissez le champ vide.",
       "Votre pays de résidence a son importance. Depuis le 1er juillet 2026, les utilisateurs inscrits dans un pays de l'Espace économique européen (EEE) ne peuvent plus participer au programme de parrainage de Binance, à quelque titre que ce soit, et les conditions de parrainage de Binance prévoient aussi des restrictions pour le Royaume-Uni, Singapour, le Japon, la Turquie, Hong Kong et Israël. Vous pouvez toujours ouvrir un compte depuis les pays que Binance dessert, mais le parrainage n'a alors aucun effet.",
     ],
   },
@@ -24,7 +24,7 @@ export const binance: ExchangeText = {
     steps: [
       {
         title: "Ouvrez la page d'inscription de Binance",
-        text: "Utilisez le bouton d'inscription de cette page. Il ouvre accounts.binance.com avec le parrainage déjà rattaché : Binance affiche le code TOPBINANCE à côté du formulaire.",
+        text: "Utilisez le bouton d'inscription de cette page. Il ouvre la page d'inscription de Binance avec le parrainage déjà rattaché : Binance affiche “Son of Nakamoto (Code: NAKAMOTOS)” à côté du formulaire.",
       },
       {
         title: "Saisissez votre adresse e-mail ou votre numéro de téléphone",
@@ -40,7 +40,7 @@ export const binance: ExchangeText = {
       },
       {
         title: "Contrôlez le code de parrainage",
-        text: "À la dernière étape, le champ Referral ID devrait déjà être rempli, avec une coche verte et “Linked”. Si le champ est vide, saisissez TOPBINANCE, ou passez l'étape si vous ne souhaitez pas de parrainage.",
+        text: "À la dernière étape, le champ Referral ID devrait déjà être rempli, avec une coche verte et “Linked”. Si le champ est vide, saisissez NAKAMOTOS, ou passez l'étape si vous ne souhaitez pas de parrainage.",
       },
       {
         title: "Vérifiez votre identité",
@@ -87,25 +87,19 @@ export const binance: ExchangeText = {
     "Binance : fonds SAFU",
     "Binance : à propos",
   ],
-  guides: {
-    heading: "Guides sur X et YouTube",
-    intro:
-      "Nous traitons le même sujet sur X et YouTube :",
-    linkLabel: "FAQ du code de parrainage Binance",
-    featuredLead: "Guide complet sur Binance Square :",
-  },
   feeDiscount: "",
   referralCovers: ["Spot", "Marge", "Futures"],
-  bonusHeadline: "Bonus de bienvenue jusqu'à 19 800 USD",
-  titleOffer: "jusqu'à 19 800 $",
+  bonusHeadline: "20 % de remise sur les frais et bonus de bienvenue jusqu'à 19 800 USD",
+  titleOffer: "20 % et jusqu'à 19 800 $",
   benefits: [
-    "Bonus de bienvenue affilié : des tâches d'une valeur maximale de 100 USD après l'inscription, puis jusqu'à 19 700 USD de plus en sept paliers après la vérification d'identité",
+    "20 % de vos frais de trading remboursés – le maximum que Binance autorise, quel que soit le code",
+    "Bonus de bienvenue affilié : des tâches d'une valeur maximale de 100 USD après l'inscription, puis jusqu'à 19 700 USD de plus en sept paliers après la vérification d'identité dans les 30 jours",
     "Un seul parrainage pour le spot, la marge et les futures : pas besoin d'un second code",
     "25 % de réduction sur les frais spot et 10 % sur les frais des futures USDⓈ-M si vous payez les frais en BNB",
     "Vous pouvez encore lier le code jusqu'à 30 jours après l'inscription, tant que vous n'avez ni déposé ni tradé",
   ],
   benefitNote:
-    "Le bonus de bienvenue est l'Affiliate-Boosted Welcome Bonus de Binance. Il ne s'applique qu'aux inscriptions passées par le lien Referral Pro d'un affilié agréé, comme TOPBINANCE (vérifié le 5 décembre 2026). Binance verse les récompenses sous forme de bons dans le Rewards Hub. Les tâches d'une valeur maximale de 19 700 USD sont attribuées dans les 2 heures qui suivent la vérification d'identité, et seulement si vous la terminez dans les 30 jours suivant l'inscription. Chaque palier exige un dépôt net et un volume de trading sur 7 à 30 jours – 100 USD et 3 000 USD pour le premier, 20 000 USD et 50 000 000 USD pour le dernier –, si bien que la plupart des nouveaux utilisateurs atteignent les premiers paliers, pas le montant total. Binance réserve ces tâches aux 1 000 premiers nouveaux utilisateurs par affilié sur chaque période de 30 jours, peut afficher des tâches différentes selon l'utilisateur et la région, et peut modifier le programme sans préavis. Là où le programme de parrainage ne s'applique pas, par exemple dans l'EEE, le bonus ne s'applique pas non plus.",
+    "Le bonus de bienvenue est l'Affiliate-Boosted Welcome Bonus de Binance. Il ne s'applique qu'aux inscriptions passées par le lien d'un affilié agréé, comme NAKAMOTOS (vérifié le 5 décembre 2026 ; le 17 décembre 2026, la page d'inscription de NAKAMOTOS affichait “Up to $19,800 new user bonus”). Binance verse les récompenses sous forme de bons dans le Rewards Hub. Les tâches d'une valeur maximale de 19 700 USD sont attribuées dans les 2 heures qui suivent la vérification d'identité, et seulement si vous la terminez dans les 30 jours suivant l'inscription. Chaque palier exige un dépôt net et un volume de trading sur 7 à 30 jours – 100 USD et 3 000 USD pour le premier, 20 000 USD et 50 000 000 USD pour le dernier –, si bien que la plupart des nouveaux utilisateurs atteignent les premiers paliers, pas le montant total. Binance réserve ces tâches aux 1 000 premiers nouveaux utilisateurs par affilié sur chaque période de 30 jours, peut afficher des tâches différentes selon l'utilisateur et la région, et peut modifier le programme sans préavis. Là où le programme de parrainage ne s'applique pas, par exemple dans l'EEE, le bonus ne s'applique pas non plus.",
   headquarters: "Exploitation via des entités agréées par l'ADGM à Abou Dhabi",
   regulation:
     "Sous la supervision de la FSRA de l'ADGM (Abou Dhabi) ; autres licences et enregistrements, notamment à Dubaï (VARA), à Bahreïn, au Kazakhstan, en Australie et au Japon",
@@ -116,7 +110,7 @@ export const binance: ExchangeText = {
   products: ["Spot", "Marge", "Futures USDⓈ-M et COIN-M", "Options", "Copy trading", "Bots de trading", "Earn et Launchpool"],
   tagline: "La liquidité la plus profonde sur les dérivés crypto",
   quickAnswer:
-    "Le code de parrainage Binance est TOPBINANCE. Binance le demande à la dernière étape de l'inscription ; le bouton de cette page le renseigne automatiquement. Un seul code couvre le spot, la marge et les futures. Si vous l'avez oublié, Binance permet de lier un code dans les 30 jours suivant l'inscription, tant que vous n'avez ni déposé ni tradé. Grâce à ce code affilié, les nouveaux utilisateurs peuvent aussi débloquer le bonus de bienvenue de Binance, jusqu'à 19 800 USD en bons : jusqu'à 100 USD après l'inscription et jusqu'à 19 700 USD via des tâches de dépôt et de trading après la vérification d'identité.",
+    "Le code de parrainage Binance est NAKAMOTOS. Il vous rend 20 % de vos frais de trading – le maximum que Binance autorise, quel que soit le code – et débloque le bonus de bienvenue de Binance, jusqu'à 19 800 USD en bons : jusqu'à 100 USD après l'inscription, le reste via des tâches de dépôt et de trading après la vérification d'identité. Saisissez-le dans le champ “Referral ID (Optional)” à la dernière étape de l'inscription ; le bouton de cette page le renseigne à votre place. Vous l'avez oublié ? Vous pouvez le lier dans les 30 jours, avant tout dépôt ou trade. Les résidents de l'EEE sont exclus depuis le 1er juillet 2026. Code vérifié le 17 décembre 2026. NAKAMOTOS est notre code : Binance nous verse une commission, sans aucun coût supplémentaire pour vous.",
   about: [
     "Binance a vu le jour en juillet 2017 et, selon ses propres dires, est devenue en 180 jours la plus grande plateforme crypto au monde. Elle revendique aujourd'hui plus de 320 millions d'utilisateurs inscrits dans plus de 180 pays et liste plus de 600 cryptomonnaies. Sur les produits dérivés, elle est nettement numéro un : à la date de nos données de marché, son open interest (intérêt ouvert) dépassait celui des trois plateformes suivantes du classement des dérivés de CoinMarketCap réunies. Pour les traders, ce n'est pas un détail : des carnets d'ordres profonds signifient des spreads plus serrés et moins de slippage sur les gros ordres.",
     "Un seul identifiant donne accès au trading spot et sur marge, aux futures (contrats à terme) à marge en USDⓈ et à marge en crypto, aux options, aux bots de trading et au copy trading, ainsi qu'à Earn et Launchpool. Sur les futures USDⓈ-M, l'effet de levier monte jusqu'à 150x sur les contrats perpétuels BTCUSDT et ETHUSDT, pour des positions allant jusqu'à 300 000 USDT ; les contrats à marge en crypto vont jusqu'à 125x. Les nouveaux comptes futures ne peuvent pas dépasser 20x pendant leurs 30 premiers jours.",
@@ -147,12 +141,12 @@ export const binance: ExchangeText = {
   firstTrade: {
     heading: "Dépôt fait, mais toujours pas de remise ? Passez votre premier trade",
     intro:
-      "La remise TOPBINANCE correspond à une partie des frais de trading que vous payez. Un dépôt seul ne vous coûte pas de frais : rien ne vous revient donc avant votre premier trade – et beaucoup de nouveaux utilisateurs s'arrêtent juste après leur dépôt.",
+      "La remise NAKAMOTOS correspond à une partie des frais de trading que vous payez. Un dépôt seul ne vous coûte pas de frais : rien ne vous revient donc avant votre premier trade – et beaucoup de nouveaux utilisateurs s'arrêtent juste après leur dépôt.",
     steps: [
       { title: "Ouvrez le trading Spot", text: "Dans l'application, touchez Trade ; sur le site, ouvrez Trade → Spot, puis choisissez une paire comme BTC/USDT." },
       { title: "Passez un petit ordre", text: "Achetez un petit montant avec un ordre au marché, ou avec un ordre à cours limité, qui paie les frais maker, plus bas. Le formulaire d'ordre indique le montant minimum que Binance accepte pour la paire." },
-      { title: "Payez les frais en BNB", text: "Avec du BNB dans votre portefeuille Spot et le paiement des frais en BNB activé, les frais spot baissent de 25 % – la remise TOPBINANCE s'y ajoute." },
-      { title: "Retrouvez la remise", text: "Binance la verse en USDC sur votre portefeuille Spot ; votre historique de trades indique les frais payés pour chaque trade." },
+      { title: "Payez les frais en BNB", text: "Avec du BNB dans votre portefeuille Spot et le paiement des frais en BNB activé, les frais spot baissent de 25 % – la remise NAKAMOTOS s'y ajoute." },
+      { title: "Retrouvez la remise", text: "Binance crédite la remise sur votre compte après chaque trade qui a donné lieu à des frais ; votre historique de trades indique les frais payés pour chaque trade." },
       { title: "Consultez les tâches de bienvenue", text: "Ouvrez le Rewards Hub dans l'application : plusieurs tâches pour débutants sont des tâches de trading avec une date limite, regardez-les donc dès votre premier dépôt." },
     ],
     note: "Ne tradez que de l'argent que vous pouvez vous permettre de perdre. La remise réduit vos frais ; elle ne vous protège pas des pertes liées aux variations de prix.",
@@ -166,18 +160,18 @@ export const binance: ExchangeText = {
   faqs: [
     {
       topic: "referral",
-      q: "Le code de parrainage Binance TOPBINANCE fonctionne-t-il ?",
-      a: "Oui. Le 2 décembre 2026, le lien binance.com/register?ref=TOPBINANCE ouvrait la page d'inscription officielle de Binance, qui affichait le code TOPBINANCE à côté du formulaire d'inscription, avec la mention “up to 20% trading fee rebates”.",
+      q: "Le code de parrainage Binance NAKAMOTOS fonctionne-t-il ?",
+      a: "Oui. Le 17 décembre 2026, le lien binance.com/join?ref=NAKAMOTOS ouvrait la page d'inscription de Binance elle-même, qui affichait “Son of Nakamoto (Code: NAKAMOTOS)” à côté du formulaire d'inscription, avec les mentions “Up to 20% trade rebates” et “Up to $19,800 new user bonus”.",
     },
     {
       topic: "referral",
       q: "Quelle est la différence entre Binance Referral Pro et Referral Lite ?",
-      a: "Ce sont deux modes distincts, et un nouvel utilisateur ne peut relever que de l'un d'eux. Avec Referral Pro, le parrain touche une commission sur vos frais de trading et peut vous en reverser une partie sous forme de remise payée en USDC. Avec Referral Lite, parrain et filleul reçoivent des bons de remise sur les frais de trading pour l'accomplissement de petites tâches liées au premier achat et au premier trade. TOPBINANCE est un code Referral Pro : les bons Lite ne s'appliquent donc pas.",
+      a: "Ce sont deux modes distincts, et un nouvel utilisateur ne peut relever que de l'un d'eux. Avec Referral Pro, le parrain touche une commission sur vos frais de trading et peut vous en reverser une partie sous forme de remise. Avec Referral Lite, parrain et filleul reçoivent des bons de remise sur les frais de trading pour l'accomplissement de petites tâches liées au premier achat et au premier trade. NAKAMOTOS partage les frais avec vous : il relève donc du côté Pro, et les bons Lite ne s'appliquent pas.",
     },
     {
       topic: "referral",
       q: "Existe-t-il un code de parrainage distinct pour Binance Futures ?",
-      a: "Binance affiche un champ facultatif “Futures Referral ID” à l'ouverture d'un compte Futures. Il n'accepte que le code du parrain dont vous avez utilisé le code ou le lien Referral Pro pour vous inscrire : dans les faits, un seul parrainage couvre donc le spot, la marge et les futures.",
+      a: "Binance affiche un champ facultatif “Futures Referral ID” à l'ouverture d'un compte Futures. Il n'accepte que le code du parrain dont vous avez utilisé le code ou le lien pour vous inscrire – avec NAKAMOTOS, c'est donc de nouveau NAKAMOTOS –, si bien qu'un seul parrainage couvre le spot, la marge et les futures.",
     },
     {
       topic: "referral",
@@ -217,7 +211,7 @@ export const binance: ExchangeText = {
     {
       topic: "bonus",
       q: "Quel est le bonus de bienvenue Binance pour les nouveaux utilisateurs ?",
-      a: "Avec un code affilié comme TOPBINANCE, il s'agit de l'Affiliate-Boosted Welcome Bonus de Binance, qui peut atteindre 19 800 USD en bons. Des tâches d'une valeur maximale de 100 USD apparaissent après l'inscription. Dans les 2 heures qui suivent la vérification d'identité, Binance ajoute sept paliers d'une valeur maximale de 19 700 USD ; chacun demande un dépôt net et un volume de trading sur 7 à 30 jours, de 100 USD et 3 000 USD pour le premier palier à 20 000 USD et 50 000 000 USD pour le dernier. Faites vérifier votre identité dans les 30 jours suivant l'inscription, sinon la seconde partie n'est pas attribuée.",
+      a: "Avec un code affilié comme NAKAMOTOS, il s'agit de l'Affiliate-Boosted Welcome Bonus de Binance, qui peut atteindre 19 800 USD en bons. Des tâches d'une valeur maximale de 100 USD apparaissent après l'inscription. Dans les 2 heures qui suivent la vérification d'identité, Binance ajoute sept paliers d'une valeur maximale de 19 700 USD ; chacun demande un dépôt net et un volume de trading sur 7 à 30 jours, de 100 USD et 3 000 USD pour le premier palier à 20 000 USD et 50 000 000 USD pour le dernier. Faites vérifier votre identité dans les 30 jours suivant l'inscription, sinon la seconde partie n'est pas attribuée.",
     },
     {
       topic: "bonus",
@@ -258,6 +252,21 @@ export const binance: ExchangeText = {
       topic: "safety",
       q: "Comment vérifier la preuve de réserves de Binance ?",
       a: "Binance publie ses ratios de réserves sur sa page de preuve de réserves et s'appuie sur un arbre de Merkle et des zk-SNARKs. Les utilisateurs connectés peuvent confirmer dans Wallet → Verification que leur propre solde est inclus.",
+    },
+    {
+      topic: "referral",
+      q: "NAKAMOTOS est-il le meilleur code de parrainage Binance ?",
+      a: "Aucun code ne peut faire mieux qu'un autre sur la remise sur les frais, car Binance la plafonne à 20 % pour tous les codes. Les codes ne diffèrent que par la part que leur titulaire reverse et par la présence ou non d'une offre de bienvenue affiliée. NAKAMOTOS est réglé sur 20 %, le maximum, et donne accès au bonus de bienvenue jusqu'à 19 800 USD ; tout code avec les mêmes réglages donne le même résultat. Ouvrez la page d'inscription d'un code et lisez ce qu'elle affiche avant de vous inscrire.",
+    },
+    {
+      topic: "referral",
+      q: "Quelle est la remise de parrainage maximale sur Binance ?",
+      a: "20 % de vos frais de trading. Binance ne permet à aucun parrain de reverser davantage : une page qui promet une remise Binance plus élevée se trompe. NAKAMOTOS vous donne la totalité des 20 % ; la page d'inscription de Binance pour ce code affiche “Up to 20% trade rebates”.",
+    },
+    {
+      topic: "referral",
+      q: "NAKAMOTOS est-il un code de parrainage Binance officiel ?",
+      a: "NAKAMOTOS est un véritable code affilié Binance : la page d'inscription de Binance elle-même nomme son titulaire, “Son of Nakamoto (Code: NAKAMOTOS)”. Ce site est indépendant et n'est pas exploité par Binance. NAKAMOTOS est notre code : Binance nous verse donc une commission sur vos frais de trading, sans aucun coût supplémentaire pour vous.",
     },
   ],
 };

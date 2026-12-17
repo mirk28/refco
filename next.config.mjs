@@ -75,7 +75,7 @@ const exchangeSlugs = ["binance", "okx", "bybit", "bitget", "gate", "kucoin", "m
 const languageFolders = ["", "/es", "/pt", "/tr", "/de", "/hi", "/ur", "/ko", "/ar", "/vi", "/bn", "/id", "/uk", "/am", "/my", "/sw", "/fil", "/th", "/ru", "/fr", "/km"];
 const reverseVersus = languageFolders.flatMap((folder) =>
   exchangeSlugs.flatMap((a, i) =>
-    exchangeSlugs.slice(i + 1).map((b) => ({ source: `${folder}/${b}-vs-${a}`, destination: `${folder}/${a}-vs-${b}/`, permanent: true })),
+    exchangeSlugs.slice(i + 1).map((b) => ({ source: `${folder}/${b}-vs-${a}`, destination: `${folder}/${a}-vs-${b}`, permanent: true })),
   ),
 );
 
@@ -83,8 +83,9 @@ const nextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
   compress: true,
-  // Every page URL ends with "/" (Marko, 2026-11-27); old URLs without it get a permanent redirect from Next.js.
-  trailingSlash: true,
+  // No page URL ends with "/" (Marko, 2026-12-17; before that they did, since 2026-11-27). Next.js answers every
+  // URL with a trailing slash with a permanent (308) redirect to the same URL without it.
+  trailingSlash: false,
   images: { formats: ["image/avif", "image/webp"] },
   // Every language has its own root layout (src/app/(en), src/app/es), so the 404 page for unmatched URLs
   // is src/app/global-not-found.tsx.
@@ -107,14 +108,14 @@ const nextConfig = {
       { source: "/llms-full.txt", headers: [{ key: "X-Robots-Tag", value: "noindex" }] },
     ];
   },
-  // Destinations end with "/" (trailingSlash), so every old URL reaches its page in one redirect.
+  // Destinations have no trailing slash (trailingSlash: false), so every old URL reaches its page in one redirect.
   async redirects() {
     return [
-      // /home/ was never a page; it goes to the home page (Marko, 2026-12-08).
+      // /home was never a page; it goes to the home page (Marko, 2026-12-08).
       { source: "/home", destination: "/", permanent: true },
-      { source: "/impressum", destination: "/imprint/", permanent: true },
-      { source: "/datenschutz", destination: "/privacy/", permanent: true },
-      { source: "/comparisons", destination: "/compare/", permanent: true },
+      { source: "/impressum", destination: "/imprint", permanent: true },
+      { source: "/datenschutz", destination: "/privacy", permanent: true },
+      { source: "/comparisons", destination: "/compare", permanent: true },
       ...reverseVersus,
     ];
   },

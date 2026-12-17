@@ -2,7 +2,7 @@ import type { CategoryKey } from "@/data/coin-db/types";
 import type { Faq } from "@/data/exchanges";
 
 /**
- * Texts of the coin and stock listing database (`/coin-listings/`).
+ * Texts of the coin and stock listing database (`/coin-listings`).
  * `ui` goes to the filter component in the browser, so it holds plain strings only; `{n}`, `{a}` … are filled in there.
  */
 export type CoinsUi = {

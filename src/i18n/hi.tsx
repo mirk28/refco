@@ -327,10 +327,10 @@ export const hi: Dictionary = {
     title: (e, shortMonthYear) => {
       const n = e.name, c = e.referralCode, m = shortMonthYear, y = yearOf(shortMonthYear);
       return [
-        () => fit(TITLE_MAX, ...(e.titleOffer ? [`${n} रेफरल कोड ${c}: ${e.titleOffer} (${m})`, `${n} रेफरल कोड ${c}: ${e.titleOffer} (${y})`] : []), `${n} रेफरल कोड ${c} (${m}): साइन-अप बोनस`, `${n} रेफरल कोड ${c} (${m})`, `${n} रेफरल कोड ${c}`),
-        () => fit(TITLE_MAX, ...(e.titleOffer ? [`${n} रेफरल कोड ${c}: ${e.titleOffer} (${m})`, `${n} रेफरल कोड ${c}: ${e.titleOffer} (${y})`] : []), `${c} – ${n} रेफरल कोड और बोनस (${m})`, `${c} – ${n} रेफरल कोड (${m})`, `${c} – ${n} रेफरल कोड`),
-        () => fit(TITLE_MAX, ...(e.titleOffer ? [`${n} रेफरल कोड ${c}: ${e.titleOffer} (${m})`, `${n} रेफरल कोड ${c}: ${e.titleOffer} (${y})`] : []), `नए यूज़र्स का बोनस: ${n} रेफरल कोड ${c} (${y})`, `साइन-अप बोनस: ${n} रेफरल कोड ${c}`, `${n} रेफरल कोड ${c} (${y})`),
-        () => fit(TITLE_MAX, ...(e.titleOffer ? [`${n} रेफरल कोड ${c}: ${e.titleOffer} (${m})`, `${n} रेफरल कोड ${c}: ${e.titleOffer} (${y})`] : []), `${n} रेफरल कोड ${c} कैसे इस्तेमाल करें (${m})`, `${n} रेफरल कोड ${c} कैसे इस्तेमाल करें`, `${n} रेफरल कोड ${c}`),
+        () => fit(TITLE_MAX, ...(e.titleOffer ? [`${n} रेफरल कोड ${c}: ${e.titleOffer} (${m})`, `${n} रेफरल कोड ${c}: ${e.titleOffer} (${y})`, `${n} रेफरल कोड ${c}: ${e.titleOffer}`] : []), `${n} रेफरल कोड ${c} (${m}): साइन-अप बोनस`, `${n} रेफरल कोड ${c} (${m})`, `${n} रेफरल कोड ${c}`),
+        () => fit(TITLE_MAX, ...(e.titleOffer ? [`${n} रेफरल कोड ${c}: ${e.titleOffer} (${m})`, `${n} रेफरल कोड ${c}: ${e.titleOffer} (${y})`, `${n} रेफरल कोड ${c}: ${e.titleOffer}`] : []), `${c} – ${n} रेफरल कोड और बोनस (${m})`, `${c} – ${n} रेफरल कोड (${m})`, `${c} – ${n} रेफरल कोड`),
+        () => fit(TITLE_MAX, ...(e.titleOffer ? [`${n} रेफरल कोड ${c}: ${e.titleOffer} (${m})`, `${n} रेफरल कोड ${c}: ${e.titleOffer} (${y})`, `${n} रेफरल कोड ${c}: ${e.titleOffer}`] : []), `नए यूज़र्स का बोनस: ${n} रेफरल कोड ${c} (${y})`, `साइन-अप बोनस: ${n} रेफरल कोड ${c}`, `${n} रेफरल कोड ${c} (${y})`),
+        () => fit(TITLE_MAX, ...(e.titleOffer ? [`${n} रेफरल कोड ${c}: ${e.titleOffer} (${m})`, `${n} रेफरल कोड ${c}: ${e.titleOffer} (${y})`, `${n} रेफरल कोड ${c}: ${e.titleOffer}`] : []), `${n} रेफरल कोड ${c} कैसे इस्तेमाल करें (${m})`, `${n} रेफरल कोड ${c} कैसे इस्तेमाल करें`, `${n} रेफरल कोड ${c}`),
       ][variant(4, e.slug)]();
     },
     description: (e, monthYear) =>

@@ -7,15 +7,15 @@ export const binance: ExchangeText = {
     apply:
       "Uweke kwenye sehemu ya “Referral ID (Optional)” katika hatua ya mwisho ya usajili, au fungua kiungo cha usajili kilicho kwenye ukurasa huu, ambacho hukujazia msimbo moja kwa moja.",
     whereToEnter:
-      "Binance inaomba msimbo wa rufaa katika hatua ya mwisho ya usajili – baada ya kuthibitisha barua pepe au namba yako ya simu na kuweka nenosiri – kwenye tovuti na pia kwenye app. Ukifika kupitia kiungo cha rufaa, Binance inakujazia msimbo yenyewe na kuonyesha alama ya vema ya kijani yenye “Linked” kando yake. Vinginevyo, andika TOPBINANCE kwenye sehemu ya “Referral ID (Optional)”. Hatua hii ni ya hiari na unaweza kuiruka.",
+      "Binance inaomba msimbo wa rufaa katika hatua ya mwisho ya usajili – baada ya kuthibitisha barua pepe au namba yako ya simu na kuweka nenosiri – kwenye tovuti na pia kwenye app. Ukifika kupitia kiungo cha rufaa, Binance inakujazia msimbo yenyewe na kuonyesha alama ya vema ya kijani yenye “Linked” kando yake. Vinginevyo, andika NAKAMOTOS kwenye sehemu ya “Referral ID (Optional)”. Hatua hii ni ya hiari na unaweza kuiruka.",
     afterSignupShort: "Ndiyo – ndani ya siku 30, kabla ya kuweka pesa au kufanya biashara yoyote",
     afterSignup:
       "Ndiyo, kwa masharti. Binance inakuruhusu kuunganisha msimbo wa rufaa uliokosekana kwenye ukurasa wake wa kuunganisha rufaa (binance.com/en/activity/referral/bind-ref) ikiwa akaunti yako ina umri wa chini ya siku 30, haina amana wala shughuli yoyote ya biashara, bado haina rufaa na ni akaunti kuu; ikiwa uthibitishaji wa utambulisho wako haukutumika kwenye akaunti nyingine katika siku 180 zilizopita; na ikiwa akaunti haijawekewa alama ya wash trading. Rufaa ikishaunganishwa, Binance inasema haiwezi kubadilishwa wala kuondolewa.",
     inviteeReward:
-      "TOPBINANCE ni msimbo wa Binance Referral Pro. Katika njia ya Pro, mwalikwa hurudishiwa sehemu ya ada zake mwenyewe za biashara, ikilipwa kwa USDC. Kwa TOPBINANCE, sehemu hiyo ni 20% ya ada za Spot na 10% ya ada za Futures – ukurasa wa usajili wa Binance kwa msimbo huu unaonyesha “up to 20% trading fee rebates”. Zaidi ya hayo, TOPBINANCE ni msimbo wa affiliate unaokupa Affiliate-Boosted Welcome Bonus ya Binance: kazi zenye thamani ya hadi 100 USD mara baada ya usajili na, utambulisho wako ukishathibitishwa, ngazi saba za kuweka pesa na kufanya biashara zenye thamani ya hadi 19,700 USD zaidi – jumla ya hadi 19,800 USD katika vocha.",
+      "NAKAMOTOS inakurudishia 20% ya ada zako za biashara, kiwango cha juu zaidi ambacho Binance inaruhusu kwa msimbo wowote: tarehe 17 Desemba 2026, ukurasa wa usajili wa Binance kwa msimbo huu ulionyesha “Son of Nakamoto (Code: NAKAMOTOS)” pamoja na “Up to 20% trade rebates”. Binance inaingiza marejesho kwenye akaunti yako baada ya kila muamala uliotozwa ada. Zaidi ya hayo, NAKAMOTOS ni msimbo wa affiliate unaokupa Affiliate-Boosted Welcome Bonus ya Binance: kazi zenye thamani ya hadi 100 USD mara baada ya usajili na, utambulisho wako ukithibitishwa ndani ya siku 30, ngazi saba za kuweka pesa na kufanya biashara zenye thamani ya hadi 19,700 USD zaidi – jumla ya hadi 19,800 USD katika vocha.",
     guide: [
-      "Binance ina njia mbili za rufaa, na mtumiaji mpya anaweza kuwa katika moja tu kati ya hizo. Viungo vya muundo binance.com/register?ref=… – kama kile kilicho kwenye ukurasa huu – ni vya Referral Pro: mwalikaji anapata kamisheni kutoka kwenye ada zako za biashara na anaweza kukurudishia sehemu yake kama marejesho kwa USDC. Njia nyingine, Referral Lite, inatumia vocha za marejesho ya ada za biashara kwa ununuzi na biashara ndogo za kwanza; Binance haitoi vocha hizo chini ya msimbo wa Pro.",
-      "Rufaa moja ya Pro inahusu spot, margin na futures. Ukifungua akaunti ya futures baadaye, Binance inaonyesha sehemu ya pili ya hiari, “Futures Referral ID”. Sehemu hiyo inakubali msimbo wa mwalikaji yule yule aliyealika akaunti yako kuu pekee, kwa hivyo huwezi kuchanganya waalikaji wawili tofauti.",
+      "Binance ina njia mbili za rufaa, na mtumiaji mpya anaweza kuwa katika moja tu kati ya hizo. Kiungo cha kugawana ada kama binance.com/join?ref=NAKAMOTOS – kile kilicho kwenye ukurasa huu – kinafanya kazi upande wa Pro: mwalikaji anapata kamisheni kutoka kwenye ada zako za biashara na anakurudishia sehemu yake kama marejesho. Njia nyingine, Referral Lite, inatumia vocha za marejesho ya ada za biashara kwa ununuzi na biashara ndogo za kwanza; Binance haitoi vocha hizo chini ya msimbo wa kugawana ada kama NAKAMOTOS.",
+      "Rufaa moja inahusu spot, margin na futures. Ukifungua akaunti ya futures baadaye, Binance inaonyesha sehemu ya pili ya hiari, “Futures Referral ID”. Sehemu hiyo inakubali msimbo wa mwalikaji yule yule aliyealika akaunti yako kuu pekee: ukiwa na NAKAMOTOS, weka NAKAMOTOS tena au uache sehemu hiyo wazi.",
       "Mahali unapoishi ni muhimu. Tangu 1 Julai 2026, watumiaji waliosajiliwa katika nchi za Eneo la Kiuchumi la Ulaya (EEA) hawawezi tena kushiriki katika mpango wa rufaa wa Binance kwa namna yoyote, na masharti ya rufaa ya Binance pia yanataja vizuizi kwa Uingereza, Singapore, Japani, Uturuki, Hong Kong na Israeli. Bado unaweza kufungua akaunti kutoka nchi ambazo Binance inahudumia, lakini hapo rufaa haina athari yoyote.",
     ],
   },
@@ -24,7 +24,7 @@ export const binance: ExchangeText = {
     steps: [
       {
         title: "Fungua ukurasa wa usajili wa Binance",
-        text: "Tumia kitufe cha kujisajili kilicho kwenye ukurasa huu. Kinafungua accounts.binance.com huku rufaa ikiwa imeshaunganishwa – Binance inaonyesha msimbo TOPBINANCE kando ya fomu.",
+        text: "Tumia kitufe cha kujisajili kilicho kwenye ukurasa huu. Kinafungua ukurasa wa usajili wa Binance huku rufaa ikiwa imeshaunganishwa – Binance inaonyesha “Son of Nakamoto (Code: NAKAMOTOS)” kando ya fomu.",
       },
       {
         title: "Weka barua pepe au namba yako ya simu",
@@ -40,7 +40,7 @@ export const binance: ExchangeText = {
       },
       {
         title: "Kagua msimbo wa rufaa",
-        text: "Katika hatua ya mwisho, sehemu ya Referral ID inapaswa kuwa imeshajazwa, ikiwa na alama ya vema ya kijani na “Linked”. Ikiwa sehemu hiyo iko wazi, weka TOPBINANCE – au iruke ikiwa hutaki rufaa.",
+        text: "Katika hatua ya mwisho, sehemu ya Referral ID inapaswa kuwa imeshajazwa, ikiwa na alama ya vema ya kijani na “Linked”. Ikiwa sehemu hiyo iko wazi, weka NAKAMOTOS – au iruke ikiwa hutaki rufaa.",
       },
       {
         title: "Thibitisha utambulisho wako",
@@ -87,25 +87,19 @@ export const binance: ExchangeText = {
     "Binance: Mfuko wa SAFU",
     "Binance: Kuhusu Binance",
   ],
-  guides: {
-    heading: "Miongozo kwenye X na YouTube",
-    intro:
-      "Tunazungumzia mada hiyo hiyo kwenye X na YouTube:",
-    linkLabel: "Msimbo wa rufaa wa Binance: maswali na majibu",
-    featuredLead: "Mwongozo kamili kwenye Binance Square:",
-  },
   feeDiscount: "",
   referralCovers: ["Spot", "Margin", "Futures"],
-  bonusHeadline: "Bonasi ya ukaribisho ya hadi 19,800 USD",
-  titleOffer: "Hadi $19,800",
+  bonusHeadline: "Marejesho ya ada ya 20% pamoja na bonasi ya ukaribisho ya hadi 19,800 USD",
+  titleOffer: "Rejesho 20%, Hadi $19,800",
   benefits: [
-    "Bonasi ya ukaribisho ya affiliate: kazi zenye thamani ya hadi 100 USD baada ya usajili, kisha hadi 19,700 USD zaidi katika ngazi saba baada ya uthibitishaji wa utambulisho",
+    "Unarudishiwa 20% ya ada zako za biashara – kiwango cha juu zaidi ambacho Binance inaruhusu kwa msimbo wowote",
+    "Bonasi ya ukaribisho ya affiliate: kazi zenye thamani ya hadi 100 USD baada ya usajili, kisha hadi 19,700 USD zaidi katika ngazi saba baada ya uthibitishaji wa utambulisho ndani ya siku 30",
     "Rufaa moja inahusu spot, margin na futures – hakuna haja ya msimbo wa pili",
     "Punguzo la 25% kwenye ada za spot na la 10% kwenye ada za futures za USDⓈ-M unapolipa ada kwa BNB",
     "Msimbo bado unaweza kuunganishwa hadi siku 30 baada ya usajili ikiwa hujaweka pesa wala kufanya biashara",
   ],
   benefitNote:
-    "Bonasi hii ya ukaribisho ni Affiliate-Boosted Welcome Bonus ya Binance. Inahusu tu usajili unaofanywa kupitia kiungo cha Referral Pro cha affiliate aliyeidhinishwa, kama TOPBINANCE (tumekagua tarehe 5 Desemba 2026). Binance hulipa zawadi kama vocha ndani ya Rewards Hub. Kazi zenye thamani ya hadi 19,700 USD hutolewa ndani ya saa 2 baada ya uthibitishaji wa utambulisho, na ni pale tu unapothibitisha ndani ya siku 30 tangu usajili. Kila ngazi inahitaji amana halisi na kiasi cha biashara ndani ya siku 7 hadi 30 – ngazi ya kwanza 100 USD na 3,000 USD, ngazi ya mwisho 20,000 USD na 50,000,000 USD – kwa hiyo watumiaji wapya wengi hufikia ngazi za mwanzo, si kiasi chote. Binance inatoa kazi hizi kwa watumiaji wapya 1,000 wa kwanza wa kila affiliate katika kila kipindi cha siku 30, inaweza kuonyesha kazi tofauti kulingana na mtumiaji na eneo, na inaweza kubadilisha mpango bila taarifa. Pale ambapo mpango wa rufaa hautumiki, kwa mfano katika EEA, bonasi hii haitumiki pia.",
+    "Bonasi hii ya ukaribisho ni Affiliate-Boosted Welcome Bonus ya Binance. Inahusu tu usajili unaofanywa kupitia kiungo cha affiliate aliyeidhinishwa, kama NAKAMOTOS (tumekagua tarehe 5 Desemba 2026; tarehe 17 Desemba 2026 ukurasa wa usajili wa NAKAMOTOS ulionyesha “Up to $19,800 new user bonus”). Binance hulipa zawadi kama vocha ndani ya Rewards Hub. Kazi zenye thamani ya hadi 19,700 USD hutolewa ndani ya saa 2 baada ya uthibitishaji wa utambulisho, na ni pale tu unapothibitisha ndani ya siku 30 tangu usajili. Kila ngazi inahitaji amana halisi na kiasi cha biashara ndani ya siku 7 hadi 30 – ngazi ya kwanza 100 USD na 3,000 USD, ngazi ya mwisho 20,000 USD na 50,000,000 USD – kwa hiyo watumiaji wapya wengi hufikia ngazi za mwanzo, si kiasi chote. Binance inatoa kazi hizi kwa watumiaji wapya 1,000 wa kwanza wa kila affiliate katika kila kipindi cha siku 30, inaweza kuonyesha kazi tofauti kulingana na mtumiaji na eneo, na inaweza kubadilisha mpango bila taarifa. Pale ambapo mpango wa rufaa hautumiki, kwa mfano katika EEA, bonasi hii haitumiki pia.",
   headquarters: "Inaendeshwa kupitia kampuni zenye leseni ya ADGM mjini Abu Dhabi",
   regulation:
     "Inasimamiwa na ADGM FSRA (Abu Dhabi); leseni na usajili mwingine ikiwemo Dubai (VARA), Bahrain, Kazakhstan, Australia na Japani",
@@ -116,7 +110,7 @@ export const binance: ExchangeText = {
   products: ["Spot", "Margin", "Futures za USDⓈ-M na COIN-M", "Options", "Copy trading", "Roboti za biashara", "Earn na Launchpool"],
   tagline: "Ukwasi mkubwa zaidi kwenye derivatives za crypto",
   quickAnswer:
-    "Msimbo wa rufaa wa Binance ni TOPBINANCE. Binance inauomba katika hatua ya mwisho ya usajili; ukitumia kitufe kilicho kwenye ukurasa huu, unajazwa moja kwa moja. Msimbo mmoja unahusu spot, margin na futures. Ikiwa ulisahau kuuweka, Binance inakuruhusu kuunganisha msimbo ndani ya siku 30 baada ya usajili, ilimradi hujaweka pesa wala kufanya biashara. Kupitia msimbo huu wa affiliate, watumiaji wapya wanaweza pia kufungua bonasi ya ukaribisho ya Binance ya hadi 19,800 USD katika vocha: hadi 100 USD baada ya usajili na hadi 19,700 USD katika kazi za kuweka pesa na kufanya biashara baada ya uthibitishaji wa utambulisho.",
+    "Msimbo wa rufaa wa Binance ni NAKAMOTOS. Unakurudishia 20% ya ada zako za biashara – kiwango cha juu zaidi ambacho Binance inaruhusu kwa msimbo wowote – na unafungua bonasi ya ukaribisho ya Binance ya hadi 19,800 USD katika vocha: hadi 100 USD baada ya usajili, na kiasi kinachobaki katika kazi za kuweka pesa na kufanya biashara baada ya uthibitishaji wa utambulisho. Uweke kwenye sehemu ya “Referral ID (Optional)” katika hatua ya mwisho ya usajili; kitufe kilicho kwenye ukurasa huu kinakujazia moja kwa moja. Umesahau kuuweka? Unaweza kuunganisha msimbo huo ndani ya siku 30, kabla ya kuweka pesa au kufanya biashara yoyote. Wakazi wa EEA wameondolewa tangu 1 Julai 2026. Msimbo ulikaguliwa tarehe 17 Desemba 2026. NAKAMOTOS ni msimbo wetu: Binance inatulipa kamisheni, bila gharama yoyote ya ziada kwako.",
   about: [
     "Binance ilianzishwa Julai 2017 na, kwa maelezo yake yenyewe, ndani ya siku 180 ikawa jukwaa kubwa zaidi la crypto (exchange) duniani. Leo inaripoti kuwa na watumiaji waliosajiliwa zaidi ya milioni 320 katika nchi zaidi ya 180, na inaorodhesha sarafu za kidijitali (crypto) zaidi ya 600. Kwenye derivatives ndiyo namba moja bila ubishi: katika tarehe ya takwimu zetu za soko, ilikuwa na open interest (jumla ya mikataba iliyo wazi) kubwa kuliko majukwaa matatu yanayoifuata kwenye orodha ya derivatives ya CoinMarketCap yakijumlishwa. Hili ni muhimu kwa wafanyabiashara, kwa sababu vitabu vya oda vyenye kina humaanisha spread ndogo zaidi na slippage ndogo kwenye oda kubwa.",
     "Kwa akaunti moja unapata biashara ya spot na margin, futures zenye margin ya USDⓈ na zenye margin ya sarafu, options, roboti za biashara (trading bots) na copy trading, pamoja na Earn na Launchpool. Kwenye futures za USDⓈ-M, leverage inafika hadi 150x kwenye mikataba ya perpetual ya BTCUSDT na ETHUSDT kwa nafasi za hadi 300,000 USDT; mikataba yenye margin ya sarafu inafika hadi 125x. Akaunti mpya za futures haziwezi kutumia zaidi ya 20x katika siku 30 za kwanza.",
@@ -147,12 +141,12 @@ export const binance: ExchangeText = {
   firstTrade: {
     heading: "Umeweka amana lakini hujapata marejesho? Fanya muamala wako wa kwanza",
     intro:
-      "Marejesho ya TOPBINANCE hukokotolewa kutoka kwenye ada za biashara unazolipa. Amana yenyewe haitozwi ada, kwa hiyo hakuna kinachorudishwa kabla ya muamala wa kwanza – na watumiaji wapya wengi huishia hapo hapo baada ya kuweka amana.",
+      "Marejesho ya NAKAMOTOS hukokotolewa kutoka kwenye ada za biashara unazolipa. Amana yenyewe haitozwi ada, kwa hiyo hakuna kinachorudishwa kabla ya muamala wa kwanza – na watumiaji wapya wengi huishia hapo hapo baada ya kuweka amana.",
     steps: [
       { title: "Ingia kwenye Spot", text: "Chagua Trade ndani ya app, au Trade → Spot kwenye tovuti, kisha uchague jozi ya biashara, kwa mfano BTC/USDT." },
       { title: "Anza na oda ndogo", text: "Nunua kiasi kidogo kupitia market order, au kupitia limit order inayotozwa ada ya chini ya maker. Kiwango cha chini ambacho Binance inaruhusu kwa jozi hiyo kimeandikwa kwenye fomu ya oda." },
-      { title: "Lipia ada kwa BNB", text: "Ukiwa na BNB kwenye pochi ya Spot na chaguo la kulipa ada kwa BNB likiwa limewashwa, ada ya spot inashuka kwa 25% – marejesho ya TOPBINANCE yanakuja juu ya punguzo hilo." },
-      { title: "Pata marejesho yako", text: "Huingizwa kwa USDC kwenye pochi yako ya Spot; historia ya miamala inaonyesha kila muamala ulikugharimu ada kiasi gani." },
+      { title: "Lipia ada kwa BNB", text: "Ukiwa na BNB kwenye pochi ya Spot na chaguo la kulipa ada kwa BNB likiwa limewashwa, ada ya spot inashuka kwa 25% – marejesho ya NAKAMOTOS yanakuja juu ya punguzo hilo." },
+      { title: "Pata marejesho yako", text: "Binance inaingiza marejesho kwenye akaunti yako baada ya kila muamala uliotozwa ada; historia ya miamala inaonyesha kila muamala ulikugharimu ada kiasi gani." },
       { title: "Angalia kazi za ukaribisho", text: "Fungua Rewards Hub ndani ya app: baadhi ya kazi za wanaoanza ni kazi za biashara zenye muda wa mwisho, hivyo zitazame mara baada ya amana yako ya kwanza." },
     ],
     note: "Tumia kwa biashara pesa ambazo unaweza kumudu kuzipoteza tu. Marejesho hupunguza ada zako, lakini hayakukingi na hasara zinazotokana na mabadiliko ya bei.",
@@ -166,18 +160,18 @@ export const binance: ExchangeText = {
   faqs: [
     {
       topic: "referral",
-      q: "Je, TOPBINANCE ni msimbo wa rufaa wa Binance unaofanya kazi?",
-      a: "Ndiyo. Mnamo 2 Desemba 2026, kiungo binance.com/register?ref=TOPBINANCE kilifungua ukurasa wa usajili wa Binance yenyewe, ambao ulionyesha msimbo TOPBINANCE kando ya fomu ya usajili pamoja na “up to 20% trading fee rebates”.",
+      q: "Je, NAKAMOTOS ni msimbo wa rufaa wa Binance unaofanya kazi?",
+      a: "Ndiyo. Mnamo 17 Desemba 2026, kiungo binance.com/join?ref=NAKAMOTOS kilifungua ukurasa wa usajili wa Binance yenyewe, ambao ulionyesha “Son of Nakamoto (Code: NAKAMOTOS)” kando ya fomu ya usajili pamoja na “Up to 20% trade rebates” na “Up to $19,800 new user bonus”.",
     },
     {
       topic: "referral",
       q: "Tofauti kati ya Binance Referral Pro na Referral Lite ni ipi?",
-      a: "Ni njia mbili tofauti, na mtumiaji mpya anaweza kuwa katika moja tu. Katika Referral Pro, mwalikaji anapata kamisheni kutoka kwenye ada zako za biashara na anaweza kukugawia sehemu yake kama marejesho yanayolipwa kwa USDC. Katika Referral Lite, pande zote mbili hupokea vocha za marejesho ya ada za biashara kwa kukamilisha kazi ndogo za ununuzi wa kwanza na biashara ya kwanza. TOPBINANCE ni msimbo wa Referral Pro, kwa hivyo vocha za Lite hazihusiki.",
+      a: "Ni njia mbili tofauti, na mtumiaji mpya anaweza kuwa katika moja tu. Katika Referral Pro, mwalikaji anapata kamisheni kutoka kwenye ada zako za biashara na anaweza kukugawia sehemu yake kama marejesho. Katika Referral Lite, pande zote mbili hupokea vocha za marejesho ya ada za biashara kwa kukamilisha kazi ndogo za ununuzi wa kwanza na biashara ya kwanza. NAKAMOTOS inagawana ada nawe, kwa hivyo inafanya kazi upande wa Pro na vocha za Lite hazihusiki.",
     },
     {
       topic: "referral",
       q: "Je, kuna msimbo maalum wa rufaa wa Binance Futures?",
-      a: "Binance inaonyesha sehemu ya hiari ya “Futures Referral ID” unapofungua akaunti ya futures. Sehemu hiyo inakubali tu msimbo wa mwalikaji yule yule ambaye ulitumia msimbo au kiungo chake cha Referral Pro kujisajili, kwa hivyo kwa vitendo rufaa moja inahusu spot, margin na futures.",
+      a: "Binance inaonyesha sehemu ya hiari ya “Futures Referral ID” unapofungua akaunti ya futures. Sehemu hiyo inakubali tu msimbo wa mwalikaji yule yule ambaye ulitumia msimbo au kiungo chake kujisajili – ukiwa na NAKAMOTOS, huo ni NAKAMOTOS tena – kwa hivyo rufaa moja inahusu spot, margin na futures.",
     },
     {
       topic: "referral",
@@ -217,7 +211,7 @@ export const binance: ExchangeText = {
     {
       topic: "bonus",
       q: "Bonasi ya ukaribisho ya Binance kwa watumiaji wapya ni ipi?",
-      a: "Ukiwa na msimbo wa affiliate kama TOPBINANCE, ni Affiliate-Boosted Welcome Bonus ya Binance, yenye thamani ya hadi 19,800 USD katika vocha. Kazi zenye thamani ya hadi 100 USD huonekana baada ya usajili. Ndani ya saa 2 baada ya uthibitishaji wa utambulisho, Binance huongeza ngazi saba zenye thamani ya hadi 19,700 USD; kila moja inahitaji amana halisi na kiasi cha biashara ndani ya siku 7 hadi 30, kuanzia 100 USD na 3,000 USD katika ngazi ya kwanza hadi 20,000 USD na 50,000,000 USD katika ya mwisho. Thibitisha ndani ya siku 30 tangu usajili, la sivyo sehemu ya pili haitolewi.",
+      a: "Ukiwa na msimbo wa affiliate kama NAKAMOTOS, ni Affiliate-Boosted Welcome Bonus ya Binance, yenye thamani ya hadi 19,800 USD katika vocha. Kazi zenye thamani ya hadi 100 USD huonekana baada ya usajili. Ndani ya saa 2 baada ya uthibitishaji wa utambulisho, Binance huongeza ngazi saba zenye thamani ya hadi 19,700 USD; kila moja inahitaji amana halisi na kiasi cha biashara ndani ya siku 7 hadi 30, kuanzia 100 USD na 3,000 USD katika ngazi ya kwanza hadi 20,000 USD na 50,000,000 USD katika ya mwisho. Thibitisha ndani ya siku 30 tangu usajili, la sivyo sehemu ya pili haitolewi.",
     },
     {
       topic: "bonus",
@@ -258,6 +252,21 @@ export const binance: ExchangeText = {
       topic: "safety",
       q: "Jinsi ya kukagua uthibitisho wa akiba wa Binance?",
       a: "Binance inachapisha uwiano wake wa akiba kwenye ukurasa wake wa uthibitisho wa akiba (proof of reserves) na inatumia Merkle tree pamoja na zk-SNARKs. Watumiaji walioingia kwenye akaunti wanaweza kuthibitisha chini ya Wallet → Verification kwamba salio lao wenyewe limejumuishwa.",
+    },
+    {
+      topic: "referral",
+      q: "Je, NAKAMOTOS ndio msimbo bora wa rufaa wa Binance?",
+      a: "Hakuna msimbo unaoweza kuushinda mwingine kwenye marejesho ya ada, kwa sababu Binance inaweka kikomo cha 20% kwa kila msimbo. Misimbo inatofautiana tu katika sehemu ambayo mmiliki anarudisha na kama ina ofa ya ukaribisho ya affiliate. NAKAMOTOS imewekwa kwenye 20%, kiwango cha juu kabisa, na ina bonasi ya ukaribisho ya hadi 19,800 USD; msimbo wowote wenye mipangilio hiyo hiyo unatoa matokeo yale yale. Fungua ukurasa wa usajili wa msimbo na usome unachoonyesha kabla ya kujisajili.",
+    },
+    {
+      topic: "referral",
+      q: "Marejesho ya juu zaidi ya rufaa ya Binance ni kiasi gani?",
+      a: "20% ya ada zako za biashara. Binance hairuhusu mwalikaji yeyote kurudisha zaidi, kwa hiyo ukurasa unaoahidi marejesho makubwa zaidi ya Binance si sahihi. NAKAMOTOS inatoa 20% kamili; ukurasa wa usajili wa Binance kwa msimbo huu unaonyesha “Up to 20% trade rebates”.",
+    },
+    {
+      topic: "referral",
+      q: "Je, NAKAMOTOS ni msimbo rasmi wa rufaa wa Binance?",
+      a: "NAKAMOTOS ni msimbo halisi wa affiliate wa Binance: ukurasa wa usajili wa Binance yenyewe unamtaja mmiliki wake, “Son of Nakamoto (Code: NAKAMOTOS)”. Tovuti hii ni huru na haiendeshwi na Binance. NAKAMOTOS ni msimbo wetu, kwa hivyo Binance inatulipa kamisheni kutokana na ada zako za biashara, bila gharama yoyote ya ziada kwako.",
     },
   ],
 };

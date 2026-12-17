@@ -7,15 +7,15 @@ export const binance: ExchangeText = {
     apply:
       "가입 마지막 단계의 “Referral ID (Optional)” 입력란에 직접 입력하거나, 코드가 자동으로 입력되는 이 페이지의 가입 링크를 이용하세요.",
     whereToEnter:
-      "Binance는 웹사이트와 앱 모두에서 가입 마지막 단계, 즉 이메일 주소나 전화번호를 인증하고 비밀번호를 설정한 다음에 레퍼럴 코드를 묻습니다. 레퍼럴 링크로 들어왔다면 Binance가 코드를 자동으로 채우고 그 옆에 녹색 체크 표시와 함께 “Linked”를 보여 줍니다. 그렇지 않다면 “Referral ID (Optional)” 입력란에 TOPBINANCE를 직접 입력하세요. 이 단계는 선택 사항이어서 건너뛸 수도 있습니다.",
+      "Binance는 웹사이트와 앱 모두에서 가입 마지막 단계, 즉 이메일 주소나 전화번호를 인증하고 비밀번호를 설정한 다음에 레퍼럴 코드를 묻습니다. 레퍼럴 링크로 들어왔다면 Binance가 코드를 자동으로 채우고 그 옆에 녹색 체크 표시와 함께 “Linked”를 보여 줍니다. 그렇지 않다면 “Referral ID (Optional)” 입력란에 NAKAMOTOS를 직접 입력하세요. 이 단계는 선택 사항이어서 건너뛸 수도 있습니다.",
     afterSignupShort: "예 – 30일 이내, 입금·거래 전",
     afterSignup:
       "예, 단 조건이 있습니다. Binance는 레퍼럴 연결 페이지(binance.com/en/activity/referral/bind-ref)에서 빠뜨린 레퍼럴 코드를 연결할 수 있게 해 줍니다. 그러려면 계정을 만든 지 30일이 지나지 않았고, 입금이나 거래 내역이 없으며, 아직 레퍼럴이 연결되지 않은 메인 계정이어야 합니다. 또한 본인 인증 정보가 최근 180일 동안 다른 계정에 사용된 적이 없고, 계정이 자전거래로 표시되어 있지 않아야 합니다. Binance는 레퍼럴이 한번 연결되면 변경하거나 삭제할 수 없다고 밝히고 있습니다.",
     inviteeReward:
-      "TOPBINANCE는 Binance Referral Pro 코드입니다. Pro 모드에서는 초대받은 사용자가 자신이 낸 거래 수수료의 일부를 USDC로 돌려받습니다. TOPBINANCE의 경우 그 비율은 현물 수수료의 20%, 선물 수수료의 10%이며, 이 코드의 Binance 가입 페이지에는 “up to 20% trading fee rebates”라고 표시됩니다. 여기에 더해 TOPBINANCE는 Binance의 Affiliate-Boosted Welcome Bonus가 적용되는 제휴 코드입니다. 가입 직후 최대 100 USD 상당의 미션이 주어지고, 본인 인증을 마치면 입금·거래 조건이 붙은 일곱 단계에서 최대 19,700 USD를 더 받을 수 있어 바우처로 모두 합쳐 최대 19,800 USD입니다.",
+      "NAKAMOTOS는 거래 수수료의 20%를 돌려주며, 이는 Binance가 모든 코드에 허용하는 최대치입니다. 2026년 12월 17일 이 코드의 Binance 가입 페이지에는 “Son of Nakamoto (Code: NAKAMOTOS)”와 함께 “Up to 20% trade rebates”가 표시되었습니다. Binance는 수수료가 부과된 거래가 끝날 때마다 페이백을 계정으로 돌려줍니다. 여기에 더해 NAKAMOTOS는 Binance의 Affiliate-Boosted Welcome Bonus가 적용되는 제휴 코드입니다. 가입 직후 최대 100 USD 상당의 미션이 주어지고, 30일 이내에 본인 인증을 마치면 입금·거래 조건이 붙은 일곱 단계에서 최대 19,700 USD를 더 받을 수 있어 바우처로 모두 합쳐 최대 19,800 USD입니다.",
     guide: [
-      "Binance는 두 가지 레퍼럴 모드를 운영하며, 신규 사용자는 그중 하나에만 속할 수 있습니다. 이 페이지의 링크처럼 binance.com/register?ref=… 형식의 링크는 Referral Pro에 해당합니다. 추천인은 초대한 사용자의 거래 수수료에서 커미션을 받고, 그 일부를 USDC 페이백으로 돌려줄 수 있습니다. 다른 모드인 Referral Lite는 소액의 첫 구매와 첫 거래에 거래 수수료 페이백 바우처를 주는 방식인데, Pro 코드로 가입하면 Binance가 이 바우처를 지급하지 않습니다.",
-      "Pro 레퍼럴 하나로 현물(Spot), 마진(Margin), 선물(Futures)에 모두 적용됩니다. 나중에 선물 계정을 열면 Binance는 선택 사항인 두 번째 입력란 “Futures Referral ID”를 보여 줍니다. 이 입력란에는 메인 계정을 초대한 추천인과 같은 추천인의 코드만 입력할 수 있으므로, 서로 다른 두 추천인을 함께 쓸 수는 없습니다.",
+      "Binance는 두 가지 레퍼럴 모드를 운영하며, 신규 사용자는 그중 하나에만 속할 수 있습니다. 이 페이지의 링크인 binance.com/join?ref=NAKAMOTOS 같은 수수료 공유 링크는 Pro 쪽에서 작동합니다. 추천인은 초대한 사용자의 거래 수수료에서 커미션을 받고, 그 일부를 페이백으로 돌려줍니다. 다른 모드인 Referral Lite는 소액의 첫 구매와 첫 거래에 거래 수수료 페이백 바우처를 주는 방식인데, NAKAMOTOS 같은 수수료 공유 코드로 가입하면 Binance가 이 바우처를 지급하지 않습니다.",
+      "레퍼럴 하나로 현물(Spot), 마진(Margin), 선물(Futures)에 모두 적용됩니다. 나중에 선물 계정을 열면 Binance는 선택 사항인 두 번째 입력란 “Futures Referral ID”를 보여 줍니다. 이 입력란에는 메인 계정을 초대한 추천인과 같은 추천인의 코드만 입력할 수 있습니다. NAKAMOTOS로 가입했다면 NAKAMOTOS를 다시 입력하거나 입력란을 비워 두세요.",
       "거주 국가도 중요합니다. 2026년 7월 1일부터 EEA(유럽경제지역) 국가에 등록된 사용자는 어떤 자격으로도 Binance 레퍼럴 프로그램에 참여할 수 없으며, Binance 레퍼럴 약관에는 영국, 싱가포르, 일본, 튀르키예, 홍콩, 이스라엘에 대한 제한도 명시되어 있습니다. Binance가 서비스를 제공하는 국가에서는 여전히 계정을 만들 수 있지만, 이 경우 레퍼럴은 효력이 없습니다.",
     ],
   },
@@ -24,7 +24,7 @@ export const binance: ExchangeText = {
     steps: [
       {
         title: "Binance 가입 페이지 열기",
-        text: "이 페이지의 가입 버튼을 이용하세요. 레퍼럴이 적용된 상태로 accounts.binance.com이 열리며, Binance가 가입 양식 옆에 TOPBINANCE 코드를 표시합니다.",
+        text: "이 페이지의 가입 버튼을 이용하세요. 레퍼럴이 적용된 상태로 Binance 가입 페이지가 열리며, Binance가 가입 양식 옆에 “Son of Nakamoto (Code: NAKAMOTOS)”를 표시합니다.",
       },
       {
         title: "이메일 주소 또는 전화번호 입력하기",
@@ -40,7 +40,7 @@ export const binance: ExchangeText = {
       },
       {
         title: "레퍼럴 코드 확인하기",
-        text: "마지막 단계에서는 Referral ID가 이미 입력되어 있고, 녹색 체크 표시와 “Linked”가 함께 보여야 합니다. 입력란이 비어 있다면 TOPBINANCE를 입력하세요. 레퍼럴을 원하지 않는다면 건너뛰어도 됩니다.",
+        text: "마지막 단계에서는 Referral ID가 이미 입력되어 있고, 녹색 체크 표시와 “Linked”가 함께 보여야 합니다. 입력란이 비어 있다면 NAKAMOTOS를 입력하세요. 레퍼럴을 원하지 않는다면 건너뛰어도 됩니다.",
       },
       {
         title: "본인 인증하기",
@@ -86,25 +86,19 @@ export const binance: ExchangeText = {
     "Binance: SAFU 기금",
     "Binance: 회사 소개",
   ],
-  guides: {
-    heading: "X와 YouTube 가이드",
-    intro:
-      "같은 주제를 X와 YouTube에서도 다룹니다:",
-    linkLabel: "Binance 레퍼럴 코드 FAQ",
-    featuredLead: "Binance Square의 전체 가이드:",
-  },
   feeDiscount: "",
   referralCovers: ["현물", "마진", "선물"],
-  bonusHeadline: "최대 19,800 USD 웰컴 보너스",
-  titleOffer: "최대 $19,800",
+  bonusHeadline: "20% 수수료 페이백과 최대 19,800 USD 웰컴 보너스",
+  titleOffer: "20% 페이백, 최대 $19,800",
   benefits: [
-    "제휴 웰컴 보너스: 가입 후 최대 100 USD 상당의 미션, 본인 인증 후 일곱 단계에서 최대 19,700 USD 추가",
+    "거래 수수료의 20% 페이백 – Binance가 모든 코드에 허용하는 최대치",
+    "제휴 웰컴 보너스: 가입 후 최대 100 USD 상당의 미션, 30일 이내 본인 인증 후 일곱 단계에서 최대 19,700 USD 추가",
     "레퍼럴 하나로 현물, 마진, 선물에 모두 적용 – 두 번째 코드 불필요",
     "수수료를 BNB로 내면 현물 수수료 25%, USDⓈ-M 선물 수수료 10% 할인",
     "입금이나 거래를 하지 않았다면 가입 후 30일까지 코드 연결 가능",
   ],
   benefitNote:
-    "웰컴 보너스는 Binance의 Affiliate-Boosted Welcome Bonus입니다. TOPBINANCE처럼 승인된 제휴 파트너의 Referral Pro 링크로 가입한 경우에만 적용됩니다(2026년 12월 5일 확인). Binance는 보상을 Rewards Hub의 바우처로 지급합니다. 최대 19,700 USD 상당의 미션은 본인 인증 후 2시간 이내에 배정되며, 가입 후 30일 이내에 인증을 마친 경우에만 주어집니다. 단계마다 7~30일 안에 순입금과 거래량 조건을 채워야 합니다. 첫 단계는 100 USD와 3,000 USD, 마지막 단계는 20,000 USD와 50,000,000 USD이므로, 대부분의 신규 사용자는 전체 금액이 아니라 앞쪽 단계까지만 달성합니다. Binance는 이 미션을 제휴 파트너별로 30일마다 선착순 신규 사용자 1,000명에게만 제공하고, 사용자와 지역에 따라 다른 미션을 보여 줄 수 있으며, 예고 없이 프로그램을 변경할 수 있습니다. EEA처럼 레퍼럴 프로그램이 적용되지 않는 지역에서는 이 보너스도 적용되지 않습니다.",
+    "웰컴 보너스는 Binance의 Affiliate-Boosted Welcome Bonus입니다. NAKAMOTOS처럼 승인된 제휴 파트너의 링크로 가입한 경우에만 적용됩니다(2026년 12월 5일 확인, 2026년 12월 17일에는 NAKAMOTOS 가입 페이지에 “Up to $19,800 new user bonus” 표시). Binance는 보상을 Rewards Hub의 바우처로 지급합니다. 최대 19,700 USD 상당의 미션은 본인 인증 후 2시간 이내에 배정되며, 가입 후 30일 이내에 인증을 마친 경우에만 주어집니다. 단계마다 7~30일 안에 순입금과 거래량 조건을 채워야 합니다. 첫 단계는 100 USD와 3,000 USD, 마지막 단계는 20,000 USD와 50,000,000 USD이므로, 대부분의 신규 사용자는 전체 금액이 아니라 앞쪽 단계까지만 달성합니다. Binance는 이 미션을 제휴 파트너별로 30일마다 선착순 신규 사용자 1,000명에게만 제공하고, 사용자와 지역에 따라 다른 미션을 보여 줄 수 있으며, 예고 없이 프로그램을 변경할 수 있습니다. EEA처럼 레퍼럴 프로그램이 적용되지 않는 지역에서는 이 보너스도 적용되지 않습니다.",
   headquarters: "아부다비의 ADGM 인가 법인을 통해 운영",
   regulation: "ADGM FSRA(아부다비) 규제 대상, 그 밖에 두바이(VARA), 바레인, 카자흐스탄, 호주, 일본 등에서 라이선스 및 등록 보유",
   users: "등록 사용자 3억 2,000만 명 이상 (Binance 발표)",
@@ -114,7 +108,7 @@ export const binance: ExchangeText = {
   products: ["현물", "마진", "USDⓈ-M·COIN-M 선물", "옵션", "카피 트레이딩", "트레이딩 봇", "Earn·Launchpool"],
   tagline: "암호화폐 파생상품에서 가장 깊은 유동성",
   quickAnswer:
-    "Binance(바이낸스) 레퍼럴 코드(추천인 코드)는 TOPBINANCE입니다. Binance는 가입 마지막 단계에서 이 코드를 묻는데, 이 페이지의 버튼으로 가입하면 자동으로 입력됩니다. 코드 하나로 현물(Spot), 마진(Margin), 선물(Futures)에 모두 적용됩니다. 입력을 깜빡했더라도 입금이나 거래를 하지 않았다면 가입 후 30일 이내에 코드를 연결할 수 있습니다. 이 제휴 코드로 가입한 신규 사용자는 Binance 웰컴 보너스도 바우처로 최대 19,800 USD까지 받을 수 있습니다. 가입 후 최대 100 USD, 본인 인증 후 입금·거래 미션으로 최대 19,700 USD입니다.",
+    "Binance(바이낸스) 레퍼럴 코드(추천인 코드)는 NAKAMOTOS입니다. 거래 수수료의 20%를 돌려주며, 이는 Binance가 모든 코드에 허용하는 최대치입니다. 또한 최대 19,800 USD 상당의 Binance 웰컴 보너스를 바우처로 받을 수 있습니다. 가입 후 최대 100 USD, 나머지는 본인 인증 후 입금·거래 미션으로 받습니다. 가입 마지막 단계의 “Referral ID (Optional)” 입력란에 입력하세요. 이 페이지의 버튼을 이용하면 자동으로 입력됩니다. 입력을 깜빡했나요? 입금이나 거래 전이라면 30일 이내에 연결할 수 있습니다. EEA 거주자는 2026년 7월 1일부터 레퍼럴 프로그램에서 제외됩니다. 이 코드는 2026년 12월 17일에 확인했습니다. NAKAMOTOS는 저희 코드입니다. Binance가 저희에게 커미션을 지급하며, 이용자가 부담하는 추가 비용은 없습니다.",
   about: [
     "Binance는 2017년 7월에 출범했고, 자체 발표에 따르면 180일 만에 세계 최대 암호화폐 거래소가 되었습니다. 현재 180개국 이상에서 3억 2,000만 명이 넘는 등록 사용자를 보유하고 있다고 밝히며, 600종이 넘는 암호화폐를 상장하고 있습니다. 파생상품 분야에서는 단연 선두입니다. 이 사이트의 시장 데이터 기준일에 Binance의 미결제약정은 CoinMarketCap 파생상품 순위에서 그다음 세 거래소를 합친 것보다 많았습니다. 트레이더에게 이 점은 중요합니다. 호가창이 두꺼울수록 스프레드가 좁아지고 대량 주문의 슬리피지가 줄어들기 때문입니다.",
     "한 번의 로그인으로 현물·마진 거래, USDⓈ 마진 선물과 코인 마진 선물, 옵션, 트레이딩 봇, 카피 트레이딩은 물론 Earn과 Launchpool까지 이용할 수 있습니다. USDⓈ-M 선물의 레버리지는 BTCUSDT·ETHUSDT 무기한 선물에서 포지션 규모 30만 USDT까지 최대 150배이며, 코인 마진 계약은 최대 125배입니다. 신규 선물 계정은 첫 30일 동안 20배를 넘는 레버리지를 쓸 수 없습니다.",
@@ -141,12 +135,12 @@ export const binance: ExchangeText = {
   firstTrade: {
     heading: "입금했는데 페이백이 없나요? 첫 거래를 하세요",
     intro:
-      "TOPBINANCE 페이백은 사용자가 내는 거래 수수료의 일부입니다. 입금만으로는 수수료가 발생하지 않으므로 첫 거래 전까지는 돌려받을 것이 없으며, 많은 신규 사용자가 입금한 직후에 멈춥니다.",
+      "NAKAMOTOS 페이백은 사용자가 내는 거래 수수료의 일부입니다. 입금만으로는 수수료가 발생하지 않으므로 첫 거래 전까지는 돌려받을 것이 없으며, 많은 신규 사용자가 입금한 직후에 멈춥니다.",
     steps: [
       { title: "현물 거래 열기", text: "앱에서는 Trade를 누르고, 웹사이트에서는 Trade → Spot을 연 다음 BTC/USDT 같은 거래쌍을 고르세요." },
       { title: "소액 주문 넣기", text: "시장가 주문으로 소액을 매수하거나, 더 낮은 메이커 수수료가 적용되는 지정가 주문을 이용하세요. 해당 거래쌍에서 Binance가 허용하는 최소 금액은 주문 창에 표시됩니다." },
-      { title: "수수료를 BNB로 내기", text: "Spot 지갑에 BNB가 있고 BNB 수수료 결제를 켜 두면 현물 수수료가 25% 낮아지며, TOPBINANCE 페이백은 그 위에 추가로 적용됩니다." },
-      { title: "페이백 확인하기", text: "Binance는 페이백을 USDC로 Spot 지갑에 지급합니다. 거래마다 낸 수수료는 거래 내역에서 확인할 수 있습니다." },
+      { title: "수수료를 BNB로 내기", text: "Spot 지갑에 BNB가 있고 BNB 수수료 결제를 켜 두면 현물 수수료가 25% 낮아지며, NAKAMOTOS 페이백은 그 위에 추가로 적용됩니다." },
+      { title: "페이백 확인하기", text: "Binance는 수수료가 부과된 거래가 끝날 때마다 페이백을 계정으로 돌려줍니다. 거래마다 낸 수수료는 거래 내역에서 확인할 수 있습니다." },
       { title: "웰컴 미션 확인하기", text: "앱에서 Rewards Hub를 여세요. 초보자 미션 가운데 여러 개가 기한이 있는 거래 미션이므로, 첫 입금 직후 바로 확인하세요." },
     ],
     note: "잃어도 감당할 수 있는 돈으로만 거래하세요. 페이백은 수수료를 줄여 줄 뿐, 가격 변동에 따른 손실을 막아 주지는 않습니다.",
@@ -160,18 +154,18 @@ export const binance: ExchangeText = {
   faqs: [
     {
       topic: "referral",
-      q: "TOPBINANCE는 유효한 Binance 추천인 코드인가요?",
-      a: "예. 2026년 12월 2일에 binance.com/register?ref=TOPBINANCE 링크를 열자 Binance 자체 가입 페이지가 열렸고, 가입 양식 옆에 TOPBINANCE 코드가 “up to 20% trading fee rebates”와 함께 표시되었습니다.",
+      q: "NAKAMOTOS는 유효한 Binance 추천인 코드인가요?",
+      a: "예. 2026년 12월 17일에 binance.com/join?ref=NAKAMOTOS 링크를 열자 Binance 자체 가입 페이지가 열렸고, 가입 양식 옆에 “Son of Nakamoto (Code: NAKAMOTOS)”가 “Up to 20% trade rebates”, “Up to $19,800 new user bonus”와 함께 표시되었습니다.",
     },
     {
       topic: "referral",
       q: "Binance Referral Pro와 Referral Lite는 무엇이 다른가요?",
-      a: "서로 다른 두 가지 모드이며, 신규 사용자는 둘 중 하나에만 속할 수 있습니다. Referral Pro에서는 추천인이 초대한 사용자의 거래 수수료에서 커미션을 받고, 그 일부를 USDC 페이백으로 나눠 줄 수 있습니다. Referral Lite에서는 소액의 첫 구매와 첫 거래 미션을 완료하면 양쪽 모두 거래 수수료 페이백 바우처를 받습니다. TOPBINANCE는 Referral Pro 코드이므로 Lite 바우처는 적용되지 않습니다.",
+      a: "서로 다른 두 가지 모드이며, 신규 사용자는 둘 중 하나에만 속할 수 있습니다. Referral Pro에서는 추천인이 초대한 사용자의 거래 수수료에서 커미션을 받고, 그 일부를 페이백으로 나눠 줄 수 있습니다. Referral Lite에서는 소액의 첫 구매와 첫 거래 미션을 완료하면 양쪽 모두 거래 수수료 페이백 바우처를 받습니다. NAKAMOTOS는 수수료를 사용자와 나누므로 Pro 쪽에서 작동하며, Lite 바우처는 적용되지 않습니다.",
     },
     {
       topic: "referral",
       q: "Binance 선물(Futures) 레퍼럴 코드는 따로 있나요?",
-      a: "선물 계정을 열 때 Binance는 선택 사항인 “Futures Referral ID” 입력란을 보여 줍니다. 여기에는 가입할 때 사용한 Referral Pro 코드나 링크의 추천인과 같은 추천인의 코드만 입력할 수 있으므로, 사실상 레퍼럴 하나로 현물, 마진, 선물에 모두 적용됩니다.",
+      a: "선물 계정을 열 때 Binance는 선택 사항인 “Futures Referral ID” 입력란을 보여 줍니다. 여기에는 가입할 때 사용한 코드나 링크의 추천인과 같은 추천인의 코드만 입력할 수 있으므로(NAKAMOTOS로 가입했다면 다시 NAKAMOTOS), 레퍼럴 하나로 현물, 마진, 선물에 모두 적용됩니다.",
     },
     {
       topic: "referral",
@@ -211,7 +205,7 @@ export const binance: ExchangeText = {
     {
       topic: "bonus",
       q: "Binance 신규 사용자 웰컴 보너스는 무엇인가요?",
-      a: "TOPBINANCE 같은 제휴 코드로 가입하면 Binance의 Affiliate-Boosted Welcome Bonus가 적용되며, 바우처로 최대 19,800 USD 상당입니다. 가입하면 최대 100 USD 상당의 미션이 나타납니다. 본인 인증 후 2시간 이내에 Binance가 최대 19,700 USD 상당의 일곱 단계를 추가하는데, 단계마다 7~30일 안에 순입금과 거래량 조건을 채워야 하며 첫 단계는 100 USD와 3,000 USD, 마지막 단계는 20,000 USD와 50,000,000 USD입니다. 가입 후 30일 이내에 본인 인증을 마치지 않으면 두 번째 부분은 배정되지 않습니다.",
+      a: "NAKAMOTOS 같은 제휴 코드로 가입하면 Binance의 Affiliate-Boosted Welcome Bonus가 적용되며, 바우처로 최대 19,800 USD 상당입니다. 가입하면 최대 100 USD 상당의 미션이 나타납니다. 본인 인증 후 2시간 이내에 Binance가 최대 19,700 USD 상당의 일곱 단계를 추가하는데, 단계마다 7~30일 안에 순입금과 거래량 조건을 채워야 하며 첫 단계는 100 USD와 3,000 USD, 마지막 단계는 20,000 USD와 50,000,000 USD입니다. 가입 후 30일 이내에 본인 인증을 마치지 않으면 두 번째 부분은 배정되지 않습니다.",
     },
     {
       topic: "bonus",
@@ -252,6 +246,21 @@ export const binance: ExchangeText = {
       topic: "safety",
       q: "Binance 준비금 증명은 어떻게 확인하나요?",
       a: "Binance는 준비금 증명 페이지에 준비금 비율을 공개하며, 머클 트리와 zk-SNARKs를 함께 사용합니다. 로그인한 사용자는 Wallet → Verification에서 자신의 잔고가 포함되어 있는지 확인할 수 있습니다.",
+    },
+    {
+      topic: "referral",
+      q: "NAKAMOTOS가 최고의 Binance 추천인 코드인가요?",
+      a: "수수료 페이백에서는 어떤 코드도 다른 코드보다 나을 수 없습니다. Binance가 모든 코드의 페이백을 20%로 제한하기 때문입니다. 코드마다 다른 점은 코드 소유자가 돌려주는 몫과 제휴 웰컴 혜택이 붙어 있는지 여부뿐입니다. NAKAMOTOS는 최대치인 20%로 설정되어 있고 최대 19,800 USD의 웰컴 보너스가 붙어 있으며, 같은 설정의 코드라면 어떤 코드든 결과는 같습니다. 가입하기 전에 코드의 가입 페이지를 열어 무엇이 표시되는지 확인하세요.",
+    },
+    {
+      topic: "referral",
+      q: "Binance 레퍼럴 페이백은 최대 얼마인가요?",
+      a: "거래 수수료의 20%입니다. Binance는 어떤 추천인도 그보다 많이 돌려줄 수 없게 하므로, 그보다 높은 Binance 페이백을 약속하는 페이지는 잘못된 것입니다. NAKAMOTOS는 20%를 모두 돌려주며, 이 코드의 Binance 가입 페이지에는 “Up to 20% trade rebates”가 표시됩니다.",
+    },
+    {
+      topic: "referral",
+      q: "NAKAMOTOS는 Binance 공식 추천인 코드인가요?",
+      a: "NAKAMOTOS는 실제 Binance 제휴 코드입니다. Binance 자체 가입 페이지에 코드 소유자가 “Son of Nakamoto (Code: NAKAMOTOS)”로 표시됩니다. 이 웹사이트는 독립적으로 운영되며 Binance가 운영하지 않습니다. NAKAMOTOS는 저희 코드이므로 Binance가 이용자의 거래 수수료에 대해 저희에게 커미션을 지급하며, 이용자가 부담하는 추가 비용은 없습니다.",
     },
   ],
 };

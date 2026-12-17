@@ -6,7 +6,7 @@ import { homePath, languageAlternates, localeInfo, pagePath } from "@/i18n/confi
 import type { Locale } from "@/i18n/config";
 import { pageTexts } from "@/i18n/pages";
 import type { TextContext, TextSection } from "@/i18n/pages";
-import { absoluteUrl, breadcrumbLd, graph, organizationLd, prettyDate, translationOfLd } from "@/lib/seo";
+import { absoluteUrl, breadcrumbLd, graph, organizationLd, prettyDate, shareImages, translationOfLd } from "@/lib/seo";
 import { JsonLd } from "./JsonLd";
 import { LegalLayout } from "./LegalLayout";
 
@@ -31,10 +31,19 @@ type Content = {
 
 export function textPageMetadata(page: TextPageKey, locale: Locale): Metadata {
   const t: Content = pageTexts(locale)[page];
+  const path = pagePath(page, locale);
   return {
     title: t.title,
     description: t.description,
-    alternates: { canonical: pagePath(page, locale), languages: languageAlternates((l) => pagePath(page, l)) },
+    alternates: { canonical: path, languages: languageAlternates((l) => pagePath(page, l)) },
+    // Without this, og:url is the language home inherited from the layout (`rootMetadata`), not this page.
+    openGraph: {
+      type: "website",
+      title: t.title,
+      description: t.description,
+      url: path,
+      ...(locale === "en" ? { images: shareImages() } : { locale: localeInfo[locale].ogLocale }),
+    },
     ...(page === "imprint" ? { robots: { index: true, follow: true } } : {}),
   };
 }
