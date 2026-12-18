@@ -91,6 +91,10 @@ export const binance: ExchangeText = {
   referralCovers: ["Spot", "Margin", "Futures"],
   bonusHeadline: "20% फीस रिबेट और 19,800 USD तक का वेलकम बोनस",
   titleOffer: "20% रिबेट, $19,800 तक",
+  codePage: {
+    top: ["binance.com पर भी: ", "Binance रेफरल कोड", " NAKAMOTOS का पेज।"],
+    inText: ["रिबेट और वेलकम बोनस का सार ", "binance.com के NAKAMOTOS पेज", " पर भी है, जहाँ साइन-अप बटन कोड अपने-आप भर देता है।"],
+  },
   benefits: [
     "आपकी ट्रेडिंग फीस का 20% वापस – किसी भी कोड के लिए Binance की अधिकतम सीमा",
     "एफ़िलिएट वेलकम बोनस: रजिस्ट्रेशन के बाद 100 USD तक के टास्क, फिर 30 दिनों के अंदर पहचान वेरिफ़िकेशन के बाद सात टियर में 19,700 USD तक और",

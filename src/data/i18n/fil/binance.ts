@@ -91,6 +91,10 @@ export const binance: ExchangeText = {
   referralCovers: ["Spot", "Margin", "Futures"],
   bonusHeadline: "20% fee rebate at hanggang 19,800 USD na welcome bonus",
   titleOffer: "20% Rebate, Max $19,800",
+  codePage: {
+    top: ["Nasa binance.com din: ang page ng ", "Binance referral code", " NAKAMOTOS."],
+    inText: ["Buod din ng rebate at welcome bonus ang ", "NAKAMOTOS page sa binance.com", ", na may sign-up button na kusang naglalagay ng code."],
+  },
   benefits: [
     "20% ng trading fees mo ang ibinabalik – ang pinakamataas na pinapayagan ng Binance para sa anumang code",
     "Affiliate welcome bonus: mga task na hanggang 100 USD pagkatapos ng registration, at hanggang 19,700 USD pa sa pitong tier pagkatapos ng identity verification sa loob ng 30 araw",

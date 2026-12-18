@@ -91,6 +91,10 @@ export const binance: ExchangeText = {
   referralCovers: ["Spot", "Margen", "Futuros"],
   bonusHeadline: "Reembolso del 20% en comisiones más bono de bienvenida de hasta 19,800 USD",
   titleOffer: "20% y hasta $19,800",
+  codePage: {
+    top: ["También en binance.com: la página del ", "código de referido de Binance", " NAKAMOTOS."],
+    inText: ["El reembolso y el bono de bienvenida también están resumidos en la ", "página de NAKAMOTOS en binance.com", ", con un botón de registro que ya incluye el código."],
+  },
   benefits: [
     "20% de tus comisiones de trading de vuelta – lo máximo que Binance permite para cualquier código",
     "Bono de bienvenida de afiliado: tareas por valor de hasta 100 USD tras el registro y después hasta 19,700 USD más en siete niveles tras la verificación de identidad en un plazo de 30 días",

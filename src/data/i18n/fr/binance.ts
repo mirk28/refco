@@ -91,6 +91,10 @@ export const binance: ExchangeText = {
   referralCovers: ["Spot", "Marge", "Futures"],
   bonusHeadline: "20 % de remise sur les frais et bonus de bienvenue jusqu'à 19 800 USD",
   titleOffer: "20 % et jusqu'à 19 800 $",
+  codePage: {
+    top: ["Aussi sur binance.com : la page du ", "code de parrainage Binance", " NAKAMOTOS."],
+    inText: ["La remise et le bonus de bienvenue sont aussi résumés sur la ", "page NAKAMOTOS de binance.com", ", avec un bouton d'inscription qui remplit déjà le code."],
+  },
   benefits: [
     "20 % de vos frais de trading remboursés – le maximum que Binance autorise, quel que soit le code",
     "Bonus de bienvenue affilié : des tâches d'une valeur maximale de 100 USD après l'inscription, puis jusqu'à 19 700 USD de plus en sept paliers après la vérification d'identité dans les 30 jours",

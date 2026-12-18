@@ -31,7 +31,7 @@ export function GET() {
     "## Exchange referral code pages",
     ...exchanges.map(
       (e) =>
-        `- [${e.name} referral code](${absoluteUrl(exchangePath(e.slug))}): The ${e.name} referral code is ${e.referralCode}. New-user offer: ${e.feeDiscount || e.bonusHeadline}. Where the code goes: ${e.referral.whereShort}. Can it be added after sign-up: ${e.referral.afterSignupShort}. One referral covers ${e.referralCovers.join(", ")}. Identity verification: ${e.signup.kycShort}. Spot fees ${e.spotFees.maker} maker / ${e.spotFees.taker} taker, futures fees ${e.futuresFees.maker} maker / ${e.futuresFees.taker} taker (standard tier). Max leverage: ${e.maxLeverage}. Founded ${e.founded}.`,
+        `- [${e.name} referral code](${absoluteUrl(exchangePath(e.slug))}): The ${e.name} referral code is ${e.referralCode}. New-user offer: ${e.feeDiscount || e.bonusHeadline}. Where the code goes: ${e.referral.whereShort}. Can it be added after sign-up: ${e.referral.afterSignupShort}. One referral covers ${e.referralCovers.join(", ")}. Identity verification: ${e.signup.kycShort}. Spot fees ${e.spotFees.maker} maker / ${e.spotFees.taker} taker, futures fees ${e.futuresFees.maker} maker / ${e.futuresFees.taker} taker (standard tier). Max leverage: ${e.maxLeverage}. Founded ${e.founded}.${e.codePage ? ` Page for the code on ${new URL(e.codePage.urls.en.url).hostname.replace(/^www\./, "")}: ${e.codePage.urls.en.url}.` : ""}`,
     ),
     "",
     "## Exchange alternatives pages",

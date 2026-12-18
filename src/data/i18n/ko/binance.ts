@@ -90,6 +90,10 @@ export const binance: ExchangeText = {
   referralCovers: ["현물", "마진", "선물"],
   bonusHeadline: "20% 수수료 페이백과 최대 19,800 USD 웰컴 보너스",
   titleOffer: "20% 페이백, 최대 $19,800",
+  codePage: {
+    top: ["binance.com에서도 확인할 수 있습니다: ", "바이낸스 레퍼럴 코드", " NAKAMOTOS 페이지."],
+    inText: ["페이백과 웰컴 보너스는 ", "binance.com의 NAKAMOTOS 페이지", "에도 정리되어 있으며, 그곳의 가입 버튼을 누르면 코드가 자동으로 입력됩니다."],
+  },
   benefits: [
     "거래 수수료의 20% 페이백 – Binance가 모든 코드에 허용하는 최대치",
     "제휴 웰컴 보너스: 가입 후 최대 100 USD 상당의 미션, 30일 이내 본인 인증 후 일곱 단계에서 최대 19,700 USD 추가",

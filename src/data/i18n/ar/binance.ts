@@ -91,6 +91,10 @@ export const binance: ExchangeText = {
   referralCovers: ["Spot", "Margin", "Futures"],
   bonusHeadline: "استرداد 20% من الرسوم ومكافأة ترحيب تصل إلى 19,800 USD",
   titleOffer: "استرداد 20% وحتى 19,800 USD",
+  codePage: {
+    top: ["أيضًا على binance.com: صفحة ", "كود إحالة Binance", " NAKAMOTOS."],
+    inText: ["الاسترداد ومكافأة الترحيب ملخّصان أيضًا في ", "صفحة NAKAMOTOS على binance.com", "، مع زر تسجيل يُدخل الكود تلقائيًا."],
+  },
   benefits: [
     "استرداد 20% من رسوم تداولك – أقصى نسبة تسمح بها Binance لأي كود",
     "مكافأة الترحيب عبر كود الشريك: مهامّ تصل قيمتها إلى 100 USD بعد التسجيل، ثم ما يصل إلى 19,700 USD إضافية في سبعة مستويات بعد التحقق من الهوية خلال 30 يومًا",

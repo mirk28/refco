@@ -91,6 +91,10 @@ export const binance: ExchangeText = {
   referralCovers: ["Spot", "Margin", "Futures"],
   bonusHeadline: "Hoàn 20% phí cùng thưởng chào mừng lên đến 19.800 USD",
   titleOffer: "Hoàn phí 20%, đến $19.800",
+  codePage: {
+    top: ["Có cả trên binance.com: trang ", "mã giới thiệu Binance", " NAKAMOTOS."],
+    inText: ["Khoản hoàn phí và thưởng chào mừng cũng được tóm tắt trên ", "trang NAKAMOTOS tại binance.com", ", kèm nút đăng ký tự điền sẵn mã."],
+  },
   benefits: [
     "Hoàn lại 20% phí giao dịch – mức cao nhất Binance cho phép với bất kỳ mã nào",
     "Thưởng chào mừng affiliate: nhiệm vụ trị giá lên đến 100 USD sau khi đăng ký, rồi thêm lên đến 19.700 USD qua bảy cấp sau khi xác minh danh tính trong vòng 30 ngày",

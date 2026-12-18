@@ -91,6 +91,10 @@ export const binance: ExchangeText = {
   referralCovers: ["Spot", "Margin", "Futures"],
   bonusHeadline: "အခကြေးငွေ Rebate 20% နှင့် ကြိုဆို ဘောနပ်စ် 19,800 USD အထိ",
   titleOffer: "20% Rebate၊ $19,800 အထိ",
+  codePage: {
+    top: ["binance.com တွင်လည်း ရှိပါသည်- ", "Binance Referral Code", " NAKAMOTOS စာမျက်နှာ။"],
+    inText: ["Rebate နှင့် ကြိုဆို ဘောနပ်စ်ကို ", "binance.com ရှိ NAKAMOTOS စာမျက်နှာ", " တွင်လည်း အကျဉ်းချုပ်ဖော်ပြထားပြီး ထိုနေရာရှိ စာရင်းသွင်းခလုတ်က ကုဒ်ကို အလိုအလျောက် ဖြည့်ပေးပါသည်။"],
+  },
   benefits: [
     "သင့် အရောင်းအဝယ်အခကြေးငွေ၏ 20% ပြန်ရ – မည်သည့်ကုဒ်အတွက်မဆို Binance ခွင့်ပြုသော အများဆုံး",
     "Affiliate ကြိုဆို ဘောနပ်စ်: အကောင့်ဖွင့်ပြီးနောက် 100 USD အထိ Task များ၊ ထို့နောက် ရက် 30 အတွင်း အထောက်အထား အတည်ပြုပြီး အဆင့် ခုနစ်ဆင့်တွင် 19,700 USD အထိ ထပ်မံ",

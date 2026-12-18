@@ -91,6 +91,10 @@ export const binance: ExchangeText = {
   referralCovers: ["ስፖት", "ማርጂን", "ፊውቸርስ"],
   bonusHeadline: "20% የክፍያ ተመላሽ እና እስከ 19,800 USD የእንኳን ደህና መጡ ቦነስ",
   titleOffer: "20% ተመላሽ፣ እስከ $19,800",
+  codePage: {
+    top: ["binance.com ላይም አለ፦ የ", "Binance ሪፈራል ኮድ", " NAKAMOTOS ገጽ።"],
+    inText: ["ተመላሹና የእንኳን ደህና መጡ ቦነሱ በ", "binance.com ላይ ባለው የNAKAMOTOS ገጽ", " ላይም ተጠቃለዋል፤ እዚያ ያለው የምዝገባ አዝራር ኮዱን ራሱ ያስገባል።"],
+  },
   benefits: [
     "ከግብይት ክፍያዎ 20% ተመላሽ – Binance ለማንኛውም ኮድ የሚፈቅደው ከፍተኛው",
     "የAffiliate የእንኳን ደህና መጡ ቦነስ፦ ከምዝገባ በኋላ እስከ 100 USD የሚደርሱ ተግባራት፣ በ30 ቀናት ውስጥ ከሚደረግ የማንነት ማረጋገጫ በኋላ ደግሞ በሰባት ደረጃዎች እስከ 19,700 USD ተጨማሪ",

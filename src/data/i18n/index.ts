@@ -347,6 +347,7 @@ function lengthProblems(e: Exchange, t: ExchangeText): string[] {
     if (t.faqs[i] && (t.faqs[i].topic ?? "referral") !== (f.topic ?? "referral")) problems.push(`faqs[${i}]: topic differs`);
   });
   if (Boolean(e.guides) !== Boolean(t.guides)) problems.push("guides: present in one language only");
+  if (Boolean(e.codePage) !== Boolean(t.codePage)) problems.push("codePage: present in one language only");
   if (Boolean(e.firstTrade) !== Boolean(t.firstTrade)) problems.push("firstTrade: present in one language only");
   if (e.firstTrade && t.firstTrade && e.firstTrade.steps.length !== t.firstTrade.steps.length) problems.push("firstTrade.steps: length differs");
   if (Boolean(e.feeDiscount) !== Boolean(t.feeDiscount)) problems.push("feeDiscount: set in one language only");
@@ -357,7 +358,7 @@ function lengthProblems(e: Exchange, t: ExchangeText): string[] {
 export function localizeExchange(e: Exchange, t: ExchangeText, locale: Locale): Exchange {
   const problems = lengthProblems(e, t);
   if (problems.length) throw new Error(`Translation "${locale}" of ${e.slug} does not match the English entry – ${problems.join("; ")}`);
-  const { extraFeeMarkets, sourceLabels, guides, ...text } = t;
+  const { extraFeeMarkets, sourceLabels, guides, codePage, ...text } = t;
   // Fee rates are facts from the English entry, shown in the notation of the language (0,02% / %0,02).
   const rate = (r: string) => localRate(r, locale);
   return {
@@ -368,6 +369,7 @@ export function localizeExchange(e: Exchange, t: ExchangeText, locale: Locale): 
     extraFees: e.extraFees.map((f, i) => ({ ...f, market: extraFeeMarkets[i], maker: rate(f.maker), taker: rate(f.taker) })),
     sources: e.sources.map((s, i) => ({ ...s, label: sourceLabels[i] })),
     guides: e.guides && guides ? { ...e.guides, ...guides } : e.guides,
+    codePage: e.codePage && codePage ? { ...e.codePage, ...codePage } : e.codePage,
   };
 }
 

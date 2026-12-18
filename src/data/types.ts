@@ -43,6 +43,26 @@ export type FeaturedGuide = {
 /** Optional "deposited but no rebate yet? make the first trade" block shown after the sign-up steps. */
 export type FirstTrade = { heading: string; intro: string; steps: { title: string; text: string }[]; note: string };
 
+/** A sentence with one link in it: the text before the link, the link text, the text after it. */
+export type LinkSentence = [before: string, linkText: string, after: string];
+
+/** Texts of `codePage`, translated per language. */
+export type CodePageText = {
+  /** Shown under the quick answer at the top of the page. */
+  top: LinkSentence;
+  /** Shown in "Use the code", after what the code gives an invited user. */
+  inText: LinkSentence;
+};
+
+/**
+ * The exchange's own page for our code (Binance: binance.com/<language>/events/NAKAMOTOS, added 2026-12-18).
+ * The page has language versions (its hreflang set); every page of ours links the version for its language.
+ */
+export type CodePage = CodePageText & {
+  /** Language version per language of ours, e.g. `{ de: { url: ".../de/...", hreflang: "de" } }`; "en" is used for the others. */
+  urls: { en: { url: string; hreflang: string } } & Partial<Record<string, { url: string; hreflang: string }>>;
+};
+
 export type ExternalGuides = {
   heading: string;
   intro: string;
@@ -91,6 +111,8 @@ export type ExchangeText = {
   sourceLabels: string[];
   /** Texts of the `guides` block; leave out if the English entry has none. */
   guides?: { heading: string; intro: string; linkLabel: string; videoLinkLabel?: string; featuredLead?: string };
+  /** Texts of `codePage`; leave out if the English entry has none. */
+  codePage?: CodePageText;
   feeDiscount: string;
   referralCovers: string[];
   bonusHeadline: string;
@@ -275,6 +297,8 @@ export type Exchange = {
   sources: Source[];
   /** Guides about this exchange on another platform; shown on the exchange page and listed in llms.txt. */
   guides?: ExternalGuides;
+  /** The exchange's own page for our code; linked under the quick answer and in "Use the code". */
+  codePage?: CodePage;
   /** Tutorial video (English, self-hosted under /public/video). Shown on the English page only. */
   video?: ExchangeVideo;
   /**

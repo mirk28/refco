@@ -91,6 +91,10 @@ export const binance: ExchangeText = {
   referralCovers: ["Spot", "Margin", "Futures"],
   bonusHeadline: "Rebate biaya 20% plus bonus selamat datang hingga 19.800 USD",
   titleOffer: "Rebate 20%, Hingga $19.800",
+  codePage: {
+    top: ["Ada juga di binance.com: halaman ", "kode referral Binance", " NAKAMOTOS."],
+    inText: ["Rebate dan bonus selamat datang juga dirangkum di ", "halaman NAKAMOTOS di binance.com", ", lengkap dengan tombol daftar yang langsung mengisi kodenya."],
+  },
   benefits: [
     "20% biaya trading Anda kembali – batas tertinggi yang diizinkan Binance untuk kode apa pun",
     "Bonus selamat datang afiliasi: tugas senilai hingga 100 USD setelah pendaftaran, lalu hingga 19.700 USD lagi dalam tujuh tingkat setelah verifikasi identitas dalam 30 hari",

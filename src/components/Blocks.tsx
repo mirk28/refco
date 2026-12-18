@@ -70,6 +70,14 @@ export function featuredGuideOf(e: Exchange, locale: Locale = "en") {
   return { lead, title: g.title, url: g.url, hreflang: g.hreflang };
 }
 
+/** The exchange's own page for our code, in the language version for `locale` (falls back to English). */
+export function codePageOf(e: Exchange, locale: Locale = "en") {
+  const c = e.codePage;
+  if (!c) return null;
+  const target = c.urls[locale] ?? c.urls.en;
+  return { top: c.top, inText: c.inText, url: target.url, hreflang: target.hreflang };
+}
+
 /** `guide`: also link the exchange's featured guide (home page). */
 export function ExchangeCard({ exchange: e, locale = "en", guide = false }: { exchange: Exchange; locale?: Locale; guide?: boolean }) {
   const t = getDictionary(locale).blocks;

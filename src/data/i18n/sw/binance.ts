@@ -91,6 +91,10 @@ export const binance: ExchangeText = {
   referralCovers: ["Spot", "Margin", "Futures"],
   bonusHeadline: "Marejesho ya ada ya 20% pamoja na bonasi ya ukaribisho ya hadi 19,800 USD",
   titleOffer: "Rejesho 20%, Hadi $19,800",
+  codePage: {
+    top: ["Pia kwenye binance.com: ukurasa wa ", "msimbo wa rufaa wa Binance", " NAKAMOTOS."],
+    inText: ["Marejesho ya ada na bonasi ya ukaribisho pia yamefupishwa kwenye ", "ukurasa wa NAKAMOTOS kwenye binance.com", ", wenye kitufe cha kujisajili kinachoweka msimbo chenyewe."],
+  },
   benefits: [
     "Unarudishiwa 20% ya ada zako za biashara – kiwango cha juu zaidi ambacho Binance inaruhusu kwa msimbo wowote",
     "Bonasi ya ukaribisho ya affiliate: kazi zenye thamani ya hadi 100 USD baada ya usajili, kisha hadi 19,700 USD zaidi katika ngazi saba baada ya uthibitishaji wa utambulisho ndani ya siku 30",

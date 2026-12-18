@@ -13,7 +13,7 @@ import { dashFor, homeAnchor, homePath, languageAlternates, localeInfo, pagePath
 import type { Locale } from "@/i18n/config";
 import { QrCode } from "@/components/QrCode";
 import { ExchangeLogo } from "@/components/ExchangeLogo";
-import { Breadcrumbs, CtaLink, ExchangeCard, FaqList, featuredGuideOf } from "@/components/Blocks";
+import { Breadcrumbs, CtaLink, ExchangeCard, FaqList, codePageOf, featuredGuideOf } from "@/components/Blocks";
 import { CopyCode } from "@/components/CopyCode";
 import { JsonLd } from "@/components/JsonLd";
 import { CheckIcon, MinusIcon } from "@/components/Icons";
@@ -105,6 +105,13 @@ export function ExchangePage({ exchange: e, locale = "en" }: { exchange: Exchang
   const guides = e.guides;
   // The main guide (e.g. on Binance Square) sits in the hero; the guides block further down has the rest.
   const featured = featuredGuideOf(e, locale);
+  // The exchange's own page for our code: under the quick answer, and once more in "Use the code".
+  const codePage = codePageOf(e, locale);
+  const codePageLink = (text: string) => (
+    <a href={codePage!.url} hrefLang={codePage!.hreflang} target="_blank" rel="noopener">
+      {text}
+    </a>
+  );
   // The guides block is optional; when present it sits between the FAQ and the sources.
   const tocItems = tocOrder.flatMap((id): (readonly [string, string])[] =>
     guides && id === "sources"
@@ -149,6 +156,13 @@ export function ExchangePage({ exchange: e, locale = "en" }: { exchange: Exchang
                 <strong>{t.quickAnswer}</strong>
                 <p>{e.quickAnswer}</p>
               </div>
+              {codePage ? (
+                <p className="featured-guide">
+                  {codePage.top[0]}
+                  {codePageLink(codePage.top[1])}
+                  {codePage.top[2]}
+                </p>
+              ) : null}
               {featured ? (
                 <p className="featured-guide">
                   <strong>{featured.lead}</strong>{" "}
@@ -332,6 +346,13 @@ export function ExchangePage({ exchange: e, locale = "en" }: { exchange: Exchang
               <p>{e.referral.afterSignup}</p>
               <h3>{t.asInvited}</h3>
               <p>{e.referral.inviteeReward}</p>
+              {codePage ? (
+                <p>
+                  {codePage.inText[0]}
+                  {codePageLink(codePage.inText[1])}
+                  {codePage.inText[2]}
+                </p>
+              ) : null}
               {interfaceNote ? <p className="small muted">{interfaceNote}</p> : null}
             </section>
 

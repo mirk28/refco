@@ -91,6 +91,10 @@ export const binance: ExchangeText = {
   referralCovers: ["Spot", "Margin", "Futures"],
   bonusHeadline: "20% فیس ریبیٹ اور 19,800 USD تک کا ویلکم بونس",
   titleOffer: "20% ریبیٹ، 19,800 ڈالر تک",
+  codePage: {
+    top: ["binance.com پر بھی: ", "Binance ریفرل کوڈ", " NAKAMOTOS کا صفحہ۔"],
+    inText: ["ریبیٹ اور ویلکم بونس کا خلاصہ ", "binance.com کے NAKAMOTOS صفحے", " پر بھی ہے، جہاں سائن اپ بٹن کوڈ خود بخود بھر دیتا ہے۔"],
+  },
   benefits: [
     "ٹریڈنگ فیس کا 20% واپس – کسی بھی کوڈ کے لیے Binance کی زیادہ سے زیادہ حد",
     "ایفیلیئیٹ ویلکم بونس: رجسٹریشن کے بعد 100 USD تک کے ٹاسکس، پھر 30 دن کے اندر شناخت کی تصدیق کے بعد سات مراحل میں مزید 19,700 USD تک",

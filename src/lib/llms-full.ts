@@ -43,6 +43,7 @@ function profile(e: Exchange): string[] {
     "",
     `- Referral code: ${e.referralCode} (${e.name} calls it "${e.referral.codeName}")`,
     `- Sign-up link with the code applied (affiliate link): ${outboundUrl(e)}`,
+    ...(e.codePage ? [`- Page for the code on ${new URL(e.codePage.urls.en.url).hostname.replace(/^www\./, "")}: ${e.codePage.urls.en.url}`] : []),
     `- New-user offer: ${offer(e)}`,
     `- One referral covers: ${e.referralCovers.join(", ")}`,
     `- Official website: ${e.homepage}`,

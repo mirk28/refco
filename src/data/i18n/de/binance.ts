@@ -91,6 +91,10 @@ export const binance: ExchangeText = {
   referralCovers: ["Spot", "Margin", "Futures"],
   bonusHeadline: "20 % Gebührenrückvergütung plus Willkommensbonus von bis zu 19.800 USD",
   titleOffer: "20 % Rabatt, bis 19.800 $",
+  codePage: {
+    top: ["Auch auf binance.com: die Seite zum ", "Binance Empfehlungscode", " NAKAMOTOS."],
+    inText: ["Rückvergütung und Willkommensbonus fasst auch die ", "NAKAMOTOS-Seite auf binance.com", " zusammen – mit einem Registrierungsbutton, der den Code schon einträgt."],
+  },
   benefits: [
     "20 % deiner Handelsgebühren zurück – das Maximum, das Binance für einen Code zulässt",
     "Affiliate-Willkommensbonus: Aufgaben im Wert von bis zu 100 USD nach der Registrierung, danach bis zu 19.700 USD mehr in sieben Stufen nach der Identitätsprüfung innerhalb von 30 Tagen",

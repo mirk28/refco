@@ -91,6 +91,10 @@ export const binance: ExchangeText = {
   referralCovers: ["Spot", "Marjin", "Vadeli İşlemler"],
   bonusHeadline: "%20 komisyon iadesi ve 19.800 USD'ye kadar hoş geldin bonusu",
   titleOffer: "%20 İade, 19.800 $'a Kadar",
+  codePage: {
+    top: ["binance.com'da da: ", "Binance referans kodu", " NAKAMOTOS sayfası."],
+    inText: ["İade ve hoş geldin bonusu ", "binance.com'daki NAKAMOTOS sayfasında", " da özetleniyor; oradaki kayıt düğmesi kodu kendisi giriyor."],
+  },
   benefits: [
     "İşlem komisyonlarının %20'si sana geri döner – Binance'in herhangi bir kod için izin verdiği en yüksek oran",
     "Affiliate hoş geldin bonusu: kayıttan sonra 100 USD'ye kadar görevler, 30 gün içinde yapılan kimlik doğrulamasının ardından yedi kademede 19.700 USD'ye kadar daha",
