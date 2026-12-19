@@ -12,11 +12,11 @@ export const binance: ExchangeText = {
     afterSignup:
       "Oo, may mga kondisyon. Sa referral binding page ng Binance (binance.com/en/activity/referral/bind-ref), puwede mong i-link ang nawawalang referral code kung wala pang 30 araw ang account mo, wala pa itong deposit o trading activity, wala pa itong referral at main account ito, kung hindi nagamit sa ibang account ang identity verification mo sa nakaraang 180 araw, at kung hindi minarkahan ang account dahil sa wash trading. Kapag na-link na ang referral, ayon sa Binance, hindi na ito mababago o matatanggal.",
     inviteeReward:
-      "Ibinabalik sa iyo ng NAKAMOTOS ang 20% ng trading fees mo – ang pinakamataas na pinapayagan ng Binance para sa anumang code: noong Disyembre 17, 2026, ipinakita ng sign-up page ng Binance para sa code ang “Son of Nakamoto (Code: NAKAMOTOS)” kasama ang “Up to 20% trade rebates”. Ikinikredito ng Binance ang rebate pabalik sa account mo pagkatapos ng bawat trade na may siningil na fee. Bukod diyan, affiliate code ang NAKAMOTOS na may kasamang Affiliate-Boosted Welcome Bonus ng Binance: mga task na nagkakahalaga ng hanggang 100 USD pagkatapos mismo ng registration at, kapag na-verify ang identity mo sa loob ng 30 araw, pitong deposit-and-trading tier na nagkakahalaga ng hanggang 19,700 USD pa – hanggang 19,800 USD na voucher sa kabuuan.",
+      "Ibinabalik sa iyo ng NAKAMOTOS ang 20% ng trading fees mo: noong Disyembre 17, 2026, ipinakita ng sign-up page ng Binance para sa code ang “Son of Nakamoto (Code: NAKAMOTOS)” kasama ang “Up to 20% trade rebates”. Pinagsasama-sama ng Binance ang rebate kada oras at ipinapasok ito sa Spot account mo sa loob ng humigit-kumulang anim na oras pagkatapos ng bawat trade na may siningil na fee. Bukod diyan, affiliate code ang NAKAMOTOS na may kasamang Affiliate-Boosted Welcome Bonus ng Binance: mga task na nagkakahalaga ng hanggang 100 USD pagkatapos mismo ng registration at, kapag na-verify ang identity mo sa loob ng 30 araw, pitong deposit-and-trading tier na nagkakahalaga ng hanggang 19,700 USD pa – hanggang 19,800 USD na voucher sa kabuuan.",
     guide: [
       "May dalawang referral mode ang Binance, at sa isa lang puwedeng mapabilang ang bagong user. Sa Pro side gumagana ang isang fee-sharing link gaya ng binance.com/join?ref=NAKAMOTOS – ang nasa page na ito: kumikita ang referrer ng komisyon mula sa trading fees mo at ibinabalik niya sa iyo ang bahagi nito bilang rebate. Gumagamit naman ang isa pang mode, ang Referral Lite, ng mga trading fee rebate voucher para sa maliliit na unang pagbili at trade; hindi naglalabas ang Binance ng mga voucher na ito sa ilalim ng isang fee-sharing code gaya ng NAKAMOTOS.",
       "Sakop ng iisang referral ang Spot, Margin at Futures. Kapag nagbukas ka kalaunan ng Futures account, may ipapakitang pangalawa at opsyonal na field ang Binance, ang “Futures Referral ID”. Code lang mula sa parehong referrer na nag-imbita sa main account mo ang tinatanggap nito: kung NAKAMOTOS ang ginamit mo, ilagay ulit ang NAKAMOTOS o iwanang walang laman ang field.",
-      "Mahalaga kung saan ka nakatira. Mula Hulyo 1, 2026, hindi na puwedeng sumali sa anumang paraan sa Binance referral program ang mga user na rehistrado sa mga bansa ng EEA (European Economic Area), at naglilista rin ang mga tuntunin ng referral ng Binance ng mga restriction para sa United Kingdom, Singapore, Japan, Turkey, Hong Kong at Israel. Puwede ka pa ring gumawa ng account mula sa mga bansang sineserbisyuhan ng Binance, pero wala nang epekto ang referral sa ganoong kaso.",
+      "Mahalaga kung saan ka nakatira. Mula Hulyo 1, 2026, hindi na puwedeng sumali sa anumang paraan sa Binance referral program ang mga user na rehistrado sa mga bansa ng EEA (European Economic Area). Hindi rin kasama ayon sa Referral Program Additional Notes ng Binance (mga karagdagang tala ng referral program) ang mga residente ng Singapore, ang mga user ng Binance FZE (ang entity nito sa Dubai) at ng Binance Israel, ang mga nakatira sa Japan bilang referred user, ang mga user na nasa Turkey at ang mga referred user na residente ng Hong Kong, at inalis na ng Binance ang referral commission para sa mga user na nasa UK. Puwede ka pa ring gumawa ng account mula sa mga bansang sineserbisyuhan ng Binance, pero wala nang epekto ang referral sa ganoong kaso.",
     ],
   },
   signup: {
@@ -51,7 +51,7 @@ export const binance: ExchangeText = {
     kyc: "Oo. Hinihingi ng Binance sa bawat bagong user na tapusin ang identity verification (status na “Verified”) bago gumamit ng anumang produkto – kasama ang crypto deposit at trade. Pipili ka ng dokumento, isusumite ito, saka papasa sa isang liveness check; ayon sa Binance, karaniwang natatapos ang review sa loob ng 48 oras. Withdrawal lang ang puwede sa mga lumang account na hindi kailanman na-verify.",
     documents:
       "Sa karamihan ng user, puwedeng gamitin sa verification ang passport, national ID card o driver's license, at susundan ito ng liveness check (pagsusuri ng mukha).",
-    minAge: "18 taong gulang (Terms of Use ng Binance)",
+    minAge: "18 taong gulang, o ang edad ng hustong gulang sa lugar mo kung mas mataas iyon (Terms of Use ng Binance)",
   },
   welcomeTasks: [
     { task: "Pagkatapos ng registration: mga beginner task", reward: "Hanggang 100 USD" },
@@ -71,7 +71,7 @@ export const binance: ExchangeText = {
     "Binance: Paano mag-sign up sa app",
     "Binance: Pag-link ng referral code pagkatapos ng registration",
     "Binance: Ang Referral Pro at Referral Lite mode",
-    "Binance: Mga tuntunin ng referral program at mga restriction sa rehiyon",
+    "Binance: Referral Program Additional Notes (mga restriction sa rehiyon)",
     "Binance: Welcome reward para sa bagong user (fee rebate voucher)",
     "Binance: Affiliate-Boosted Welcome Bonus (mga task at tier)",
     "Binance: Mga rate ng spot trading fees",
@@ -96,14 +96,14 @@ export const binance: ExchangeText = {
     inText: ["Buod din ng rebate at welcome bonus ang ", "NAKAMOTOS page sa binance.com", ", na may sign-up button na kusang naglalagay ng code."],
   },
   benefits: [
-    "20% ng trading fees mo ang ibinabalik – ang pinakamataas na pinapayagan ng Binance para sa anumang code",
+    "20% ng trading fees mo ang ibinabalik, gaya ng ipinapakita ng sign-up page ng Binance para sa code",
     "Affiliate welcome bonus: mga task na hanggang 100 USD pagkatapos ng registration, at hanggang 19,700 USD pa sa pitong tier pagkatapos ng identity verification sa loob ng 30 araw",
     "Sakop ng iisang referral ang Spot, Margin at Futures – hindi na kailangan ng pangalawang code",
     "25% diskwento sa spot fees at 10% diskwento sa USDⓈ-M futures fees kapag sa BNB mo binayaran ang fees",
     "Puwede pang i-link ang code hanggang 30 araw pagkatapos ng registration kung wala ka pang deposit o trade",
   ],
   benefitNote:
-    "Ang welcome bonus ay ang Affiliate-Boosted Welcome Bonus ng Binance. Para lang ito sa mga sign-up gamit ang link ng aprubadong affiliate gaya ng NAKAMOTOS (sinuri noong Disyembre 5, 2026; noong Disyembre 17, 2026, ipinakita ng sign-up page para sa NAKAMOTOS ang “Up to $19,800 new user bonus”). Ibinibigay ng Binance ang mga reward bilang voucher sa Rewards Hub. Lumalabas ang mga task na nagkakahalaga ng hanggang 19,700 USD sa loob ng 2 oras pagkatapos ng identity verification, basta nakapag-verify ka sa loob ng 30 araw mula sa registration. Bawat tier ay nangangailangan ng net deposit at trading volume sa loob ng 7 hanggang 30 araw – 100 USD at 3,000 USD sa unang tier, 20,000 USD at 50,000,000 USD sa huling tier – kaya karamihan ng bagong user ay umaabot lang sa mga unang tier, hindi sa buong halaga. Ibinibigay ng Binance ang mga task na ito sa unang 1,000 bagong user ng bawat affiliate kada 30 araw, puwedeng magpakita ng ibang task depende sa user at rehiyon, at puwedeng baguhin ang programa nang walang abiso. Kung saan hindi sakop ng referral program, halimbawa sa EEA, hindi rin sakop ang bonus.",
+    "Ang welcome bonus ay ang Affiliate-Boosted Welcome Bonus ng Binance. Para lang ito sa mga sign-up gamit ang link ng aprubadong affiliate gaya ng NAKAMOTOS (sinuri noong Disyembre 19, 2026; noong Disyembre 17, 2026, ipinakita ng sign-up page para sa NAKAMOTOS ang “Up to $19,800 new user bonus”). Ibinibigay ng Binance ang mga reward bilang voucher sa Rewards Hub. Lumalabas ang mga task na nagkakahalaga ng hanggang 19,700 USD sa loob ng 2 oras pagkatapos ng identity verification, basta nakapag-verify ka sa loob ng 30 araw mula sa registration. Bawat tier ay nangangailangan ng net deposit at trading volume sa loob ng 7 hanggang 30 araw: 100 USD at 3,000 USD sa unang tier, at 20,000 USD at 50,000,000 USD sa huling tier, na kailangan para sa buong halaga. Ibinibigay ng Binance ang mga task na ito sa unang 1,000 bagong user ng bawat affiliate sa bawat rolling na 30-araw na panahon, puwedeng magpakita ng ibang task depende sa user at rehiyon, at puwedeng baguhin ang programa nang walang abiso. Kung saan hindi sakop ng referral program, halimbawa sa EEA, hindi rin sakop ang bonus.",
   headquarters: "Pinapatakbo ng mga entity sa Abu Dhabi na may lisensya mula sa ADGM",
   regulation:
     "Nasa ilalim ng regulasyon ng ADGM FSRA (Abu Dhabi); may iba pang lisensya at rehistro, kabilang ang Dubai (VARA), Bahrain, Kazakhstan, Australia at Japan",
@@ -114,11 +114,11 @@ export const binance: ExchangeText = {
   products: ["Spot", "Margin", "USDⓈ-M at COIN-M futures", "Options", "Copy trading", "Trading bot", "Earn at Launchpool"],
   tagline: "Pinakamalalim na liquidity sa crypto derivatives",
   quickAnswer:
-    "Ang Binance referral code ay NAKAMOTOS. Ibinabalik nito sa iyo ang 20% ng trading fees mo – ang pinakamataas na pinapayagan ng Binance para sa anumang code – at ina-unlock nito ang welcome bonus ng Binance na hanggang 19,800 USD na voucher: hanggang 100 USD pagkatapos ng registration, at ang natitira sa mga deposit-and-trading task pagkatapos ng identity verification. Ilagay ito sa field na “Referral ID (Optional)” sa huling hakbang ng registration; awtomatiko itong inilalagay ng button sa page na ito. Nakalimutan mo? Puwede mo pa itong i-link sa loob ng 30 araw, bago ang anumang deposit o trade. Hindi na kasama sa referral program ang mga residente ng EEA mula Hulyo 1, 2026. Sinuri ang code noong Disyembre 17, 2026. Amin ang NAKAMOTOS: binabayaran kami ng Binance ng komisyon, nang walang dagdag na gastos sa iyo.",
+    "Ang Binance referral code ay NAKAMOTOS. Ibinabalik nito sa iyo ang 20% ng trading fees mo at ina-unlock nito ang welcome bonus ng Binance na hanggang 19,800 USD na voucher: hanggang 100 USD pagkatapos ng registration, at ang natitira sa mga deposit-and-trading task pagkatapos ng identity verification. Ilagay ito sa field na “Referral ID (Optional)” sa huling hakbang ng registration; awtomatiko itong inilalagay ng button sa page na ito. Nakalimutan mo? Puwede mo pa itong i-link sa loob ng 30 araw, bago ang anumang deposit o trade. Hindi na kasama sa referral program ang mga residente ng EEA mula Hulyo 1, 2026. Sinuri ang code noong Disyembre 17, 2026. Amin ang NAKAMOTOS: binabayaran kami ng Binance ng komisyon, nang walang dagdag na gastos sa iyo.",
   about: [
     "Inilunsad ang Binance noong Hulyo 2017, at ayon sa sarili nitong salaysay, naging pinakamalaking crypto exchange ito sa mundo sa loob ng 180 araw. Ngayon, mahigit 320 milyong rehistradong user sa mahigit 180 bansa ang iniuulat nito, at mahigit 600 cryptocurrency ang nakalista rito. Sa derivatives, malinaw na ito ang numero uno: sa petsa ng aming market data, mas malaki ang open interest nito kaysa sa pinagsamang open interest ng tatlong sumunod na exchange sa derivatives ranking ng CoinMarketCap. Mahalaga ito sa mga trader, dahil mas makitid na spread at mas kaunting slippage sa malalaking order ang dulot ng malalalim na order book.",
     "Sa iisang login, may access ka sa spot at margin trading, USDⓈ-margined at coin-margined futures, options, mga trading bot at copy trading, pati na sa Earn at Launchpool. Sa USDⓈ-M futures, umaabot ang leverage nang hanggang 150x sa BTCUSDT at ETHUSDT perpetual contract para sa mga posisyon na hanggang 300,000 USDT; hanggang 125x naman ang mga coin-margined na kontrata. Hindi puwedeng gumamit ng higit sa 20x ang mga bagong futures account sa unang 30 araw nila.",
-    "Tatlong lisensyadong entity ang nagpapatakbo ng Binance.com, at nasa ilalim ang mga ito ng regulasyon ng Financial Services Regulatory Authority ng Abu Dhabi Global Market (ADGM). Naglilista rin ang Binance ng mga lisensya at rehistro sa Dubai (VARA), Bahrain, Kazakhstan, Australia (AUSTRAC), India, Indonesia, Japan, New Zealand, Thailand, Mexico, El Salvador, Argentina, Brazil at South Africa. Pinagsasama ng proof of reserves nito ang Merkle tree at zk-SNARKs para masuri ng mga user na kasama ang sarili nilang balance, at ang SAFU emergency fund nito, na itinatag noong 2018, ay may humigit-kumulang US$1 bilyon noong Pebrero 2026.",
+    "Tatlong lisensyadong entity ang nagpapatakbo ng Binance.com, at nasa ilalim ang mga ito ng regulasyon ng Financial Services Regulatory Authority ng Abu Dhabi Global Market (ADGM). Naglilista rin ang Binance ng mga lisensya at rehistro sa Dubai (VARA), Bahrain, Kazakhstan, Australia (AUSTRAC), India, Indonesia, Japan, New Zealand, Thailand, Mexico, El Salvador, Argentina, Brazil at South Africa. Naglalathala ang Binance ng proof of reserves at puwedeng suriin ng mga naka-log in na user na kasama ang sarili nilang balance, at ang SAFU emergency fund nito ay may humigit-kumulang US$1 bilyon noong Pebrero 2026.",
   ],
   highlights: [
     { title: "#1 sa liquidity", text: "Pinakamalaking open interest at futures volume sa lahat ng exchange." },
@@ -128,7 +128,7 @@ export const binance: ExchangeText = {
   pros: [
     "Walang kapantay na liquidity sa mga perpetual contract ng BTC, ETH at mga pangunahing altcoin",
     "Mapagkumpitensyang standard fees na may dagdag na diskwento sa BNB",
-    "Proof of reserves na puwede mong i-verify mismo at SAFU fund na humigit-kumulang US$1 bilyon",
+    "Inilalathalang proof of reserves at SAFU fund na humigit-kumulang US$1 bilyon",
     "Puwede pang i-link ang nawawalang referral code sa loob ng 30 araw",
   ],
   cons: [
@@ -148,17 +148,17 @@ export const binance: ExchangeText = {
       "Bahagi ng trading fees na binabayaran mo ang NAKAMOTOS rebate. Walang fee ang deposit lang, kaya walang babalik sa iyo hangga't wala ka pang unang trade – at maraming bagong user ang humihinto pagkatapos mismo mag-deposit.",
     steps: [
       { title: "Buksan ang Spot trading", text: "Sa app, i-tap ang Trade; sa website, buksan ang Trade → Spot, at pumili ng pair gaya ng BTC/USDT." },
-      { title: "Maglagay ng maliit na order", text: "Bumili ng maliit na halaga gamit ang market order, o gamit ang limit order, na mas mababang maker fee ang binabayaran. Ipinapakita ng order form ang pinakamaliit na halagang tinatanggap ng Binance para sa pair." },
+      { title: "Maglagay ng maliit na order", text: "Bumili ng maliit na halaga gamit ang market order o limit order – bilang regular user, pareho ang 0.10% na spot fee na babayaran mo alinman ang piliin mo. Ipinapakita ng order form ang pinakamaliit na halagang tinatanggap ng Binance para sa pair." },
       { title: "Bayaran ang fee sa BNB", text: "Kapag may BNB ka sa Spot wallet at naka-on ang pagbabayad ng fee sa BNB, 25% na mas mababa ang spot fee – dagdag pa rito ang NAKAMOTOS rebate." },
-      { title: "Hanapin ang rebate", text: "Ikinikredito ng Binance ang rebate pabalik sa account mo pagkatapos ng bawat trade na may siningil na fee; makikita sa trade history mo kung magkano ang fee ng bawat trade." },
-      { title: "Tingnan ang welcome tasks", text: "Buksan ang Rewards Hub sa app: trading task na may deadline ang ilan sa mga beginner task, kaya silipin agad ang mga ito pagkatapos ng unang deposit mo." },
+      { title: "Hanapin ang rebate", text: "Pinagsasama-sama ng Binance ang rebate kada oras at ipinapasok ito sa Spot account mo sa loob ng humigit-kumulang anim na oras pagkatapos ng bawat trade na may siningil na fee; makikita sa trade history mo kung magkano ang fee ng bawat trade." },
+      { title: "Tingnan ang welcome tasks", text: "Buksan ang Rewards Hub sa app: kailangang matapos ang mga welcome task sa loob ng takdang bilang ng araw, kaya silipin agad ang mga ito pagkatapos ng unang deposit mo." },
     ],
     note: "Mag-trade lang ng perang kaya mong mawala. Pinapababa ng rebate ang fees mo; hindi ka nito pinoprotektahan sa pagkalugi dahil sa galaw ng presyo.",
   },
   signupTip:
-    "Tapusin agad ang identity verification: hindi pinapayagan ng Binance na mag-deposit o mag-trade ang mga bagong account kung wala ito, at ibinibigay lang ang mga welcome task kapag verified ka na.",
+    "Tapusin agad ang identity verification: hindi pinapayagan ng Binance na mag-deposit o mag-trade ang mga bagong account kung wala ito, at ibinibigay lang ang mga welcome tier na nagkakahalaga ng hanggang 19,700 USD kung nakapag-verify ka sa loob ng 30 araw mula sa registration.",
   safety:
-    "Naglalathala ang Binance ng proof of reserves na, ayon sa Binance, nagpapakitang may 1:1 na reserba ang lahat ng balance ng account – sa audit noong Nobyembre 12, 2026, nasa 100.05% ang BTC reserve ratio – at puwede mong i-verify ang sarili mong account sa Wallet → Verification. Kasama sa proteksyon ng account ang two-factor authentication, passkey at withdrawal whitelist. Layunin ng SAFU fund na protektahan ang mga user sa matitinding sitwasyon. Walang centralized exchange na walang panganib, kaya pondo lang na aktibo mong ginagamit sa trading ang itago roon.",
+    "Naglalathala ang Binance ng proof of reserves at puwedeng suriin ng mga naka-log in na user na kasama ang sarili nilang balance. I-on ang two-factor authentication pagkatapos mismo ng sign-up – inirerekomenda ng Binance ang kahit isang 2FA method. Layunin ng SAFU fund na protektahan ang mga user sa matitinding sitwasyon. Walang centralized exchange na walang panganib, kaya pondo lang na aktibo mong ginagamit sa trading ang itago roon.",
   restricted:
     "Sa listahan ng mga ipinagbabawal na bansa ng Binance (na-update noong Enero 5, 2026), nakasaad ang United States, Canada, Netherlands, Cuba, North Korea, Iran, Crimea at ang tinatawag na Donetsk at Luhansk People's Republic.",
   faqs: [
@@ -185,7 +185,7 @@ export const binance: ExchangeText = {
     {
       topic: "referral",
       q: "Gumagana ba ang Binance referral code sa EU?",
-      a: "Hindi na. Ayon sa mga tuntunin ng referral ng Binance, mula Hulyo 1, 2026, hindi na kwalipikadong sumali sa Binance Referral Program ang mga user na rehistrado sa mga bansa ng EEA (European Economic Area). Naglilista rin ang mga tuntunin ng mga restriction para sa United Kingdom, Singapore, Japan, Turkey, Hong Kong at Israel.",
+      a: "Hindi na. Ayon sa Referral Program Additional Notes ng Binance, mula Hulyo 1, 2026, hindi na kwalipikadong sumali sa Binance Referral Program ang mga user na rehistrado sa mga bansa ng EEA (European Economic Area). Hindi rin kasama ayon sa parehong mga tala ang mga user sa Singapore, ng Binance FZE (Dubai) at ng Binance Israel, ang mga residente ng Japan bilang referred user, ang mga user na nasa Turkey at ang mga referred user na residente ng Hong Kong, at walang referral commission para sa mga user na nasa UK.",
     },
     {
       topic: "signup",
@@ -250,22 +250,22 @@ export const binance: ExchangeText = {
     {
       topic: "safety",
       q: "Ano ang Binance SAFU fund?",
-      a: "Emergency fund ang SAFU (Secure Asset Fund for Users) na itinatag ng Binance noong 2018 para protektahan ang mga user sa matitinding sitwasyon. Ayon sa Binance, may laman itong mga crypto asset na nagkakahalaga ng humigit-kumulang US$1 bilyon noong Pebrero 2026, at dinadagdagan ito kapag bumaba sa US$800 milyon.",
+      a: "Ang SAFU (Secure Asset Fund for Users) ay pondong itinatag ng Binance para protektahan ang mga asset ng mga user sa matitinding sitwasyon. Ayon sa Binance, may laman itong mga crypto asset na nagkakahalaga ng humigit-kumulang US$1 bilyon noong Pebrero 2026, at dinadagdagan ito kapag bumaba sa US$800 milyon.",
     },
     {
       topic: "safety",
       q: "Paano suriin ang proof of reserves ng Binance?",
-      a: "Inilalathala ng Binance ang mga reserve ratio nito sa proof-of-reserves page nito at gumagamit ito ng Merkle tree na may zk-SNARKs. Puwedeng kumpirmahin ng mga naka-log in na user sa Wallet → Verification na kasama ang sarili nilang balance.",
+      a: "Naglalathala ang Binance ng proof of reserves sa proof-of-reserves page nito at puwedeng suriin ng mga naka-log in na user na kasama ang sarili nilang balance.",
     },
     {
       topic: "referral",
       q: "NAKAMOTOS ba ang pinakamahusay na Binance referral code?",
-      a: "Walang code na makakalamang sa iba pagdating sa fee rebate, dahil nililimitahan ito ng Binance sa 20% para sa bawat code. Nagkakaiba lang ang mga code sa bahaging ibinabalik ng may-ari at kung may kasama itong affiliate welcome offer. Naka-set sa 20% ang NAKAMOTOS, ang maximum, at may kasama itong welcome bonus na hanggang 19,800 USD; pareho ang resulta ng anumang code na may parehong settings. Buksan ang sign-up page ng isang code at basahin kung ano ang ipinapakita nito bago ka mag-register.",
+      a: "Nagkakaiba ang mga code sa bahagi ng trading fees na ibinabalik ng may-ari at kung may kasama itong affiliate welcome offer. Ibinabalik sa iyo ng NAKAMOTOS ang 20% ng trading fees mo, gaya ng ipinapakita ng sign-up page nito (“Up to 20% trade rebates”), at may kasama itong welcome bonus na hanggang 19,800 USD. Buksan ang sign-up page ng isang code at basahin kung ano ang ipinapakita nito bago ka mag-register, at huwag magtiwala sa page na nangangako ng higit pa sa ipinapakita ng sign-up page.",
     },
     {
       topic: "referral",
-      q: "Ano ang pinakamataas na Binance referral rebate?",
-      a: "20% ng trading fees mo. Hindi pinapayagan ng Binance ang sinumang referrer na magbalik ng higit pa rito, kaya mali ang page na nangangako ng mas mataas na Binance rebate. Ibinibigay ng NAKAMOTOS ang buong 20%; ipinapakita ng sign-up page ng Binance para dito ang “Up to 20% trade rebates”.",
+      q: "Magkano sa mga fee ko ang ibinabalik ng NAKAMOTOS?",
+      a: "20%, gaya ng ipinapakita ng sign-up page ng Binance para sa code (“Up to 20% trade rebates”). Huwag magtiwala sa page na nangangako ng higit pa sa ipinapakita ng sign-up page.",
     },
     {
       topic: "referral",

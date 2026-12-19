@@ -32,7 +32,7 @@ export const binance: AlternativesText = {
     },
     {
       title: "Hakuna manufaa ya rufaa katika EEA",
-      text: "Tangu 1 Julai 2026, watumiaji waliosajiliwa katika nchi za Eneo la Kiuchumi la Ulaya (EEA) hawawezi tena kushiriki katika mpango wa rufaa wa Binance. Masharti ya rufaa ya Binance pia yanataja vizuizi kwa Uingereza, Singapore, Japani, Uturuki, Hong Kong na Israeli.",
+      text: "Tangu 1 Julai 2026, watumiaji waliosajiliwa katika nchi za Eneo la Kiuchumi la Ulaya (EEA) hawawezi tena kushiriki katika mpango wa rufaa wa Binance. Referral Program Additional Notes za Binance pia zinawaondoa watumiaji wa Singapore, Japani, Uturuki na Hong Kong pamoja na watumiaji wa Binance FZE (Dubai) na Binance Israel, na Binance hailipi kamisheni za rufaa kwa watumiaji walioko Uingereza.",
     },
     {
       title: "Uthibitishaji unatangulia kila kitu",
@@ -46,7 +46,7 @@ export const binance: AlternativesText = {
   stayIf: [
     "Unathamini ukwasi kuliko yote – Binance ina open interest kubwa zaidi na kiasi kikubwa zaidi cha biashara ya futures kuliko jukwaa lolote",
     "Unalipa ada kwa BNB: punguzo la 25% kwenye ada za spot na la 10% kwenye ada za futures za USDⓈ-M",
-    "Unathamini usimamizi wa ADGM FSRA, uthibitisho wa akiba unaoweza kuukagua mwenyewe na mfuko wa SAFU wa takriban dola bilioni 1 za Marekani",
+    "Unathamini usimamizi wa ADGM FSRA, uthibitisho wa akiba uliochapishwa na mfuko wa SAFU wa takriban dola bilioni 1 za Marekani",
   ],
   faqs: [
     {
@@ -55,14 +55,14 @@ export const binance: AlternativesText = {
     },
     {
       q: "Je, mpango wa rufaa wa Binance unafanya kazi barani Ulaya?",
-      a: "Si tena kwa wakazi wa Eneo la Kiuchumi la Ulaya (EEA). Kwa mujibu wa masharti ya rufaa ya Binance, watumiaji waliosajiliwa chini ya nchi za EEA hawaruhusiwi kushiriki katika Binance Referral Program tangu 1 Julai 2026, na masharti hayo pia yanataja vizuizi kwa Uingereza. Bado unaweza kufungua akaunti ya Binance kutoka nchi ambazo Binance inahudumia, lakini huko rufaa haina athari yoyote.",
+      a: "Si tena kwa wakazi wa Eneo la Kiuchumi la Ulaya (EEA). Kwa mujibu wa Referral Program Additional Notes za Binance, watumiaji waliosajiliwa chini ya nchi za EEA hawaruhusiwi kushiriki katika Binance Referral Program tangu 1 Julai 2026, na Binance hailipi kamisheni za rufaa kwa watumiaji walioko Uingereza. Bado unaweza kufungua akaunti ya Binance kutoka nchi ambazo Binance inahudumia, lakini huko rufaa haina athari yoyote.",
     },
     {
       q: "Je, Binance inaweka kikomo cha leverage kwa akaunti mpya?",
-      a: "Ndiyo. Akaunti za futures zenye umri wa chini ya siku 30 haziwezi kutumia zaidi ya 20x. Baada ya hapo, Binance inafika hadi 150x kwenye mikataba ya perpetual ya BTCUSDT na ETHUSDT kwa nafasi za hadi 300,000 USDT.",
+      a: "Ndiyo. Akaunti za futures zenye umri wa chini ya siku 30 haziwezi kutumia zaidi ya 20x; baada ya hapo Binance inalegeza kikomo hicho hatua kwa hatua. Kiwango cha juu ni 150x kwenye mikataba ya perpetual ya BTCUSDT na ETHUSDT kwa nafasi za hadi 300,000 USDT.",
     },
   ],
-  reserves: "BTC 100.05% (ukaguzi wa 12 Novemba 2026); mtumiaji anaweza kujikagulia mwenyewe kupitia Merkle tree na zk-SNARKs",
+  reserves: "Uthibitisho wa akiba (proof of reserves) uliochapishwa; watumiaji walioingia kwenye akaunti wanaweza kukagua kwamba salio lao wenyewe limejumuishwa",
   fund: "Mfuko wa SAFU wa takriban dola bilioni 1 za Marekani (kufikia Februari 2026)",
   featureNotes: {
     copyTrading: "Copy trading ya futures na spot",
@@ -81,8 +81,8 @@ export const binance: AlternativesText = {
     uk: "baadhi ya huduma hazipatikani kwa wateja wa rejareja wa Uingereza",
     au: "Binance Australia",
     jp: "Binance Japan",
-    sg: "nje ya orodha ya marufuku, lakini mpango wa rufaa una vizuizi huko",
-    hk: "nje ya orodha ya marufuku, lakini mpango wa rufaa una vizuizi huko",
+    sg: "nje ya orodha ya marufuku, lakini mpango wa rufaa hautumiki huko",
+    hk: "nje ya orodha ya marufuku, lakini mpango wa rufaa hautumiki huko kwa watumiaji walioalikwa",
     ae: "Binance UAE mjini Dubai",
   },
   regional:

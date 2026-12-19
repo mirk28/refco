@@ -32,7 +32,7 @@ export const binance: AlternativesText = {
     },
     {
       title: "Không có quyền lợi từ mã giới thiệu tại EEA",
-      text: "Từ ngày 1 tháng 7 năm 2026, người dùng đăng ký tại quốc gia thuộc Khu vực Kinh tế châu Âu (EEA) không còn được tham gia chương trình giới thiệu của Binance. Điều khoản chương trình giới thiệu của Binance cũng nêu hạn chế đối với Vương quốc Anh, Singapore, Nhật Bản, Thổ Nhĩ Kỳ, Hồng Kông và Israel.",
+      text: "Từ ngày 1 tháng 7 năm 2026, người dùng đăng ký tại quốc gia thuộc Khu vực Kinh tế châu Âu (EEA) không còn được tham gia chương trình giới thiệu của Binance. Referral Program Additional Notes của Binance cũng loại trừ người dùng tại Singapore, Nhật Bản, Thổ Nhĩ Kỳ và Hồng Kông cùng người dùng Binance FZE (Dubai) và Binance Israel, và Binance không trả hoa hồng giới thiệu cho người dùng ở Vương quốc Anh.",
     },
     {
       title: "Xác minh danh tính trước mọi thứ",
@@ -46,7 +46,7 @@ export const binance: AlternativesText = {
   stayIf: [
     "Bạn coi trọng thanh khoản hơn cả – Binance có hợp đồng mở và khối lượng Futures lớn nhất trong số các sàn",
     "Bạn trả phí bằng BNB: giảm 25% phí Spot và 10% phí Futures USDⓈ-M",
-    "Bạn coi trọng việc sàn chịu sự quản lý của ADGM FSRA, bằng chứng dự trữ tự kiểm tra được và quỹ SAFU khoảng 1 tỷ USD",
+    "Bạn coi trọng việc sàn chịu sự quản lý của ADGM FSRA, bằng chứng dự trữ được công bố và quỹ SAFU khoảng 1 tỷ USD",
   ],
   faqs: [
     {
@@ -55,14 +55,14 @@ export const binance: AlternativesText = {
     },
     {
       q: "Chương trình giới thiệu của Binance có áp dụng ở châu Âu không?",
-      a: "Không còn áp dụng với người cư trú tại Khu vực Kinh tế châu Âu (EEA). Theo điều khoản chương trình giới thiệu của Binance, từ ngày 1 tháng 7 năm 2026, người dùng đăng ký thuộc quốc gia EEA không còn đủ điều kiện tham gia Binance Referral Program, và điều khoản này cũng nêu hạn chế đối với Vương quốc Anh. Bạn vẫn có thể mở tài khoản Binance từ những quốc gia Binance phục vụ, nhưng mã giới thiệu không có tác dụng ở đó.",
+      a: "Không còn áp dụng với người cư trú tại Khu vực Kinh tế châu Âu (EEA). Theo Referral Program Additional Notes của Binance, từ ngày 1 tháng 7 năm 2026, người dùng đăng ký thuộc quốc gia EEA không còn đủ điều kiện tham gia Binance Referral Program, và Binance không trả hoa hồng giới thiệu cho người dùng ở Vương quốc Anh. Bạn vẫn có thể mở tài khoản Binance từ những quốc gia Binance phục vụ, nhưng mã giới thiệu không có tác dụng ở đó.",
     },
     {
       q: "Binance có giới hạn đòn bẩy với tài khoản mới không?",
-      a: "Có. Tài khoản Futures mở chưa đủ 30 ngày không được dùng quá 20x. Sau đó, Binance cho phép đòn bẩy tối đa 150x trên hợp đồng vĩnh cửu BTCUSDT và ETHUSDT cho vị thế tối đa 300.000 USDT.",
+      a: "Có. Tài khoản Futures mở chưa đủ 30 ngày không được dùng quá 20x; sau đó Binance nâng giới hạn dần dần. Mức tối đa là 150x trên hợp đồng vĩnh cửu BTCUSDT và ETHUSDT cho vị thế đến 300.000 USDT.",
     },
   ],
-  reserves: "BTC 100,05% (kiểm toán ngày 12 tháng 11 năm 2026), tự kiểm tra được bằng cây Merkle và zk-SNARKs",
+  reserves: "Bằng chứng dự trữ được công bố; người dùng đã đăng nhập có thể kiểm tra số dư của mình có nằm trong đó hay không",
   fund: "Quỹ SAFU khoảng 1 tỷ USD (tính đến tháng 2 năm 2026)",
   featureNotes: {
     copyTrading: "Copy trading cho Futures và Spot",
@@ -81,8 +81,8 @@ export const binance: AlternativesText = {
     uk: "không mở một số dịch vụ cho khách hàng cá nhân tại Vương quốc Anh",
     au: "Binance Australia",
     jp: "Binance Japan",
-    sg: "không nằm trong danh sách bị cấm, nhưng chương trình giới thiệu bị hạn chế",
-    hk: "không nằm trong danh sách bị cấm, nhưng chương trình giới thiệu bị hạn chế",
+    sg: "không nằm trong danh sách bị cấm, nhưng chương trình giới thiệu không áp dụng ở đây",
+    hk: "không nằm trong danh sách bị cấm, nhưng chương trình giới thiệu không áp dụng cho người được giới thiệu ở đây",
     ae: "Binance UAE tại Dubai",
   },
   regional:

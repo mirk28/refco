@@ -32,7 +32,7 @@ export const binance: AlternativesText = {
     },
     {
       title: "Sem benefícios de indicação no EEE",
-      text: "Desde 1º de julho de 2026, usuários cadastrados em países do EEE (Espaço Econômico Europeu) não podem mais participar do programa de indicação da Binance. Os termos de indicação também listam restrições para o Reino Unido, Singapura, o Japão, a Turquia, Hong Kong e Israel.",
+      text: "Desde 1º de julho de 2026, usuários cadastrados em países do EEE (Espaço Econômico Europeu) não podem mais participar do programa de indicação da Binance. As Referral Program Additional Notes da Binance também excluem usuários em Singapura, no Japão, na Turquia e em Hong Kong e usuários da Binance FZE (Dubai) e da Binance Israel, e a Binance não paga comissões de indicação para usuários baseados no Reino Unido.",
     },
     {
       title: "A verificação vem antes de tudo",
@@ -46,7 +46,7 @@ export const binance: AlternativesText = {
   stayIf: [
     "A liquidez é sua prioridade – a Binance tem o maior open interest e o maior volume de Futuros entre todas as corretoras",
     "Você paga as taxas em BNB: 25% de desconto no Spot e 10% nos Futuros USDⓈ-M",
-    "Você valoriza a regulação da FSRA do ADGM, uma prova de reservas que você mesmo pode verificar e o fundo SAFU de cerca de US$ 1 bilhão",
+    "Você valoriza a regulação da FSRA do ADGM, uma prova de reservas publicada e o fundo SAFU de cerca de US$ 1 bilhão",
   ],
   faqs: [
     {
@@ -55,14 +55,14 @@ export const binance: AlternativesText = {
     },
     {
       q: "O programa de indicação da Binance funciona na Europa?",
-      a: "Para residentes do EEE, não mais. Segundo os termos de indicação da Binance, usuários cadastrados em países do EEE não podem participar do Programa de Indicação da Binance desde 1º de julho de 2026, e os termos também listam restrições para o Reino Unido. Ainda é possível abrir uma conta na Binance a partir dos países atendidos pela corretora, mas lá a indicação não tem efeito.",
+      a: "Para residentes do EEE, não mais. Segundo as Referral Program Additional Notes da Binance, usuários cadastrados em países do EEE não podem participar do Programa de Indicação da Binance desde 1º de julho de 2026, e a Binance não paga comissões de indicação para usuários baseados no Reino Unido. Ainda é possível abrir uma conta na Binance a partir dos países atendidos pela corretora, mas lá a indicação não tem efeito.",
     },
     {
       q: "A Binance limita a alavancagem de contas novas?",
-      a: "Sim. Contas de Futuros com menos de 30 dias não podem usar mais de 20x. Depois disso, a Binance oferece até 150x nos contratos perpétuos BTCUSDT e ETHUSDT para posições de até 300.000 USDT.",
+      a: "Sim. Contas de Futuros com menos de 30 dias não podem usar mais de 20x; depois disso, a Binance aumenta o limite aos poucos. O máximo é 150x nos contratos perpétuos BTCUSDT e ETHUSDT para posições de até 300.000 USDT.",
     },
   ],
-  reserves: "BTC 100,05% (auditoria de 12 de novembro de 2026), verificável pelo usuário com árvore de Merkle e zk-SNARKs",
+  reserves: "Prova de reservas publicada; usuários logados podem conferir se o próprio saldo está incluído",
   fund: "Fundo SAFU de cerca de US$ 1 bilhão (em fevereiro de 2026)",
   featureNotes: {
     copyTrading: "Copy trading de Futuros e de Spot",
@@ -81,8 +81,8 @@ export const binance: AlternativesText = {
     uk: "alguns serviços indisponíveis para clientes de varejo do Reino Unido",
     au: "Binance Australia",
     jp: "Binance Japan",
-    sg: "fora da lista de países proibidos, mas com programa de indicação restrito no país",
-    hk: "fora da lista de países proibidos, mas com programa de indicação restrito no país",
+    sg: "fora da lista de países proibidos, mas o programa de indicação não vale no país",
+    hk: "fora da lista de países proibidos, mas o programa de indicação não vale para usuários indicados no país",
     ae: "Binance UAE, em Dubai",
   },
   regional:

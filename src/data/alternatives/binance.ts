@@ -36,7 +36,7 @@ export const binance: AlternativesInfo = {
     },
     {
       title: "No referral benefits in the EEA",
-      text: "Since 1 July 2026, users registered in EEA countries can no longer take part in the Binance referral programme. Binance's referral terms also list restrictions for the United Kingdom, Singapore, Japan, Turkey, Hong Kong and Israel.",
+      text: "Since 1 July 2026, users registered in EEA countries can no longer take part in the Binance referral programme. Binance's Referral Program Additional Notes also exclude users in Singapore, Japan, Turkey and Hong Kong and users of Binance FZE (Dubai) and Binance Israel, and Binance pays no referral commissions for UK-based users.",
     },
     {
       title: "Verification comes before everything",
@@ -50,7 +50,7 @@ export const binance: AlternativesInfo = {
   stayIf: [
     "Liquidity matters most to you – Binance has the largest open interest and futures volume of any exchange",
     "You pay fees in BNB: 25% off spot fees and 10% off USDⓈ-M futures fees",
-    "You value regulation by the ADGM FSRA, a proof of reserves you can verify yourself and the SAFU fund of about US$1 billion",
+    "You value regulation by the ADGM FSRA, a published proof of reserves and the SAFU fund of about US$1 billion",
   ],
   faqs: [
     {
@@ -59,14 +59,14 @@ export const binance: AlternativesInfo = {
     },
     {
       q: "Does the Binance referral programme work in Europe?",
-      a: "No longer for EEA residents. According to Binance's referral terms, users registered under EEA countries have not been eligible to take part in the Binance Referral Program since 1 July 2026, and the terms also list restrictions for the United Kingdom. You can still open a Binance account from the countries Binance serves, but a referral has no effect there.",
+      a: "No longer for EEA residents. According to Binance's Referral Program Additional Notes, users registered under EEA countries have not been eligible to take part in the Binance Referral Program since 1 July 2026, and Binance pays no referral commissions for UK-based users. You can still open a Binance account from the countries Binance serves, but a referral has no effect there.",
     },
     {
       q: "Does Binance limit leverage for new accounts?",
-      a: "Yes. Futures accounts younger than 30 days cannot use more than 20x. After that Binance goes up to 150x on the BTCUSDT and ETHUSDT perpetuals for positions of up to 300,000 USDT.",
+      a: "Yes. Futures accounts younger than 30 days cannot use more than 20x; after that Binance lifts the limit gradually. The maximum is 150x on the BTCUSDT and ETHUSDT perpetuals for positions of up to 300,000 USDT.",
     },
   ],
-  reserves: "BTC 100.05% (audit of 12 November 2026), self-verifiable with a Merkle tree and zk-SNARKs",
+  reserves: "Published proof of reserves; logged-in users can check that their own balance is included",
   fund: "SAFU fund of about US$1 billion (as of February 2026)",
   features: {
     copyTrading: { has: true, note: "Futures and spot copy trading" },
@@ -92,8 +92,8 @@ export const binance: AlternativesInfo = {
     it: { status: "open" },
     au: { status: "regional", note: "Binance Australia" },
     jp: { status: "regional", note: "Binance Japan" },
-    sg: { status: "partial", note: "not on the prohibited list, but the referral programme is restricted there" },
-    hk: { status: "partial", note: "not on the prohibited list, but the referral programme is restricted there" },
+    sg: { status: "partial", note: "not on the prohibited list, but the referral programme does not apply there" },
+    hk: { status: "partial", note: "not on the prohibited list, but the referral programme does not apply to referred users there" },
     in: { status: "open" },
     ae: { status: "regional", note: "Binance UAE in Dubai" },
   },

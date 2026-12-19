@@ -12,11 +12,11 @@ export const binance: ExchangeText = {
     afterSignup:
       "Ya, dengan syarat. Binance mengizinkan Anda menautkan kode referral yang belum dimasukkan lewat halaman penautan referral (binance.com/en/activity/referral/bind-ref) jika usia akun Anda kurang dari 30 hari, akun belum memiliki deposit maupun aktivitas trading, belum memiliki referral, dan merupakan akun utama, jika verifikasi identitas Anda tidak dipakai untuk akun lain dalam 180 hari terakhir, serta jika akun tidak ditandai karena wash trading. Menurut Binance, referral yang sudah tertaut tidak bisa diubah atau dihapus.",
     inviteeReward:
-      "NAKAMOTOS mengembalikan 20% biaya trading Anda – batas tertinggi yang diizinkan Binance untuk kode apa pun: pada 17 Desember 2026, halaman pendaftaran Binance untuk kode ini menampilkan “Son of Nakamoto (Code: NAKAMOTOS)” beserta “Up to 20% trade rebates”. Binance mengkreditkan rebate ke akun Anda setelah setiap transaksi yang dikenai biaya. Selain itu, NAKAMOTOS adalah kode afiliasi dengan Affiliate-Boosted Welcome Bonus dari Binance: tugas senilai hingga 100 USD segera setelah pendaftaran dan, setelah identitas Anda terverifikasi dalam 30 hari, tujuh tingkat deposit dan trading senilai hingga 19.700 USD lagi – total hingga 19.800 USD dalam bentuk voucher.",
+      "NAKAMOTOS mengembalikan 20% biaya trading Anda: pada 17 Desember 2026, halaman pendaftaran Binance untuk kode ini menampilkan “Son of Nakamoto (Code: NAKAMOTOS)” beserta “Up to 20% trade rebates”. Binance menjumlahkan rebate setiap jam dan membayarkannya ke akun Spot Anda dalam waktu sekitar enam jam setelah setiap transaksi yang dikenai biaya. Selain itu, NAKAMOTOS adalah kode afiliasi dengan Affiliate-Boosted Welcome Bonus dari Binance: tugas senilai hingga 100 USD segera setelah pendaftaran dan, setelah identitas Anda terverifikasi dalam 30 hari, tujuh tingkat deposit dan trading senilai hingga 19.700 USD lagi – total hingga 19.800 USD dalam bentuk voucher.",
     guide: [
       "Binance menjalankan dua mode referral, dan setiap pengguna baru hanya bisa tergabung di salah satunya. Tautan berbagi biaya seperti binance.com/join?ref=NAKAMOTOS – tautan di halaman ini – berjalan di sisi Pro: pengundang mendapat komisi dari biaya trading Anda dan mengembalikan sebagian kepada Anda sebagai rebate. Mode lainnya, Referral Lite, memakai voucher rebate biaya trading untuk pembelian pertama dan transaksi pertama yang bernilai kecil; Binance tidak menerbitkan voucher tersebut untuk kode berbagi biaya seperti NAKAMOTOS.",
       "Satu referral berlaku untuk Spot, Margin, dan Futures. Saat nanti Anda membuka akun Futures, Binance menampilkan kolom kedua yang opsional, “Futures Referral ID”. Kolom ini hanya menerima kode dari pengundang yang sama dengan pengundang akun utama Anda: jika Anda mendaftar dengan NAKAMOTOS, masukkan NAKAMOTOS lagi atau biarkan kolom itu kosong.",
-      "Tempat tinggal Anda ikut menentukan. Sejak 1 Juli 2026, pengguna yang terdaftar di negara Wilayah Ekonomi Eropa (EEA) tidak bisa lagi ikut program referral Binance dalam bentuk apa pun, dan ketentuan referral Binance juga mencantumkan pembatasan untuk Inggris, Singapura, Jepang, Turki, Hong Kong, dan Israel. Dari negara yang dilayani Binance, Anda tetap bisa membuat akun, tetapi referral tidak berpengaruh apa-apa.",
+      "Tempat tinggal Anda ikut menentukan. Sejak 1 Juli 2026, pengguna yang terdaftar di negara Wilayah Ekonomi Eropa (EEA) tidak bisa lagi ikut program referral Binance dalam bentuk apa pun. Referral Program Additional Notes (catatan tambahan program referral) dari Binance juga mengecualikan penduduk Singapura, pengguna Binance FZE (entitas Binance di Dubai) dan Binance Israel, pengguna yang tinggal di Jepang sebagai pengguna yang diundang, pengguna yang berbasis di Turki, serta pengguna undangan yang tinggal di Hong Kong, dan Binance telah menghapus komisi referral untuk pengguna yang berbasis di Inggris. Dari negara yang dilayani Binance, Anda tetap bisa membuat akun, tetapi referral tidak berpengaruh apa-apa.",
     ],
   },
   signup: {
@@ -51,7 +51,7 @@ export const binance: ExchangeText = {
     kyc: "Ya. Binance mewajibkan setiap pengguna baru menyelesaikan verifikasi identitas (status “Verified”) sebelum memakai produk apa pun – termasuk deposit dan transaksi kripto. Anda memilih dokumen, mengunggahnya, lalu menjalani pemeriksaan liveness; menurut Binance, peninjauan biasanya selesai dalam 48 jam. Akun lama yang belum pernah diverifikasi hanya bisa melakukan penarikan.",
     documents:
       "Sebagian besar pengguna bisa melakukan verifikasi dengan paspor, kartu identitas nasional, atau surat izin mengemudi (SIM), lalu menjalani pemeriksaan liveness (wajah).",
-    minAge: "18 tahun (Ketentuan Penggunaan Binance)",
+    minAge: "18 tahun, atau usia dewasa menurut hukum di tempat tinggal Anda jika lebih tinggi (Ketentuan Penggunaan Binance)",
   },
   welcomeTasks: [
     { task: "Setelah pendaftaran: tugas pemula", reward: "Hingga 100 USD" },
@@ -71,7 +71,7 @@ export const binance: ExchangeText = {
     "Binance: Cara mendaftar di aplikasi",
     "Binance: Menautkan kode referral setelah pendaftaran",
     "Binance: Mode Referral Pro dan Referral Lite",
-    "Binance: Ketentuan program referral dan pembatasan regional",
+    "Binance: Referral Program Additional Notes (pembatasan regional)",
     "Binance: Hadiah selamat datang untuk pengguna baru (voucher rebate biaya)",
     "Binance: Affiliate-Boosted Welcome Bonus (tugas dan tingkat)",
     "Binance: Tarif biaya trading spot",
@@ -96,14 +96,14 @@ export const binance: ExchangeText = {
     inText: ["Rebate dan bonus selamat datang juga dirangkum di ", "halaman NAKAMOTOS di binance.com", ", lengkap dengan tombol daftar yang langsung mengisi kodenya."],
   },
   benefits: [
-    "20% biaya trading Anda kembali – batas tertinggi yang diizinkan Binance untuk kode apa pun",
+    "20% biaya trading Anda kembali, sesuai yang ditampilkan halaman pendaftaran Binance untuk kode ini",
     "Bonus selamat datang afiliasi: tugas senilai hingga 100 USD setelah pendaftaran, lalu hingga 19.700 USD lagi dalam tujuh tingkat setelah verifikasi identitas dalam 30 hari",
     "Satu referral berlaku untuk Spot, Margin, dan Futures – tidak perlu kode kedua",
     "Diskon 25% untuk biaya spot dan 10% untuk biaya futures USDⓈ-M saat Anda membayar biaya dengan BNB",
     "Kode masih bisa ditautkan hingga 30 hari setelah pendaftaran, selama Anda belum melakukan deposit atau trading",
   ],
   benefitNote:
-    "Bonus selamat datang ini adalah Affiliate-Boosted Welcome Bonus dari Binance. Bonus ini hanya berlaku untuk pendaftaran lewat tautan milik afiliasi yang disetujui, seperti NAKAMOTOS (diperiksa 5 Desember 2026; pada 17 Desember 2026 halaman pendaftaran untuk NAKAMOTOS menampilkan “Up to $19,800 new user bonus”). Binance membayarkan hadiahnya sebagai voucher di Rewards Hub. Tugas senilai hingga 19.700 USD diberikan dalam 2 jam setelah verifikasi identitas, dan hanya jika Anda terverifikasi dalam 30 hari setelah pendaftaran. Setiap tingkat mensyaratkan deposit bersih dan volume trading dalam 7 hingga 30 hari – tingkat pertama 100 USD dan 3.000 USD, tingkat terakhir 20.000 USD dan 50.000.000 USD – sehingga sebagian besar pengguna baru hanya mencapai tingkat-tingkat awal, bukan jumlah penuhnya. Binance memberikan tugas ini kepada 1.000 pengguna baru pertama per afiliasi dalam setiap periode 30 hari, dapat menampilkan tugas yang berbeda per pengguna dan wilayah, serta dapat mengubah program ini tanpa pemberitahuan. Di tempat program referral tidak berlaku, misalnya di EEA, bonus ini juga tidak berlaku.",
+    "Bonus selamat datang ini adalah Affiliate-Boosted Welcome Bonus dari Binance. Bonus ini hanya berlaku untuk pendaftaran lewat tautan milik afiliasi yang disetujui, seperti NAKAMOTOS (diperiksa 19 Desember 2026; pada 17 Desember 2026 halaman pendaftaran untuk NAKAMOTOS menampilkan “Up to $19,800 new user bonus”). Binance membayarkan hadiahnya sebagai voucher di Rewards Hub. Tugas senilai hingga 19.700 USD diberikan dalam 2 jam setelah verifikasi identitas, dan hanya jika Anda terverifikasi dalam 30 hari setelah pendaftaran. Setiap tingkat mensyaratkan deposit bersih dan volume trading dalam 7 hingga 30 hari: tingkat pertama 100 USD dan 3.000 USD, tingkat terakhir, yang harus dicapai untuk mendapat jumlah penuhnya, 20.000 USD dan 50.000.000 USD. Binance memberikan tugas ini kepada 1.000 pengguna baru pertama per afiliasi dalam setiap periode bergulir 30 hari, dapat menampilkan tugas yang berbeda per pengguna dan wilayah, serta dapat mengubah program ini tanpa pemberitahuan. Di tempat program referral tidak berlaku, misalnya di EEA, bonus ini juga tidak berlaku.",
   headquarters: "Beroperasi lewat entitas berlisensi ADGM di Abu Dhabi",
   regulation:
     "Diatur oleh ADGM FSRA (Abu Dhabi); lisensi dan pendaftaran lain, antara lain di Dubai (VARA), Bahrain, Kazakhstan, Australia, dan Jepang",
@@ -114,11 +114,11 @@ export const binance: ExchangeText = {
   products: ["Spot", "Margin", "Futures USDⓈ-M & COIN-M", "Opsi", "Copy trading", "Bot trading", "Earn & Launchpool"],
   tagline: "Likuiditas terdalam di pasar derivatif kripto",
   quickAnswer:
-    "Kode referral Binance adalah NAKAMOTOS. Kode ini mengembalikan 20% biaya trading Anda – batas tertinggi yang diizinkan Binance untuk kode apa pun – dan membuka bonus selamat datang Binance hingga 19.800 USD dalam bentuk voucher: hingga 100 USD setelah pendaftaran, sisanya dari tugas deposit dan trading setelah verifikasi identitas. Masukkan kode ini di kolom “Referral ID (Optional)” pada langkah terakhir pendaftaran; tombol di halaman ini mengisinya secara otomatis. Lupa memasukkannya? Anda masih bisa menautkannya dalam 30 hari, sebelum ada deposit atau transaksi. Penduduk EEA dikecualikan dari program referral sejak 1 Juli 2026. Kode diperiksa pada 17 Desember 2026. NAKAMOTOS adalah kode kami: Binance membayar komisi kepada kami, tanpa biaya tambahan bagi Anda.",
+    "Kode referral Binance adalah NAKAMOTOS. Kode ini mengembalikan 20% biaya trading Anda dan membuka bonus selamat datang Binance hingga 19.800 USD dalam bentuk voucher: hingga 100 USD setelah pendaftaran, sisanya dari tugas deposit dan trading setelah verifikasi identitas. Masukkan kode ini di kolom “Referral ID (Optional)” pada langkah terakhir pendaftaran; tombol di halaman ini mengisinya secara otomatis. Lupa memasukkannya? Anda masih bisa menautkannya dalam 30 hari, sebelum ada deposit atau transaksi. Penduduk EEA dikecualikan dari program referral sejak 1 Juli 2026. Kode diperiksa pada 17 Desember 2026. NAKAMOTOS adalah kode kami: Binance membayar komisi kepada kami, tanpa biaya tambahan bagi Anda.",
   about: [
     "Binance diluncurkan pada Juli 2017 dan, menurut Binance sendiri, dalam 180 hari sudah menjadi exchange kripto terbesar di dunia. Kini Binance melaporkan lebih dari 320 juta pengguna terdaftar di lebih dari 180 negara dan menyediakan lebih dari 600 aset kripto. Di pasar derivatif, Binance jelas nomor satu: pada tanggal data pasar kami, open interest di Binance lebih besar daripada gabungan tiga exchange berikutnya di peringkat derivatif CoinMarketCap. Bagi trader, hal ini penting karena order book yang dalam berarti spread lebih ketat dan slippage lebih kecil pada order berukuran besar.",
     "Satu login memberi akses ke trading spot dan margin, futures dengan margin USDⓈ dan margin koin, opsi, bot trading, dan copy trading, ditambah Earn dan Launchpool. Leverage futures USDⓈ-M bisa mencapai 150x pada kontrak perpetual BTCUSDT dan ETHUSDT untuk posisi hingga 300.000 USDT; kontrak dengan margin koin hingga 125x. Akun futures baru tidak bisa memakai lebih dari 20x selama 30 hari pertama.",
-    "Binance.com diatur oleh Financial Services Regulatory Authority dari Abu Dhabi Global Market (ADGM) lewat tiga entitas berlisensi. Binance juga mencantumkan lisensi dan pendaftaran di Dubai (VARA), Bahrain, Kazakhstan, Australia (AUSTRAC), India, Indonesia, Jepang, Selandia Baru, Thailand, Meksiko, El Salvador, Argentina, Brasil, dan Afrika Selatan. Bukti cadangan (proof of reserves) Binance menggabungkan Merkle tree dengan zk-SNARKs sehingga pengguna bisa memastikan saldo mereka sendiri ikut tercakup, dan dana darurat SAFU yang dibentuk pada 2018 bernilai sekitar US$1 miliar per Februari 2026.",
+    "Binance.com diatur oleh Financial Services Regulatory Authority dari Abu Dhabi Global Market (ADGM) lewat tiga entitas berlisensi. Binance juga mencantumkan lisensi dan pendaftaran di Dubai (VARA), Bahrain, Kazakhstan, Australia (AUSTRAC), India, Indonesia, Jepang, Selandia Baru, Thailand, Meksiko, El Salvador, Argentina, Brasil, dan Afrika Selatan. Binance menerbitkan bukti cadangan (proof of reserves) dan memungkinkan pengguna yang sudah masuk ke akun memeriksa bahwa saldo mereka sendiri ikut tercakup, dan dana darurat SAFU miliknya bernilai sekitar US$1 miliar per Februari 2026.",
   ],
   highlights: [
     { title: "Likuiditas No. 1", text: "Open interest dan volume futures terbesar dibanding exchange mana pun." },
@@ -128,7 +128,7 @@ export const binance: ExchangeText = {
   pros: [
     "Likuiditas tak tertandingi untuk kontrak perpetual BTC, ETH, dan altcoin utama",
     "Biaya standar yang kompetitif, ditambah diskon ekstra dengan BNB",
-    "Bukti cadangan yang bisa Anda verifikasi sendiri dan dana SAFU sekitar US$1 miliar",
+    "Bukti cadangan yang dipublikasikan dan dana SAFU sekitar US$1 miliar",
     "Kode referral yang terlewat masih bisa ditautkan dalam 30 hari",
   ],
   cons: [
@@ -148,17 +148,17 @@ export const binance: ExchangeText = {
       "Rebate NAKAMOTOS dihitung dari biaya trading yang Anda keluarkan. Menyetor dana sendiri tidak memotong biaya apa pun, sehingga rebate baru muncul setelah transaksi pertama – padahal banyak pengguna baru berhenti persis setelah menyetor dana.",
     steps: [
       { title: "Buka trading Spot", text: "Pilih Trade di aplikasi atau Trade → Spot di situs web, kemudian tentukan pasangan, misalnya BTC/USDT." },
-      { title: "Pasang order kecil", text: "Lakukan pembelian bernilai kecil lewat market order, atau lewat limit order yang dikenai biaya maker yang lebih murah. Nilai minimum yang diterima Binance untuk pasangan itu tertera di formulir order." },
+      { title: "Pasang order kecil", text: "Lakukan pembelian bernilai kecil lewat market order atau limit order – sebagai pengguna reguler, Anda membayar biaya spot yang sama, 0,10%, untuk keduanya. Nilai minimum yang diterima Binance untuk pasangan itu tertera di formulir order." },
       { title: "Bayar biaya dengan BNB", text: "Jika ada BNB di dompet Spot Anda dan pembayaran biaya dengan BNB aktif, biaya spot 25% lebih rendah – rebate NAKAMOTOS masih ditambahkan di atasnya." },
-      { title: "Temukan rebate-nya", text: "Binance mengkreditkan rebate ke akun Anda setelah setiap transaksi yang dikenai biaya; riwayat transaksi menunjukkan biaya setiap transaksi." },
-      { title: "Periksa tugas selamat datang", text: "Buka Rewards Hub di aplikasi: beberapa tugas pemula adalah tugas trading dengan batas waktu, jadi periksa segera setelah deposit pertama Anda." },
+      { title: "Temukan rebate-nya", text: "Binance menjumlahkan rebate setiap jam dan membayarkannya ke akun Spot Anda dalam waktu sekitar enam jam setelah setiap transaksi yang dikenai biaya; riwayat transaksi menunjukkan biaya setiap transaksi." },
+      { title: "Periksa tugas selamat datang", text: "Buka Rewards Hub di aplikasi: tugas selamat datang harus diselesaikan dalam jumlah hari tertentu, jadi periksa segera setelah deposit pertama Anda." },
     ],
     note: "Gunakan untuk trading hanya uang yang sanggup Anda relakan hilang. Rebate menurunkan biaya Anda, tetapi tidak melindungi Anda dari kerugian akibat pergerakan harga.",
   },
   signupTip:
-    "Selesaikan verifikasi identitas sejak awal: tanpa verifikasi, Binance tidak mengizinkan akun baru melakukan deposit atau trading, dan tugas selamat datang baru diberikan setelah Anda terverifikasi.",
+    "Selesaikan verifikasi identitas sejak awal: tanpa verifikasi, Binance tidak mengizinkan akun baru melakukan deposit atau trading, dan tingkat selamat datang senilai hingga 19.700 USD hanya diberikan jika Anda terverifikasi dalam 30 hari setelah pendaftaran.",
   safety:
-    "Binance menerbitkan bukti cadangan (proof of reserves) yang menurut Binance menunjukkan seluruh saldo akun didukung 1:1 – audit 12 November 2026 menunjukkan rasio cadangan BTC sebesar 100,05% – dan Anda bisa memverifikasi akun sendiri di Wallet → Verification. Perlindungan akun mencakup autentikasi dua faktor, passkey, dan whitelist penarikan. Dana SAFU dimaksudkan untuk melindungi pengguna dalam kondisi ekstrem. Tidak ada exchange terpusat yang bebas risiko, jadi simpan di sana hanya dana yang benar-benar Anda pakai untuk trading aktif.",
+    "Binance menerbitkan bukti cadangan (proof of reserves) dan memungkinkan pengguna yang sudah masuk ke akun memeriksa bahwa saldo mereka sendiri ikut tercakup. Aktifkan autentikasi dua faktor segera setelah mendaftar – Binance menyarankan setidaknya satu metode 2FA. Dana SAFU dimaksudkan untuk melindungi pengguna dalam kondisi ekstrem. Tidak ada exchange terpusat yang bebas risiko, jadi simpan di sana hanya dana yang benar-benar Anda pakai untuk trading aktif.",
   restricted:
     "Daftar negara terlarang Binance (diperbarui 5 Januari 2026) mencantumkan Amerika Serikat, Kanada, Belanda, Kuba, Korea Utara, Iran, Krimea, serta wilayah yang disebut Republik Rakyat Donetsk dan Luhansk.",
   faqs: [
@@ -185,7 +185,7 @@ export const binance: ExchangeText = {
     {
       topic: "referral",
       q: "Apakah kode referral Binance berlaku di Uni Eropa?",
-      a: "Tidak lagi. Menurut ketentuan referral Binance, sejak 1 Juli 2026 pengguna yang terdaftar di negara Wilayah Ekonomi Eropa (EEA) tidak lagi berhak mengikuti Binance Referral Program. Ketentuan tersebut juga mencantumkan pembatasan untuk Inggris, Singapura, Jepang, Turki, Hong Kong, dan Israel.",
+      a: "Tidak lagi. Menurut Referral Program Additional Notes dari Binance, sejak 1 Juli 2026 pengguna yang terdaftar di negara Wilayah Ekonomi Eropa (EEA) tidak lagi berhak mengikuti Binance Referral Program. Catatan yang sama juga mengecualikan pengguna di Singapura, pengguna Binance FZE (Dubai) dan Binance Israel, penduduk Jepang sebagai pengguna yang diundang, pengguna yang berbasis di Turki, serta pengguna undangan yang tinggal di Hong Kong, dan tidak membayar komisi referral untuk pengguna yang berbasis di Inggris.",
     },
     {
       topic: "signup",
@@ -250,22 +250,22 @@ export const binance: ExchangeText = {
     {
       topic: "safety",
       q: "Apa itu dana SAFU Binance?",
-      a: "SAFU (Secure Asset Fund for Users) adalah dana darurat yang dibentuk Binance pada 2018 untuk melindungi pengguna dalam kondisi ekstrem. Menurut Binance, per Februari 2026 dana ini berisi aset kripto senilai sekitar US$1 miliar dan akan diisi ulang jika nilainya turun di bawah US$800 juta.",
+      a: "SAFU (Secure Asset Fund for Users) adalah dana yang dibentuk Binance untuk melindungi aset pengguna dalam kondisi ekstrem. Menurut Binance, per Februari 2026 dana ini berisi aset kripto senilai sekitar US$1 miliar dan akan diisi ulang jika nilainya turun di bawah US$800 juta.",
     },
     {
       topic: "safety",
       q: "Bagaimana cara memeriksa bukti cadangan Binance?",
-      a: "Binance memublikasikan rasio cadangannya di halaman bukti cadangan (proof of reserves) dan memakai Merkle tree dengan zk-SNARKs. Pengguna yang sudah masuk ke akun bisa memastikan saldo mereka sendiri ikut tercakup di Wallet → Verification.",
+      a: "Binance memublikasikan bukti cadangan di halaman bukti cadangan (proof of reserves) miliknya dan memungkinkan pengguna yang sudah masuk ke akun memeriksa bahwa saldo mereka sendiri ikut tercakup.",
     },
     {
       topic: "referral",
       q: "Apakah NAKAMOTOS kode referral Binance terbaik?",
-      a: "Tidak ada kode yang bisa mengungguli kode lain dalam hal rebate biaya, karena Binance membatasinya di 20% untuk setiap kode. Kode hanya berbeda dalam porsi yang dikembalikan pemiliknya dan dalam ada tidaknya penawaran selamat datang afiliasi. NAKAMOTOS diatur di 20%, batas maksimumnya, dan membawa bonus selamat datang hingga 19.800 USD; kode apa pun dengan pengaturan yang sama memberikan hasil yang sama. Buka halaman pendaftaran sebuah kode dan baca apa yang ditampilkannya sebelum Anda mendaftar.",
+      a: "Kode berbeda dalam porsi biaya trading yang dikembalikan pemiliknya dan dalam ada tidaknya penawaran selamat datang afiliasi. NAKAMOTOS mengembalikan 20% biaya trading Anda, sesuai yang ditampilkan halaman pendaftarannya (“Up to 20% trade rebates”), dan membawa bonus selamat datang hingga 19.800 USD. Buka halaman pendaftaran sebuah kode dan baca apa yang ditampilkannya sebelum Anda mendaftar, dan jangan percaya halaman yang menjanjikan lebih dari yang ditampilkan halaman pendaftaran.",
     },
     {
       topic: "referral",
-      q: "Berapa rebate referral Binance maksimum?",
-      a: "20% dari biaya trading Anda. Binance tidak mengizinkan pengundang mana pun mengembalikan lebih dari itu, jadi halaman yang menjanjikan rebate Binance lebih tinggi itu keliru. NAKAMOTOS memberikan 20% penuh; halaman pendaftaran Binance untuk kode ini menampilkan “Up to 20% trade rebates”.",
+      q: "Berapa bagian biaya saya yang dikembalikan NAKAMOTOS?",
+      a: "20%, sesuai yang ditampilkan halaman pendaftaran Binance untuk kode ini (“Up to 20% trade rebates”). Jangan percaya halaman yang menjanjikan lebih dari yang ditampilkan halaman pendaftaran.",
     },
     {
       topic: "referral",

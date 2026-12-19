@@ -32,7 +32,7 @@ export const binance: AlternativesText = {
     },
     {
       title: "Pas d'avantages de parrainage dans l'EEE",
-      text: "Depuis le 1er juillet 2026, les utilisateurs inscrits dans un pays de l'Espace économique européen (EEE) ne peuvent plus participer au programme de parrainage de Binance. Les conditions de parrainage de Binance prévoient aussi des restrictions pour le Royaume-Uni, Singapour, le Japon, la Turquie, Hong Kong et Israël.",
+      text: "Depuis le 1er juillet 2026, les utilisateurs inscrits dans un pays de l'Espace économique européen (EEE) ne peuvent plus participer au programme de parrainage de Binance. Les Referral Program Additional Notes de Binance excluent aussi les utilisateurs de Singapour, du Japon, de Turquie et de Hong Kong ainsi que ceux de Binance FZE (Dubaï) et de Binance Israel, et Binance ne verse aucune commission de parrainage pour les utilisateurs basés au Royaume-Uni.",
     },
     {
       title: "La vérification passe avant tout",
@@ -46,7 +46,7 @@ export const binance: AlternativesText = {
   stayIf: [
     "vous accordez la priorité à la liquidité – Binance a le plus gros open interest et le plus fort volume de futures de toutes les plateformes",
     "vous payez les frais en BNB : 25 % de réduction sur les frais spot et 10 % sur les frais des futures USDⓈ-M",
-    "vous tenez à la régulation par la FSRA de l'ADGM, à une preuve de réserves vérifiable par vous-même et au fonds SAFU d'environ 1 milliard de dollars",
+    "vous tenez à la régulation par la FSRA de l'ADGM, à une preuve de réserves publiée et au fonds SAFU d'environ 1 milliard de dollars",
   ],
   faqs: [
     {
@@ -55,14 +55,14 @@ export const binance: AlternativesText = {
     },
     {
       q: "Le programme de parrainage Binance fonctionne-t-il en Europe ?",
-      a: "Plus pour les résidents de l'Espace économique européen (EEE). Selon les conditions de parrainage de Binance, les utilisateurs inscrits dans un pays de l'EEE n'ont plus le droit de participer au Binance Referral Program depuis le 1er juillet 2026, et ces conditions prévoient aussi des restrictions pour le Royaume-Uni. Vous pouvez toujours ouvrir un compte Binance depuis les pays que Binance dessert, mais un parrainage n'y a aucun effet.",
+      a: "Plus pour les résidents de l'Espace économique européen (EEE). Selon les Referral Program Additional Notes de Binance, les utilisateurs inscrits dans un pays de l'EEE n'ont plus le droit de participer au Binance Referral Program depuis le 1er juillet 2026, et Binance ne verse aucune commission de parrainage pour les utilisateurs basés au Royaume-Uni. Vous pouvez toujours ouvrir un compte Binance depuis les pays que Binance dessert, mais un parrainage n'y a aucun effet.",
     },
     {
       q: "Binance limite-t-elle le levier des nouveaux comptes ?",
-      a: "Oui. Les comptes futures de moins de 30 jours ne peuvent pas dépasser 20x. Ensuite, Binance monte jusqu'à 150x sur les contrats perpétuels BTCUSDT et ETHUSDT, pour des positions allant jusqu'à 300 000 USDT.",
+      a: "Oui. Les comptes futures de moins de 30 jours ne peuvent pas dépasser 20x ; Binance relève ensuite cette limite progressivement. Le levier atteint au plus 150x sur les contrats perpétuels BTCUSDT et ETHUSDT, pour des positions allant jusqu'à 300 000 USDT.",
     },
   ],
-  reserves: "BTC 100,05 % (audit du 12 novembre 2026), vérifiable par vous-même grâce à un arbre de Merkle et des zk-SNARKs",
+  reserves: "Preuve de réserves publiée ; les utilisateurs connectés peuvent vérifier que leur propre solde est inclus",
   fund: "Fonds SAFU d'environ 1 milliard de dollars (en février 2026)",
   featureNotes: {
     copyTrading: "Copy trading sur les futures et le spot",
@@ -81,8 +81,8 @@ export const binance: AlternativesText = {
     uk: "accès restreint à certains services pour les clients particuliers au Royaume-Uni",
     au: "Binance Australia",
     jp: "Binance Japan",
-    sg: "hors de la liste des pays interdits, mais avec un programme de parrainage restreint",
-    hk: "hors de la liste des pays interdits, mais avec un programme de parrainage restreint",
+    sg: "hors de la liste des pays interdits, mais le programme de parrainage ne s'y applique pas",
+    hk: "hors de la liste des pays interdits, mais le programme de parrainage ne s'y applique pas aux filleuls",
     ae: "Binance UAE à Dubaï",
   },
   regional:

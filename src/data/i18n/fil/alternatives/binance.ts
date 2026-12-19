@@ -32,7 +32,7 @@ export const binance: AlternativesText = {
     },
     {
       title: "Walang referral benefit sa EEA",
-      text: "Mula Hulyo 1, 2026, hindi na puwedeng sumali sa Binance referral program ang mga user na rehistrado sa mga bansa ng EEA (European Economic Area). Naglilista rin ang mga tuntunin ng referral ng Binance ng mga restriction para sa United Kingdom, Singapore, Japan, Turkey, Hong Kong at Israel.",
+      text: "Mula Hulyo 1, 2026, hindi na puwedeng sumali sa Binance referral program ang mga user na rehistrado sa mga bansa ng EEA (European Economic Area). Hindi rin kasama ayon sa Referral Program Additional Notes ng Binance ang mga user sa Singapore, Japan, Turkey at Hong Kong at ang mga user ng Binance FZE (Dubai) at Binance Israel, at walang ibinabayad na referral commission ang Binance para sa mga user na nasa UK.",
     },
     {
       title: "Verification muna bago ang lahat",
@@ -46,7 +46,7 @@ export const binance: AlternativesText = {
   stayIf: [
     "Pinakamahalaga sa iyo ang liquidity – nasa Binance ang pinakamalaking open interest at futures volume sa lahat ng exchange",
     "Nagbabayad ka ng fees sa BNB: 25% diskwento sa spot fees at 10% diskwento sa USDⓈ-M futures fees",
-    "Mahalaga sa iyo ang regulasyon ng ADGM FSRA, isang proof of reserves na puwede mong i-verify mismo at ang SAFU fund na humigit-kumulang US$1 bilyon",
+    "Mahalaga sa iyo ang regulasyon ng ADGM FSRA, isang inilalathalang proof of reserves at ang SAFU fund na humigit-kumulang US$1 bilyon",
   ],
   faqs: [
     {
@@ -55,14 +55,14 @@ export const binance: AlternativesText = {
     },
     {
       q: "Gumagana ba ang Binance referral program sa Europa?",
-      a: "Hindi na para sa mga residente ng EEA (European Economic Area). Ayon sa mga tuntunin ng referral ng Binance, mula Hulyo 1, 2026, hindi na kwalipikadong sumali sa Binance Referral Program ang mga user na rehistrado sa mga bansa ng EEA, at naglilista rin ang mga tuntunin ng mga restriction para sa United Kingdom. Puwede ka pa ring gumawa ng Binance account mula sa mga bansang sineserbisyuhan ng Binance, pero wala nang epekto roon ang referral.",
+      a: "Hindi na para sa mga residente ng EEA (European Economic Area). Ayon sa Referral Program Additional Notes ng Binance, mula Hulyo 1, 2026, hindi na kwalipikadong sumali sa Binance Referral Program ang mga user na rehistrado sa mga bansa ng EEA, at walang ibinabayad na referral commission ang Binance para sa mga user na nasa UK. Puwede ka pa ring gumawa ng Binance account mula sa mga bansang sineserbisyuhan ng Binance, pero wala nang epekto roon ang referral.",
     },
     {
       q: "Nililimitahan ba ng Binance ang leverage ng mga bagong account?",
-      a: "Oo. Hindi puwedeng gumamit ng higit sa 20x ang mga futures account na wala pang 30 araw. Pagkatapos nito, umaabot ang Binance nang hanggang 150x sa BTCUSDT at ETHUSDT perpetual contract para sa mga posisyon na hanggang 300,000 USDT.",
+      a: "Oo. Hindi puwedeng gumamit ng higit sa 20x ang mga futures account na wala pang 30 araw; pagkatapos nito, unti-unting itinataas ng Binance ang limit. Ang pinakamataas ay 150x sa BTCUSDT at ETHUSDT perpetual contract para sa mga posisyon na hanggang 300,000 USDT.",
     },
   ],
-  reserves: "BTC 100.05% (audit noong Nobyembre 12, 2026), puwedeng i-verify mismo gamit ang Merkle tree at zk-SNARKs",
+  reserves: "Inilalathalang proof of reserves; puwedeng suriin ng mga naka-log in na user na kasama ang sarili nilang balance",
   fund: "SAFU fund na humigit-kumulang US$1 bilyon (noong Pebrero 2026)",
   featureNotes: {
     copyTrading: "Copy trading para sa futures at spot",
@@ -81,8 +81,8 @@ export const binance: AlternativesText = {
     uk: "may ilang serbisyong hindi bukas sa mga retail client sa UK",
     au: "Binance Australia",
     jp: "Binance Japan",
-    sg: "wala sa listahan ng mga ipinagbabawal na bansa, pero restricted doon ang referral program",
-    hk: "wala sa listahan ng mga ipinagbabawal na bansa, pero restricted doon ang referral program",
+    sg: "wala sa listahan ng mga ipinagbabawal na bansa, pero hindi sakop doon ang referral program",
+    hk: "wala sa listahan ng mga ipinagbabawal na bansa, pero hindi sakop doon ng referral program ang mga referred user",
     ae: "Binance UAE sa Dubai",
   },
   regional:

@@ -32,7 +32,7 @@ export const binance: AlternativesText = {
     },
     {
       title: "AEA'da referans avantajı yok",
-      text: "1 Temmuz 2026'dan bu yana AEA ülkelerinde kayıtlı kullanıcılar Binance referans programına artık katılamıyor. Binance'in referans koşulları ayrıca Birleşik Krallık, Singapur, Japonya, Türkiye, Hong Kong ve İsrail için de kısıtlamalar sıralıyor.",
+      text: "1 Temmuz 2026'dan bu yana AEA ülkelerinde kayıtlı kullanıcılar Binance referans programına artık katılamıyor. Binance'in Referral Program Additional Notes sayfası ayrıca Singapur, Japonya, Türkiye ve Hong Kong'daki kullanıcıları, ayrıca Binance FZE (Dubai) ve Binance Israel kullanıcılarını da hariç tutuyor; Birleşik Krallık'taki kullanıcılar için ise Binance referans komisyonu ödemiyor.",
     },
     {
       title: "Her şeyden önce kimlik doğrulama",
@@ -46,7 +46,7 @@ export const binance: AlternativesText = {
   stayIf: [
     "Senin için en önemli şey likiditeyse – Binance, tüm borsalar arasında en büyük açık pozisyona ve vadeli işlem hacmine sahip",
     "Komisyonları BNB ile ödüyorsan: Spot komisyonlarında %25, USDⓈ-M vadeli işlem komisyonlarında %10 indirim",
-    "ADGM FSRA denetimine, kendin doğrulayabileceğin bir rezerv kanıtına ve yaklaşık 1 milyar ABD dolarlık SAFU fonuna önem veriyorsan",
+    "ADGM FSRA denetimine, yayımlanmış bir rezerv kanıtına ve yaklaşık 1 milyar ABD dolarlık SAFU fonuna önem veriyorsan",
   ],
   faqs: [
     {
@@ -55,14 +55,14 @@ export const binance: AlternativesText = {
     },
     {
       q: "Binance referans programı Avrupa'da geçerli mi?",
-      a: "AEA'da yaşayanlar için artık değil. Binance'in referans koşullarına göre AEA ülkelerinde kayıtlı kullanıcılar 1 Temmuz 2026'dan bu yana Binance referans programına katılma hakkına sahip değil; koşullar ayrıca Birleşik Krallık için de kısıtlamalar sıralıyor. Binance'in hizmet verdiği ülkelerden yine de Binance hesabı açabilirsin, ancak orada referansın hiçbir etkisi olmaz.",
+      a: "AEA'da yaşayanlar için artık değil. Binance'in Referral Program Additional Notes sayfasına göre AEA ülkelerinde kayıtlı kullanıcılar 1 Temmuz 2026'dan bu yana Binance referans programına katılma hakkına sahip değil; Binance, Birleşik Krallık'taki kullanıcılar için de referans komisyonu ödemiyor. Binance'in hizmet verdiği ülkelerden yine de Binance hesabı açabilirsin, ancak orada referansın hiçbir etkisi olmaz.",
     },
     {
       q: "Binance yeni hesaplarda kaldıracı sınırlıyor mu?",
-      a: "Evet. Açılışının üzerinden 30 gün geçmemiş vadeli işlem hesapları 20x'ten fazla kaldıraç kullanamaz. Bu sürenin ardından Binance, 300.000 USDT'ye kadar olan pozisyonlarda BTCUSDT ve ETHUSDT sürekli vadeli kontratlarında 150x'e kadar kaldıraç sunuyor.",
+      a: "Evet. Açılışının üzerinden 30 gün geçmemiş vadeli işlem hesapları 20x'ten fazla kaldıraç kullanamaz; bu sürenin ardından Binance sınırı kademeli olarak yükseltir. En yüksek kaldıraç, 300.000 USDT'ye kadar olan pozisyonlarda BTCUSDT ve ETHUSDT sürekli vadeli kontratlarında 150x'tir.",
     },
   ],
-  reserves: "BTC %100,05 (12 Kasım 2026 tarihli denetim), Merkle ağacı ve zk-SNARKs ile kullanıcı tarafından doğrulanabilir",
+  reserves: "Yayımlanmış rezerv kanıtı; giriş yapmış kullanıcılar kendi bakiyelerinin dahil olduğunu kontrol edebilir",
   fund: "Yaklaşık 1 milyar ABD dolarlık SAFU fonu (Şubat 2026 itibarıyla)",
   featureNotes: {
     copyTrading: "Vadeli işlem ve Spot kopya işlem (copy trading)",
@@ -81,8 +81,8 @@ export const binance: AlternativesText = {
     uk: "Birleşik Krallık'taki bireysel müşteriler için bazı hizmetlerde erişim kısıtlaması",
     au: "Binance Australia",
     jp: "Binance Japan",
-    sg: "yasaklı listede değil, ancak referans programı orada kısıtlı",
-    hk: "yasaklı listede değil, ancak referans programı orada kısıtlı",
+    sg: "yasaklı listede değil, ancak referans programı orada geçerli değil",
+    hk: "yasaklı listede değil, ancak referans programı oradaki davet edilen kullanıcılar için geçerli değil",
     ae: "Dubai'deki Binance UAE",
   },
   regional:

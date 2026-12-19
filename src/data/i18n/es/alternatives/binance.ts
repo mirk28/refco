@@ -32,7 +32,7 @@ export const binance: AlternativesText = {
     },
     {
       title: "Sin beneficios de referido en el EEE",
-      text: "Desde el 1 de julio de 2026, los usuarios registrados en países del EEE ya no pueden participar en el programa de referidos de Binance. Los términos de referidos de Binance también enumeran restricciones para el Reino Unido, Singapur, Japón, Turquía, Hong Kong e Israel.",
+      text: "Desde el 1 de julio de 2026, los usuarios registrados en países del EEE ya no pueden participar en el programa de referidos de Binance. Las Referral Program Additional Notes de Binance excluyen además a los usuarios de Singapur, Japón, Turquía y Hong Kong y a los usuarios de Binance FZE (Dubái) y de Binance Israel, y Binance no paga comisiones de referidos por los usuarios con base en el Reino Unido.",
     },
     {
       title: "La verificación va antes que todo",
@@ -46,7 +46,7 @@ export const binance: AlternativesText = {
   stayIf: [
     "La liquidez es lo que más te importa – Binance tiene el mayor interés abierto y el mayor volumen de futuros de todos los exchanges",
     "Pagas las comisiones en BNB: 25% de descuento en las comisiones spot y 10% en las comisiones de futuros USDⓈ-M",
-    "Valoras la regulación de la FSRA del ADGM, una prueba de reservas que puedes verificar tú mismo y el fondo SAFU, de aproximadamente 1,000 millones de dólares",
+    "Valoras la regulación de la FSRA del ADGM, una prueba de reservas publicada y el fondo SAFU, de aproximadamente 1,000 millones de dólares",
   ],
   faqs: [
     {
@@ -55,14 +55,14 @@ export const binance: AlternativesText = {
     },
     {
       q: "¿Funciona el programa de referidos de Binance en Europa?",
-      a: "Ya no para los residentes del EEE. Según los términos de referidos de Binance, los usuarios registrados en países del EEE no son elegibles para participar en el programa de referidos de Binance desde el 1 de julio de 2026, y los términos también enumeran restricciones para el Reino Unido. Aun así puedes abrir una cuenta de Binance desde los países en los que Binance presta servicio, pero allí un referido no tiene ningún efecto.",
+      a: "Ya no para los residentes del EEE. Según las Referral Program Additional Notes de Binance, los usuarios registrados en países del EEE no son elegibles para participar en el programa de referidos de Binance desde el 1 de julio de 2026, y Binance no paga comisiones de referidos por los usuarios con base en el Reino Unido. Aun así puedes abrir una cuenta de Binance desde los países en los que Binance presta servicio, pero allí un referido no tiene ningún efecto.",
     },
     {
       q: "¿Binance limita el apalancamiento de las cuentas nuevas?",
-      a: "Sí. Las cuentas de futuros con menos de 30 días no pueden usar más de 20x. Después, Binance llega hasta 150x en los perpetuos BTCUSDT y ETHUSDT para posiciones de hasta 300,000 USDT.",
+      a: "Sí. Las cuentas de futuros con menos de 30 días no pueden usar más de 20x; después, Binance eleva el límite de forma gradual. El máximo es de 150x en los perpetuos BTCUSDT y ETHUSDT para posiciones de hasta 300,000 USDT.",
     },
   ],
-  reserves: "BTC 100.05% (auditoría del 12 de noviembre de 2026), verificable por el propio usuario con un árbol de Merkle y zk-SNARKs",
+  reserves: "Prueba de reservas publicada; los usuarios que han iniciado sesión pueden comprobar que su propio saldo está incluido",
   fund: "Fondo SAFU de aproximadamente 1,000 millones de dólares (a febrero de 2026)",
   featureNotes: {
     copyTrading: "Copy trading de futuros y de spot",
@@ -81,8 +81,8 @@ export const binance: AlternativesText = {
     uk: "ciertos servicios no son accesibles para los clientes minoristas del Reino Unido",
     au: "Binance Australia",
     jp: "Binance Japan",
-    sg: "no está en la lista de países prohibidos, pero el programa de referidos está restringido allí",
-    hk: "no está en la lista de países prohibidos, pero el programa de referidos está restringido allí",
+    sg: "no está en la lista de países prohibidos, pero el programa de referidos no se aplica allí",
+    hk: "no está en la lista de países prohibidos, pero el programa de referidos no se aplica allí a los usuarios referidos",
     ae: "Binance UAE en Dubái",
   },
   regional:

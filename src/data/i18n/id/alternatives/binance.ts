@@ -32,7 +32,7 @@ export const binance: AlternativesText = {
     },
     {
       title: "Tidak ada keuntungan referral di EEA",
-      text: "Sejak 1 Juli 2026, pengguna yang terdaftar di negara Wilayah Ekonomi Eropa (EEA) tidak bisa lagi ikut program referral Binance. Ketentuan referral Binance juga mencantumkan pembatasan untuk Inggris, Singapura, Jepang, Turki, Hong Kong, dan Israel.",
+      text: "Sejak 1 Juli 2026, pengguna yang terdaftar di negara Wilayah Ekonomi Eropa (EEA) tidak bisa lagi ikut program referral Binance. Referral Program Additional Notes dari Binance juga mengecualikan pengguna di Singapura, Jepang, Turki, dan Hong Kong serta pengguna Binance FZE (Dubai) dan Binance Israel, dan Binance tidak membayar komisi referral untuk pengguna yang berbasis di Inggris.",
     },
     {
       title: "Verifikasi wajib sebelum apa pun",
@@ -46,7 +46,7 @@ export const binance: AlternativesText = {
   stayIf: [
     "Anda paling mementingkan likuiditas – Binance memiliki open interest dan volume futures terbesar dibanding exchange mana pun",
     "Anda membayar biaya dengan BNB: diskon 25% untuk biaya spot dan 10% untuk biaya futures USDⓈ-M",
-    "Anda menghargai regulasi dari ADGM FSRA, bukti cadangan yang bisa diverifikasi sendiri, dan dana SAFU sekitar US$1 miliar",
+    "Anda menghargai regulasi dari ADGM FSRA, bukti cadangan yang dipublikasikan, dan dana SAFU sekitar US$1 miliar",
   ],
   faqs: [
     {
@@ -55,14 +55,14 @@ export const binance: AlternativesText = {
     },
     {
       q: "Apakah program referral Binance berlaku di Eropa?",
-      a: "Tidak lagi bagi penduduk Wilayah Ekonomi Eropa (EEA). Menurut ketentuan referral Binance, sejak 1 Juli 2026 pengguna yang terdaftar di negara EEA tidak lagi berhak mengikuti Binance Referral Program, dan ketentuan itu juga mencantumkan pembatasan untuk Inggris. Anda tetap bisa membuat akun Binance dari negara yang dilayani Binance, tetapi referral tidak berpengaruh apa-apa di sana.",
+      a: "Tidak lagi bagi penduduk Wilayah Ekonomi Eropa (EEA). Menurut Referral Program Additional Notes dari Binance, sejak 1 Juli 2026 pengguna yang terdaftar di negara EEA tidak lagi berhak mengikuti Binance Referral Program, dan Binance tidak membayar komisi referral untuk pengguna yang berbasis di Inggris. Anda tetap bisa membuat akun Binance dari negara yang dilayani Binance, tetapi referral tidak berpengaruh apa-apa di sana.",
     },
     {
       q: "Apakah Binance membatasi leverage untuk akun baru?",
-      a: "Ya. Akun futures yang berumur kurang dari 30 hari tidak bisa memakai lebih dari 20x. Setelah itu, Binance menyediakan leverage hingga 150x pada kontrak perpetual BTCUSDT dan ETHUSDT untuk posisi hingga 300.000 USDT.",
+      a: "Ya. Akun futures yang berumur kurang dari 30 hari tidak bisa memakai lebih dari 20x; setelah itu Binance menaikkan batasnya secara bertahap. Batas maksimumnya 150x pada kontrak perpetual BTCUSDT dan ETHUSDT untuk posisi hingga 300.000 USDT.",
     },
   ],
-  reserves: "BTC 100,05% (audit 12 November 2026), bisa diverifikasi sendiri dengan Merkle tree dan zk-SNARKs",
+  reserves: "Bukti cadangan yang dipublikasikan; pengguna yang sudah masuk ke akun bisa memeriksa bahwa saldo mereka sendiri ikut tercakup",
   fund: "Dana SAFU sekitar US$1 miliar (per Februari 2026)",
   featureNotes: {
     copyTrading: "Copy trading futures dan spot",
@@ -81,8 +81,8 @@ export const binance: AlternativesText = {
     uk: "layanan tertentu tidak bisa diakses nasabah ritel Inggris",
     au: "Binance Australia",
     jp: "Binance Japan",
-    sg: "tidak masuk daftar negara terlarang, tetapi program referral dibatasi di sana",
-    hk: "tidak masuk daftar negara terlarang, tetapi program referral dibatasi di sana",
+    sg: "tidak masuk daftar negara terlarang, tetapi program referral tidak berlaku di sana",
+    hk: "tidak masuk daftar negara terlarang, tetapi program referral tidak berlaku bagi pengguna yang diundang di sana",
     ae: "Binance UAE di Dubai",
   },
   regional:

@@ -12,11 +12,11 @@ export const binance: ExchangeText = {
     afterSignup:
       "Có, nhưng kèm điều kiện. Binance cho phép liên kết mã giới thiệu còn thiếu trên trang liên kết mã giới thiệu (binance.com/en/activity/referral/bind-ref) nếu tài khoản mở chưa đủ 30 ngày, chưa nạp tiền hay giao dịch, chưa có người giới thiệu và là tài khoản chính, nếu thông tin xác minh danh tính chưa được dùng cho tài khoản nào khác trong 180 ngày qua, và nếu tài khoản không bị gắn cờ wash trading. Theo Binance, mã giới thiệu đã liên kết thì không thể thay đổi hay gỡ bỏ.",
     inviteeReward:
-      "NAKAMOTOS hoàn lại cho bạn 20% phí giao dịch – mức cao nhất Binance cho phép với bất kỳ mã nào: ngày 17 tháng 12 năm 2026, trang đăng ký Binance dành cho mã này hiển thị “Son of Nakamoto (Code: NAKAMOTOS)” cùng dòng “Up to 20% trade rebates” (hoàn phí giao dịch lên đến 20%). Binance cộng khoản hoàn phí vào tài khoản của bạn sau mỗi giao dịch có tính phí. Ngoài ra, NAKAMOTOS là mã affiliate (đối tác) nên đi kèm Affiliate-Boosted Welcome Bonus của Binance: nhiệm vụ trị giá lên đến 100 USD ngay sau khi đăng ký và, khi bạn xác minh danh tính trong vòng 30 ngày, thêm bảy cấp nạp tiền và giao dịch trị giá lên đến 19.700 USD – tổng cộng lên đến 19.800 USD bằng voucher.",
+      "NAKAMOTOS hoàn lại cho bạn 20% phí giao dịch: ngày 17 tháng 12 năm 2026, trang đăng ký Binance dành cho mã này hiển thị “Son of Nakamoto (Code: NAKAMOTOS)” cùng dòng “Up to 20% trade rebates” (hoàn phí giao dịch lên đến 20%). Binance cộng dồn khoản hoàn phí mỗi giờ và chuyển vào tài khoản Spot của bạn trong vòng khoảng sáu giờ sau mỗi giao dịch có tính phí. Ngoài ra, NAKAMOTOS là mã affiliate (đối tác) nên đi kèm Affiliate-Boosted Welcome Bonus của Binance: nhiệm vụ trị giá lên đến 100 USD ngay sau khi đăng ký và, khi bạn xác minh danh tính trong vòng 30 ngày, thêm bảy cấp nạp tiền và giao dịch trị giá lên đến 19.700 USD – tổng cộng lên đến 19.800 USD bằng voucher.",
     guide: [
       "Binance có hai chế độ giới thiệu, và mỗi người dùng mới chỉ thuộc một trong hai. Liên kết chia sẻ phí như binance.com/join?ref=NAKAMOTOS – chính là liên kết trên trang này – hoạt động ở phía Pro: người giới thiệu nhận hoa hồng trên phí giao dịch của bạn và chia lại cho bạn một phần dưới dạng hoàn phí. Chế độ còn lại, Referral Lite, dùng voucher hoàn phí giao dịch cho lần mua và lần giao dịch đầu tiên với giá trị nhỏ; với mã chia sẻ phí như NAKAMOTOS, Binance không phát loại voucher này.",
       "Một mã giới thiệu áp dụng cho cả Spot, Margin và Futures. Khi bạn mở tài khoản Futures sau này, Binance hiện thêm ô thứ hai, không bắt buộc, tên “Futures Referral ID” (ID giới thiệu Futures). Ô này chỉ nhận mã của đúng người đã giới thiệu tài khoản chính của bạn: nếu bạn đăng ký bằng NAKAMOTOS, hãy nhập lại NAKAMOTOS hoặc để trống ô này.",
-      "Nơi bạn sinh sống cũng quan trọng. Từ ngày 1 tháng 7 năm 2026, người dùng đăng ký tại quốc gia thuộc Khu vực Kinh tế châu Âu (EEA) không còn được tham gia chương trình giới thiệu của Binance dưới bất kỳ hình thức nào, và điều khoản chương trình giới thiệu của Binance cũng nêu hạn chế đối với Vương quốc Anh, Singapore, Nhật Bản, Thổ Nhĩ Kỳ, Hồng Kông và Israel. Bạn vẫn có thể mở tài khoản từ những quốc gia Binance phục vụ, nhưng khi đó mã giới thiệu không có tác dụng.",
+      "Nơi bạn sinh sống cũng quan trọng. Từ ngày 1 tháng 7 năm 2026, người dùng đăng ký tại quốc gia thuộc Khu vực Kinh tế châu Âu (EEA) không còn được tham gia chương trình giới thiệu của Binance dưới bất kỳ hình thức nào. Referral Program Additional Notes (ghi chú bổ sung về chương trình giới thiệu) của Binance cũng loại trừ người cư trú tại Singapore, người dùng Binance FZE (pháp nhân của Binance tại Dubai) và Binance Israel, người sống tại Nhật Bản với tư cách người được giới thiệu, người dùng ở Thổ Nhĩ Kỳ và người được giới thiệu cư trú tại Hồng Kông; Binance cũng đã bỏ hoa hồng giới thiệu cho người dùng ở Vương quốc Anh. Bạn vẫn có thể mở tài khoản từ những quốc gia Binance phục vụ, nhưng khi đó mã giới thiệu không có tác dụng.",
     ],
   },
   signup: {
@@ -51,7 +51,7 @@ export const binance: ExchangeText = {
     kyc: "Có. Binance yêu cầu mọi người dùng mới hoàn tất xác minh danh tính (trạng thái “Verified”, tức đã xác minh) trước khi dùng bất kỳ sản phẩm nào – kể cả nạp tiền mã hóa và giao dịch. Bạn chọn loại giấy tờ, tải ảnh lên rồi xác minh khuôn mặt; theo Binance, việc xét duyệt thường xong trong vòng 48 giờ. Tài khoản cũ chưa từng xác minh chỉ được rút tiền.",
     documents:
       "Phần lớn người dùng có thể xác minh bằng hộ chiếu, thẻ căn cước hoặc bằng lái xe, sau đó là bước xác minh khuôn mặt.",
-    minAge: "18 tuổi (Điều khoản sử dụng của Binance)",
+    minAge: "18 tuổi, hoặc tuổi thành niên tại nơi bạn sống nếu cao hơn (Điều khoản sử dụng của Binance)",
   },
   welcomeTasks: [
     { task: "Sau khi đăng ký: nhiệm vụ tân thủ", reward: "Lên đến 100 USD" },
@@ -71,7 +71,7 @@ export const binance: ExchangeText = {
     "Binance: Cách đăng ký trên ứng dụng",
     "Binance: Liên kết mã giới thiệu sau khi đăng ký",
     "Binance: Hai chế độ Referral Pro và Referral Lite",
-    "Binance: Điều khoản chương trình giới thiệu và hạn chế theo khu vực",
+    "Binance: Referral Program Additional Notes (hạn chế theo khu vực)",
     "Binance: Phần thưởng chào mừng cho người dùng mới (voucher hoàn phí giao dịch)",
     "Binance: Affiliate-Boosted Welcome Bonus (nhiệm vụ và các cấp)",
     "Binance: Mức phí giao dịch Spot",
@@ -96,14 +96,14 @@ export const binance: ExchangeText = {
     inText: ["Khoản hoàn phí và thưởng chào mừng cũng được tóm tắt trên ", "trang NAKAMOTOS tại binance.com", ", kèm nút đăng ký tự điền sẵn mã."],
   },
   benefits: [
-    "Hoàn lại 20% phí giao dịch – mức cao nhất Binance cho phép với bất kỳ mã nào",
+    "Hoàn lại 20% phí giao dịch, đúng như trang đăng ký của Binance cho mã này hiển thị",
     "Thưởng chào mừng affiliate: nhiệm vụ trị giá lên đến 100 USD sau khi đăng ký, rồi thêm lên đến 19.700 USD qua bảy cấp sau khi xác minh danh tính trong vòng 30 ngày",
     "Một mã giới thiệu dùng cho cả Spot, Margin và Futures – không cần mã thứ hai",
     "Giảm 25% phí Spot và 10% phí Futures USDⓈ-M khi trả phí bằng BNB",
     "Vẫn liên kết được mã trong vòng 30 ngày sau khi đăng ký nếu bạn chưa nạp tiền hay giao dịch",
   ],
   benefitNote:
-    "Thưởng chào mừng ở đây là Affiliate-Boosted Welcome Bonus của Binance. Chương trình chỉ áp dụng cho tài khoản đăng ký qua liên kết của một affiliate được Binance duyệt, như NAKAMOTOS (kiểm tra ngày 5 tháng 12 năm 2026; ngày 17 tháng 12 năm 2026, trang đăng ký của NAKAMOTOS hiển thị dòng “Up to $19,800 new user bonus”). Binance trả phần thưởng bằng voucher trong Rewards Hub. Các nhiệm vụ trị giá lên đến 19.700 USD được giao trong vòng 2 giờ sau khi xác minh danh tính, và chỉ khi bạn xác minh trong vòng 30 ngày kể từ khi đăng ký. Mỗi cấp yêu cầu một khoản nạp ròng và một khối lượng giao dịch trong 7 đến 30 ngày – cấp đầu là 100 USD và 3.000 USD, cấp cuối là 20.000 USD và 50.000.000 USD – nên phần lớn người dùng mới chỉ đạt được các cấp đầu, không phải toàn bộ số tiền. Binance chỉ giao các nhiệm vụ này cho 1.000 người dùng mới đầu tiên của mỗi affiliate trong mỗi chu kỳ 30 ngày, có thể hiển thị nhiệm vụ khác nhau tùy người dùng và khu vực, và có thể thay đổi chương trình mà không báo trước. Ở nơi chương trình giới thiệu không áp dụng, ví dụ EEA, thưởng này cũng không áp dụng.",
+    "Thưởng chào mừng ở đây là Affiliate-Boosted Welcome Bonus của Binance. Chương trình chỉ áp dụng cho tài khoản đăng ký qua liên kết của một affiliate được Binance duyệt, như NAKAMOTOS (kiểm tra ngày 19 tháng 12 năm 2026; ngày 17 tháng 12 năm 2026, trang đăng ký của NAKAMOTOS hiển thị dòng “Up to $19,800 new user bonus”). Binance trả phần thưởng bằng voucher trong Rewards Hub. Các nhiệm vụ trị giá lên đến 19.700 USD được giao trong vòng 2 giờ sau khi xác minh danh tính, và chỉ khi bạn xác minh trong vòng 30 ngày kể từ khi đăng ký. Mỗi cấp yêu cầu một khoản nạp ròng và một khối lượng giao dịch trong 7 đến 30 ngày: cấp đầu là 100 USD và 3.000 USD, cấp cuối – cấp phải đạt để nhận toàn bộ số tiền – là 20.000 USD và 50.000.000 USD. Binance chỉ giao các nhiệm vụ này cho 1.000 người dùng mới đầu tiên của mỗi affiliate trong mỗi chu kỳ 30 ngày tính cuốn chiếu, có thể hiển thị nhiệm vụ khác nhau tùy người dùng và khu vực, và có thể thay đổi chương trình mà không báo trước. Ở nơi chương trình giới thiệu không áp dụng, ví dụ EEA, thưởng này cũng không áp dụng.",
   headquarters: "Vận hành qua các pháp nhân được ADGM cấp phép tại Abu Dhabi",
   regulation:
     "Chịu sự quản lý của ADGM FSRA (Abu Dhabi); có thêm giấy phép và đăng ký khác, trong đó có Dubai (VARA), Bahrain, Kazakhstan, Úc và Nhật Bản",
@@ -114,11 +114,11 @@ export const binance: ExchangeText = {
   products: ["Spot", "Margin", "Futures USDⓈ-M & COIN-M", "Quyền chọn", "Copy trading", "Bot giao dịch", "Earn & Launchpool"],
   tagline: "Thanh khoản sâu nhất thị trường phái sinh tiền mã hóa",
   quickAnswer:
-    "Mã giới thiệu Binance là NAKAMOTOS. Mã này hoàn lại cho bạn 20% phí giao dịch – mức cao nhất Binance cho phép với bất kỳ mã nào – và mở khóa thưởng chào mừng của Binance lên đến 19.800 USD bằng voucher: lên đến 100 USD sau khi đăng ký, phần còn lại qua các nhiệm vụ nạp tiền và giao dịch sau khi xác minh danh tính. Nhập mã vào ô “Referral ID (Optional)” (ID giới thiệu, không bắt buộc) ở bước cuối cùng khi đăng ký; nút trên trang này sẽ tự điền mã cho bạn. Quên nhập mã? Bạn vẫn có thể liên kết mã trong vòng 30 ngày, trước khi nạp tiền hoặc giao dịch. Người cư trú tại EEA bị loại khỏi chương trình giới thiệu từ ngày 1 tháng 7 năm 2026. Mã được kiểm tra ngày 17 tháng 12 năm 2026. NAKAMOTOS là mã của chúng tôi: Binance trả hoa hồng cho chúng tôi, còn bạn không mất thêm chi phí nào.",
+    "Mã giới thiệu Binance là NAKAMOTOS. Mã này hoàn lại cho bạn 20% phí giao dịch và mở khóa thưởng chào mừng của Binance lên đến 19.800 USD bằng voucher: lên đến 100 USD sau khi đăng ký, phần còn lại qua các nhiệm vụ nạp tiền và giao dịch sau khi xác minh danh tính. Nhập mã vào ô “Referral ID (Optional)” (ID giới thiệu, không bắt buộc) ở bước cuối cùng khi đăng ký; nút trên trang này sẽ tự điền mã cho bạn. Quên nhập mã? Bạn vẫn có thể liên kết mã trong vòng 30 ngày, trước khi nạp tiền hoặc giao dịch. Người cư trú tại EEA bị loại khỏi chương trình giới thiệu từ ngày 1 tháng 7 năm 2026. Mã được kiểm tra ngày 17 tháng 12 năm 2026. NAKAMOTOS là mã của chúng tôi: Binance trả hoa hồng cho chúng tôi, còn bạn không mất thêm chi phí nào.",
   about: [
     "Binance ra mắt vào tháng 7 năm 2017 và, theo chính sàn cho biết, đã trở thành sàn giao dịch tiền mã hóa lớn nhất thế giới chỉ trong vòng 180 ngày. Hiện Binance công bố hơn 320 triệu người dùng đã đăng ký tại hơn 180 quốc gia và niêm yết hơn 600 loại tiền mã hóa. Ở mảng phái sinh, Binance dẫn đầu rõ rệt: vào ngày chúng tôi lấy dữ liệu thị trường, hợp đồng mở (Open Interest) trên Binance còn lớn hơn tổng của ba sàn xếp ngay sau trên bảng xếp hạng phái sinh của CoinMarketCap. Với nhà giao dịch, đây là yếu tố quan trọng: sổ lệnh sâu đồng nghĩa với spread hẹp hơn và ít trượt giá hơn khi đặt lệnh lớn.",
     "Chỉ với một tài khoản, bạn có thể giao dịch Spot và Margin, Futures ký quỹ bằng USDⓈ và ký quỹ bằng coin, quyền chọn (Options), dùng bot giao dịch và giao dịch sao chép (copy trading), cùng Earn và Launchpool. Với Futures USDⓈ-M, đòn bẩy tối đa là 150x trên hợp đồng tương lai vĩnh cửu BTCUSDT và ETHUSDT cho vị thế tối đa 300.000 USDT; hợp đồng ký quỹ bằng coin có đòn bẩy tối đa 125x. Tài khoản Futures mới không được dùng quá 20x trong 30 ngày đầu tiên.",
-    "Binance.com chịu sự quản lý của Financial Services Regulatory Authority (FSRA) thuộc Abu Dhabi Global Market (ADGM) thông qua ba pháp nhân được cấp phép. Binance còn liệt kê giấy phép và đăng ký tại Dubai (VARA), Bahrain, Kazakhstan, Úc (AUSTRAC), Ấn Độ, Indonesia, Nhật Bản, New Zealand, Thái Lan, Mexico, El Salvador, Argentina, Brazil và Nam Phi. Bằng chứng dự trữ (Proof of Reserves) của Binance kết hợp cây Merkle với zk-SNARKs để người dùng tự kiểm tra số dư của mình có nằm trong đó hay không, còn quỹ khẩn cấp SAFU, lập từ năm 2018, có khoảng 1 tỷ USD tính đến tháng 2 năm 2026.",
+    "Binance.com chịu sự quản lý của Financial Services Regulatory Authority (FSRA) thuộc Abu Dhabi Global Market (ADGM) thông qua ba pháp nhân được cấp phép. Binance còn liệt kê giấy phép và đăng ký tại Dubai (VARA), Bahrain, Kazakhstan, Úc (AUSTRAC), Ấn Độ, Indonesia, Nhật Bản, New Zealand, Thái Lan, Mexico, El Salvador, Argentina, Brazil và Nam Phi. Binance công bố bằng chứng dự trữ (Proof of Reserves) và cho phép người dùng đã đăng nhập kiểm tra số dư của mình có nằm trong đó hay không, còn quỹ khẩn cấp SAFU có khoảng 1 tỷ USD tính đến tháng 2 năm 2026.",
   ],
   highlights: [
     { title: "Thanh khoản số 1", text: "Hợp đồng mở và khối lượng Futures lớn nhất trong số các sàn." },
@@ -128,7 +128,7 @@ export const binance: ExchangeText = {
   pros: [
     "Thanh khoản không sàn nào sánh bằng trên hợp đồng vĩnh cửu BTC, ETH và altcoin lớn",
     "Mức phí tiêu chuẩn cạnh tranh, giảm thêm khi trả phí bằng BNB",
-    "Bằng chứng dự trữ bạn tự kiểm tra được và quỹ SAFU khoảng 1 tỷ USD",
+    "Bằng chứng dự trữ được công bố và quỹ SAFU khoảng 1 tỷ USD",
     "Vẫn liên kết được mã giới thiệu còn thiếu trong vòng 30 ngày",
   ],
   cons: [
@@ -148,17 +148,17 @@ export const binance: ExchangeText = {
       "Khoản hoàn phí NAKAMOTOS là một phần phí giao dịch bạn trả. Chỉ nạp tiền thì không phát sinh phí, nên chưa có gì được hoàn lại cho đến giao dịch đầu tiên – và rất nhiều người dùng mới dừng lại ngay sau khi nạp tiền.",
     steps: [
       { title: "Mở giao dịch Spot", text: "Trong app, chạm vào Trade; trên website, mở Trade → Spot, rồi chọn một cặp như BTC/USDT." },
-      { title: "Đặt một lệnh nhỏ", text: "Mua một lượng nhỏ bằng lệnh thị trường, hoặc bằng lệnh giới hạn để trả mức phí maker thấp hơn. Khung đặt lệnh hiển thị số lượng tối thiểu Binance chấp nhận cho cặp đó." },
+      { title: "Đặt một lệnh nhỏ", text: "Mua một lượng nhỏ bằng lệnh thị trường hoặc lệnh giới hạn – với người dùng thông thường, phí Spot đều là 0,10% dù chọn cách nào. Khung đặt lệnh hiển thị số lượng tối thiểu Binance chấp nhận cho cặp đó." },
       { title: "Trả phí bằng BNB", text: "Khi ví Spot có BNB và bạn bật trả phí bằng BNB, phí Spot giảm 25% – khoản hoàn phí NAKAMOTOS được cộng thêm vào đó." },
-      { title: "Tìm khoản hoàn phí", text: "Binance cộng khoản hoàn phí vào tài khoản của bạn sau mỗi giao dịch có tính phí; lịch sử giao dịch cho biết mỗi lệnh tốn bao nhiêu phí." },
-      { title: "Xem nhiệm vụ chào mừng", text: "Mở Rewards Hub trong app: nhiều nhiệm vụ tân thủ là nhiệm vụ giao dịch có hạn chót, vì vậy hãy xem ngay sau lần nạp tiền đầu tiên." },
+      { title: "Tìm khoản hoàn phí", text: "Binance cộng dồn khoản hoàn phí mỗi giờ và chuyển vào tài khoản Spot của bạn trong vòng khoảng sáu giờ sau mỗi giao dịch có tính phí; lịch sử giao dịch cho biết mỗi lệnh tốn bao nhiêu phí." },
+      { title: "Xem nhiệm vụ chào mừng", text: "Mở Rewards Hub trong app: các nhiệm vụ chào mừng phải hoàn thành trong một số ngày nhất định, vì vậy hãy xem ngay sau lần nạp tiền đầu tiên." },
     ],
     note: "Chỉ giao dịch bằng số tiền bạn có thể chấp nhận mất. Khoản hoàn phí giúp giảm phí, nhưng không bảo vệ bạn khỏi thua lỗ do biến động giá.",
   },
   signupTip:
-    "Hãy xác minh danh tính ngay: Binance không cho tài khoản mới nạp tiền hay giao dịch khi chưa xác minh, và nhiệm vụ chào mừng chỉ xuất hiện sau khi bạn đã xác minh.",
+    "Hãy xác minh danh tính ngay: Binance không cho tài khoản mới nạp tiền hay giao dịch khi chưa xác minh, và các cấp chào mừng trị giá lên đến 19.700 USD chỉ được giao nếu bạn xác minh trong vòng 30 ngày kể từ khi đăng ký.",
   safety:
-    "Binance công bố bằng chứng dự trữ mà sàn cho biết thể hiện toàn bộ số dư tài khoản được đảm bảo theo tỷ lệ 1:1 – đợt kiểm toán ngày 12 tháng 11 năm 2026 cho thấy tỷ lệ dự trữ BTC là 100,05% – và cho phép bạn tự kiểm tra tài khoản của mình tại Wallet → Verification. Lớp bảo vệ tài khoản gồm xác thực hai yếu tố, passkey và danh sách trắng địa chỉ rút tiền. Quỹ SAFU nhằm bảo vệ người dùng trong những tình huống cực đoan. Không sàn giao dịch tập trung nào hoàn toàn không có rủi ro, vì vậy hãy chỉ giữ trên sàn số tiền bạn đang dùng để giao dịch.",
+    "Binance công bố bằng chứng dự trữ và cho phép người dùng đã đăng nhập kiểm tra số dư của mình có nằm trong đó hay không. Hãy bật xác thực hai yếu tố ngay sau khi đăng ký – Binance khuyến nghị dùng ít nhất một phương thức 2FA. Quỹ SAFU nhằm bảo vệ người dùng trong những tình huống cực đoan. Không sàn giao dịch tập trung nào hoàn toàn không có rủi ro, vì vậy hãy chỉ giữ trên sàn số tiền bạn đang dùng để giao dịch.",
   restricted:
     "Danh sách quốc gia bị cấm của Binance (cập nhật ngày 5 tháng 1 năm 2026) gồm Mỹ, Canada, Hà Lan, Cuba, Triều Tiên, Iran, Crimea và cái gọi là Cộng hòa Nhân dân Donetsk và Cộng hòa Nhân dân Luhansk.",
   faqs: [
@@ -185,7 +185,7 @@ export const binance: ExchangeText = {
     {
       topic: "referral",
       q: "Mã giới thiệu Binance có dùng được ở EU không?",
-      a: "Không còn. Theo điều khoản chương trình giới thiệu của Binance, từ ngày 1 tháng 7 năm 2026, người dùng đăng ký thuộc quốc gia Khu vực Kinh tế châu Âu (EEA) không còn đủ điều kiện tham gia Binance Referral Program. Điều khoản này cũng nêu hạn chế đối với Vương quốc Anh, Singapore, Nhật Bản, Thổ Nhĩ Kỳ, Hồng Kông và Israel.",
+      a: "Không còn. Theo Referral Program Additional Notes của Binance, từ ngày 1 tháng 7 năm 2026, người dùng đăng ký thuộc quốc gia Khu vực Kinh tế châu Âu (EEA) không còn đủ điều kiện tham gia Binance Referral Program. Các ghi chú này cũng loại trừ người dùng Singapore, Binance FZE (Dubai) và Binance Israel, người cư trú tại Nhật Bản với tư cách người được giới thiệu, người dùng ở Thổ Nhĩ Kỳ và người được giới thiệu cư trú tại Hồng Kông, đồng thời không trả hoa hồng giới thiệu cho người dùng ở Vương quốc Anh.",
     },
     {
       topic: "signup",
@@ -250,22 +250,22 @@ export const binance: ExchangeText = {
     {
       topic: "safety",
       q: "Quỹ SAFU của Binance là gì?",
-      a: "SAFU (Secure Asset Fund for Users) là quỹ khẩn cấp Binance lập năm 2018 để bảo vệ người dùng trong những tình huống cực đoan. Theo Binance, tính đến tháng 2 năm 2026, quỹ nắm giữ tài sản tiền mã hóa trị giá khoảng 1 tỷ USD và sẽ được bổ sung nếu giảm xuống dưới 800 triệu USD.",
+      a: "SAFU (Secure Asset Fund for Users) là quỹ Binance lập ra để bảo vệ tài sản của người dùng trong những tình huống cực đoan. Theo Binance, tính đến tháng 2 năm 2026, quỹ nắm giữ tài sản tiền mã hóa trị giá khoảng 1 tỷ USD và sẽ được bổ sung nếu giảm xuống dưới 800 triệu USD.",
     },
     {
       topic: "safety",
       q: "Kiểm tra bằng chứng dự trữ của Binance như thế nào?",
-      a: "Binance công bố tỷ lệ dự trữ trên trang bằng chứng dự trữ (Proof of Reserves) và dùng cây Merkle kết hợp zk-SNARKs. Người dùng đã đăng nhập có thể vào Wallet → Verification để xác nhận số dư của mình nằm trong dữ liệu đó.",
+      a: "Binance công bố bằng chứng dự trữ trên trang bằng chứng dự trữ (Proof of Reserves) và cho phép người dùng đã đăng nhập kiểm tra số dư của mình có nằm trong đó hay không.",
     },
     {
       topic: "referral",
       q: "NAKAMOTOS có phải là mã giới thiệu Binance tốt nhất không?",
-      a: "Không mã nào hơn được mã nào về mức hoàn phí, vì Binance giới hạn mức này ở 20% cho mọi mã. Các mã chỉ khác nhau ở phần mà chủ mã chia lại cho bạn và ở việc có kèm ưu đãi chào mừng affiliate hay không. NAKAMOTOS được đặt ở mức 20%, mức tối đa, và đi kèm thưởng chào mừng lên đến 19.800 USD; bất kỳ mã nào có cùng thiết lập cũng cho kết quả như vậy. Trước khi đăng ký, hãy mở trang đăng ký của mã và đọc những gì trang đó hiển thị.",
+      a: "Các mã khác nhau ở phần phí giao dịch mà chủ mã chia lại cho bạn và ở việc có kèm ưu đãi chào mừng affiliate hay không. NAKAMOTOS hoàn lại cho bạn 20% phí giao dịch, đúng như trang đăng ký của mã hiển thị (“Up to 20% trade rebates”), và đi kèm thưởng chào mừng lên đến 19.800 USD. Trước khi đăng ký, hãy mở trang đăng ký của mã và đọc những gì trang đó hiển thị, và đừng tin trang nào hứa nhiều hơn những gì trang đăng ký hiển thị.",
     },
     {
       topic: "referral",
-      q: "Mức hoàn phí giới thiệu tối đa trên Binance là bao nhiêu?",
-      a: "20% phí giao dịch của bạn. Binance không cho phép người giới thiệu nào chia lại nhiều hơn, nên trang nào hứa mức hoàn phí Binance cao hơn là sai. NAKAMOTOS hoàn đủ 20%; trang đăng ký Binance dành cho mã này hiển thị “Up to 20% trade rebates” (hoàn phí giao dịch lên đến 20%).",
+      q: "NAKAMOTOS hoàn lại cho tôi bao nhiêu phần phí?",
+      a: "20%, đúng như trang đăng ký Binance dành cho mã này hiển thị (“Up to 20% trade rebates”). Đừng tin trang nào hứa nhiều hơn những gì trang đăng ký hiển thị.",
     },
     {
       topic: "referral",

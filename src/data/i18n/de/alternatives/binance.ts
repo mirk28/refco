@@ -32,7 +32,7 @@ export const binance: AlternativesText = {
     },
     {
       title: "Keine Empfehlungsvorteile im EWR",
-      text: "Seit dem 1. Juli 2026 können Nutzer, die in Ländern des EWR registriert sind, nicht mehr am Empfehlungsprogramm von Binance teilnehmen. Die Empfehlungsbedingungen von Binance nennen außerdem Einschränkungen für das Vereinigte Königreich, Singapur, Japan, die Türkei, Hongkong und Israel.",
+      text: "Seit dem 1. Juli 2026 können Nutzer, die in Ländern des EWR registriert sind, nicht mehr am Empfehlungsprogramm von Binance teilnehmen. Die Referral Program Additional Notes von Binance schließen außerdem Nutzer in Singapur, Japan, der Türkei und Hongkong sowie Nutzer von Binance FZE (Dubai) und Binance Israel aus, und für Nutzer im Vereinigten Königreich zahlt Binance keine Empfehlungsprovisionen.",
     },
     {
       title: "Die Verifizierung kommt vor allem anderen",
@@ -46,7 +46,7 @@ export const binance: AlternativesText = {
   stayIf: [
     "du vor allem Wert auf Liquidität legst – Binance hat das größte Open Interest und das höchste Futures-Volumen aller Börsen",
     "du die Gebühren in BNB zahlst: 25 % Rabatt auf Spot-Gebühren und 10 % auf Gebühren für USDⓈ-M-Futures",
-    "du Wert auf die Regulierung durch die ADGM FSRA, einen selbst überprüfbaren Reservenachweis und den SAFU-Fonds mit rund 1 Mrd. US-Dollar legst",
+    "du Wert auf die Regulierung durch die ADGM FSRA, einen veröffentlichten Reservenachweis und den SAFU-Fonds mit rund 1 Mrd. US-Dollar legst",
   ],
   faqs: [
     {
@@ -55,14 +55,14 @@ export const binance: AlternativesText = {
     },
     {
       q: "Funktioniert das Binance Empfehlungsprogramm in Europa?",
-      a: "Für Einwohner des EWR nicht mehr. Nach den Empfehlungsbedingungen von Binance dürfen Nutzer, die in Ländern des EWR registriert sind, seit dem 1. Juli 2026 nicht mehr am Binance Referral Program teilnehmen, und die Bedingungen nennen außerdem Einschränkungen für das Vereinigte Königreich. Aus den Ländern, die Binance bedient, kannst du weiterhin ein Konto bei Binance eröffnen, eine Empfehlung hat dort aber keine Wirkung.",
+      a: "Für Einwohner des EWR nicht mehr. Nach den Referral Program Additional Notes von Binance dürfen Nutzer, die in Ländern des EWR registriert sind, seit dem 1. Juli 2026 nicht mehr am Binance Referral Program teilnehmen, und für Nutzer im Vereinigten Königreich zahlt Binance keine Empfehlungsprovisionen. Aus den Ländern, die Binance bedient, kannst du weiterhin ein Konto bei Binance eröffnen, eine Empfehlung hat dort aber keine Wirkung.",
     },
     {
       q: "Begrenzt Binance den Hebel für neue Konten?",
-      a: "Ja. Futures-Konten, die jünger als 30 Tage sind, können höchstens 20x nutzen. Danach geht Binance bei den Perpetuals BTCUSDT und ETHUSDT bis 150x für Positionen bis 300.000 USDT.",
+      a: "Ja. Futures-Konten, die jünger als 30 Tage sind, können höchstens 20x nutzen; danach hebt Binance die Grenze schrittweise an. Das Maximum liegt bei 150x auf den Perpetuals BTCUSDT und ETHUSDT für Positionen bis 300.000 USDT.",
     },
   ],
-  reserves: "BTC 100,05 % (Prüfung vom 12. November 2026), selbst überprüfbar per Merkle-Baum und zk-SNARKs",
+  reserves: "Veröffentlichter Reservenachweis; eingeloggte Nutzer können prüfen, ob ihr eigenes Guthaben enthalten ist",
   fund: "SAFU-Fonds mit rund 1 Mrd. US-Dollar (Stand: Februar 2026)",
   featureNotes: {
     copyTrading: "Copy Trading für Futures und Spot",
@@ -81,8 +81,8 @@ export const binance: AlternativesText = {
     uk: "kein Zugang zu bestimmten Diensten für Privatkunden im Vereinigten Königreich",
     au: "Binance Australia",
     jp: "Binance Japan",
-    sg: "nicht auf der Liste der verbotenen Länder, aber mit eingeschränktem Empfehlungsprogramm",
-    hk: "nicht auf der Liste der verbotenen Länder, aber mit eingeschränktem Empfehlungsprogramm",
+    sg: "nicht auf der Liste der verbotenen Länder, aber das Empfehlungsprogramm gilt dort nicht",
+    hk: "nicht auf der Liste der verbotenen Länder, aber das Empfehlungsprogramm gilt dort nicht für Geworbene",
     ae: "Binance UAE in Dubai",
   },
   regional:

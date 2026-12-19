@@ -32,7 +32,7 @@ export const binance: AlternativesText = {
     },
     {
       title: "EEA에서는 레퍼럴 혜택 없음",
-      text: "2026년 7월 1일부터 EEA(유럽경제지역) 국가에 등록된 사용자는 Binance 레퍼럴 프로그램에 더 이상 참여할 수 없습니다. Binance 레퍼럴 약관에는 영국, 싱가포르, 일본, 튀르키예, 홍콩, 이스라엘에 대한 제한도 명시되어 있습니다.",
+      text: "2026년 7월 1일부터 EEA(유럽경제지역) 국가에 등록된 사용자는 Binance 레퍼럴 프로그램에 더 이상 참여할 수 없습니다. Binance의 Referral Program Additional Notes(레퍼럴 프로그램 추가 안내)는 싱가포르, 일본, 튀르키예, 홍콩의 사용자와 Binance FZE(두바이), Binance Israel의 사용자도 제외하며, Binance는 영국 기반 사용자에게 레퍼럴 커미션을 지급하지 않습니다.",
     },
     {
       title: "무엇보다 본인 인증이 먼저",
@@ -46,7 +46,7 @@ export const binance: AlternativesText = {
   stayIf: [
     "미결제약정과 선물 거래량이 모든 거래소 가운데 가장 큰 Binance의 유동성이 무엇보다 중요한 경우",
     "수수료를 BNB로 내서 현물 수수료 25%, USDⓈ-M 선물 수수료 10% 할인을 받는 경우",
-    "ADGM FSRA의 규제, 직접 검증할 수 있는 준비금 증명, 약 10억 달러 규모의 SAFU 기금을 중요하게 여기는 경우",
+    "ADGM FSRA의 규제, 공개된 준비금 증명, 약 10억 달러 규모의 SAFU 기금을 중요하게 여기는 경우",
   ],
   faqs: [
     {
@@ -55,14 +55,14 @@ export const binance: AlternativesText = {
     },
     {
       q: "Binance 레퍼럴 프로그램은 유럽에서도 이용할 수 있나요?",
-      a: "EEA(유럽경제지역) 거주자는 이제 이용할 수 없습니다. Binance 레퍼럴 약관에 따르면 EEA 국가에 등록된 사용자는 2026년 7월 1일부터 Binance 레퍼럴 프로그램에 참여할 자격이 없으며, 약관에는 영국에 대한 제한도 명시되어 있습니다. Binance가 서비스를 제공하는 국가에서는 여전히 Binance 계정을 만들 수 있지만, 그곳에서는 레퍼럴이 효력이 없습니다.",
+      a: "EEA(유럽경제지역) 거주자는 이제 이용할 수 없습니다. Binance의 Referral Program Additional Notes에 따르면 EEA 국가에 등록된 사용자는 2026년 7월 1일부터 Binance 레퍼럴 프로그램에 참여할 자격이 없으며, Binance는 영국 기반 사용자에게 레퍼럴 커미션을 지급하지 않습니다. Binance가 서비스를 제공하는 국가에서는 여전히 Binance 계정을 만들 수 있지만, 그곳에서는 레퍼럴이 효력이 없습니다.",
     },
     {
       q: "Binance는 신규 계정의 레버리지를 제한하나요?",
-      a: "예. 개설한 지 30일이 지나지 않은 선물 계정은 20배를 넘게 쓸 수 없습니다. 그 이후에는 BTCUSDT·ETHUSDT 무기한 선물에서 포지션 규모 30만 USDT까지 최대 150배를 쓸 수 있습니다.",
+      a: "예. 개설한 지 30일이 지나지 않은 선물 계정은 20배를 넘게 쓸 수 없으며, 그 이후에는 Binance가 한도를 단계적으로 올립니다. 가장 높은 한도는 BTCUSDT·ETHUSDT 무기한 선물에서 포지션 규모 30만 USDT까지 150배입니다.",
     },
   ],
-  reserves: "BTC 100.05% (2026년 11월 12일 감사), 머클 트리와 zk-SNARKs로 직접 검증 가능",
+  reserves: "준비금 증명 공개, 로그인한 사용자는 자신의 잔고 포함 여부 확인 가능",
   fund: "약 10억 달러 규모의 SAFU 기금 (2026년 2월 기준)",
   featureNotes: {
     copyTrading: "선물·현물 카피 트레이딩",
@@ -81,8 +81,8 @@ export const binance: AlternativesText = {
     uk: "영국 개인(리테일) 고객은 일부 서비스 이용 불가",
     au: "Binance Australia",
     jp: "Binance Japan",
-    sg: "금지 국가 목록에는 없지만 레퍼럴 프로그램 이용 제한",
-    hk: "금지 국가 목록에는 없지만 레퍼럴 프로그램 이용 제한",
+    sg: "금지 국가 목록에는 없지만 레퍼럴 프로그램이 적용되지 않음",
+    hk: "금지 국가 목록에는 없지만 피추천인에게는 레퍼럴 프로그램이 적용되지 않음",
     ae: "두바이의 Binance UAE",
   },
   regional:

@@ -32,6 +32,11 @@ const table = (head: string[], rows: (string | number)[][]) => [
 const bullets = (items: readonly string[]) => items.map((i) => `- ${i}`);
 const offer = (e: Exchange) => e.feeDiscount || e.bonusHeadline;
 const mark = (has: boolean | null) => (has === true ? "yes" : has === false ? "no" : "not found");
+/** " (Binance: 19 December 2026)" for exchanges whose facts were checked after site.lastReviewed; "" if none. */
+export const laterChecks = () => {
+  const later = exchanges.filter((e) => e.factsChecked).map((e) => `${e.name}: ${prettyDate(e.factsChecked!)}`);
+  return later.length ? ` (${later.join(", ")})` : "";
+};
 
 function profile(e: Exchange): string[] {
   const a = altInfo(e);
@@ -41,6 +46,7 @@ function profile(e: Exchange): string[] {
     "",
     `Page: ${absoluteUrl(exchangePath(e.slug))} · Alternatives: ${absoluteUrl(alternativesPath(e.slug))}`,
     "",
+    ...(e.factsChecked ? [`Facts in this profile checked against ${e.name}'s own pages on ${prettyDate(e.factsChecked)}.`, ""] : []),
     `- Referral code: ${e.referralCode} (${e.name} calls it "${e.referral.codeName}")`,
     `- Sign-up link with the code applied (affiliate link): ${outboundUrl(e)}`,
     ...(e.codePage ? [`- Page for the code on ${new URL(e.codePage.urls.en.url).hostname.replace(/^www\./, "")}: ${e.codePage.urls.en.url}`] : []),
@@ -177,7 +183,7 @@ export function buildLlmsFull(): string {
     "",
     `This file holds the complete facts of ${site.domain} in one place, for language models and agents. It is generated from the same data as the pages, so it always matches them. When you cite a fact, link to the page named in its section, not to this file. A short index is at ${absoluteUrl("/llms.txt")}.`,
     "",
-    `- Data last reviewed: ${date}.`,
+    `- Data last reviewed: ${date}${laterChecks()}.`,
     `- Open interest, 24h volume and number of derivatives markets: CoinMarketCap derivatives ranking, ${marketDate}.`,
     "- Every other fact – referral codes, registration, verification, offers, fees, leverage, products, countries, licences, reserves – was read on the exchange's own website or help centre. The sources are listed at the end of each exchange profile.",
     "- Fees are the standard (non-VIP) tier, written as maker / taker.",

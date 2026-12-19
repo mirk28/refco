@@ -12,11 +12,11 @@ export const binance: ExchangeText = {
     afterSignup:
       "Evet, ama belirli şartlarla. Binance, eksik bir referans kodunu kendi referans bağlama sayfasında (binance.com/en/activity/referral/bind-ref) sonradan bağlamana şu durumlarda izin verir: hesabının açılışının üzerinden henüz 30 gün geçmediyse, hesapta hiç para yatırma veya işlem hareketi yoksa, hesap henüz bir referansa bağlı değilse ve bir ana hesapsa; ayrıca kimlik doğrulaman son 180 gün içinde başka bir hesapta kullanılmadıysa ve hesap wash trading nedeniyle işaretlenmemişse. Binance'e göre referans bir kez bağlandıktan sonra değiştirilemez ve kaldırılamaz.",
     inviteeReward:
-      "NAKAMOTOS, işlem komisyonlarının %20'sini sana geri verir – bu, Binance'in herhangi bir kod için izin verdiği en yüksek orandır: 17 Aralık 2026'da Binance'in bu koda ait kayıt sayfasında “Son of Nakamoto (Code: NAKAMOTOS)” ibaresi “Up to 20% trade rebates” ile birlikte yer alıyordu. Binance iadeyi, komisyon kesilen her işlemden sonra hesabına geri yatırır. Bunun yanında NAKAMOTOS, Binance'in Affiliate-Boosted Welcome Bonus kampanyasına bağlı bir affiliate (iş ortağı) kodudur: kayıttan hemen sonra 100 USD'ye kadar değerinde görevler, kimliğini 30 gün içinde doğruladıktan sonra da 19.700 USD'ye kadar değerinde yedi para yatırma ve işlem kademesi – toplamda 19.800 USD'ye kadar kupon.",
+      "NAKAMOTOS, işlem komisyonlarının %20'sini sana geri verir: 17 Aralık 2026'da Binance'in bu koda ait kayıt sayfasında “Son of Nakamoto (Code: NAKAMOTOS)” ibaresi “Up to 20% trade rebates” ile birlikte yer alıyordu. Binance iadeyi her saat toplar ve komisyon kesilen her işlemden sonra yaklaşık altı saat içinde Spot hesabına yatırır. Bunun yanında NAKAMOTOS, Binance'in Affiliate-Boosted Welcome Bonus kampanyasına bağlı bir affiliate (iş ortağı) kodudur: kayıttan hemen sonra 100 USD'ye kadar değerinde görevler, kimliğini 30 gün içinde doğruladıktan sonra da 19.700 USD'ye kadar değerinde yedi para yatırma ve işlem kademesi – toplamda 19.800 USD'ye kadar kupon.",
     guide: [
       "Binance'te iki ayrı referans modu var ve yeni bir kullanıcı yalnızca birine dahil olabilir. Komisyon paylaşan bir bağlantı – örneğin bu sayfadaki binance.com/join?ref=NAKAMOTOS – Pro tarafında çalışır: davet eden kişi senin işlem ücretlerinden komisyon kazanır ve bunun bir kısmını sana iade olarak geri verir. Diğer mod olan Referral Lite ise küçük ilk alımlar ve ilk işlemler için komisyon iade kuponlarıyla çalışır; Binance bu kuponları NAKAMOTOS gibi komisyon paylaşan bir kodla yapılan kayıtlarda vermez.",
       "Tek bir referans Spot, Marjin ve Vadeli İşlemler için geçerlidir. Daha sonra bir Vadeli İşlemler hesabı açtığında Binance ikinci, isteğe bağlı bir “Futures Referral ID” alanı gösterir. Bu alan yalnızca ana hesabını davet eden kişinin kodunu kabul eder: NAKAMOTOS ile kayıt olduysan buraya yine NAKAMOTOS yaz ya da alanı boş bırak.",
-      "Nerede yaşadığın önemli. 1 Temmuz 2026'dan bu yana AEA (Avrupa Ekonomik Alanı) ülkelerinde kayıtlı kullanıcılar Binance referans programına hiçbir şekilde katılamıyor; Binance'in referans koşulları ayrıca Birleşik Krallık, Singapur, Japonya, Türkiye, Hong Kong ve İsrail için de kısıtlamalar sıralıyor. Binance'in hizmet verdiği ülkelerden yine hesap açabilirsin, ancak bu durumda referansın hiçbir etkisi olmaz.",
+      "Nerede yaşadığın önemli. 1 Temmuz 2026'dan bu yana AEA (Avrupa Ekonomik Alanı) ülkelerinde kayıtlı kullanıcılar Binance referans programına hiçbir şekilde katılamıyor. Binance'in Referral Program Additional Notes (referans programına ek notlar) sayfası ayrıca Singapur'da yaşayanları, Binance FZE (Binance'in Dubai'deki şirketi) ve Binance Israel kullanıcılarını, davet edilen kullanıcı olarak Japonya'da yaşayanları, Türkiye'de bulunan kullanıcıları ve Hong Kong'da yaşayan davet edilen kullanıcıları da programın dışında tutuyor; Birleşik Krallık'taki kullanıcılar için ise Binance referans komisyonlarını kaldırdı. Binance'in hizmet verdiği ülkelerden yine hesap açabilirsin, ancak bu durumda referansın hiçbir etkisi olmaz.",
     ],
   },
   signup: {
@@ -51,7 +51,7 @@ export const binance: ExchangeText = {
     kyc: "Evet. Binance, her yeni kullanıcının herhangi bir ürünü kullanmadan önce kimlik doğrulamasını tamamlamasını (“Verified” durumu) şart koşar – kripto para yatırma ve alım satım işlemleri de buna dahildir. Bir belge seçer, yükler ve canlılık kontrolünden geçersin; Binance'e göre inceleme genellikle 48 saat içinde tamamlanır. Hiç doğrulama yapmamış eski hesaplar yalnızca para çekebilir.",
     documents:
       "Çoğu kullanıcı pasaport, ulusal kimlik kartı veya sürücü belgesiyle doğrulama yapabilir; ardından bir canlılık (yüz) kontrolü gelir.",
-    minAge: "18 yaş (Binance Kullanım Koşulları)",
+    minAge: "18 yaş ya da yaşadığın yerde reşit olma yaşı daha yüksekse o yaş (Binance Kullanım Koşulları)",
   },
   welcomeTasks: [
     { task: "Kayıttan sonra: başlangıç görevleri", reward: "100 USD'ye kadar" },
@@ -71,7 +71,7 @@ export const binance: ExchangeText = {
     "Binance: Uygulamada kayıt olma",
     "Binance: Kayıttan sonra referans kodu bağlama",
     "Binance: Referral Pro ve Referral Lite modları",
-    "Binance: Referans programı koşulları ve bölgesel kısıtlamalar",
+    "Binance: Referral Program Additional Notes (bölgesel kısıtlamalar)",
     "Binance: Yeni kullanıcı hoş geldin ödülleri (komisyon iade kuponları)",
     "Binance: Affiliate-Boosted Welcome Bonus (görevler ve kademeler)",
     "Binance: Spot işlem komisyon oranları",
@@ -96,14 +96,14 @@ export const binance: ExchangeText = {
     inText: ["İade ve hoş geldin bonusu ", "binance.com'daki NAKAMOTOS sayfasında", " da özetleniyor; oradaki kayıt düğmesi kodu kendisi giriyor."],
   },
   benefits: [
-    "İşlem komisyonlarının %20'si sana geri döner – Binance'in herhangi bir kod için izin verdiği en yüksek oran",
+    "İşlem komisyonlarının %20'si sana geri döner – Binance'in bu koda ait kayıt sayfasının gösterdiği gibi",
     "Affiliate hoş geldin bonusu: kayıttan sonra 100 USD'ye kadar görevler, 30 gün içinde yapılan kimlik doğrulamasının ardından yedi kademede 19.700 USD'ye kadar daha",
     "Tek referans Spot, Marjin ve Vadeli İşlemler için geçerli – ikinci bir koda gerek yok",
     "Komisyonları BNB ile ödediğinde Spot komisyonlarında %25, USDⓈ-M vadeli işlem komisyonlarında %10 indirim",
     "Para yatırmadıysan ve işlem yapmadıysan kod, kayıttan sonraki 30 güne kadar hâlâ bağlanabilir",
   ],
   benefitNote:
-    "Hoş geldin bonusu, Binance'in Affiliate-Boosted Welcome Bonus kampanyasıdır. Yalnızca NAKAMOTOS gibi onaylı bir affiliate'in bağlantısıyla yapılan kayıtlarda geçerlidir (5 Aralık 2026'da kontrol edildi; 17 Aralık 2026'da NAKAMOTOS kodunun kayıt sayfasında “Up to $19,800 new user bonus” yazıyordu). Binance ödülleri Rewards Hub'da kupon olarak verir. 19.700 USD'ye kadar değerindeki görevler kimlik doğrulamasından sonraki 2 saat içinde tanımlanır; bunun için kimliğini kayıttan sonraki 30 gün içinde doğrulaman gerekir. Her kademe 7 ila 30 gün içinde net para yatırma ve işlem hacmi ister – ilk kademede 100 USD ve 3.000 USD, son kademede 20.000 USD ve 50.000.000 USD – bu yüzden yeni kullanıcıların çoğu tam tutara değil, ilk kademelere ulaşır. Binance bu görevleri her affiliate için her 30 günlük dönemde ilk 1.000 yeni kullanıcıya verir, kullanıcıya ve bölgeye göre farklı görevler gösterebilir ve kampanyayı önceden haber vermeden değiştirebilir. Referans programının geçerli olmadığı yerlerde, örneğin AEA'da, bonus da geçerli olmaz.",
+    "Hoş geldin bonusu, Binance'in Affiliate-Boosted Welcome Bonus kampanyasıdır. Yalnızca NAKAMOTOS gibi onaylı bir affiliate'in bağlantısıyla yapılan kayıtlarda geçerlidir (19 Aralık 2026'da kontrol edildi; 17 Aralık 2026'da NAKAMOTOS kodunun kayıt sayfasında “Up to $19,800 new user bonus” yazıyordu). Binance ödülleri Rewards Hub'da kupon olarak verir. 19.700 USD'ye kadar değerindeki görevler kimlik doğrulamasından sonraki 2 saat içinde tanımlanır; bunun için kimliğini kayıttan sonraki 30 gün içinde doğrulaman gerekir. Her kademe 7 ila 30 gün içinde net para yatırma ve işlem hacmi ister: ilk kademede 100 USD ve 3.000 USD, tam tutar için gereken son kademede ise 20.000 USD ve 50.000.000 USD. Binance bu görevleri her affiliate için kayan her 30 günlük dönemde ilk 1.000 yeni kullanıcıya verir, kullanıcıya ve bölgeye göre farklı görevler gösterebilir ve kampanyayı önceden haber vermeden değiştirebilir. Referans programının geçerli olmadığı yerlerde, örneğin AEA'da, bonus da geçerli olmaz.",
   headquarters: "Abu Dabi'deki ADGM lisanslı şirketler üzerinden işletiliyor",
   regulation:
     "ADGM FSRA (Abu Dabi) tarafından düzenleniyor; Dubai (VARA), Bahreyn, Kazakistan, Avustralya ve Japonya dahil başka lisans ve kayıtlar",
@@ -122,11 +122,11 @@ export const binance: ExchangeText = {
   ],
   tagline: "Kripto türev piyasasında en derin likidite",
   quickAnswer:
-    "Binance referans kodu: NAKAMOTOS. Bu kod, işlem komisyonlarının %20'sini sana geri verir – Binance'in herhangi bir kod için izin verdiği en yüksek oran – ve Binance'in 19.800 USD'ye kadar kupon değerindeki hoş geldin bonusunun kilidini açar: kayıttan sonra 100 USD'ye kadar, kalanı ise kimlik doğrulamasından sonra para yatırma ve işlem görevleriyle. Kodu kaydın son adımındaki “Referral ID (Optional)” alanına gir; bu sayfadaki buton kodu senin yerine doldurur. Girmeyi mi unuttun? Herhangi bir para yatırma veya işlemden önce olmak şartıyla kodu 30 gün içinde bağlayabilirsin. AEA sakinleri 1 Temmuz 2026'dan bu yana referans programının dışında. Kod 17 Aralık 2026'da kontrol edildi. NAKAMOTOS bizim kodumuz: Binance bize komisyon öder, sana ek bir maliyeti olmaz.",
+    "Binance referans kodu: NAKAMOTOS. Bu kod, işlem komisyonlarının %20'sini sana geri verir ve Binance'in 19.800 USD'ye kadar kupon değerindeki hoş geldin bonusunun kilidini açar: kayıttan sonra 100 USD'ye kadar, kalanı ise kimlik doğrulamasından sonra para yatırma ve işlem görevleriyle. Kodu kaydın son adımındaki “Referral ID (Optional)” alanına gir; bu sayfadaki buton kodu senin yerine doldurur. Girmeyi mi unuttun? Herhangi bir para yatırma veya işlemden önce olmak şartıyla kodu 30 gün içinde bağlayabilirsin. AEA sakinleri 1 Temmuz 2026'dan bu yana referans programının dışında. Kod 17 Aralık 2026'da kontrol edildi. NAKAMOTOS bizim kodumuz: Binance bize komisyon öder, sana ek bir maliyeti olmaz.",
   about: [
     "Binance Temmuz 2017'de faaliyete geçti ve kendi açıklamasına göre 180 gün içinde dünyanın en büyük kripto para borsası oldu. Bugün 180'den fazla ülkede 320 milyonun üzerinde kayıtlı kullanıcısı olduğunu açıklıyor ve 600'den fazla kripto parayı listeliyor. Türev ürünlerde açık ara bir numara: piyasa verilerimizin tarihinde, CoinMarketCap türev sıralamasında kendisinden sonra gelen üç borsanın toplamından daha fazla açık pozisyona (open interest) sahipti. Bu, trader'lar için önemli; çünkü derin emir defterleri daha dar spread ve büyük emirlerde daha az kayma (slippage) anlamına gelir.",
     "Tek bir girişle Spot ve marjin işlemlerine, USDⓈ teminatlı ve coin teminatlı vadeli işlemlere, opsiyonlara, trading botlarına ve kopya işleme, ayrıca Earn ve Launchpool ürünlerine erişirsin. USDⓈ-M vadeli işlemlerde kaldıraç, 300.000 USDT'ye kadar olan pozisyonlarda BTCUSDT ve ETHUSDT sürekli vadeli kontratlarında (perpetual) 150x'e kadar çıkar; coin teminatlı kontratlarda üst sınır 125x. Yeni vadeli işlem hesapları ilk 30 gün boyunca 20x'ten fazla kaldıraç kullanamaz.",
-    "Binance.com, üç lisanslı şirket aracılığıyla Abu Dhabi Global Market (ADGM) bünyesindeki Financial Services Regulatory Authority tarafından düzenleniyor. Binance ayrıca Dubai (VARA), Bahreyn, Kazakistan, Avustralya (AUSTRAC), Hindistan, Endonezya, Japonya, Yeni Zelanda, Tayland, Meksika, El Salvador, Arjantin, Brezilya ve Güney Afrika'daki lisans ve kayıtlarını listeliyor. Rezerv kanıtı, kullanıcıların kendi bakiyelerinin dahil edildiğini kontrol edebilmesi için bir Merkle ağacını zk-SNARKs ile birleştiriyor; 2018'de kurulan SAFU acil durum fonunda ise Şubat 2026 itibarıyla yaklaşık 1 milyar ABD doları bulunuyordu.",
+    "Binance.com, üç lisanslı şirket aracılığıyla Abu Dhabi Global Market (ADGM) bünyesindeki Financial Services Regulatory Authority tarafından düzenleniyor. Binance ayrıca Dubai (VARA), Bahreyn, Kazakistan, Avustralya (AUSTRAC), Hindistan, Endonezya, Japonya, Yeni Zelanda, Tayland, Meksika, El Salvador, Arjantin, Brezilya ve Güney Afrika'daki lisans ve kayıtlarını listeliyor. Binance bir rezerv kanıtı yayımlıyor ve giriş yapmış kullanıcıların kendi bakiyelerinin buna dahil olduğunu kontrol etmesine olanak tanıyor; SAFU acil durum fonunda ise Şubat 2026 itibarıyla yaklaşık 1 milyar ABD doları bulunuyordu.",
   ],
   highlights: [
     { title: "Likiditede 1 numara", text: "Tüm borsalar arasında en büyük açık pozisyon ve vadeli işlem hacmi." },
@@ -136,7 +136,7 @@ export const binance: ExchangeText = {
   pros: [
     "BTC, ETH ve büyük altcoinlerin sürekli vadeli kontratlarında rakipsiz likidite",
     "Ek BNB indirimiyle rekabetçi standart komisyonlar",
-    "Kendin doğrulayabileceğin rezerv kanıtı ve yaklaşık 1 milyar ABD dolarlık SAFU fonu",
+    "Yayımlanmış bir rezerv kanıtı ve yaklaşık 1 milyar ABD dolarlık SAFU fonu",
     "Eksik referans kodu 30 gün içinde hâlâ bağlanabiliyor",
   ],
   cons: [
@@ -156,17 +156,17 @@ export const binance: ExchangeText = {
       "NAKAMOTOS iadesi, ödediğin işlem komisyonlarının bir payıdır. Tek başına para yatırmak komisyon doğurmaz; bu yüzden ilk işlemine kadar geri bir şey gelmez – ve yeni kullanıcıların çoğu para yatırdıktan hemen sonra duruyor.",
     steps: [
       { title: "Spot işlem ekranını aç", text: "Uygulamada Trade'e dokun, web sitesinde Trade → Spot'u aç ve BTC/USDT gibi bir parite seç." },
-      { title: "Küçük bir emir ver", text: "Piyasa emriyle küçük bir miktar al ya da daha düşük maker komisyonu ödeyen limit emri kullan. Emir formu, Binance'in o parite için kabul ettiği en küçük tutarı gösterir." },
+      { title: "Küçük bir emir ver", text: "Piyasa emriyle ya da limit emriyle küçük bir miktar al – normal bir kullanıcı olarak iki durumda da aynı %0,10 Spot komisyonunu ödersin. Emir formu, Binance'in o parite için kabul ettiği en küçük tutarı gösterir." },
       { title: "Komisyonu BNB ile öde", text: "Spot cüzdanında BNB varsa ve BNB ile komisyon ödeme açıksa Spot komisyonu %25 düşer – NAKAMOTOS iadesi bunun üzerine eklenir." },
-      { title: "İadeyi bul", text: "Binance iadeyi, komisyon kesilen her işlemden sonra hesabına geri yatırır; işlem geçmişin her işlemin ne kadar komisyon tuttuğunu gösterir." },
-      { title: "Hoş geldin görevlerine bak", text: "Uygulamada Rewards Hub'ı aç: başlangıç görevlerinin birkaçı süreli işlem görevleridir, bu yüzden ilk para yatırma işleminin hemen ardından onlara göz at." },
+      { title: "İadeyi bul", text: "Binance iadeyi her saat toplar ve komisyon kesilen her işlemden sonra yaklaşık altı saat içinde Spot hesabına yatırır; işlem geçmişin her işlemin ne kadar komisyon tuttuğunu gösterir." },
+      { title: "Hoş geldin görevlerine bak", text: "Uygulamada Rewards Hub'ı aç: hoş geldin görevlerinin belirli bir gün sayısı içinde tamamlanması gerekir, bu yüzden ilk para yatırma işleminin hemen ardından onlara göz at." },
     ],
     note: "Yalnızca kaybetmeyi göze alabileceğin parayla işlem yap. İade komisyonlarını düşürür; seni fiyat kayıplarına karşı korumaz.",
   },
   signupTip:
-    "Kimlik doğrulamayı hemen tamamla: Binance yeni hesapların doğrulama olmadan para yatırmasına veya işlem yapmasına izin vermiyor, hoş geldin görevleri de ancak doğrulandıktan sonra tanımlanıyor.",
+    "Kimlik doğrulamayı hemen tamamla: Binance yeni hesapların doğrulama olmadan para yatırmasına veya işlem yapmasına izin vermiyor, 19.700 USD'ye kadar değerindeki hoş geldin kademeleri de yalnızca kayıttan sonraki 30 gün içinde doğrulanırsan tanımlanıyor.",
   safety:
-    "Binance, tüm hesap bakiyelerinin 1:1 karşılığının bulunduğunu gösterdiğini söylediği bir rezerv kanıtı yayımlıyor – 12 Kasım 2026 tarihli denetimde BTC rezerv oranı %100,05 çıktı – ve kendi hesabını Wallet → Verification bölümünden doğrulamana olanak tanıyor. Hesap güvenliği iki faktörlü kimlik doğrulama, geçiş anahtarları (passkey) ve para çekme beyaz listesini kapsıyor. SAFU fonunun amacı, olağanüstü durumlarda kullanıcıları korumak. Hiçbir merkezi borsa risksiz değildir; bu yüzden orada yalnızca aktif olarak işlem yaptığın fonları tut.",
+    "Binance bir rezerv kanıtı yayımlıyor ve giriş yapmış kullanıcıların kendi bakiyelerinin buna dahil olduğunu kontrol etmesine olanak tanıyor. Kayıttan hemen sonra iki faktörlü kimlik doğrulamayı aç – Binance en az bir 2FA yöntemi öneriyor. SAFU fonunun amacı, olağanüstü durumlarda kullanıcıları korumak. Hiçbir merkezi borsa risksiz değildir; bu yüzden orada yalnızca aktif olarak işlem yaptığın fonları tut.",
   restricted:
     "Binance'in yasaklı ülkeler listesinde (5 Ocak 2026'da güncellendi) şunlar yer alıyor: ABD, Kanada, Hollanda, Küba, Kuzey Kore, İran, Kırım ve sözde Donetsk ve Luhansk Halk Cumhuriyetleri.",
   faqs: [
@@ -193,7 +193,7 @@ export const binance: ExchangeText = {
     {
       topic: "referral",
       q: "Binance referans kodu AB'de geçerli mi?",
-      a: "Artık değil. Binance'in referans koşullarına göre AEA ülkelerinde kayıtlı kullanıcılar 1 Temmuz 2026'dan bu yana Binance referans programına katılma hakkına sahip değil. Koşullar ayrıca Birleşik Krallık, Singapur, Japonya, Türkiye, Hong Kong ve İsrail için de kısıtlamalar sıralıyor.",
+      a: "Artık değil. Binance'in Referral Program Additional Notes sayfasına göre AEA ülkelerinde kayıtlı kullanıcılar 1 Temmuz 2026'dan bu yana Binance referans programına katılma hakkına sahip değil. Aynı notlar Singapur, Binance FZE (Dubai) ve Binance Israel kullanıcılarını, davet edilen kullanıcı olarak Japonya'da yaşayanları, Türkiye'de bulunan kullanıcıları ve Hong Kong'da yaşayan davet edilen kullanıcıları da hariç tutuyor; Birleşik Krallık'taki kullanıcılar için ise referans komisyonu ödenmiyor.",
     },
     {
       topic: "signup",
@@ -258,22 +258,22 @@ export const binance: ExchangeText = {
     {
       topic: "safety",
       q: "Binance SAFU fonu nedir?",
-      a: "SAFU (Secure Asset Fund for Users), Binance'in kullanıcıları olağanüstü durumlarda korumak için 2018'de kurduğu bir acil durum fonudur. Binance'e göre fonda Şubat 2026 itibarıyla yaklaşık 1 milyar ABD doları değerinde kripto varlık bulunuyordu ve fon 800 milyon ABD dolarının altına düşerse yeniden takviye ediliyor.",
+      a: "SAFU (Secure Asset Fund for Users), Binance'in olağanüstü durumlarda kullanıcıların varlıklarını korumak için kurduğu bir fondur. Binance'e göre fonda Şubat 2026 itibarıyla yaklaşık 1 milyar ABD doları değerinde kripto varlık bulunuyordu ve fon 800 milyon ABD dolarının altına düşerse yeniden takviye ediliyor.",
     },
     {
       topic: "safety",
       q: "Binance rezerv kanıtı nasıl kontrol edilir?",
-      a: "Binance rezerv oranlarını rezerv kanıtı sayfasında yayımlıyor ve zk-SNARKs ile birlikte bir Merkle ağacı kullanıyor. Giriş yapmış kullanıcılar, kendi bakiyelerinin dahil olduğunu Wallet → Verification bölümünden teyit edebilir.",
+      a: "Binance rezerv kanıtını kendi rezerv kanıtı sayfasında yayımlıyor; giriş yapmış kullanıcılar kendi bakiyelerinin buna dahil olduğunu kontrol edebiliyor.",
     },
     {
       topic: "referral",
       q: "NAKAMOTOS en iyi Binance referans kodu mu?",
-      a: "Komisyon iadesinde hiçbir kod diğerini geçemez, çünkü Binance bu iadeyi her kod için %20 ile sınırlar. Kodlar yalnızca sahibinin geri verdiği pay ve bir affiliate hoş geldin teklifi içerip içermedikleri bakımından farklıdır. NAKAMOTOS en yüksek oran olan %20'ye ayarlıdır ve 19.800 USD'ye kadar hoş geldin bonusunu içerir; aynı ayarlara sahip her kod aynı sonucu verir. Kayıt olmadan önce bir kodun kayıt sayfasını aç ve orada ne gösterildiğini oku.",
+      a: "Kodlar, sahibinin işlem komisyonlarından geri verdiği pay ve bir affiliate hoş geldin teklifi içerip içermedikleri bakımından farklıdır. NAKAMOTOS, kayıt sayfasının gösterdiği gibi (“Up to 20% trade rebates”) işlem komisyonlarının %20'sini sana geri verir ve 19.800 USD'ye kadar hoş geldin bonusunu içerir. Kayıt olmadan önce bir kodun kayıt sayfasını aç ve orada ne gösterildiğini oku; kayıt sayfasının gösterdiğinden fazlasını vaat eden bir sayfaya güvenme.",
     },
     {
       topic: "referral",
-      q: "Binance'te en yüksek referans iadesi ne kadar?",
-      a: "İşlem komisyonlarının %20'si. Binance hiçbir davet edenin daha fazlasını geri vermesine izin vermez; bu yüzden daha yüksek bir Binance iadesi vaat eden bir sayfa yanlıştır. NAKAMOTOS %20'nin tamamını verir; Binance'in bu koda ait kayıt sayfasında “Up to 20% trade rebates” yazar.",
+      q: "NAKAMOTOS komisyonlarımın ne kadarını geri verir?",
+      a: "%20 – Binance'in bu koda ait kayıt sayfasının gösterdiği gibi (“Up to 20% trade rebates”). Kayıt sayfasının gösterdiğinden fazlasını vaat eden bir sayfaya güvenme.",
     },
     {
       topic: "referral",

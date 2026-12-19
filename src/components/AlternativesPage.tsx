@@ -69,7 +69,7 @@ export function alternativesMetadata(x: Exchange, locale: Locale): Metadata {
       title,
       description,
       url: path,
-      modifiedTime: site.allPagesUpdated,
+      modifiedTime: x.pageUpdated ?? site.allPagesUpdated,
       ...(locale === "en" ? { images: shareImages(path, title) } : { locale: localeInfo[locale].ogLocale }),
     },
     twitter: { card: "summary_large_image", title, description, ...(locale === "en" ? { images: shareImages(path, title) } : {}) },
@@ -212,7 +212,7 @@ export function AlternativesPage({ exchange: x, locale }: { exchange: Exchange; 
           <div className="lp-hero-inner">
             <div>
               <span className="updated">
-                <span className="dot" aria-hidden="true" /> {t.updated(prettyDate(site.allPagesUpdated, locale))}
+                <span className="dot" aria-hidden="true" /> {t.updated(prettyDate(x.pageUpdated ?? site.allPagesUpdated, locale))}
               </span>
               <div className="lp-title-row">
                 <ExchangeLogo exchange={x} size={60} />

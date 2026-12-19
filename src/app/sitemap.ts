@@ -22,7 +22,7 @@ const seconds = (iso: string) => {
 /** Every page of the site once; each exists in every language. */
 const rows: Row[] = [
   { path: homePath, changeFrequency: "weekly", priority: 1 },
-  ...exchanges.map((e): Row => ({ path: (l) => exchangePath(e.slug, l), changeFrequency: "weekly", priority: 0.9, updated: site.pagesUpdated, image: (l) => (bannerFiles[e.slug] ? `/banners/${l}/${bannerFiles[e.slug]![l]}.webp` : undefined),
+  ...exchanges.map((e): Row => ({ path: (l) => exchangePath(e.slug, l), changeFrequency: "weekly", priority: 0.9, updated: e.pageUpdated ?? site.pagesUpdated, image: (l) => (bannerFiles[e.slug] ? `/banners/${l}/${bannerFiles[e.slug]![l]}.webp` : undefined),
     // The tutorial video is on the English page only (ExchangePage: locale === "en").
     video: (l) =>
       l === "en" && e.video
@@ -37,7 +37,7 @@ const rows: Row[] = [
           }
         : undefined,
   })),
-  ...exchanges.map((e): Row => ({ path: (l) => alternativesPath(e.slug, l), changeFrequency: "weekly", priority: 0.8 })),
+  ...exchanges.map((e): Row => ({ path: (l) => alternativesPath(e.slug, l), changeFrequency: "weekly", priority: 0.8, updated: e.pageUpdated })),
   { path: (l) => pagePath("compare", l), changeFrequency: "weekly", priority: 0.8 },
   ...versusPairs.map((p): Row => ({ path: (l) => versusPath(p.a, p.b, l), changeFrequency: "weekly", priority: 0.7 })),
   { path: (l) => pagePath("about", l), changeFrequency: "monthly", priority: 0.5 },

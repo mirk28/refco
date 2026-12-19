@@ -315,6 +315,10 @@ export type Exchange = {
   titleOffer?: string;
   /** ISO date the welcome tasks were read, when later than site.lastReviewed. */
   tasksChecked?: string;
+  /** ISO date this exchange's facts were last checked, when later than site.lastReviewed (the other exchanges keep that date). */
+  factsChecked?: string;
+  /** ISO date this exchange's referral and alternatives pages were last edited, when later than site.pagesUpdated and site.allPagesUpdated. */
+  pageUpdated?: string;
   /** Concrete new-user benefits (verified at review date). */
   benefits: string[];
   /** Small print for the benefits (conditions). */

@@ -49,7 +49,7 @@ export function exchangeMetadata(e: Exchange, locale: Locale): Metadata {
       title,
       description,
       url: path,
-      modifiedTime: site.pagesUpdated,
+      modifiedTime: e.pageUpdated ?? site.pagesUpdated,
       ...(locale === "en" ? { images: shareImages(path, title) } : { locale: localeInfo[locale].ogLocale }),
     },
     twitter: { card: "summary_large_image", title, description, ...(locale === "en" ? { images: shareImages(path, title) } : {}) },
@@ -78,7 +78,7 @@ export function ExchangePage({ exchange: e, locale = "en" }: { exchange: Exchang
   const t = dict.exchange;
   const list = dict.list;
   const monthYear = monthYearFor(locale);
-  const reviewed = prettyDate(site.lastReviewed, locale);
+  const reviewed = prettyDate(e.factsChecked ?? site.lastReviewed, locale);
 
   const title = titleFor(e, locale);
   const description = descFor(e, locale);
@@ -143,7 +143,7 @@ export function ExchangePage({ exchange: e, locale = "en" }: { exchange: Exchang
           <div className="lp-hero-inner">
             <div>
               <span className="updated">
-                <span className="dot" aria-hidden="true" /> {t.updated(prettyDate(site.pagesUpdated, locale))}
+                <span className="dot" aria-hidden="true" /> {t.updated(prettyDate(e.pageUpdated ?? site.pagesUpdated, locale))}
               </span>
               <div className="lp-title-row">
                 <ExchangeLogo exchange={e} size={60} />

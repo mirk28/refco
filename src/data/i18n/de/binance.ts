@@ -12,11 +12,11 @@ export const binance: ExchangeText = {
     afterSignup:
       "Ja, unter bestimmten Voraussetzungen. Auf der Binance-Seite zum Verknüpfen von Empfehlungen (binance.com/en/activity/referral/bind-ref) kannst du einen fehlenden Empfehlungscode nachtragen, wenn dein Konto jünger als 30 Tage ist, weder Einzahlungen noch Handelsaktivität aufweist, noch keine Empfehlung hat und ein Hauptkonto ist, wenn deine Identitätsprüfung in den letzten 180 Tagen nicht für ein anderes Konto verwendet wurde und wenn das Konto nicht wegen Wash Trading markiert ist. Ist eine Empfehlung einmal verknüpft, lässt sie sich laut Binance weder ändern noch entfernen.",
     inviteeReward:
-      "Mit NAKAMOTOS bekommst du 20 % deiner Handelsgebühren zurück, das Maximum, das Binance für einen Code zulässt: Am 17. Dezember 2026 zeigte die Registrierungsseite von Binance für den Code “Son of Nakamoto (Code: NAKAMOTOS)” zusammen mit “Up to 20% trade rebates”. Binance schreibt dir die Rückvergütung nach jedem Trade, für den eine Gebühr angefallen ist, auf deinem Konto gut. Dazu kommt: NAKAMOTOS ist ein Affiliate-Code mit dem Affiliate-Boosted Welcome Bonus von Binance – Aufgaben im Wert von bis zu 100 USD direkt nach der Registrierung und, sobald deine Identität innerhalb von 30 Tagen verifiziert ist, sieben Einzahlungs- und Handelsstufen im Wert von bis zu weiteren 19.700 USD, insgesamt also bis zu 19.800 USD in Gutscheinen.",
+      "Mit NAKAMOTOS bekommst du 20 % deiner Handelsgebühren zurück: Am 17. Dezember 2026 zeigte die Registrierungsseite von Binance für den Code “Son of Nakamoto (Code: NAKAMOTOS)” zusammen mit “Up to 20% trade rebates”. Binance rechnet die Rückvergütung stündlich zusammen und zahlt sie innerhalb von etwa sechs Stunden nach jedem Trade, für den eine Gebühr angefallen ist, auf dein Spot-Konto aus. Dazu kommt: NAKAMOTOS ist ein Affiliate-Code mit dem Affiliate-Boosted Welcome Bonus von Binance – Aufgaben im Wert von bis zu 100 USD direkt nach der Registrierung und, sobald deine Identität innerhalb von 30 Tagen verifiziert ist, sieben Einzahlungs- und Handelsstufen im Wert von bis zu weiteren 19.700 USD, insgesamt also bis zu 19.800 USD in Gutscheinen.",
     guide: [
       "Binance betreibt zwei Empfehlungsmodi, und jeder Neukunde kann nur einem davon angehören. Ein Link mit Gebührenbeteiligung wie binance.com/join?ref=NAKAMOTOS – der auf dieser Seite – gehört zur Pro-Seite: Der Werber erhält eine Provision auf deine Handelsgebühren und gibt dir einen Teil davon als Rückvergütung weiter. Der andere Modus, Referral Lite, arbeitet mit Rabattgutscheinen für Handelsgebühren bei kleinen ersten Käufen und Trades; unter einem Code mit Gebührenbeteiligung wie NAKAMOTOS gibt Binance diese Gutscheine nicht aus.",
       "Eine Empfehlung gilt für Spot, Margin und Futures. Eröffnest du später ein Futures-Konto, zeigt Binance ein zweites, optionales Feld “Futures Referral ID” an. Es akzeptiert nur einen Code desselben Werbers, der auch dein Hauptkonto eingeladen hat: Mit NAKAMOTOS gibst du dort noch einmal NAKAMOTOS ein oder lässt das Feld leer.",
-      "Entscheidend ist, wo du wohnst. Seit dem 1. Juli 2026 können Nutzer, die in Ländern des EWR registriert sind, in keiner Form mehr am Empfehlungsprogramm von Binance teilnehmen, und die Empfehlungsbedingungen von Binance nennen außerdem Einschränkungen für das Vereinigte Königreich, Singapur, Japan, die Türkei, Hongkong und Israel. Aus den Ländern, die Binance bedient, kannst du trotzdem ein Konto eröffnen – die Empfehlung hat dann aber keine Wirkung.",
+      "Entscheidend ist, wo du wohnst. Seit dem 1. Juli 2026 können Nutzer, die in Ländern des EWR registriert sind, in keiner Form mehr am Empfehlungsprogramm von Binance teilnehmen. Die Referral Program Additional Notes von Binance (ergänzende Hinweise zum Empfehlungsprogramm) schließen außerdem Einwohner Singapurs, Nutzer von Binance FZE (der Gesellschaft in Dubai) und von Binance Israel, in Japan wohnhafte Nutzer als Geworbene, Nutzer mit Sitz in der Türkei und in Hongkong ansässige Geworbene aus, und für Nutzer im Vereinigten Königreich hat Binance die Empfehlungsprovisionen abgeschafft. Aus den Ländern, die Binance bedient, kannst du trotzdem ein Konto eröffnen – die Empfehlung hat dann aber keine Wirkung.",
     ],
   },
   signup: {
@@ -51,7 +51,7 @@ export const binance: ExchangeText = {
     kyc: "Ja. Binance verlangt von jedem Neukunden eine abgeschlossene Identitätsprüfung (Status “Verified”), bevor er irgendein Produkt nutzen kann – auch Krypto-Einzahlungen und Trades. Du wählst ein Dokument aus, lädst es hoch und durchläufst einen Liveness-Check; laut Binance ist die Prüfung in der Regel innerhalb von 48 Stunden abgeschlossen. Ältere Konten, die nie verifiziert wurden, sind auf Auszahlungen beschränkt.",
     documents:
       "Die meisten Nutzer können sich mit Reisepass, Personalausweis oder Führerschein verifizieren; danach folgt ein Liveness-Check, bei dem dein Gesicht geprüft wird.",
-    minAge: "18 Jahre (Nutzungsbedingungen von Binance)",
+    minAge: "18 Jahre oder das Volljährigkeitsalter an deinem Wohnort, falls es höher ist (Nutzungsbedingungen von Binance)",
   },
   welcomeTasks: [
     { task: "Nach der Registrierung: Einsteigeraufgaben", reward: "Bis zu 100 USD" },
@@ -71,7 +71,7 @@ export const binance: ExchangeText = {
     "Binance: Registrierung in der App",
     "Binance: Empfehlungscode nach der Registrierung verknüpfen",
     "Binance: Die Modi Referral Pro und Referral Lite",
-    "Binance: Bedingungen des Empfehlungsprogramms und regionale Einschränkungen",
+    "Binance: Referral Program Additional Notes (regionale Einschränkungen)",
     "Binance: Willkommensprämien für Neukunden (Rabattgutscheine für Gebühren)",
     "Binance: Affiliate-Boosted Welcome Bonus (Aufgaben und Stufen)",
     "Binance: Gebührensätze im Spot-Handel",
@@ -96,14 +96,14 @@ export const binance: ExchangeText = {
     inText: ["Rückvergütung und Willkommensbonus fasst auch die ", "NAKAMOTOS-Seite auf binance.com", " zusammen – mit einem Registrierungsbutton, der den Code schon einträgt."],
   },
   benefits: [
-    "20 % deiner Handelsgebühren zurück – das Maximum, das Binance für einen Code zulässt",
+    "20 % deiner Handelsgebühren zurück, wie die Registrierungsseite von Binance für den Code zeigt",
     "Affiliate-Willkommensbonus: Aufgaben im Wert von bis zu 100 USD nach der Registrierung, danach bis zu 19.700 USD mehr in sieben Stufen nach der Identitätsprüfung innerhalb von 30 Tagen",
     "Eine Empfehlung gilt für Spot, Margin und Futures – ein zweiter Code ist nicht nötig",
     "25 % Rabatt auf Spot-Gebühren und 10 % auf Gebühren für USDⓈ-M-Futures, wenn du die Gebühren in BNB zahlst",
     "Der Code lässt sich bis zu 30 Tage nach der Registrierung noch verknüpfen, solange du weder eingezahlt noch gehandelt hast",
   ],
   benefitNote:
-    "Der Willkommensbonus ist der Affiliate-Boosted Welcome Bonus von Binance. Er gilt nur für Registrierungen über den Link eines zugelassenen Affiliates wie NAKAMOTOS (geprüft am 5. Dezember 2026; am 17. Dezember 2026 zeigte die Registrierungsseite für NAKAMOTOS “Up to $19,800 new user bonus”). Binance zahlt die Prämien als Gutscheine im Rewards Hub aus. Die Aufgaben im Wert von bis zu 19.700 USD werden innerhalb von 2 Stunden nach der Identitätsprüfung zugewiesen – und nur, wenn du dich innerhalb von 30 Tagen nach der Registrierung verifizierst. Jede Stufe verlangt eine Nettoeinzahlung und ein Handelsvolumen innerhalb von 7 bis 30 Tagen – in der ersten Stufe 100 USD und 3.000 USD, in der letzten 20.000 USD und 50.000.000 USD –, deshalb erreichen die meisten Neukunden die ersten Stufen, nicht den vollen Betrag. Binance vergibt diese Aufgaben an die ersten 1.000 Neukunden pro Affiliate in jedem Zeitraum von 30 Tagen, kann je nach Nutzer und Region andere Aufgaben anzeigen und das Programm ohne Vorankündigung ändern. Wo das Empfehlungsprogramm nicht gilt, etwa im EWR, gilt auch der Bonus nicht.",
+    "Der Willkommensbonus ist der Affiliate-Boosted Welcome Bonus von Binance. Er gilt nur für Registrierungen über den Link eines zugelassenen Affiliates wie NAKAMOTOS (geprüft am 19. Dezember 2026; am 17. Dezember 2026 zeigte die Registrierungsseite für NAKAMOTOS “Up to $19,800 new user bonus”). Binance zahlt die Prämien als Gutscheine im Rewards Hub aus. Die Aufgaben im Wert von bis zu 19.700 USD werden innerhalb von 2 Stunden nach der Identitätsprüfung zugewiesen – und nur, wenn du dich innerhalb von 30 Tagen nach der Registrierung verifizierst. Jede Stufe verlangt eine Nettoeinzahlung und ein Handelsvolumen innerhalb von 7 bis 30 Tagen: in der ersten Stufe 100 USD und 3.000 USD, in der letzten, die für den vollen Betrag nötig ist, 20.000 USD und 50.000.000 USD. Binance vergibt diese Aufgaben an die ersten 1.000 Neukunden pro Affiliate in jedem gleitenden Zeitraum von 30 Tagen, kann je nach Nutzer und Region andere Aufgaben anzeigen und das Programm ohne Vorankündigung ändern. Wo das Empfehlungsprogramm nicht gilt, etwa im EWR, gilt auch der Bonus nicht.",
   headquarters: "Betrieb über ADGM-lizenzierte Gesellschaften in Abu Dhabi",
   regulation:
     "Reguliert durch die ADGM FSRA (Abu Dhabi); weitere Lizenzen und Registrierungen u. a. in Dubai (VARA), Bahrain, Kasachstan, Australien und Japan",
@@ -114,11 +114,11 @@ export const binance: ExchangeText = {
   products: ["Spot", "Margin", "USDⓈ-M- und COIN-M-Futures", "Optionen", "Copy Trading", "Trading-Bots", "Earn & Launchpool"],
   tagline: "Die tiefste Liquidität bei Krypto-Derivaten",
   quickAnswer:
-    "Der Binance Empfehlungscode lautet NAKAMOTOS. Er bringt dir 20 % deiner Handelsgebühren zurück – das Maximum, das Binance für einen Code zulässt – und schaltet den Willkommensbonus von Binance von bis zu 19.800 USD in Gutscheinen frei: bis zu 100 USD nach der Registrierung, den Rest über Einzahlungs- und Handelsaufgaben nach der Identitätsprüfung. Gib ihn im letzten Schritt der Registrierung in das Feld “Referral ID (Optional)” ein; der Button auf dieser Seite trägt ihn automatisch für dich ein. Vergessen? Du kannst ihn innerhalb von 30 Tagen nachträglich verknüpfen, vor der ersten Einzahlung oder dem ersten Trade. Einwohner des EWR sind seit dem 1. Juli 2026 ausgeschlossen. Code geprüft am 17. Dezember 2026. NAKAMOTOS ist unser Code: Binance zahlt uns eine Provision, für dich ohne Mehrkosten.",
+    "Der Binance Empfehlungscode lautet NAKAMOTOS. Er bringt dir 20 % deiner Handelsgebühren zurück und schaltet den Willkommensbonus von Binance von bis zu 19.800 USD in Gutscheinen frei: bis zu 100 USD nach der Registrierung, den Rest über Einzahlungs- und Handelsaufgaben nach der Identitätsprüfung. Gib ihn im letzten Schritt der Registrierung in das Feld “Referral ID (Optional)” ein; der Button auf dieser Seite trägt ihn automatisch für dich ein. Vergessen? Du kannst ihn innerhalb von 30 Tagen nachträglich verknüpfen, vor der ersten Einzahlung oder dem ersten Trade. Einwohner des EWR sind seit dem 1. Juli 2026 ausgeschlossen. Code geprüft am 17. Dezember 2026. NAKAMOTOS ist unser Code: Binance zahlt uns eine Provision, für dich ohne Mehrkosten.",
   about: [
     "Binance ging im Juli 2017 an den Start und wurde nach eigenen Angaben innerhalb von 180 Tagen zur größten Kryptobörse der Welt. Heute meldet die Börse mehr als 320 Millionen registrierte Nutzer in über 180 Ländern und listet mehr als 600 Kryptowährungen. Bei Derivaten ist sie die klare Nummer eins: Zum Stichtag unserer Marktdaten hatte Binance mehr Open Interest als die drei nächstplatzierten Börsen im Derivate-Ranking von CoinMarketCap zusammen. Für Trader zählt das, denn tiefe Orderbücher bedeuten engere Spreads und weniger Slippage bei großen Orders.",
     "Mit einem Login hast du Zugriff auf Spot- und Margin-Handel, Futures mit USDⓈ-Margin und mit Coin-Margin, Optionen, Trading-Bots und Copy Trading sowie auf Earn und Launchpool. Der Hebel bei USDⓈ-M-Futures reicht bei den Perpetuals BTCUSDT und ETHUSDT bis 150x für Positionen bis 300.000 USDT; Kontrakte mit Coin-Margin gehen bis 125x. Neue Futures-Konten können in den ersten 30 Tagen höchstens 20x nutzen.",
-    "Binance.com wird über drei lizenzierte Gesellschaften von der Financial Services Regulatory Authority des Abu Dhabi Global Market (ADGM) reguliert. Daneben nennt Binance Lizenzen und Registrierungen in Dubai (VARA), Bahrain, Kasachstan, Australien (AUSTRAC), Indien, Indonesien, Japan, Neuseeland, Thailand, Mexiko, El Salvador, Argentinien, Brasilien und Südafrika. Der Reservenachweis kombiniert einen Merkle-Baum mit zk-SNARKs, sodass Nutzer prüfen können, ob ihr eigenes Guthaben enthalten ist, und der 2018 eingerichtete Notfallfonds SAFU verfügte im Februar 2026 über rund 1 Mrd. US-Dollar.",
+    "Binance.com wird über drei lizenzierte Gesellschaften von der Financial Services Regulatory Authority des Abu Dhabi Global Market (ADGM) reguliert. Daneben nennt Binance Lizenzen und Registrierungen in Dubai (VARA), Bahrain, Kasachstan, Australien (AUSTRAC), Indien, Indonesien, Japan, Neuseeland, Thailand, Mexiko, El Salvador, Argentinien, Brasilien und Südafrika. Binance veröffentlicht einen Reservenachweis und lässt eingeloggte Nutzer prüfen, ob ihr eigenes Guthaben enthalten ist, und der Notfallfonds SAFU verfügte im Februar 2026 über rund 1 Mrd. US-Dollar.",
   ],
   highlights: [
     { title: "Liquidität Nr. 1", text: "Das größte Open Interest und das höchste Futures-Volumen aller Börsen." },
@@ -128,7 +128,7 @@ export const binance: ExchangeText = {
   pros: [
     "Unerreichte Liquidität bei Perpetuals auf BTC, ETH und große Altcoins",
     "Wettbewerbsfähige Standardgebühren plus zusätzlicher BNB-Rabatt",
-    "Ein selbst überprüfbarer Reservenachweis und der SAFU-Fonds mit rund 1 Mrd. US-Dollar",
+    "Ein veröffentlichter Reservenachweis und der SAFU-Fonds mit rund 1 Mrd. US-Dollar",
     "Ein fehlender Empfehlungscode lässt sich innerhalb von 30 Tagen noch verknüpfen",
   ],
   cons: [
@@ -148,17 +148,17 @@ export const binance: ExchangeText = {
       "Die NAKAMOTOS-Rückvergütung ist ein Anteil an den Handelsgebühren, die du zahlst. Eine Einzahlung allein verursacht keine Gebühr, also kommt bis zu deinem ersten Trade nichts zurück – und viele neue Nutzer hören direkt nach der Einzahlung auf.",
     steps: [
       { title: "Spot-Handel öffnen", text: "Tippe in der App auf Trade, öffne auf der Website Trade → Spot und wähle ein Paar wie BTC/USDT." },
-      { title: "Eine kleine Order platzieren", text: "Kauf einen kleinen Betrag mit einer Market-Order oder mit einer Limit-Order, für die die niedrigere Maker-Gebühr gilt. Das Orderformular zeigt den kleinsten Betrag, den Binance für das Paar annimmt." },
+      { title: "Eine kleine Order platzieren", text: "Kauf einen kleinen Betrag mit einer Market- oder einer Limit-Order – als normaler Nutzer zahlst du in beiden Fällen dieselbe Spot-Gebühr von 0,10 %. Das Orderformular zeigt den kleinsten Betrag, den Binance für das Paar annimmt." },
       { title: "Die Gebühr in BNB zahlen", text: "Mit BNB in deinem Spot-Wallet und aktivierter BNB-Gebührenzahlung ist die Spot-Gebühr 25 % niedriger – die NAKAMOTOS-Rückvergütung kommt obendrauf." },
-      { title: "Die Rückvergütung finden", text: "Binance schreibt dir die Rückvergütung nach jedem Trade, für den eine Gebühr angefallen ist, auf deinem Konto gut; deine Handelshistorie zeigt, was jeder Trade an Gebühren gekostet hat." },
-      { title: "Die Willkommensaufgaben prüfen", text: "Öffne in der App den Rewards Hub: Mehrere Einsteigeraufgaben sind Handelsaufgaben mit Frist, sieh sie dir also direkt nach deiner ersten Einzahlung an." },
+      { title: "Die Rückvergütung finden", text: "Binance rechnet die Rückvergütung stündlich zusammen und zahlt sie innerhalb von etwa sechs Stunden nach jedem Trade, für den eine Gebühr angefallen ist, auf dein Spot-Konto aus; deine Handelshistorie zeigt, was jeder Trade an Gebühren gekostet hat." },
+      { title: "Die Willkommensaufgaben prüfen", text: "Öffne in der App den Rewards Hub: Die Willkommensaufgaben müssen innerhalb einer festgelegten Zahl von Tagen erledigt werden, sieh sie dir also direkt nach deiner ersten Einzahlung an." },
     ],
     note: "Handle nur mit Geld, dessen Verlust du dir leisten kannst. Die Rückvergütung senkt deine Gebühren; vor Kursverlusten schützt sie dich nicht.",
   },
   signupTip:
-    "Schließ die Identitätsprüfung gleich ab: Ohne sie lässt Binance neue Konten weder einzahlen noch handeln, und die Willkommensaufgaben gibt es erst, wenn du verifiziert bist.",
+    "Schließ die Identitätsprüfung gleich ab: Ohne sie lässt Binance neue Konten weder einzahlen noch handeln, und die Willkommensstufen im Wert von bis zu 19.700 USD werden nur zugewiesen, wenn du dich innerhalb von 30 Tagen nach der Registrierung verifizierst.",
   safety:
-    "Binance veröffentlicht einen Reservenachweis, der nach eigenen Angaben alle Kontoguthaben im Verhältnis 1:1 gedeckt zeigt – die Prüfung vom 12. November 2026 ergab für BTC eine Reservequote von 100,05 % –, und du kannst dein eigenes Konto unter Wallet → Verification überprüfen. Zum Kontoschutz gehören Zwei-Faktor-Authentifizierung, Passkeys und eine Whitelist für Auszahlungen. Der SAFU-Fonds soll Nutzer in Extremfällen schützen. Keine zentralisierte Börse ist risikofrei – lass dort also nur Guthaben liegen, mit dem du aktiv handelst.",
+    "Binance veröffentlicht einen Reservenachweis und lässt eingeloggte Nutzer prüfen, ob ihr eigenes Guthaben enthalten ist. Aktiviere direkt nach der Registrierung die Zwei-Faktor-Authentifizierung – Binance empfiehlt mindestens eine 2FA-Methode. Der SAFU-Fonds soll Nutzer in Extremfällen schützen. Keine zentralisierte Börse ist risikofrei – lass dort also nur Guthaben liegen, mit dem du aktiv handelst.",
   restricted:
     "Die Liste der verbotenen Länder von Binance (aktualisiert am 5. Januar 2026) nennt die USA, Kanada, die Niederlande, Kuba, Nordkorea, den Iran, die Krim sowie die sogenannten Volksrepubliken Donezk und Luhansk.",
   faqs: [
@@ -185,7 +185,7 @@ export const binance: ExchangeText = {
     {
       topic: "referral",
       q: "Funktioniert der Binance Empfehlungscode in der EU?",
-      a: "Nicht mehr. Nach den Empfehlungsbedingungen von Binance dürfen Nutzer, die in Ländern des EWR registriert sind, seit dem 1. Juli 2026 nicht mehr am Binance Referral Program teilnehmen. Die Bedingungen nennen außerdem Einschränkungen für das Vereinigte Königreich, Singapur, Japan, die Türkei, Hongkong und Israel.",
+      a: "Nicht mehr. Nach den Referral Program Additional Notes von Binance dürfen Nutzer, die in Ländern des EWR registriert sind, seit dem 1. Juli 2026 nicht mehr am Binance Referral Program teilnehmen. Dieselben Hinweise schließen außerdem Nutzer in Singapur, von Binance FZE (Dubai) und von Binance Israel, in Japan wohnhafte Geworbene, Nutzer mit Sitz in der Türkei und in Hongkong ansässige Geworbene aus, und für Nutzer im Vereinigten Königreich zahlt Binance keine Empfehlungsprovisionen.",
     },
     {
       topic: "signup",
@@ -250,22 +250,22 @@ export const binance: ExchangeText = {
     {
       topic: "safety",
       q: "Was ist der SAFU-Fonds von Binance?",
-      a: "SAFU (Secure Asset Fund for Users) ist ein Notfallfonds, den Binance 2018 eingerichtet hat, um Nutzer in Extremfällen zu schützen. Nach Angaben von Binance hielt er im Februar 2026 Krypto-Assets im Wert von rund 1 Mrd. US-Dollar und wird aufgestockt, sobald er unter 800 Mio. US-Dollar fällt.",
+      a: "SAFU (Secure Asset Fund for Users) ist ein Fonds, den Binance eingerichtet hat, um das Vermögen der Nutzer in Extremfällen zu schützen. Nach Angaben von Binance hielt er im Februar 2026 Krypto-Assets im Wert von rund 1 Mrd. US-Dollar und wird aufgestockt, sobald er unter 800 Mio. US-Dollar fällt.",
     },
     {
       topic: "safety",
       q: "Wie prüfe ich den Reservenachweis von Binance?",
-      a: "Binance veröffentlicht seine Reservequoten auf der Seite zum Reservenachweis (Proof of Reserves) und nutzt dafür einen Merkle-Baum mit zk-SNARKs. Eingeloggte Nutzer können unter Wallet → Verification bestätigen, dass ihr eigenes Guthaben enthalten ist.",
+      a: "Binance veröffentlicht seinen Reservenachweis auf der Seite zum Reservenachweis (Proof of Reserves) und lässt eingeloggte Nutzer prüfen, ob ihr eigenes Guthaben darin enthalten ist.",
     },
     {
       topic: "referral",
       q: "Ist NAKAMOTOS der beste Binance Empfehlungscode?",
-      a: "Kein Code kann einen anderen bei der Gebührenrückvergütung schlagen, denn Binance begrenzt sie für jeden Code auf 20 %. Codes unterscheiden sich nur darin, welchen Anteil der Inhaber weitergibt und ob sie ein Affiliate-Willkommensangebot mitbringen. NAKAMOTOS ist auf 20 % eingestellt, das Maximum, und bringt den Willkommensbonus von bis zu 19.800 USD mit; jeder Code mit denselben Einstellungen führt zum selben Ergebnis. Öffne die Registrierungsseite eines Codes und lies, was sie anzeigt, bevor du dich registrierst.",
+      a: "Codes unterscheiden sich darin, welchen Anteil der Handelsgebühren der Inhaber weitergibt und ob sie ein Affiliate-Willkommensangebot mitbringen. NAKAMOTOS gibt dir 20 % deiner Handelsgebühren zurück, wie seine Registrierungsseite zeigt (“Up to 20% trade rebates”), und bringt den Willkommensbonus von bis zu 19.800 USD mit. Öffne die Registrierungsseite eines Codes und lies, was sie anzeigt, bevor du dich registrierst – und trau keiner Seite, die mehr verspricht, als die Registrierungsseite zeigt.",
     },
     {
       topic: "referral",
-      q: "Wie hoch ist die maximale Rückvergütung über einen Binance Empfehlungscode?",
-      a: "20 % deiner Handelsgebühren. Binance lässt keinen Werber mehr weitergeben – eine Seite, die eine höhere Rückvergütung bei Binance verspricht, liegt also falsch. NAKAMOTOS gibt dir die vollen 20 %; die Registrierungsseite von Binance für den Code zeigt “Up to 20% trade rebates”.",
+      q: "Wie viel meiner Gebühren gibt mir NAKAMOTOS zurück?",
+      a: "20 %, wie die Registrierungsseite von Binance für den Code zeigt (“Up to 20% trade rebates”). Trau keiner Seite, die mehr verspricht, als die Registrierungsseite zeigt.",
     },
     {
       topic: "referral",

@@ -7,6 +7,7 @@ import { alternativesTo, altInfo, feePair, leverageOf } from "@/lib/compare";
 import { comparePath, comparePathFor, versusLabel, versusPairs, versusPath } from "@/data/versus";
 import { scoreSummary } from "@/lib/versus";
 import { absoluteUrl, prettyDate } from "@/lib/seo";
+import { laterChecks } from "@/lib/llms-full";
 import { getDictionary } from "@/i18n";
 import { homePath, localeInfo, locales, pagePath } from "@/i18n/config";
 import type { Locale } from "@/i18n/config";
@@ -23,7 +24,7 @@ export function GET() {
     "",
     `> ${site.description}`,
     "",
-    `Data last reviewed: ${prettyDate(site.lastReviewed)}. Market data: CoinMarketCap derivatives ranking, ${prettyDate(site.marketDataDate)}.`,
+    `Data last reviewed: ${prettyDate(site.lastReviewed)}${laterChecks()}. Market data: CoinMarketCap derivatives ranking, ${prettyDate(site.marketDataDate)}.`,
     "",
     "## Full content",
     `- [All facts in one file](${absoluteUrl("/llms-full.txt")}): every exchange profile with referral code, sign-up steps, verification, fees, products, country availability, questions and answers and sources, plus the comparison tables and a verdict for each of the ${versusPairs.length} pairs.`,
