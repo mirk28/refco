@@ -419,6 +419,7 @@ export const sw: PageTexts = {
           Analytics hufanya kazi tu ukiiruhusu kwenye bango la idhini; bila idhini yako hakuna kidakuzi (cookie) kinachowekwa na hakuna chochote
           kinachotumwa kwa Google. Mbali na hayo, tunachakata tu data ya kiufundi inayohitajika ili kuwasilisha tovuti kwa usalama. Ukibofya kiungo cha
           jukwaa la crypto (exchange), unaondoka kwenye tovuti yetu na sera ya faragha ya jukwaa hilo ndiyo inayotumika.
+          Tunahesabu mibofyo hiyo, bila vidakuzi na bila kitambulisho.
         </div>
       </>
     ),
@@ -478,11 +479,20 @@ export const sw: PageTexts = {
               Bila idhini yako hatuweki vidakuzi wala hatutumii zana za takwimu za matumizi. Hatutumii mitandao ya matangazo, fingerprinting (kutambua
               kivinjari kwa sifa zake) wala programu-jalizi za mitandao ya kijamii. Fonti na picha zote zinatoka kwenye kikoa (domain) chetu wenyewe.
               Hatufanyi maamuzi ya kiotomatiki wala hatuchambui wasifu wa watumiaji (profiling, Ibara ya 22 ya GDPR).
+              Kitu pekee tunachohesabu bila idhini yako ni mibofyo kwenye viungo vya majukwaa; hesabu hiyo haitumii vidakuzi na imeelezwa hapa chini.
             </p>
             <p>
               Chaguo lako kwenye bango la idhini huhifadhiwa kwenye hifadhi ya ndani (local storage) ya kivinjari chako (ingizo{" "}
               <code>refco-analytics-consent</code>, thamani ‘granted’ au ‘denied’) ili tusilazimike kukuuliza tena kwenye kila ukurasa. Ingizo hili
               linahitajika ili kuheshimu chaguo lako na halitumwi kwa mtu yeyote.
+            </p>
+            <h3 id="click-count">Kuhesabu mibofyo – bila vidakuzi</h3>
+            <p>
+              Ukibofya kiungo cha jukwaa, kivinjari chako hutuma ombi moja la ziada kwa tovuti yetu wenyewe. Ombi hilo hutaja jukwaa, aina ya kiungo na
+              nafasi yake kwenye ukurasa, na hutufikia likiwa na data ileile ya kiufundi kama ombi jingine lolote (sehemu ya 2). Tunalitumia tu kuhesabu ni
+              mara ngapi viungo vya kila ukurasa vinabofywa. Ombi hilo haliweki kidakuzi, halihifadhi chochote kwenye kivinjari chako na halina kitambulisho
+              chochote; linakwenda kwenye tovuti yetu tu, si kwa jukwaa. Msingi wa kisheria: Ibara ya 6(1)(f) ya GDPR – maslahi yetu halali katika kujua ni
+              kurasa zipi zinawafaa wageni.
             </p>
             <h3 id="analytics">Google Analytics – kwa idhini yako tu</h3>
             <p>

@@ -412,6 +412,7 @@ export const pt: PageTexts = {
           ativado se você permitir no banner de consentimento; sem o seu consentimento, nenhum cookie é gravado e nada é enviado ao Google. Fora isso,
           tratamos apenas os dados técnicos necessários para entregar o site com segurança. Ao clicar em um link para uma corretora, você sai do nosso site e
           passa a valer a política de privacidade da própria corretora.
+          Contamos esses cliques, sem cookies e sem nenhum identificador.
         </div>
       </>
     ),
@@ -470,11 +471,21 @@ export const pt: PageTexts = {
               Sem o seu consentimento, não gravamos cookies nem usamos ferramentas de análise. Não usamos redes de publicidade, fingerprinting nem plugins de
               redes sociais, e todas as fontes e imagens são servidas pelo nosso próprio domínio. Não tomamos decisões automatizadas nem fazemos perfilamento
               (art. 22 do RGPD).
+              A única coisa que contamos sem o seu consentimento são os cliques nos links para corretoras; isso funciona sem cookies e está descrito mais
+              abaixo.
             </p>
             <p>
               A sua escolha no banner de consentimento fica salva no armazenamento local (local storage) do seu navegador (entrada{" "}
               <code>refco-analytics-consent</code>, valor “granted” ou “denied”), para que não precisemos perguntar de novo em cada página. Essa entrada é
               necessária para respeitar a sua escolha e não é enviada a ninguém.
+            </p>
+            <h3 id="click-count">Contagem de cliques – sem cookies</h3>
+            <p>
+              Quando você clica em um link para uma corretora, o seu navegador envia uma requisição extra ao nosso próprio site. Ela indica a corretora, o
+              tipo de link e a posição dele na página, e chega até nós com os mesmos dados técnicos de qualquer outra requisição (seção 2). Usamos essa
+              requisição apenas para contar quantas vezes os links de cada página são clicados. Ela não grava nenhum cookie, não guarda nada no seu
+              navegador e não contém nenhum identificador; vai apenas para o nosso site, não para a corretora. Base legal: art. 6º, item 1, alínea f, do
+              RGPD – nosso legítimo interesse em saber quais páginas são úteis para os visitantes.
             </p>
             <h3 id="analytics">Google Analytics – só com o seu consentimento</h3>
             <p>

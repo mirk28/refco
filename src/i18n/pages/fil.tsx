@@ -427,6 +427,7 @@ export const fil: PageTexts = {
           lamang ang Google Analytics kung papayagan mo ito sa banner ng pahintulot; kung wala ang pahintulot mo, walang cookie na inilalagay at walang
           ipinapadala sa Google. Bukod dito, ang tanging pinoproseso namin ay ang teknikal na datos na kailangan para maihatid nang ligtas ang website.
           Kapag pinindot mo ang link papunta sa isang exchange, aalis ka sa website namin at ang sariling patakaran sa privacy ng exchange ang iiral.
+          Binibilang namin ang mga pagpindot na ito, nang walang cookie at walang identifier.
         </div>
       </>
     ),
@@ -485,11 +486,22 @@ export const fil: PageTexts = {
               Kung wala ang pahintulot mo, wala kaming inilalagay na cookie at hindi kami gumagamit ng analytics. Hindi kami gumagamit ng advertising
               network, fingerprinting o social-media plugin, at mula sa sarili naming domain inihahatid ang lahat ng font at larawan. Hindi kami gumagawa ng
               automated na pagpapasya o profiling (Artikulo 22 ng GDPR).
+              Ang tanging binibilang namin kahit wala ang pahintulot mo ay ang mga pagpindot sa mga link papunta sa mga exchange; gumagana ito nang walang
+              cookie at ipinapaliwanag sa ibaba.
             </p>
             <p>
               Iniimbak ang pinili mo sa banner ng pahintulot sa local storage ng browser mo (entry na <code>refco-analytics-consent</code>, value na
               “granted” o “denied”), para hindi na namin kailangang magtanong ulit sa bawat pahina. Kailangan ang entry na ito para igalang ang pinili mo,
               at hindi ito ipinapadala kaninuman.
+            </p>
+            <h3 id="click-count">Pagbibilang ng pagpindot sa link – walang cookie</h3>
+            <p>
+              Kapag pinindot mo ang link papunta sa isang exchange, nagpapadala ang browser mo ng isang dagdag na request sa sarili naming website. Nakasaad
+              dito ang exchange, ang uri ng link at ang puwesto nito sa pahina, at dumarating ito sa amin na may kaparehong teknikal na datos gaya ng
+              anumang ibang request (seksyon 2). Ginagamit lamang namin ito para bilangin kung ilang beses pinipindot ang mga link sa bawat pahina. Walang
+              cookie na inilalagay ang request, wala itong iniimbak sa browser mo at wala itong lamang identifier; sa website lamang namin ito napupunta,
+              hindi sa exchange. Legal na batayan: Artikulo 6(1)(f) ng GDPR – ang lehitimong interes namin na malaman kung aling mga pahina ang
+              kapaki-pakinabang sa mga bisita.
             </p>
             <h3 id="analytics">Google Analytics – kung may pahintulot mo lamang</h3>
             <p>

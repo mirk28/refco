@@ -418,6 +418,7 @@ export const vi: PageTexts = {
           cho phép trong banner đồng ý cookie; khi chưa có sự đồng ý của bạn, không cookie nào được đặt và không dữ liệu nào được gửi đến Google. Ngoài
           ra, chúng tôi chỉ xử lý những dữ liệu kỹ thuật cần thiết để cung cấp trang web một cách an toàn. Khi bạn nhấp vào liên kết đến một sàn, bạn rời
           khỏi trang web của chúng tôi và chính sách bảo mật của sàn đó được áp dụng.
+          Chúng tôi đếm những lượt nhấp này, không dùng cookie và không dùng mã định danh.
         </div>
       </>
     ),
@@ -477,11 +478,21 @@ export const vi: PageTexts = {
               Khi chưa có sự đồng ý của bạn, chúng tôi không đặt cookie và không dùng công cụ phân tích nào. Chúng tôi không dùng mạng quảng cáo, kỹ thuật
               nhận dạng trình duyệt (fingerprinting) hay plugin mạng xã hội, và mọi phông chữ, hình ảnh đều được tải từ tên miền của chính chúng tôi. Chúng
               tôi không ra quyết định tự động và không lập hồ sơ người dùng (profiling) theo nghĩa của Điều 22 GDPR.
+              Thứ duy nhất chúng tôi đếm khi chưa có sự đồng ý của bạn là số lượt nhấp vào liên kết đến các sàn; việc đếm này không dùng cookie và được mô
+              tả bên dưới.
             </p>
             <p>
               Lựa chọn của bạn trong banner đồng ý cookie được lưu trong bộ nhớ cục bộ (local storage) của trình duyệt (mục{" "}
               <code>refco-analytics-consent</code>, giá trị &quot;granted&quot; hoặc &quot;denied&quot;), để chúng tôi không phải hỏi lại trên mỗi trang.
               Mục này cần thiết để tôn trọng lựa chọn của bạn và không được gửi cho bất kỳ ai.
+            </p>
+            <h3 id="click-count">Đếm lượt nhấp – không dùng cookie</h3>
+            <p>
+              Khi bạn nhấp vào liên kết đến một sàn, trình duyệt của bạn gửi thêm một yêu cầu tới chính trang web của chúng tôi. Yêu cầu này cho biết sàn,
+              loại liên kết và vị trí của liên kết trên trang, và đến với chúng tôi kèm cùng những dữ liệu kỹ thuật như mọi yêu cầu khác (mục 2). Chúng tôi
+              chỉ dùng yêu cầu này để đếm số lần các liên kết trên mỗi trang được nhấp. Yêu cầu không đặt cookie, không lưu gì trong trình duyệt của bạn và
+              không chứa mã định danh nào; nó chỉ được gửi tới trang web của chúng tôi, không gửi tới sàn. Cơ sở pháp lý: Điều 6(1)(f) GDPR – lợi ích hợp
+              pháp của chúng tôi trong việc biết những trang nào hữu ích cho khách truy cập.
             </p>
             <h3 id="analytics">Google Analytics – chỉ khi bạn đồng ý</h3>
             <p>

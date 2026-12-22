@@ -419,6 +419,7 @@ export const de: PageTexts = {
           Analytics läuft nur, wenn du es im Einwilligungsbanner erlaubst; ohne deine Einwilligung wird kein Cookie gesetzt und nichts an Google gesendet.
           Darüber hinaus verarbeiten wir nur die technischen Daten, die nötig sind, um die Website sicher auszuliefern. Wenn du auf einen Link zu einer
           Börse klickst, verlässt du unsere Website, und es gilt die Datenschutzerklärung der Börse.
+          Diese Klicks zählen wir, ohne Cookies und ohne Kennung.
         </div>
       </>
     ),
@@ -477,11 +478,21 @@ export const de: PageTexts = {
               Ohne deine Einwilligung setzen wir keine Cookies und verwenden keine Analysedienste. Wir nutzen keine Werbenetzwerke, kein Fingerprinting und
               keine Social-Media-Plugins; alle Schriftarten und Bilder werden von unserer eigenen Domain ausgeliefert. Eine automatisierte
               Entscheidungsfindung oder ein Profiling (Art. 22 DSGVO) findet nicht statt.
+              Das Einzige, was wir ohne deine Einwilligung zählen, sind Klicks auf Links zu Börsen; das geschieht ohne Cookies und ist weiter unten
+              beschrieben.
             </p>
             <p>
               Deine Auswahl im Einwilligungsbanner wird im lokalen Speicher (Local Storage) deines Browsers abgelegt (Eintrag{" "}
               <code>refco-analytics-consent</code>, Wert „granted“ oder „denied“), damit wir nicht auf jeder Seite erneut fragen müssen. Dieser Eintrag ist
               erforderlich, um deine Entscheidung zu respektieren, und wird an niemanden übermittelt.
+            </p>
+            <h3 id="click-count">Klickzählung – ohne Cookies</h3>
+            <p>
+              Wenn du auf einen Link zu einer Börse klickst, sendet dein Browser eine zusätzliche Anfrage an unsere eigene Website. Sie nennt die Börse, die
+              Art des Links und seine Position auf der Seite und erreicht uns mit denselben technischen Daten wie jede andere Anfrage (Abschnitt 2). Wir
+              nutzen sie nur, um zu zählen, wie oft die Links auf den einzelnen Seiten angeklickt werden. Die Anfrage setzt kein Cookie, speichert nichts in
+              deinem Browser und enthält keine Kennung; sie geht nur an unsere Website, nicht an die Börse. Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO –
+              unser berechtigtes Interesse daran, zu erfahren, welche Seiten für Besucher nützlich sind.
             </p>
             <h3 id="analytics">Google Analytics – nur mit deiner Einwilligung</h3>
             <p>

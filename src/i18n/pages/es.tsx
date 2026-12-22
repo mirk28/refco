@@ -417,6 +417,7 @@ export const es: PageTexts = {
           se ejecuta si lo permites en el banner de consentimiento; sin tu consentimiento no se instala ninguna cookie y no se envía nada a Google.
           Aparte de eso, solo tratamos los datos técnicos necesarios para servir el sitio web de forma segura. Si haces clic en un enlace a un
           exchange, abandonas nuestro sitio web y se aplica la política de privacidad del propio exchange.
+          Contamos esos clics, sin cookies y sin ningún identificador.
         </div>
       </>
     ),
@@ -476,11 +477,20 @@ export const es: PageTexts = {
               Sin tu consentimiento no instalamos cookies ni usamos analítica. No usamos redes publicitarias, fingerprinting ni plugins de redes
               sociales, y todas las fuentes e imágenes se sirven desde nuestro propio dominio. No llevamos a cabo decisiones automatizadas ni
               elaboración de perfiles (art. 22 del RGPD).
+              Lo único que contamos sin tu consentimiento son los clics en los enlaces a exchanges; se hace sin cookies y lo explicamos más abajo.
             </p>
             <p>
               Tu elección en el banner de consentimiento se guarda en el almacenamiento local de tu navegador (entrada{" "}
               <code>refco-analytics-consent</code>, valor “granted” o “denied”), para que no tengamos que volver a preguntar en cada página. Esta
               entrada es necesaria para respetar tu elección y no se envía a nadie.
+            </p>
+            <h3 id="click-count">Recuento de clics – sin cookies</h3>
+            <p>
+              Cuando haces clic en un enlace a un exchange, tu navegador envía una solicitud adicional a nuestro propio sitio web. Esa solicitud indica el
+              exchange, el tipo de enlace y su posición en la página, y nos llega con los mismos datos técnicos que cualquier otra solicitud (apartado 2).
+              La usamos únicamente para contar cuántas veces se hace clic en los enlaces de cada página. La solicitud no instala ninguna cookie, no guarda
+              nada en tu navegador y no contiene ningún identificador; va solo a nuestro sitio web, no al exchange. Base jurídica: art. 6, apdo. 1, letra f)
+              del RGPD – nuestro interés legítimo en saber qué páginas resultan útiles a los visitantes.
             </p>
             <h3 id="analytics">Google Analytics – solo con tu consentimiento</h3>
             <p>

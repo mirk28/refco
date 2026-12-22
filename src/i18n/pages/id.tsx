@@ -419,6 +419,7 @@ export const id: PageTexts = {
           berjalan jika Anda mengizinkannya di banner persetujuan; tanpa persetujuan Anda, tidak ada cookie yang dipasang dan tidak ada data yang
           dikirim ke Google. Selain itu, kami hanya memproses data teknis yang diperlukan untuk menyajikan situs ini secara aman. Jika Anda mengeklik
           tautan ke exchange, Anda meninggalkan situs kami dan yang berlaku adalah kebijakan privasi exchange tersebut.
+          Klik seperti ini kami hitung, tanpa cookie dan tanpa pengenal.
         </div>
       </>
     ),
@@ -477,11 +478,21 @@ export const id: PageTexts = {
               Tanpa persetujuan Anda, kami tidak memasang cookie dan tidak menggunakan analitik. Kami tidak menggunakan jaringan iklan, fingerprinting,
               atau plugin media sosial, dan semua font serta gambar dimuat dari domain kami sendiri. Kami tidak melakukan pengambilan keputusan otomatis
               atau pembuatan profil (Pasal 22 GDPR).
+              Satu-satunya hal yang kami hitung tanpa persetujuan Anda adalah klik pada tautan ke exchange; penghitungan ini berjalan tanpa cookie dan
+              dijelaskan di bawah.
             </p>
             <p>
               Pilihan Anda di banner persetujuan disimpan di penyimpanan lokal (local storage) browser Anda (entri <code>refco-analytics-consent</code>,
               nilai “granted” atau “denied”), agar kami tidak perlu bertanya lagi di setiap halaman. Entri ini diperlukan untuk menghormati pilihan
               Anda dan tidak dikirim kepada siapa pun.
+            </p>
+            <h3 id="click-count">Penghitungan klik – tanpa cookie</h3>
+            <p>
+              Saat Anda mengeklik tautan ke exchange, browser Anda mengirim satu permintaan tambahan ke situs kami sendiri. Permintaan itu menyebutkan
+              exchange, jenis tautan, dan posisinya di halaman, dan sampai kepada kami dengan data teknis yang sama seperti permintaan lainnya (bagian 2).
+              Kami memakainya hanya untuk menghitung seberapa sering tautan di setiap halaman diklik. Permintaan itu tidak memasang cookie, tidak menyimpan
+              apa pun di browser Anda, dan tidak memuat pengenal apa pun; permintaan itu hanya dikirim ke situs kami, bukan ke exchange. Dasar hukum: Pasal
+              6 ayat (1) huruf f GDPR – kepentingan sah kami untuk mengetahui halaman mana yang berguna bagi pengunjung.
             </p>
             <h3 id="analytics">Google Analytics – hanya dengan persetujuan Anda</h3>
             <p>

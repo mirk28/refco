@@ -412,6 +412,7 @@ export const tr: PageTexts = {
           onay penceresinde izin verirsen çalışır; onayın olmadan hiçbir çerez yerleştirilmez ve Google'a hiçbir şey gönderilmez. Bunun dışında
           yalnızca siteyi güvenli şekilde sunmak için gerekli teknik verileri işleriz. Bir borsaya giden bağlantıya tıkladığında sitemizden
           ayrılırsın ve borsanın kendi gizlilik politikası geçerli olur.
+          Bu tıklamaları çerez ve tanımlayıcı kullanmadan sayarız.
         </div>
       </>
     ),
@@ -470,11 +471,19 @@ export const tr: PageTexts = {
               Onayın olmadan hiçbir çerez yerleştirmiyor ve hiçbir analiz aracı kullanmıyoruz. Reklam ağları, parmak izi takibi (fingerprinting) veya
               sosyal medya eklentileri kullanmıyoruz; tüm yazı tipleri ve görseller kendi alan adımızdan sunulur. Otomatik karar verme veya profil
               oluşturma yapmıyoruz (GDPR md. 22).
+              Onayın olmadan saydığımız tek şey borsalara giden bağlantılara yapılan tıklamalardır; bu sayım çerezsiz çalışır ve aşağıda açıklanmıştır.
             </p>
             <p>
               Onay penceresindeki tercihin, her sayfada yeniden sormak zorunda kalmamamız için tarayıcının yerel depolama alanında (local storage)
               saklanır (<code>refco-analytics-consent</code> kaydı, değeri “granted” veya “denied”). Bu kayıt, tercihine uyabilmemiz için gereklidir ve
               hiç kimseye gönderilmez.
+            </p>
+            <h3 id="click-count">Tıklama sayımı – çerezsiz</h3>
+            <p>
+              Bir borsaya giden bağlantıya tıkladığında tarayıcın kendi sitemize ek bir istek gönderir. Bu istek borsayı, bağlantının türünü ve sayfadaki
+              konumunu belirtir ve bize diğer tüm isteklerle aynı teknik verilerle ulaşır (2. bölüm). Onu yalnızca her sayfadaki bağlantılara kaç kez
+              tıklandığını saymak için kullanırız. İstek çerez yerleştirmez, tarayıcında hiçbir şey saklamaz ve tanımlayıcı içermez; yalnızca sitemize
+              gider, borsaya gitmez. Hukuki dayanak: GDPR md. 6/1-f – hangi sayfaların ziyaretçilere yararlı olduğunu bilmekteki meşru menfaatimiz.
             </p>
             <h3 id="analytics">Google Analytics – yalnızca onayınla</h3>
             <p>

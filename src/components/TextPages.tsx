@@ -87,7 +87,8 @@ export function TextPage({ page, locale }: { page: TextPageKey; locale: Locale }
       privacy: pagePath("privacy", locale),
       english: pagePath(page),
     },
-    reviewed: prettyDate(site.lastReviewed, locale),
+    // The privacy policy carries the date its own text last changed; the other text pages show the fact-check date.
+    reviewed: prettyDate(page === "privacy" ? site.privacyUpdated : site.lastReviewed, locale),
   };
   // The English file defines which sections exist and their order.
   const ids = Object.keys(pageTexts("en")[page].sections).filter((id) => shown(page, id));

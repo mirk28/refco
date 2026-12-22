@@ -108,7 +108,7 @@ export function ExchangePage({ exchange: e, locale = "en" }: { exchange: Exchang
   // The exchange's own page for our code: under the quick answer, and once more in "Use the code".
   const codePage = codePageOf(e, locale);
   const codePageLink = (text: string) => (
-    <a href={codePage!.url} hrefLang={codePage!.hreflang} target="_blank" rel="noopener">
+    <a href={codePage!.url} hrefLang={codePage!.hreflang} target="_blank" rel="noopener" data-exchange={e.slug} data-kind="page">
       {text}
     </a>
   );

@@ -104,6 +104,8 @@ const nextConfig = {
       { source: "/:locale/:page/opengraph-image", headers: shareableImage },
       { source: "/icon.svg", headers: shareableImage },
       { source: "/go/:slug*", headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }] },
+      // Click count (public/site.js, public/besuch/<exchange>.txt): only the request in the log matters; never cached, never indexed.
+      { source: "/besuch/:file*", headers: [{ key: "Cache-Control", value: "no-store" }, { key: "X-Robots-Tag", value: "noindex" }] },
       // The full-text file for language models must not show up in search results instead of the pages.
       { source: "/llms-full.txt", headers: [{ key: "X-Robots-Tag", value: "noindex" }] },
     ];

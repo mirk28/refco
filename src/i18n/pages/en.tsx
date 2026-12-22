@@ -413,6 +413,7 @@ export const en = {
           allow it in the consent banner; without your consent no cookie is set and nothing is sent to Google. Apart from that we only process the
           technical data that is necessary to deliver the website securely. If you click a link to an exchange, you leave our website and the
           exchange&apos;s own privacy policy applies.
+          We count these clicks, without cookies and without an identifier.
         </div>
       </>
     ),
@@ -469,11 +470,19 @@ export const en = {
             <p>
               Without your consent we set no cookies and use no analytics. We use no advertising networks, fingerprinting or social-media plugins, and all
               fonts and images are served from our own domain. We do not carry out automated decision-making or profiling (Art. 22 GDPR).
+              The one thing we count without your consent is clicks on links to exchanges; this works without cookies and is described below.
             </p>
             <p>
               Your choice in the consent banner is stored in your browser&apos;s local storage (entry <code>refco-analytics-consent</code>, value
               &quot;granted&quot; or &quot;denied&quot;), so that we do not have to ask again on every page. This entry is necessary to respect your choice and
               is not sent to anyone.
+            </p>
+            <h3 id="click-count">Click count – without cookies</h3>
+            <p>
+              When you click a link to an exchange, your browser sends one extra request to our own website. It names the exchange, the kind of link and its
+              position on the page, and it reaches us with the same technical data as any other request (section 2). We use it only to count how often the
+              links on each page are clicked. The request sets no cookie, stores nothing in your browser and contains no identifier, and it goes to our
+              website only, not to the exchange. Legal basis: Art. 6(1)(f) GDPR – our legitimate interest in knowing which pages are useful to visitors.
             </p>
             <h3 id="analytics">Google Analytics – only with your consent</h3>
             <p>

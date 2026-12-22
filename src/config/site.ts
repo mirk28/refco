@@ -13,6 +13,8 @@ export const site = {
   language: "en",
   /** Date the facts on the site were last reviewed (ISO). Update whenever you re-check data. */
   lastReviewed: "2026-11-16",
+  /** Date the privacy policy text was last changed (ISO): "Last updated" on the privacy page only. 2026-12-22: click count described. Set it to the day the change goes live. */
+  privacyUpdated: "2026-12-22",
   /** Month shown in titles, H1s and "updated" lines (ISO date in that month). Kept apart from lastReviewed, which stays the fact-check date. */
   titleMonth: "2026-12-02",
   /** Date the exchange pages were last edited (ISO): visible "updated" line, dateModified, sitemap lastmod. Facts keep lastReviewed. 2026-12-17: Binance code NAKAMOTOS, URLs without trailing slash. */
@@ -29,6 +31,13 @@ export const site = {
    * consent banner (src/components/Analytics.tsx). Set to "" to switch Analytics and the banner off.
    */
   analyticsId: "G-95BQH69LCJ",
+  /**
+   * Count clicks on links to the exchanges (sign-up links and the exchange's own page for a code). When on, the
+   * script tag of /site.js carries `data-clicks` and a click asks our server for /besuch/<exchange>.txt; the log
+   * analysis (bothunter) counts requests under /besuch/ as clicks of the page viewed before. No cookie, no
+   * storage, no identifier (public/site.js). The privacy policy describes it in every language (section 3, "Click count").
+   */
+  clickCount: true as boolean,
   themeColor: "#0B1B33",
   social: {
     // Our channels (Son of Nakamoto, since 2026-12-07): Organization schema (sameAs), footer of every page, llms files.

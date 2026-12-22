@@ -423,6 +423,7 @@ export const fr: PageTexts = {
           n'est envoyé à Google. Pour le reste, nous traitons uniquement les données techniques nécessaires pour fournir le site de manière sécurisée.
           Si vous cliquez sur un lien vers une plateforme, vous quittez notre site, et c'est la politique de confidentialité de cette plateforme qui
           s'applique.
+          Nous comptons ces clics, sans cookie et sans identifiant.
         </div>
       </>
     ),
@@ -482,11 +483,21 @@ export const fr: PageTexts = {
               Sans votre consentement, nous ne déposons aucun cookie et n'utilisons aucun outil de mesure d'audience. Nous n'utilisons ni régies
               publicitaires, ni fingerprinting (empreinte numérique), ni plugins de réseaux sociaux, et toutes les polices et images sont chargées depuis
               notre propre domaine. Nous ne procédons à aucune prise de décision automatisée ni à aucun profilage (article 22 du RGPD).
+              La seule chose que nous comptons sans votre consentement, ce sont les clics sur les liens vers les plateformes ; ce comptage fonctionne sans
+              cookie et est décrit ci-dessous.
             </p>
             <p>
               Votre choix dans le bandeau de consentement est enregistré dans le stockage local (local storage) de votre navigateur (entrée{" "}
               <code>refco-analytics-consent</code>, valeur « granted » ou « denied »), afin que nous n'ayons pas à vous redemander votre choix sur
               chaque page. Cette entrée est nécessaire pour respecter votre choix et n'est transmise à personne.
+            </p>
+            <h3 id="click-count">Comptage des clics : sans cookie</h3>
+            <p>
+              Lorsque vous cliquez sur un lien vers une plateforme, votre navigateur envoie une requête supplémentaire à notre propre site. Elle indique la
+              plateforme, le type de lien et sa position sur la page, et nous parvient avec les mêmes données techniques que toute autre requête (section
+              2). Nous l'utilisons uniquement pour compter combien de fois les liens de chaque page sont cliqués. Cette requête ne dépose aucun cookie,
+              n'enregistre rien dans votre navigateur et ne contient aucun identifiant ; elle est adressée à notre site uniquement, pas à la plateforme.
+              Base légale : article 6, paragraphe 1, point f), du RGPD, à savoir notre intérêt légitime à connaître les pages utiles aux visiteurs.
             </p>
             <h3 id="analytics">Google Analytics : uniquement avec votre consentement</h3>
             <p>
