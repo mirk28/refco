@@ -12,7 +12,7 @@ export const binance: ExchangeText = {
     afterSignup:
       "Có, nhưng kèm điều kiện. Binance cho phép liên kết mã giới thiệu còn thiếu trên trang liên kết mã giới thiệu (binance.com/en/activity/referral/bind-ref) nếu tài khoản mở chưa đủ 30 ngày, chưa nạp tiền hay giao dịch, chưa có người giới thiệu và là tài khoản chính, nếu thông tin xác minh danh tính chưa được dùng cho tài khoản nào khác trong 180 ngày qua, và nếu tài khoản không bị gắn cờ wash trading. Theo Binance, mã giới thiệu đã liên kết thì không thể thay đổi hay gỡ bỏ.",
     inviteeReward:
-      "NAKAMOTOS hoàn lại cho bạn 20% phí giao dịch: ngày 17 tháng 12 năm 2026, trang đăng ký Binance dành cho mã này hiển thị “Son of Nakamoto (Code: NAKAMOTOS)” cùng dòng “Up to 20% trade rebates” (hoàn phí giao dịch lên đến 20%). Binance cộng dồn khoản hoàn phí mỗi giờ và chuyển vào tài khoản Spot của bạn trong vòng khoảng sáu giờ sau mỗi giao dịch có tính phí. Ngoài ra, NAKAMOTOS là mã affiliate (đối tác) nên đi kèm Affiliate-Boosted Welcome Bonus của Binance: nhiệm vụ trị giá lên đến 100 USD ngay sau khi đăng ký và, khi bạn xác minh danh tính trong vòng 30 ngày, thêm bảy cấp nạp tiền và giao dịch trị giá lên đến 19.700 USD – tổng cộng lên đến 19.800 USD bằng voucher.",
+      "NAKAMOTOS hoàn lại cho bạn lên đến 20% phí giao dịch: ngày 17 tháng 12 năm 2026, trang đăng ký Binance dành cho mã này hiển thị “Son of Nakamoto (Code: NAKAMOTOS)” cùng dòng “Up to 20% trade rebates” (hoàn phí giao dịch lên đến 20%). Binance cộng dồn khoản hoàn phí mỗi giờ và chuyển vào tài khoản Spot của bạn trong vòng khoảng sáu giờ sau mỗi giao dịch có tính phí. Ngoài ra, NAKAMOTOS là mã affiliate (đối tác) nên đi kèm Affiliate-Boosted Welcome Bonus của Binance: nhiệm vụ trị giá lên đến 100 USD ngay sau khi đăng ký và, khi bạn xác minh danh tính trong vòng 30 ngày, thêm bảy cấp nạp tiền và giao dịch trị giá lên đến 19.700 USD – tổng cộng lên đến 19.800 USD bằng voucher.",
     guide: [
       "Binance có hai chế độ giới thiệu, và mỗi người dùng mới chỉ thuộc một trong hai. Liên kết chia sẻ phí như binance.com/join?ref=NAKAMOTOS – chính là liên kết trên trang này – hoạt động ở phía Pro: người giới thiệu nhận hoa hồng trên phí giao dịch của bạn và chia lại cho bạn một phần dưới dạng hoàn phí. Chế độ còn lại, Referral Lite, dùng voucher hoàn phí giao dịch cho lần mua và lần giao dịch đầu tiên với giá trị nhỏ; với mã chia sẻ phí như NAKAMOTOS, Binance không phát loại voucher này.",
       "Một mã giới thiệu áp dụng cho cả Spot, Margin và Futures. Khi bạn mở tài khoản Futures sau này, Binance hiện thêm ô thứ hai, không bắt buộc, tên “Futures Referral ID” (ID giới thiệu Futures). Ô này chỉ nhận mã của đúng người đã giới thiệu tài khoản chính của bạn: nếu bạn đăng ký bằng NAKAMOTOS, hãy nhập lại NAKAMOTOS hoặc để trống ô này.",
@@ -89,14 +89,14 @@ export const binance: ExchangeText = {
   ],
   feeDiscount: "",
   referralCovers: ["Spot", "Margin", "Futures"],
-  bonusHeadline: "Hoàn 20% phí cùng thưởng chào mừng lên đến 19.800 USD",
-  titleOffer: "Hoàn phí 20%, đến $19.800",
+  bonusHeadline: "Hoàn lên đến 20% phí cùng thưởng chào mừng lên đến 19.800 USD",
+  titleOffer: "Hoàn đến 20%, đến $19.800",
   codePage: {
     top: ["Có cả trên binance.com: trang ", "mã giới thiệu Binance", " NAKAMOTOS."],
     inText: ["Khoản hoàn phí và thưởng chào mừng cũng được tóm tắt trên ", "trang NAKAMOTOS tại binance.com", ", kèm nút đăng ký tự điền sẵn mã."],
   },
   benefits: [
-    "Hoàn lại 20% phí giao dịch, đúng như trang đăng ký của Binance cho mã này hiển thị",
+    "Hoàn lại lên đến 20% phí giao dịch, đúng như trang đăng ký của Binance cho mã này hiển thị",
     "Thưởng chào mừng affiliate: nhiệm vụ trị giá lên đến 100 USD sau khi đăng ký, rồi thêm lên đến 19.700 USD qua bảy cấp sau khi xác minh danh tính trong vòng 30 ngày",
     "Một mã giới thiệu dùng cho cả Spot, Margin và Futures – không cần mã thứ hai",
     "Giảm 25% phí Spot và 10% phí Futures USDⓈ-M khi trả phí bằng BNB",
@@ -114,7 +114,7 @@ export const binance: ExchangeText = {
   products: ["Spot", "Margin", "Futures USDⓈ-M & COIN-M", "Quyền chọn", "Copy trading", "Bot giao dịch", "Earn & Launchpool"],
   tagline: "Thanh khoản sâu nhất thị trường phái sinh tiền mã hóa",
   quickAnswer:
-    "Mã giới thiệu Binance là NAKAMOTOS. Mã này hoàn lại cho bạn 20% phí giao dịch và mở khóa thưởng chào mừng của Binance lên đến 19.800 USD bằng voucher: lên đến 100 USD sau khi đăng ký, phần còn lại qua các nhiệm vụ nạp tiền và giao dịch sau khi xác minh danh tính. Nhập mã vào ô “Referral ID (Optional)” (ID giới thiệu, không bắt buộc) ở bước cuối cùng khi đăng ký; nút trên trang này sẽ tự điền mã cho bạn. Quên nhập mã? Bạn vẫn có thể liên kết mã trong vòng 30 ngày, trước khi nạp tiền hoặc giao dịch. Người cư trú tại EEA bị loại khỏi chương trình giới thiệu từ ngày 1 tháng 7 năm 2026. Mã được kiểm tra ngày 17 tháng 12 năm 2026. NAKAMOTOS là mã của chúng tôi: Binance trả hoa hồng cho chúng tôi, còn bạn không mất thêm chi phí nào.",
+    "Mã giới thiệu Binance là NAKAMOTOS. Mã này hoàn lại cho bạn lên đến 20% phí giao dịch và mở khóa thưởng chào mừng của Binance lên đến 19.800 USD bằng voucher: lên đến 100 USD sau khi đăng ký, phần còn lại qua các nhiệm vụ nạp tiền và giao dịch sau khi xác minh danh tính. Nhập mã vào ô “Referral ID (Optional)” (ID giới thiệu, không bắt buộc) ở bước cuối cùng khi đăng ký; nút trên trang này sẽ tự điền mã cho bạn. Quên nhập mã? Bạn vẫn có thể liên kết mã trong vòng 30 ngày, trước khi nạp tiền hoặc giao dịch. Người cư trú tại EEA bị loại khỏi chương trình giới thiệu từ ngày 1 tháng 7 năm 2026. Mã được kiểm tra ngày 17 tháng 12 năm 2026. NAKAMOTOS là mã của chúng tôi: Binance trả hoa hồng cho chúng tôi, còn bạn không mất thêm chi phí nào.",
   about: [
     "Binance ra mắt vào tháng 7 năm 2017 và, theo chính sàn cho biết, đã trở thành sàn giao dịch tiền mã hóa lớn nhất thế giới chỉ trong vòng 180 ngày. Hiện Binance công bố hơn 320 triệu người dùng đã đăng ký tại hơn 180 quốc gia và niêm yết hơn 600 loại tiền mã hóa. Ở mảng phái sinh, Binance dẫn đầu rõ rệt: vào ngày chúng tôi lấy dữ liệu thị trường, hợp đồng mở (Open Interest) trên Binance còn lớn hơn tổng của ba sàn xếp ngay sau trên bảng xếp hạng phái sinh của CoinMarketCap. Với nhà giao dịch, đây là yếu tố quan trọng: sổ lệnh sâu đồng nghĩa với spread hẹp hơn và ít trượt giá hơn khi đặt lệnh lớn.",
     "Chỉ với một tài khoản, bạn có thể giao dịch Spot và Margin, Futures ký quỹ bằng USDⓈ và ký quỹ bằng coin, quyền chọn (Options), dùng bot giao dịch và giao dịch sao chép (copy trading), cùng Earn và Launchpool. Với Futures USDⓈ-M, đòn bẩy tối đa là 150x trên hợp đồng tương lai vĩnh cửu BTCUSDT và ETHUSDT cho vị thế tối đa 300.000 USDT; hợp đồng ký quỹ bằng coin có đòn bẩy tối đa 125x. Tài khoản Futures mới không được dùng quá 20x trong 30 ngày đầu tiên.",
@@ -260,12 +260,12 @@ export const binance: ExchangeText = {
     {
       topic: "referral",
       q: "NAKAMOTOS có phải là mã giới thiệu Binance tốt nhất không?",
-      a: "Các mã khác nhau ở phần phí giao dịch mà chủ mã chia lại cho bạn và ở việc có kèm ưu đãi chào mừng affiliate hay không. NAKAMOTOS hoàn lại cho bạn 20% phí giao dịch, đúng như trang đăng ký của mã hiển thị (“Up to 20% trade rebates”), và đi kèm thưởng chào mừng lên đến 19.800 USD. Trước khi đăng ký, hãy mở trang đăng ký của mã và đọc những gì trang đó hiển thị, và đừng tin trang nào hứa nhiều hơn những gì trang đăng ký hiển thị.",
+      a: "Các mã khác nhau ở phần phí giao dịch mà chủ mã chia lại cho bạn và ở việc có kèm ưu đãi chào mừng affiliate hay không. NAKAMOTOS hoàn lại cho bạn lên đến 20% phí giao dịch, đúng như trang đăng ký của mã hiển thị (“Up to 20% trade rebates”), và đi kèm thưởng chào mừng lên đến 19.800 USD. Trước khi đăng ký, hãy mở trang đăng ký của mã và đọc những gì trang đó hiển thị, và đừng tin trang nào hứa nhiều hơn những gì trang đăng ký hiển thị.",
     },
     {
       topic: "referral",
       q: "NAKAMOTOS hoàn lại cho tôi bao nhiêu phần phí?",
-      a: "20%, đúng như trang đăng ký Binance dành cho mã này hiển thị (“Up to 20% trade rebates”). Đừng tin trang nào hứa nhiều hơn những gì trang đăng ký hiển thị.",
+      a: "Lên đến 20%, đúng như trang đăng ký Binance dành cho mã này hiển thị (“Up to 20% trade rebates”). Đừng tin trang nào hứa nhiều hơn những gì trang đăng ký hiển thị.",
     },
     {
       topic: "referral",

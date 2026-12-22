@@ -12,7 +12,7 @@ export const binance: ExchangeText = {
     afterSignup:
       "Evet, ama belirli şartlarla. Binance, eksik bir referans kodunu kendi referans bağlama sayfasında (binance.com/en/activity/referral/bind-ref) sonradan bağlamana şu durumlarda izin verir: hesabının açılışının üzerinden henüz 30 gün geçmediyse, hesapta hiç para yatırma veya işlem hareketi yoksa, hesap henüz bir referansa bağlı değilse ve bir ana hesapsa; ayrıca kimlik doğrulaman son 180 gün içinde başka bir hesapta kullanılmadıysa ve hesap wash trading nedeniyle işaretlenmemişse. Binance'e göre referans bir kez bağlandıktan sonra değiştirilemez ve kaldırılamaz.",
     inviteeReward:
-      "NAKAMOTOS, işlem komisyonlarının %20'sini sana geri verir: 17 Aralık 2026'da Binance'in bu koda ait kayıt sayfasında “Son of Nakamoto (Code: NAKAMOTOS)” ibaresi “Up to 20% trade rebates” ile birlikte yer alıyordu. Binance iadeyi her saat toplar ve komisyon kesilen her işlemden sonra yaklaşık altı saat içinde Spot hesabına yatırır. Bunun yanında NAKAMOTOS, Binance'in Affiliate-Boosted Welcome Bonus kampanyasına bağlı bir affiliate (iş ortağı) kodudur: kayıttan hemen sonra 100 USD'ye kadar değerinde görevler, kimliğini 30 gün içinde doğruladıktan sonra da 19.700 USD'ye kadar değerinde yedi para yatırma ve işlem kademesi – toplamda 19.800 USD'ye kadar kupon.",
+      "NAKAMOTOS, işlem komisyonlarının %20'ye varan kısmını sana geri verir: 17 Aralık 2026'da Binance'in bu koda ait kayıt sayfasında “Son of Nakamoto (Code: NAKAMOTOS)” ibaresi “Up to 20% trade rebates” ile birlikte yer alıyordu. Binance iadeyi her saat toplar ve komisyon kesilen her işlemden sonra yaklaşık altı saat içinde Spot hesabına yatırır. Bunun yanında NAKAMOTOS, Binance'in Affiliate-Boosted Welcome Bonus kampanyasına bağlı bir affiliate (iş ortağı) kodudur: kayıttan hemen sonra 100 USD'ye kadar değerinde görevler, kimliğini 30 gün içinde doğruladıktan sonra da 19.700 USD'ye kadar değerinde yedi para yatırma ve işlem kademesi – toplamda 19.800 USD'ye kadar kupon.",
     guide: [
       "Binance'te iki ayrı referans modu var ve yeni bir kullanıcı yalnızca birine dahil olabilir. Komisyon paylaşan bir bağlantı – örneğin bu sayfadaki binance.com/join?ref=NAKAMOTOS – Pro tarafında çalışır: davet eden kişi senin işlem ücretlerinden komisyon kazanır ve bunun bir kısmını sana iade olarak geri verir. Diğer mod olan Referral Lite ise küçük ilk alımlar ve ilk işlemler için komisyon iade kuponlarıyla çalışır; Binance bu kuponları NAKAMOTOS gibi komisyon paylaşan bir kodla yapılan kayıtlarda vermez.",
       "Tek bir referans Spot, Marjin ve Vadeli İşlemler için geçerlidir. Daha sonra bir Vadeli İşlemler hesabı açtığında Binance ikinci, isteğe bağlı bir “Futures Referral ID” alanı gösterir. Bu alan yalnızca ana hesabını davet eden kişinin kodunu kabul eder: NAKAMOTOS ile kayıt olduysan buraya yine NAKAMOTOS yaz ya da alanı boş bırak.",
@@ -89,14 +89,14 @@ export const binance: ExchangeText = {
   ],
   feeDiscount: "",
   referralCovers: ["Spot", "Marjin", "Vadeli İşlemler"],
-  bonusHeadline: "%20 komisyon iadesi ve 19.800 USD'ye kadar hoş geldin bonusu",
-  titleOffer: "%20 İade, 19.800 $'a Kadar",
+  bonusHeadline: "%20'ye varan komisyon iadesi ve 19.800 USD'ye kadar hoş geldin bonusu",
+  titleOffer: "%20'ye ve 19.800 $'a Kadar",
   codePage: {
     top: ["binance.com'da da: ", "Binance referans kodu", " NAKAMOTOS sayfası."],
     inText: ["İade ve hoş geldin bonusu ", "binance.com'daki NAKAMOTOS sayfasında", " da özetleniyor; oradaki kayıt düğmesi kodu kendisi giriyor."],
   },
   benefits: [
-    "İşlem komisyonlarının %20'si sana geri döner – Binance'in bu koda ait kayıt sayfasının gösterdiği gibi",
+    "İşlem komisyonlarının %20'ye varan kısmı sana geri döner – Binance'in bu koda ait kayıt sayfasının gösterdiği gibi",
     "Affiliate hoş geldin bonusu: kayıttan sonra 100 USD'ye kadar görevler, 30 gün içinde yapılan kimlik doğrulamasının ardından yedi kademede 19.700 USD'ye kadar daha",
     "Tek referans Spot, Marjin ve Vadeli İşlemler için geçerli – ikinci bir koda gerek yok",
     "Komisyonları BNB ile ödediğinde Spot komisyonlarında %25, USDⓈ-M vadeli işlem komisyonlarında %10 indirim",
@@ -122,7 +122,7 @@ export const binance: ExchangeText = {
   ],
   tagline: "Kripto türev piyasasında en derin likidite",
   quickAnswer:
-    "Binance referans kodu: NAKAMOTOS. Bu kod, işlem komisyonlarının %20'sini sana geri verir ve Binance'in 19.800 USD'ye kadar kupon değerindeki hoş geldin bonusunun kilidini açar: kayıttan sonra 100 USD'ye kadar, kalanı ise kimlik doğrulamasından sonra para yatırma ve işlem görevleriyle. Kodu kaydın son adımındaki “Referral ID (Optional)” alanına gir; bu sayfadaki buton kodu senin yerine doldurur. Girmeyi mi unuttun? Herhangi bir para yatırma veya işlemden önce olmak şartıyla kodu 30 gün içinde bağlayabilirsin. AEA sakinleri 1 Temmuz 2026'dan bu yana referans programının dışında. Kod 17 Aralık 2026'da kontrol edildi. NAKAMOTOS bizim kodumuz: Binance bize komisyon öder, sana ek bir maliyeti olmaz.",
+    "Binance referans kodu: NAKAMOTOS. Bu kod, işlem komisyonlarının %20'ye varan kısmını sana geri verir ve Binance'in 19.800 USD'ye kadar kupon değerindeki hoş geldin bonusunun kilidini açar: kayıttan sonra 100 USD'ye kadar, kalanı ise kimlik doğrulamasından sonra para yatırma ve işlem görevleriyle. Kodu kaydın son adımındaki “Referral ID (Optional)” alanına gir; bu sayfadaki buton kodu senin yerine doldurur. Girmeyi mi unuttun? Herhangi bir para yatırma veya işlemden önce olmak şartıyla kodu 30 gün içinde bağlayabilirsin. AEA sakinleri 1 Temmuz 2026'dan bu yana referans programının dışında. Kod 17 Aralık 2026'da kontrol edildi. NAKAMOTOS bizim kodumuz: Binance bize komisyon öder, sana ek bir maliyeti olmaz.",
   about: [
     "Binance Temmuz 2017'de faaliyete geçti ve kendi açıklamasına göre 180 gün içinde dünyanın en büyük kripto para borsası oldu. Bugün 180'den fazla ülkede 320 milyonun üzerinde kayıtlı kullanıcısı olduğunu açıklıyor ve 600'den fazla kripto parayı listeliyor. Türev ürünlerde açık ara bir numara: piyasa verilerimizin tarihinde, CoinMarketCap türev sıralamasında kendisinden sonra gelen üç borsanın toplamından daha fazla açık pozisyona (open interest) sahipti. Bu, trader'lar için önemli; çünkü derin emir defterleri daha dar spread ve büyük emirlerde daha az kayma (slippage) anlamına gelir.",
     "Tek bir girişle Spot ve marjin işlemlerine, USDⓈ teminatlı ve coin teminatlı vadeli işlemlere, opsiyonlara, trading botlarına ve kopya işleme, ayrıca Earn ve Launchpool ürünlerine erişirsin. USDⓈ-M vadeli işlemlerde kaldıraç, 300.000 USDT'ye kadar olan pozisyonlarda BTCUSDT ve ETHUSDT sürekli vadeli kontratlarında (perpetual) 150x'e kadar çıkar; coin teminatlı kontratlarda üst sınır 125x. Yeni vadeli işlem hesapları ilk 30 gün boyunca 20x'ten fazla kaldıraç kullanamaz.",
@@ -268,12 +268,12 @@ export const binance: ExchangeText = {
     {
       topic: "referral",
       q: "NAKAMOTOS en iyi Binance referans kodu mu?",
-      a: "Kodlar, sahibinin işlem komisyonlarından geri verdiği pay ve bir affiliate hoş geldin teklifi içerip içermedikleri bakımından farklıdır. NAKAMOTOS, kayıt sayfasının gösterdiği gibi (“Up to 20% trade rebates”) işlem komisyonlarının %20'sini sana geri verir ve 19.800 USD'ye kadar hoş geldin bonusunu içerir. Kayıt olmadan önce bir kodun kayıt sayfasını aç ve orada ne gösterildiğini oku; kayıt sayfasının gösterdiğinden fazlasını vaat eden bir sayfaya güvenme.",
+      a: "Kodlar, sahibinin işlem komisyonlarından geri verdiği pay ve bir affiliate hoş geldin teklifi içerip içermedikleri bakımından farklıdır. NAKAMOTOS, kayıt sayfasının gösterdiği gibi (“Up to 20% trade rebates”) işlem komisyonlarının %20'ye varan kısmını sana geri verir ve 19.800 USD'ye kadar hoş geldin bonusunu içerir. Kayıt olmadan önce bir kodun kayıt sayfasını aç ve orada ne gösterildiğini oku; kayıt sayfasının gösterdiğinden fazlasını vaat eden bir sayfaya güvenme.",
     },
     {
       topic: "referral",
       q: "NAKAMOTOS komisyonlarımın ne kadarını geri verir?",
-      a: "%20 – Binance'in bu koda ait kayıt sayfasının gösterdiği gibi (“Up to 20% trade rebates”). Kayıt sayfasının gösterdiğinden fazlasını vaat eden bir sayfaya güvenme.",
+      a: "%20'ye kadar – Binance'in bu koda ait kayıt sayfasının gösterdiği gibi (“Up to 20% trade rebates”). Kayıt sayfasının gösterdiğinden fazlasını vaat eden bir sayfaya güvenme.",
     },
     {
       topic: "referral",

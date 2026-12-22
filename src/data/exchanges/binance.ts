@@ -5,6 +5,8 @@ import type { Exchange } from "../types";
  * Code NAKAMOTOS since 2026-12-17: its sign-up page showed “Son of Nakamoto (Code: NAKAMOTOS)”, “Up to 20% trade rebates”
  * and “Up to $19,800 new user bonus” that day. Never state a Futures percentage, USDC as payout, a rebate above 20%,
  * or that 20% is the most Binance allows (no Binance page states a ceiling; checked 2026-12-19).
+ * State the rebate only as "up to 20%", as the sign-up page does: never as a flat 20%, never split into Spot and Futures
+ * (Marko, 2026-12-22). This holds for all 21 languages; the video transcript keeps the words spoken in the video.
  */
 export const binance: Exchange = {
   slug: "binance",
@@ -25,7 +27,7 @@ export const binance: Exchange = {
     afterSignup:
       "Yes, under conditions. Binance lets you bind a missing referral code on its referral binding page (binance.com/en/activity/referral/bind-ref) if your account is less than 30 days old, has no deposit or trading activity, has no referral yet and is a main account, if your identity verification was not used on another account in the past 180 days, and if the account is not flagged for wash trading. Once a referral is linked, Binance states that it cannot be changed or removed.",
     inviteeReward:
-      "NAKAMOTOS gives you back 20% of your trading fees: on 17 December 2026 Binance's sign-up page for the code showed “Son of Nakamoto (Code: NAKAMOTOS)” with “Up to 20% trade rebates”. Binance adds up the rebate every hour and pays it into your Spot account within about six hours of each trade that charged a fee. On top of that, NAKAMOTOS is an affiliate code with Binance's Affiliate-Boosted Welcome Bonus: tasks worth up to 100 USD right after registration and, once your identity is verified within 30 days, seven deposit-and-trading tiers worth up to 19,700 USD more – up to 19,800 USD in vouchers in total.",
+      "NAKAMOTOS gives you back up to 20% of your trading fees: on 17 December 2026 Binance's sign-up page for the code showed “Son of Nakamoto (Code: NAKAMOTOS)” with “Up to 20% trade rebates”. Binance adds up the rebate every hour and pays it into your Spot account within about six hours of each trade that charged a fee. On top of that, NAKAMOTOS is an affiliate code with Binance's Affiliate-Boosted Welcome Bonus: tasks worth up to 100 USD right after registration and, once your identity is verified within 30 days, seven deposit-and-trading tiers worth up to 19,700 USD more – up to 19,800 USD in vouchers in total.",
     guide: [
       "Binance runs two referral modes, and a new user can only be in one of them. A fee-sharing link such as binance.com/join?ref=NAKAMOTOS – the one on this page – works on the Pro side: the referrer earns a commission on your trading fees and passes part of it back to you as a rebate. The other mode, Referral Lite, works with trading-fee rebate vouchers for small first purchases and trades; Binance does not issue those vouchers under a fee-sharing code such as NAKAMOTOS.",
       "One referral covers Spot, Margin and Futures. When you later open a Futures account, Binance shows a second, optional “Futures Referral ID” field. It only accepts a code from the same referrer who invited your main account: with NAKAMOTOS, enter NAKAMOTOS again or leave the field empty.",
@@ -108,7 +110,7 @@ export const binance: Exchange = {
     captions: "/video/binance-referral-code-nakamotos-guide.en.vtt",
     title: "Binance referral code NAKAMOTOS: how to enter it and what it gives you",
     description:
-      "Step-by-step video: where the Referral ID field is in Binance registration, what the code NAKAMOTOS gives you (20% of your trading fees back and a welcome bonus of up to $19,800 in task vouchers), and three mistakes that cost you the referral.",
+      "Step-by-step video: where the Referral ID field is in Binance registration, what the code NAKAMOTOS gives you (up to 20% of your trading fees back and a welcome bonus of up to $19,800 in task vouchers), and three mistakes that cost you the referral.",
     duration: "PT1M59S",
     // Full ISO 8601 datetime with offset (Google flags a bare date: "missing a timezone"). Set to the time this version goes live.
     uploadDate: "2026-12-19T21:35:00+01:00",
@@ -117,8 +119,8 @@ export const binance: Exchange = {
   // No guides block since 2026-12-17: the X posts and the YouTube video named the old code. Add one again when a NAKAMOTOS guide is live.
   feeDiscount: "",
   referralCovers: ["Spot", "Margin", "Futures"],
-  bonusHeadline: "20% fee rebate plus up to 19,800 USD welcome bonus",
-  titleOffer: "20% Rebate, Up to $19,800",
+  bonusHeadline: "Up to 20% fee rebate plus up to 19,800 USD welcome bonus",
+  titleOffer: "Up to 20%, Up to $19,800",
   // binance.com's page for the code (Marko, 2026-12-18), linked under the quick answer and in "Use the code".
   // urls: the language version Binance serves for each of our languages (its hreflang set, checked 2026-12-18).
   codePage: {
@@ -149,7 +151,7 @@ export const binance: Exchange = {
     },
   },
   benefits: [
-    "20% of your trading fees back, as Binance's sign-up page for the code shows",
+    "Up to 20% of your trading fees back, as Binance's sign-up page for the code shows",
     "Affiliate welcome bonus: tasks worth up to 100 USD after registration, then up to 19,700 USD more in seven tiers after identity verification within 30 days",
     "One referral covers Spot, Margin and Futures – no second code needed",
     "25% off spot fees and 10% off USDⓈ-M futures fees when you pay fees in BNB",
@@ -174,7 +176,7 @@ export const binance: Exchange = {
   market: { rank: 1, openInterestBn: 34.09, volume24hBn: 27.59, markets: 819 },
   tagline: "The deepest liquidity in crypto derivatives",
   quickAnswer:
-    "The Binance referral code is NAKAMOTOS. It gives you back 20% of your trading fees and unlocks Binance's welcome bonus of up to 19,800 USD in vouchers: up to 100 USD after registration, the rest in deposit-and-trading tasks after identity verification. Enter it in the “Referral ID (Optional)” field on the last step of registration; the button on this page fills it in for you. Forgot it? You can bind it within 30 days, before any deposit or trade. EEA residents are excluded since 1 July 2026. Code checked on 17 December 2026. NAKAMOTOS is our code: Binance pays us a commission, at no extra cost to you.",
+    "The Binance referral code is NAKAMOTOS. It gives you back up to 20% of your trading fees and unlocks Binance's welcome bonus of up to 19,800 USD in vouchers: up to 100 USD after registration, the rest in deposit-and-trading tasks after identity verification. Enter it in the “Referral ID (Optional)” field on the last step of registration; the button on this page fills it in for you. Forgot it? You can bind it within 30 days, before any deposit or trade. EEA residents are excluded since 1 July 2026. Code checked on 17 December 2026. NAKAMOTOS is our code: Binance pays us a commission, at no extra cost to you.",
   about: [
     "Binance launched in July 2017 and, by its own account, became the largest crypto exchange in the world within 180 days. Today it reports more than 320 million registered users in over 180 countries and lists more than 600 cryptocurrencies. In derivatives it is the clear number one: on our market-data date it held more open interest than the next three exchanges on CoinMarketCap's derivatives ranking combined. For traders that matters, because deep order books mean tighter spreads and less slippage on large orders.",
     "One login gives access to spot and margin trading, USDⓈ-margined and coin-margined futures, options, trading bots and copy trading, plus Earn and Launchpool. Leverage on USDⓈ-M futures goes up to 150x on the BTCUSDT and ETHUSDT perpetuals for positions of up to 300,000 USDT; coin-margined contracts go up to 125x. New futures accounts cannot use more than 20x during their first 30 days.",
@@ -317,12 +319,12 @@ export const binance: Exchange = {
     {
       topic: "referral",
       q: "Is NAKAMOTOS the best Binance referral code?",
-      a: "Codes differ in the share of trading fees the owner passes back and in whether they carry an affiliate welcome offer. NAKAMOTOS gives you back 20% of your trading fees, as its sign-up page shows (“Up to 20% trade rebates”), and carries the welcome bonus of up to 19,800 USD. Open a code's sign-up page and read what it shows before you register, and do not trust a page that promises more than the sign-up page shows.",
+      a: "Codes differ in the share of trading fees the owner passes back and in whether they carry an affiliate welcome offer. NAKAMOTOS gives you back up to 20% of your trading fees, as its sign-up page shows (“Up to 20% trade rebates”), and carries the welcome bonus of up to 19,800 USD. Open a code's sign-up page and read what it shows before you register, and do not trust a page that promises more than the sign-up page shows.",
     },
     {
       topic: "referral",
       q: "How much of my fees does NAKAMOTOS give back?",
-      a: "20%, as Binance's sign-up page for the code shows (“Up to 20% trade rebates”). Do not trust a page that promises more than the sign-up page shows.",
+      a: "Up to 20%, as Binance's sign-up page for the code shows (“Up to 20% trade rebates”). Do not trust a page that promises more than the sign-up page shows.",
     },
     {
       topic: "referral",

@@ -12,7 +12,7 @@ export const binance: ExchangeText = {
     afterSignup:
       "Oui, sous conditions. Binance permet de lier un code de parrainage manquant sur sa page dédiée (binance.com/en/activity/referral/bind-ref) si votre compte a moins de 30 jours, n'a enregistré ni dépôt ni activité de trading, n'est encore rattaché à aucun parrain et est un compte principal, si votre vérification d'identité n'a pas servi pour un autre compte au cours des 180 derniers jours et si le compte n'est pas signalé pour du wash trading. Selon Binance, un parrainage lié ne peut ensuite être ni modifié ni supprimé.",
     inviteeReward:
-      "NAKAMOTOS vous rend 20 % de vos frais de trading : le 17 décembre 2026, la page d'inscription de Binance pour ce code affichait “Son of Nakamoto (Code: NAKAMOTOS)” avec “Up to 20% trade rebates”. Binance additionne la remise toutes les heures et la verse sur votre compte Spot dans les six heures environ qui suivent chaque trade ayant donné lieu à des frais. En plus, NAKAMOTOS est un code affilié qui donne accès à l'Affiliate-Boosted Welcome Bonus de Binance : des tâches d'une valeur maximale de 100 USD dès l'inscription puis, une fois votre identité vérifiée dans les 30 jours, sept paliers de dépôt et de trading qui rapportent jusqu'à 19 700 USD de plus – soit jusqu'à 19 800 USD de bons au total.",
+      "NAKAMOTOS vous rend jusqu'à 20 % de vos frais de trading : le 17 décembre 2026, la page d'inscription de Binance pour ce code affichait “Son of Nakamoto (Code: NAKAMOTOS)” avec “Up to 20% trade rebates”. Binance additionne la remise toutes les heures et la verse sur votre compte Spot dans les six heures environ qui suivent chaque trade ayant donné lieu à des frais. En plus, NAKAMOTOS est un code affilié qui donne accès à l'Affiliate-Boosted Welcome Bonus de Binance : des tâches d'une valeur maximale de 100 USD dès l'inscription puis, une fois votre identité vérifiée dans les 30 jours, sept paliers de dépôt et de trading qui rapportent jusqu'à 19 700 USD de plus – soit jusqu'à 19 800 USD de bons au total.",
     guide: [
       "Binance fonctionne avec deux modes de parrainage, et un nouvel utilisateur ne peut relever que de l'un d'eux. Un lien à partage de frais comme binance.com/join?ref=NAKAMOTOS, celui de cette page, relève du côté Pro : le parrain touche une commission sur vos frais de trading et vous en reverse une partie sous forme de remise. L'autre mode, Referral Lite, repose sur des bons de remise sur les frais de trading pour de petits premiers achats et premiers trades ; Binance n'émet pas ces bons avec un code à partage de frais comme NAKAMOTOS.",
       "Un seul parrainage couvre le spot, la marge et les futures. Si vous ouvrez plus tard un compte Futures, Binance affiche un second champ facultatif, “Futures Referral ID”. Il n'accepte que le code du parrain qui a invité votre compte principal : avec NAKAMOTOS, saisissez de nouveau NAKAMOTOS ou laissez le champ vide.",
@@ -89,14 +89,14 @@ export const binance: ExchangeText = {
   ],
   feeDiscount: "",
   referralCovers: ["Spot", "Marge", "Futures"],
-  bonusHeadline: "20 % de remise sur les frais et bonus de bienvenue jusqu'à 19 800 USD",
-  titleOffer: "20 % et jusqu'à 19 800 $",
+  bonusHeadline: "Jusqu'à 20 % de remise sur les frais et bonus de bienvenue jusqu'à 19 800 USD",
+  titleOffer: "jusqu'à 20 % et 19 800 $",
   codePage: {
     top: ["Aussi sur binance.com : la page du ", "code de parrainage Binance", " NAKAMOTOS."],
     inText: ["La remise et le bonus de bienvenue sont aussi résumés sur la ", "page NAKAMOTOS de binance.com", ", avec un bouton d'inscription qui remplit déjà le code."],
   },
   benefits: [
-    "20 % de vos frais de trading remboursés, comme l'indique la page d'inscription de Binance pour ce code",
+    "Jusqu'à 20 % de vos frais de trading remboursés, comme l'indique la page d'inscription de Binance pour ce code",
     "Bonus de bienvenue affilié : des tâches d'une valeur maximale de 100 USD après l'inscription, puis jusqu'à 19 700 USD de plus en sept paliers après la vérification d'identité dans les 30 jours",
     "Un seul parrainage pour le spot, la marge et les futures : pas besoin d'un second code",
     "25 % de réduction sur les frais spot et 10 % sur les frais des futures USDⓈ-M si vous payez les frais en BNB",
@@ -114,7 +114,7 @@ export const binance: ExchangeText = {
   products: ["Spot", "Marge", "Futures USDⓈ-M et COIN-M", "Options", "Copy trading", "Bots de trading", "Earn et Launchpool"],
   tagline: "La liquidité la plus profonde sur les dérivés crypto",
   quickAnswer:
-    "Le code de parrainage Binance est NAKAMOTOS. Il vous rend 20 % de vos frais de trading et débloque le bonus de bienvenue de Binance, jusqu'à 19 800 USD en bons : jusqu'à 100 USD après l'inscription, le reste via des tâches de dépôt et de trading après la vérification d'identité. Saisissez-le dans le champ “Referral ID (Optional)” à la dernière étape de l'inscription ; le bouton de cette page le renseigne à votre place. Vous l'avez oublié ? Vous pouvez le lier dans les 30 jours, avant tout dépôt ou trade. Les résidents de l'EEE sont exclus depuis le 1er juillet 2026. Code vérifié le 17 décembre 2026. NAKAMOTOS est notre code : Binance nous verse une commission, sans aucun coût supplémentaire pour vous.",
+    "Le code de parrainage Binance est NAKAMOTOS. Il vous rend jusqu'à 20 % de vos frais de trading et débloque le bonus de bienvenue de Binance, jusqu'à 19 800 USD en bons : jusqu'à 100 USD après l'inscription, le reste via des tâches de dépôt et de trading après la vérification d'identité. Saisissez-le dans le champ “Referral ID (Optional)” à la dernière étape de l'inscription ; le bouton de cette page le renseigne à votre place. Vous l'avez oublié ? Vous pouvez le lier dans les 30 jours, avant tout dépôt ou trade. Les résidents de l'EEE sont exclus depuis le 1er juillet 2026. Code vérifié le 17 décembre 2026. NAKAMOTOS est notre code : Binance nous verse une commission, sans aucun coût supplémentaire pour vous.",
   about: [
     "Binance a vu le jour en juillet 2017 et, selon ses propres dires, est devenue en 180 jours la plus grande plateforme crypto au monde. Elle revendique aujourd'hui plus de 320 millions d'utilisateurs inscrits dans plus de 180 pays et liste plus de 600 cryptomonnaies. Sur les produits dérivés, elle est nettement numéro un : à la date de nos données de marché, son open interest (intérêt ouvert) dépassait celui des trois plateformes suivantes du classement des dérivés de CoinMarketCap réunies. Pour les traders, ce n'est pas un détail : des carnets d'ordres profonds signifient des spreads plus serrés et moins de slippage sur les gros ordres.",
     "Un seul identifiant donne accès au trading spot et sur marge, aux futures (contrats à terme) à marge en USDⓈ et à marge en crypto, aux options, aux bots de trading et au copy trading, ainsi qu'à Earn et Launchpool. Sur les futures USDⓈ-M, l'effet de levier monte jusqu'à 150x sur les contrats perpétuels BTCUSDT et ETHUSDT, pour des positions allant jusqu'à 300 000 USDT ; les contrats à marge en crypto vont jusqu'à 125x. Les nouveaux comptes futures ne peuvent pas dépasser 20x pendant leurs 30 premiers jours.",
@@ -260,12 +260,12 @@ export const binance: ExchangeText = {
     {
       topic: "referral",
       q: "NAKAMOTOS est-il le meilleur code de parrainage Binance ?",
-      a: "Les codes diffèrent par la part des frais de trading que leur titulaire reverse et par la présence ou non d'une offre de bienvenue affiliée. NAKAMOTOS vous rend 20 % de vos frais de trading, comme l'affiche sa page d'inscription (“Up to 20% trade rebates”), et donne accès au bonus de bienvenue jusqu'à 19 800 USD. Ouvrez la page d'inscription d'un code et lisez ce qu'elle affiche avant de vous inscrire, et ne vous fiez pas à une page qui promet plus que ce qu'affiche la page d'inscription.",
+      a: "Les codes diffèrent par la part des frais de trading que leur titulaire reverse et par la présence ou non d'une offre de bienvenue affiliée. NAKAMOTOS vous rend jusqu'à 20 % de vos frais de trading, comme l'affiche sa page d'inscription (“Up to 20% trade rebates”), et donne accès au bonus de bienvenue jusqu'à 19 800 USD. Ouvrez la page d'inscription d'un code et lisez ce qu'elle affiche avant de vous inscrire, et ne vous fiez pas à une page qui promet plus que ce qu'affiche la page d'inscription.",
     },
     {
       topic: "referral",
       q: "Quelle part de mes frais me rend NAKAMOTOS ?",
-      a: "20 %, comme l'affiche la page d'inscription de Binance pour ce code (“Up to 20% trade rebates”). Ne vous fiez pas à une page qui promet plus que ce qu'affiche la page d'inscription.",
+      a: "Jusqu'à 20 %, comme l'affiche la page d'inscription de Binance pour ce code (“Up to 20% trade rebates”). Ne vous fiez pas à une page qui promet plus que ce qu'affiche la page d'inscription.",
     },
     {
       topic: "referral",
