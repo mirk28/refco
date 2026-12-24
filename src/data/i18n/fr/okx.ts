@@ -12,11 +12,11 @@ export const okx: ExchangeText = {
     afterSignup:
       "Non. Selon OKX, les codes d'invitation ne prennent effet qu'au moment de l'inscription et ne peuvent pas être ajoutés rétroactivement ; sa FAQ sur le parrainage indique qu'un code ne peut généralement être ni ajouté ni modifié par la suite. Supprimer votre compte pour vous réinscrire ne vous redonne pas droit au parrainage et peut être considéré comme une infraction. Un lien du type okx.com/join/… ne peut pas être associé à un compte existant.",
     inviteeReward:
-      "En tant que filleul, vous recevez les récompenses de bienvenue d'OKX (Welcome Rewards), aussi appelées New User Bonus. Elles sont distinctes de la récompense du parrain et dépendent de votre pays, de la campagne et du lien utilisé ; l'offre est fixée au moment de votre inscription. Lors de notre vérification, la page d'invitation de ce code affichait une récompense de bienvenue pouvant atteindre 400 € sur OKX Europe, et la page d'invitation mondiale d'OKX promettait jusqu'à 100 USDT pour l'inscription et la réalisation de tâches.",
+      "En tant que filleul, vous recevez les récompenses de bienvenue d'OKX (Welcome Rewards), aussi appelées New User Bonus. Elles sont distinctes de la récompense du parrain et dépendent de votre pays, de la campagne et du lien utilisé ; l'offre est fixée au moment de votre inscription. Le 16 novembre 2026, la page d'invitation de ce code affichait une récompense de bienvenue pouvant atteindre 400 € sur OKX Europe, et la page d'invitation mondiale d'OKX promettait jusqu'à 100 USDT pour l'inscription et la réalisation de tâches. Les conditions d'OKX ne citent aucun montant et précisent que celui-ci peut varier d'un utilisateur à l'autre.",
     guide: [
       "Un code de parrainage OKX relie votre nouveau compte à la personne qui vous a invité. Concrètement, il vous donne accès aux récompenses de bienvenue : une série de tâches de dépôt et de trading dont OKX fixe les montants selon le pays, la campagne et le groupe d'utilisateurs. L'offre à laquelle vous avez droit est déterminée à l'inscription, c'est pourquoi le code doit être renseigné à ce moment-là.",
       "La version d'OKX sur laquelle vous arrivez dépend de votre lieu de résidence. Les visiteurs de l'Espace économique européen (EEE), ainsi que de plusieurs autres pays européens, sont redirigés vers OKX Europe (okx.com/en-eu), exploitée par OKX Europe Limited, à Malte, sous le régime MiCA. Les récompenses y sont versées en crypto, en bons X-Perps ou sous forme de VIP Pass ; les récompenses en crypto restent bloquées jusqu'à 45 jours (vous pouvez les trader, mais pas les retirer), et le volume X-Perps ne compte pas pour les tâches de trading.",
-      "Sur le site mondial, les récompenses arrivent sous forme de crypto ou de cartes de remise à ouvrir dans les 30 jours, une tâche de trading doit être remplie en un seul trade, et les tâches non terminées disparaissent 180 jours après l'inscription.",
+      "Sur le site mondial, les récompenses arrivent sous forme de crypto ou de cartes de remise à ouvrir dans les 30 jours, une tâche de trading doit être remplie en un seul trade, et, 180 jours après l'inscription, les tâches et les récompenses ne sont plus consultables.",
     ],
   },
   signup: {
@@ -90,7 +90,7 @@ export const okx: ExchangeText = {
     "Preuve de réserves mensuelle, que vous pouvez vérifier avec votre propre solde",
   ],
   benefitNote:
-    "Pour obtenir les récompenses de bienvenue, il faut s'inscrire via un lien prévu à cet effet et terminer la vérification d'identité, puis réaliser des tâches de dépôt et de trading. Sur OKX Europe, les transferts internes ne comptent pas comme dépôts, les paires sans frais et le volume X-Perps ne comptent pas comme trades, les récompenses en crypto restent bloquées jusqu'à 45 jours et leur versement peut prendre jusqu'à 48 heures. Sur le site mondial, les récompenses doivent être ouvertes dans les 30 jours et les tâches expirent 180 jours après l'inscription. Montants et tâches varient selon le pays et la campagne.",
+    "Pour obtenir les récompenses de bienvenue, il faut s'inscrire via un lien prévu à cet effet et terminer la vérification d'identité, puis réaliser des tâches de dépôt et de trading. Sur OKX Europe, les transferts internes ne comptent pas comme dépôts, les paires sans frais et le volume X-Perps ne comptent pas comme trades, les récompenses en crypto restent bloquées jusqu'à 45 jours et leur versement peut prendre jusqu'à 48 heures. Sur le site mondial, les récompenses doivent être ouvertes dans les 30 jours, et les tâches comme les récompenses ne sont plus consultables 180 jours après l'inscription. Montants et tâches varient selon le pays et la campagne.",
   headquarters:
     "Aux Cayes FinTech Co. Ltd. (Seychelles) pour le site mondial ; OKX Europe Limited (Malte) ; OKX Middle East Fintech FZE (Dubaï)",
   regulation: "Agrément MiCA via OKX Europe Limited (Malte, MFSA) ; licence VARA à Dubaï",
@@ -98,24 +98,24 @@ export const okx: ExchangeText = {
   assets: "270+ cryptomonnaies (selon OKX Europe)",
   maxLeverage: "Jusqu'à 100x (site mondial ; jusqu'à 10x sur OKX Europe)",
   feeNote:
-    "Sur OKX Europe, le taux spot dépend du type de compte : 0,08 % maker / 0,10 % taker sur un “Spot & derivatives account” (compte avec dérivés activés), et 0,10 % / 0,20 % sur un “Spot-only account” (compte limité au spot, sans produits dérivés) depuis le 25 septembre 2026 ; sur un compte limité au spot, les paires de stablecoins coûtent 0 % / 0,05 % et les paires sans frais ne coûtent rien. Ce sont les taux du niveau Regular ; le niveau supérieur commence à 100 000 en actifs ou à 1 000 000 de volume spot sur 30 jours (5 000 000 pour les futures), comptés en EUR sur OKX Europe et en USD sur le site mondial. Les futures à échéance entraînent des frais de règlement de 0,01 %.",
+    "Sur OKX Europe, le taux spot dépend du type de compte : 0,08 % maker / 0,10 % taker sur un “Spot & derivatives account” (compte avec dérivés activés), et 0,10 % / 0,20 % sur un “Spot-only account” (compte limité au spot, sans produits dérivés) depuis le 25 septembre 2026 ; sur un compte limité au spot, les paires de stablecoins coûtent 0 % / 0,05 % et les paires sans frais ne coûtent rien. Ce sont les taux du niveau Regular ; le niveau supérieur commence à 100 000 en actifs ou à 1 000 000 de volume spot sur 30 jours (5 000 000 pour les futures), comptés en EUR sur OKX Europe et en USD sur le site mondial. Sur un compte limité au spot, il commence dès 100 000 EUR de volume sur 30 jours. Les futures à échéance entraînent des frais de règlement de 0,01 %.",
   products: ["Spot", "Contrats perpétuels", "Futures à échéance", "Options", "Bots de trading"],
   tagline: "Spot et produits dérivés, avec preuve de réserves mensuelle",
   quickAnswer:
     "Le code de parrainage OKX est T7IRGAR3. Sur le site, il se saisit dans le champ “Referral code (optional)” à l'étape de l'adresse e-mail de l'inscription ; le bouton de cette page le renseigne à votre place. Il ne fonctionne qu'à l'inscription : OKX n'ajoute pas les codes d'invitation après coup. Les nouveaux utilisateurs reçoivent les récompenses de bienvenue d'OKX, soit jusqu'à 400 € sur OKX Europe ou jusqu'à 100 USDT sur le site mondial, après la vérification d'identité et des tâches de dépôt et de trading.",
   about: [
-    "OKX a été fondée en 2017 et compte parmi les plus grandes plateformes d'échange de cryptomonnaies, aussi bien pour le spot que pour les produits dérivés. Les pages d'OKX Europe font état de plus de 120 millions d'utilisateurs et de plus de 270 cryptomonnaies listées. Les utilisateurs du niveau Regular paient 0,02 % en maker et 0,05 % en taker sur les futures (contrats à terme) et les contrats perpétuels, et 0,03 % sur les options ; sur le spot, OKX Europe facture 0,08 % / 0,10 % sur un compte avec dérivés activés et 0,10 % / 0,20 % sur un compte limité au spot.",
+    "OKX a été fondée en 2017 et occupait la deuxième place du classement des produits dérivés de CoinMarketCap à la date de nos données de marché. Les pages d'OKX Europe font état de plus de 120 millions d'utilisateurs et de plus de 270 cryptomonnaies listées. Les utilisateurs du niveau Regular paient 0,02 % en maker et 0,05 % en taker sur les futures (contrats à terme) et les contrats perpétuels, et 0,03 % sur les options ; sur le spot, OKX Europe facture 0,08 % / 0,10 % sur un compte avec dérivés activés et 0,10 % / 0,20 % sur un compte limité au spot.",
     "La gamme couvre le spot, les contrats perpétuels, les futures à échéance, les options et les bots de trading, mais ce que vous pouvez utiliser dépend de votre lieu de résidence. Sur le site mondial, l'effet de levier maximal est de 100x, disponible sur des contrats perpétuels comme BTC-USDT, ETH-USDT, SOL-USDT et XRP-USDT. Sur OKX Europe, le produit perpétuel s'appelle X-Perps et il est limité à 10x, moins pour les positions plus importantes.",
-    "OKX publie une preuve de réserves chaque mois. Le 49e rapport portait sur 33,87 milliards de dollars répartis sur 21 actifs ; la vérification du 1er novembre 2026 affichait des ratios de réserves de 108 % pour BTC, 101 % pour ETH, 106 % pour USDT et 100 % pour USDC. Cette preuve repose sur zk-STARK et un arbre de Merkle, ce qui permet aux utilisateurs connectés de vérifier que leur propre solde y figure. OKX Europe Limited est agréée par la Malta Financial Services Authority en tant que prestataire de services sur crypto-actifs au titre de MiCA, et OKX Middle East Fintech FZE détient une licence de la VARA de Dubaï.",
+    "OKX publie une preuve de réserves chaque mois. Le 50e rapport portait sur 29,92 milliards de dollars répartis sur 21 actifs ; la vérification du 3 décembre 2026 affichait des ratios de réserves de 108 % pour BTC, 100 % pour ETH, 106 % pour USDT et 103 % pour USDC. Cette preuve repose sur zk-STARK et un arbre de Merkle, ce qui permet aux utilisateurs connectés de vérifier que leur propre solde y figure. OKX Europe Limited est agréée par la Malta Financial Services Authority en tant que prestataire de services sur crypto-actifs au titre de MiCA, et OKX Middle East Fintech FZE détient une licence de la VARA de Dubaï.",
   ],
   highlights: [
     { title: "Frais standard", text: "0,02 % / 0,05 % sur les futures et les perpétuels ; sur le spot, 0,08 % / 0,10 % ou 0,10 % / 0,20 % selon le type de compte." },
-    { title: "Preuve de réserves mensuelle", text: "49 rapports publiés à ce jour, vérifiables grâce à zk-STARK et à un arbre de Merkle." },
+    { title: "Preuve de réserves mensuelle", text: "50 rapports publiés à ce jour, vérifiables grâce à zk-STARK et à un arbre de Merkle." },
     { title: "Agrément MiCA dans l'EEE", text: "OKX Europe Limited est agréée par la MFSA, le régulateur maltais." },
   ],
   pros: [
     "Frais standard bas sur les futures, les perpétuels et les options",
-    "Preuve de réserves mensuelle, vérifiable par chacun, avec des ratios supérieurs à 100 %",
+    "Preuve de réserves mensuelle, vérifiable par chacun, avec des ratios d'au moins 100 %",
     "Entité agréée MiCA pour les utilisateurs de l'EEE et licence VARA à Dubaï",
     "Options et futures à échéance en plus des contrats perpétuels",
   ],
@@ -129,9 +129,9 @@ export const okx: ExchangeText = {
   signupTip:
     "Sur téléphone, saisissez d'abord votre adresse e-mail sur la page d'invitation, puis installez l'application via ce lien. Si vous téléchargez l'application séparément et vous y inscrivez, le code de parrainage risque de ne pas être repris.",
   safety:
-    "OKX publie chaque mois une preuve de réserves (ratios de 108 % pour BTC, 101 % pour ETH, 106 % pour USDT et 100 % pour USDC lors de la vérification du 1er novembre 2026) et permet aux utilisateurs connectés de vérifier leur propre solde via “View my report”, avec des outils open source et des adresses de portefeuilles publiées. Chaque compte doit être associé à la fois à une adresse e-mail et à un numéro de téléphone. Comme sur toute plateforme, ne laissez sur OKX que votre capital de trading.",
+    "OKX publie chaque mois une preuve de réserves (ratios de 108 % pour BTC, 100 % pour ETH, 106 % pour USDT et 103 % pour USDC lors de la vérification du 3 décembre 2026) et permet aux utilisateurs connectés de vérifier, via “View my report”, que leur propre solde y figure. L'outil de vérification d'OKX ne contrôle plus les soldes des adresses de portefeuilles. Chaque compte doit être associé à la fois à une adresse e-mail et à un numéro de téléphone. Comme sur toute plateforme, ne laissez sur OKX que votre capital de trading.",
   restricted:
-    "OKX classe les pays et territoires suivants parmi les zones restreintes : l'Afghanistan, le Canada, Cuba, Hong Kong, l'Iran, l'Inde, le Japon, la Malaisie, le Népal, la Corée du Nord, la Syrie, l'Ouzbékistan, les régions de Crimée, de Donetsk et de Louhansk, ainsi que certaines juridictions américaines, dont l'ensemble des territoires américains. Des restrictions partielles s'appliquent en Australie, au Brésil, en Corée du Sud et au Royaume-Uni (pas de produits dérivés), ainsi qu'aux paiements en monnaie fiduciaire en Russie. La liste a été mise à jour pour la dernière fois le 14 novembre 2026.",
+    "OKX classe les pays et territoires suivants parmi les zones restreintes : l'Afghanistan, le Canada, Cuba, Hong Kong, l'Iran, l'Inde, le Japon, la Malaisie, le Népal, la Corée du Nord, la Syrie, l'Ouzbékistan, les régions de Crimée, de Donetsk et de Louhansk, ainsi que certaines juridictions américaines, dont l'ensemble des territoires américains. OKX signale aussi des restrictions limitées à certains services : les produits dérivés en Australie, au Brésil, en Corée du Sud et au Royaume-Uni, les produits destinés aux particuliers aux Bahamas, le trading P2P en Érythrée et les paiements en monnaie fiduciaire en Russie. La liste a été mise à jour pour la dernière fois le 14 novembre 2026.",
   faqs: [
     {
       topic: "referral",
@@ -176,7 +176,7 @@ export const okx: ExchangeText = {
     {
       topic: "bonus",
       q: "Quel est le bonus de bienvenue OKX ?",
-      a: "Les nouveaux utilisateurs qui s'inscrivent via un lien de parrainage reçoivent les récompenses de bienvenue d'OKX (New User Bonus). Lors de notre vérification, la page d'invitation affichait jusqu'à 400 € sur OKX Europe, et la page d'invitation mondiale jusqu'à 100 USDT. Les récompenses se débloquent en terminant la vérification d'identité, des tâches de dépôt et des tâches de trading, et elles varient selon le pays et la campagne.",
+      a: "Les nouveaux utilisateurs qui s'inscrivent via un lien de parrainage reçoivent les récompenses de bienvenue d'OKX (New User Bonus). Le 16 novembre 2026, la page d'invitation affichait jusqu'à 400 € sur OKX Europe, et la page d'invitation mondiale jusqu'à 100 USDT. Les récompenses se débloquent en terminant la vérification d'identité, des tâches de dépôt et des tâches de trading, et elles varient selon le pays et la campagne.",
     },
     {
       topic: "bonus",
@@ -201,7 +201,7 @@ export const okx: ExchangeText = {
     {
       topic: "fees",
       q: "Comment payer moins de frais sur OKX ?",
-      a: "Les niveaux de frais d'OKX dépendent de votre solde d'actifs ou de votre volume de trading sur 30 jours. Le niveau Regular s'arrête à 100 000 en actifs, ou à 1 000 000 de volume sur 30 jours sur le spot et 5 000 000 sur les futures ; au-delà, ce sont les taux VIP qui s'appliquent.",
+      a: "Les niveaux de frais d'OKX dépendent de votre solde d'actifs ou de votre volume de trading sur 30 jours. Le niveau Regular s'arrête à 100 000 en actifs, ou à 1 000 000 de volume sur 30 jours sur le spot et 5 000 000 sur les futures ; au-delà, ce sont les taux VIP qui s'appliquent. Sur un compte OKX Europe limité au spot, il s'arrête dès 100 000 EUR de volume sur 30 jours.",
     },
     {
       topic: "safety",
@@ -216,7 +216,7 @@ export const okx: ExchangeText = {
     {
       topic: "safety",
       q: "OKX publie-t-elle une preuve de réserves ?",
-      a: "Oui, chaque mois. Le 49e rapport portait sur 33,87 milliards de dollars répartis sur 21 actifs, et la vérification du 1er novembre 2026 affichait 108 % pour BTC, 101 % pour ETH, 106 % pour USDT et 100 % pour USDC.",
+      a: "Oui, chaque mois. Le 50e rapport portait sur 29,92 milliards de dollars répartis sur 21 actifs, et la vérification du 3 décembre 2026 affichait 108 % pour BTC, 100 % pour ETH, 106 % pour USDT et 103 % pour USDC.",
     },
   ],
 };

@@ -44,6 +44,7 @@ import {
   spotRivals,
   verb,
   withFeature,
+  hasUsableMica,
   withMica,
 } from "@/lib/compare";
 import { formatBn as formatBnIn, prettyDate as prettyDateIn } from "@/lib/seo";
@@ -235,7 +236,7 @@ function advantages(a: Exchange, x: Exchange): string[] {
   if (notFound.length)
     out.push(`Có ${joinList(notFound.map((f) => f.noun))} – trên trang web của chính ${x.name}, chúng tôi không tìm thấy sản phẩm như vậy`);
 
-  if (altInfo(a).mica && !altInfo(x).mica) out.push(`Nền tảng cho EEA được cấp phép theo MiCA (${altInfo(a).mica})`);
+  if (hasUsableMica(a) && !hasUsableMica(x)) out.push(`Nền tảng cho EEA được cấp phép theo MiCA (${altInfo(a).mica})`);
 
   const ca = altInfo(a).countries;
   const cx = altInfo(x).countries;

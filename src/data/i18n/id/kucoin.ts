@@ -16,7 +16,7 @@ export const kucoin: ExchangeText = {
     guide: [
       "Program referral KuCoin memberi pengundang komisi dari biaya trading pengguna yang diundangnya, dan memungkinkan pengundang mengembalikan sebagian komisi itu kepada pengguna yang diundang dalam bentuk cashback. KuCoin tidak menetapkan persentase cashback yang tetap – besarnya mengikuti tarif yang diatur pengundang, dengan batas atas tarif komisi pengundang itu sendiri.",
       "Referral ini mencakup transaksi spot (yang di KuCoin meliputi spot, margin, dan bot trading), ETF, serta transaksi futures. Transaksi yang dilakukan lewat API tidak memenuhi syarat. Hubungan referral berlaku selama 365 hari sejak Anda mendaftar dan berakhir lebih awal jika Anda mencapai VIP 3. Komisi dibayarkan setiap hari dalam mata uang yang dipakai untuk membayar biaya tersebut.",
-      "KuCoin menyatakan bahwa program referral tidak tersedia bagi penduduk Belgia, Prancis, Belanda, serta negara atau wilayah lain tempat layanan KuCoin dibatasi.",
+      "KuCoin menyatakan bahwa program referral tidak tersedia bagi penduduk Belgia, Prancis, Belanda, serta negara atau wilayah lain tempat layanan KuCoin dibatasi. Sejak 18 Desember 2026, hukum Uni Eropa juga melarang transaksi apa pun dengan KuCoin Global.",
     ],
   },
   signup: {
@@ -32,7 +32,7 @@ export const kucoin: ExchangeText = {
       },
       {
         title: "Setujui Ketentuan Penggunaan",
-        text: "Centang kotak Ketentuan Penggunaan dan Kebijakan Privasi, lalu pilih “Create Account and Claim Reward”.",
+        text: "Centang kotak Ketentuan Penggunaan dan Kebijakan Privasi, lalu pilih “Unlock Your Bonus Now”.",
       },
       {
         title: "Masukkan kode verifikasi",
@@ -70,7 +70,11 @@ export const kucoin: ExchangeText = {
     "KuCoin: Ketentuan Penggunaan (wilayah yang dibatasi, usia minimum)",
     "KuCoin: Tentang kami",
     "KuCoin: Bukti cadangan (proof of reserves)",
+    "EUR-Lex: Peraturan Dewan (EU) 2026/2846 (larangan transaksi)",
+    "KuCoin: Pernyataan tentang larangan transaksi Uni Eropa",
     "KuCoin EU: Lisensi MiCAR KuCoin EU Exchange GmbH",
+    "KuCoin EU: Pernyataan tentang layanan yang ditangguhkan",
+    "FMA: Perintah yang melarang kegiatan usaha KuCoin EU Exchange GmbH",
     "KuCoin: Pernyataan tentang penyelesaian dengan Departemen Kehakiman AS",
     "KuCoin: Surat CEO tentang insiden keamanan 2020",
   ],
@@ -87,34 +91,35 @@ export const kucoin: ExchangeText = {
     "Angka 10.650 USDT adalah angka promosi KuCoin sendiri sekaligus nilai maksimum: Rewards Hub membayarkannya dalam bentuk paket kupon, dana uji coba, voucher biaya, dan hadiah tunai kecil untuk pendaftaran, verifikasi identitas, deposit pertama, transaksi pertama, dan tugas berbatas waktu. Tugas berbatas waktu harus diselesaikan dalam 7 hari sejak pendaftaran, dan hadiah berlaku selama 30 hari. Pasangan stablecoin dan transaksi tanpa biaya tidak dihitung, sedangkan market maker dan pengguna institusional dikecualikan. FAQ Rewards Hub KuCoin masih menyebut batas maksimum lama sebesar 3.200 USDT.",
   headquarters: "Tidak disebutkan oleh KuCoin (Ketentuan Penggunaan tunduk pada hukum Kepulauan Turks dan Caicos)",
   regulation:
-    "Lisensi MiCAR lewat KuCoin EU Exchange GmbH di Wina, untuk Wilayah Ekonomi Eropa (EEA) kecuali Malta; pendaftaran AUSTRAC di Australia",
+    "Pendaftaran AUSTRAC di Australia; KuCoin EU Exchange GmbH di Wina memegang lisensi MiCAR, tetapi FMA telah melarang kegiatan usahanya",
   users: "45 juta+ pengguna (menurut KuCoin)",
-  assets: "1.000+ token terdaftar, 1.300+ pasangan trading",
-  maxLeverage: "Hingga 125x (tingkat posisi terkecil)",
+  assets: "1.000+ token terdaftar, 1.300+ pasangan trading (menurut KuCoin)",
+  maxLeverage: "Hingga 125x (kontrak perpetual BTCUSDT, tingkat posisi terkecil)",
   feeNote:
     "KuCoin membagi token ke dalam beberapa kelas: tarif spot di atas berlaku untuk token kelas A, sedangkan token kelas B dan kelas C lebih mahal. Kelas token ditentukan oleh mata uang dasar (base currency) pasangan trading.",
   products: ["Futures margin USDT & margin koin", "Spot", "Margin", "Bot trading", "Copy trading", "Earn", "KuCoin Web3 Wallet"],
-  tagline: "Altcoin dan bot trading untuk semua orang",
+  tagline: "Altcoin dan bot trading gratis",
   quickAnswer:
-    "Kode referral KuCoin adalah QBSS4BT7. Kode ini dimasukkan ke kolom “Referral Code (Optional)” di langkah pertama pendaftaran; tombol di halaman ini membuka KuCoin dengan kode yang sudah terisi dan terkunci. Referral ini mencakup spot, margin, futures, dan bot trading selama 365 hari, dan KuCoin mengiklankan bonus hingga 10.650 USDT untuk pengguna baru. Jika Anda lupa memasukkan kode, Pusat Bantuan KuCoin menyediakan permintaan “Link Referrer”, tetapi syaratnya tidak dipublikasikan.",
+    "Kode referral KuCoin adalah QBSS4BT7. Kode ini dimasukkan ke kolom “Referral Code (Optional)” di langkah pertama pendaftaran; tombol di halaman ini membuka KuCoin dengan kode yang sudah terisi dan terkunci. Referral ini mencakup spot, margin, futures, dan bot trading selama 365 hari, dan KuCoin mengiklankan bonus hingga 10.650 USDT untuk pengguna baru. Jika Anda lupa memasukkan kode, Pusat Bantuan KuCoin menyediakan permintaan “Link Referrer”, tetapi syaratnya tidak dipublikasikan. Penduduk Uni Eropa tidak bisa memakai KuCoin: sejak 18 Desember 2026, hukum Uni Eropa melarang transaksi dengan exchange ini.",
   about: [
-    "KuCoin diluncurkan pada kuartal ketiga 2017 dan menyatakan kini melayani lebih dari 45 juta pengguna di lebih dari 200 negara dan wilayah, dengan lebih dari 1.000 token terdaftar. Basis penggunanya tumbuh karena KuCoin cepat melakukan listing altcoin dan membuat trading otomatis mudah diakses: bot trading KuCoin tidak dikenai biaya apa pun selain biaya trading.",
-    "Untuk derivatif, KuCoin menyediakan futures dengan margin USDT dan margin koin, dengan leverage maksimum 125x di tingkat posisi terkecil – batasnya turun menjadi 100x di tingkat berikutnya dan terus turun seiring bertambahnya ukuran posisi. Exchange ini juga menawarkan trading margin, copy trading, produk Earn, dan dompet Web3, sementara token KCS memberi diskon 20% untuk biaya spot dan margin.",
-    "Pada 27 Januari 2025, KuCoin mengumumkan penyelesaian dengan Departemen Kehakiman AS; sebelumnya exchange ini sudah menutup akun pengguna AS terhitung sejak 23 Januari 2025. Di Wilayah Ekonomi Eropa (EEA), grup KuCoin beroperasi melalui KuCoin EU Exchange GmbH di Wina, penyedia layanan aset kripto berlisensi MiCAR yang diawasi oleh FMA Austria. Setelah peretasan pada 2020 yang berdampak pada sekitar US$285 juta, KuCoin menyatakan bahwa KuCoin bersama dana asuransinya menutup sekitar US$45,55 juta yang tidak bisa dipulihkan, dan tidak ada pengguna yang mengalami kerugian.",
+    "KuCoin diluncurkan pada kuartal ketiga 2017 dan menyatakan kini melayani lebih dari 45 juta pengguna di lebih dari 200 negara dan wilayah, dengan lebih dari 1.000 token terdaftar. KuCoin sendiri menonjolkan bahwa exchange ini melakukan listing altcoin sejak dini. Bot trading KuCoin tidak dikenai biaya apa pun selain biaya trading.",
+    "Untuk derivatif, KuCoin menyediakan futures dengan margin USDT dan margin koin, dengan leverage maksimum 125x untuk kontrak perpetual BTCUSDT di tingkat posisi terkecil – batasnya turun menjadi 100x di tingkat berikutnya dan terus turun seiring bertambahnya ukuran posisi, sedangkan kontrak lain dimulai dari batas yang lebih rendah. Exchange ini juga menawarkan trading margin, copy trading, produk Earn, dan dompet Web3, sementara token KCS memberi diskon 20% untuk biaya spot dan margin.",
+    "Sejak 18 Desember 2026, hukum Uni Eropa (UE) melarang transaksi apa pun dengan KuCoin Global (Peken Global Limited): Dewan Uni Eropa memasukkannya ke dalam daftar sanksi terhadap Rusia. KuCoin membantah tuduhan itu dan menyatakan bahwa tidak ada yang berubah bagi pengguna di luar UE. KuCoin EU Exchange GmbH di Wina, perusahaan terpisah dengan merek yang sama, memegang lisensi MiCAR, tetapi tidak lagi menyediakan trading sejak 4 Februari 2026, dan FMA Austria telah melarangnya melanjutkan kegiatan usaha. Di Amerika Serikat, KuCoin menutup semua akun terhitung sejak 23 Januari 2025 dan mengumumkan penyelesaian dengan Departemen Kehakiman pada 27 Januari 2025. Setelah peretasan pada 2020 yang berdampak pada sekitar US$285 juta, KuCoin menyatakan bahwa KuCoin bersama dana asuransinya menutup sekitar US$45,55 juta yang tidak bisa dipulihkan, dan tidak ada pengguna yang mengalami kerugian.",
   ],
   highlights: [
     { title: "Bot trading gratis", text: "Bot itu sendiri tidak dipungut biaya – yang ada hanya biaya trading bot." },
     { title: "Kode langsung terkunci", text: "Tautan pendaftaran mengisi QBSS4BT7 dan mengunci kolomnya." },
-    { title: "Cadangan di atas 100%", text: "BTC 112%, ETH 115%, USDT 110% per 31 Oktober 2026." },
+    { title: "Cadangan di atas 100%", text: "BTC 118%, ETH 117%, USDT 108% per 30 November 2026." },
   ],
   pros: [
-    "Trading otomatis yang ramah pemula dengan bot gratis",
-    "Pilihan altcoin yang luas dengan lebih dari 1.000 token terdaftar",
+    "Bot trading gratis – Anda hanya membayar biaya trading bot",
+    "Lebih dari 1.000 token terdaftar menurut hitungan KuCoin sendiri",
     "Biaya futures standar yang rendah: maker 0,02% / taker 0,06%",
     "Bukti cadangan (proof of reserves) di atas 100% untuk BTC, ETH, USDT, dan USDC",
   ],
   cons: [
-    "Tidak tersedia di Amerika Serikat, Prancis, Belanda, Singapura, dan sebagian Kanada",
+    "Tidak bisa dipakai di Uni Eropa: sejak 18 Desember 2026, hukum Uni Eropa melarang transaksi dengan KuCoin Global",
+    "Juga tidak tersedia di Amerika Serikat, Singapura, Hong Kong, dan sebagian Kanada",
     "Biaya spot naik menjadi 0,2% dan 0,3% untuk token kelas B dan kelas C",
     "Syarat untuk menambahkan pengundang setelah pendaftaran tidak dipublikasikan",
     "Volume futures lebih rendah daripada lima exchange teratas",
@@ -123,9 +128,9 @@ export const kucoin: ExchangeText = {
   signupTip:
     "Selesaikan verifikasi identitas segera setelah mendaftar – tanpa itu pengguna baru sama sekali tidak bisa memakai KuCoin – dan mulai tugas berbatas waktu di Rewards Hub dalam 7 hari sejak pendaftaran.",
   safety:
-    "KuCoin rutin memublikasikan laporan bukti cadangan (proof of reserves). Data per 31 Oktober 2026 menunjukkan rasio cadangan 112% untuk BTC, 115% untuk ETH, 110% untuk USDT, dan 127% untuk USDC, dengan laporan audit bertanggal 9 November 2026. Terkait peretasan 2020, KuCoin menyatakan bahwa tidak ada pengguna yang mengalami kerugian. Bot mengotomatiskan eksekusi, bukan manajemen risiko – selalu tetapkan kondisi berhenti, dan simpan di exchange hanya modal yang memang untuk trading.",
+    "KuCoin rutin memublikasikan laporan bukti cadangan (proof of reserves). Data per 30 November 2026 menunjukkan rasio cadangan 118% untuk BTC, 117% untuk ETH, 108% untuk USDT, dan 136% untuk USDC, dengan laporan audit bertanggal 9 Desember 2026. Terkait peretasan 2020, KuCoin menyatakan bahwa tidak ada pengguna yang mengalami kerugian. Bot mengotomatiskan eksekusi, bukan manajemen risiko – selalu tetapkan kondisi berhenti, dan simpan di exchange hanya modal yang memang untuk trading.",
   restricted:
-    "Ketentuan Penggunaan KuCoin (diperbarui 29 Oktober 2026) mencantumkan wilayah berikut sebagai wilayah yang dibatasi: Amerika Serikat termasuk wilayah teritorialnya, Singapura, Tiongkok daratan dan Hong Kong, Malaysia, Kazakhstan, Uzbekistan, Rusia, Belarus, Provinsi Ontario dan British Columbia di Kanada, Prancis, Belanda, serta wilayah Krimea, Donetsk, Luhansk, Zaporizhzhia, dan Kherson. Penggunaan VPN untuk mengakali pembatasan ini dilarang.",
+    "Sejak 18 Desember 2026, hukum Uni Eropa melarang transaksi dengan KuCoin Global, termasuk deposit dan penarikan. Ketentuan Penggunaan KuCoin (diperbarui 29 Oktober 2026) mencantumkan wilayah berikut sebagai wilayah yang dibatasi: Amerika Serikat termasuk wilayah teritorialnya, Singapura, Tiongkok daratan dan Hong Kong, Malaysia, Kazakhstan, Uzbekistan, Rusia, Belarus, Provinsi Ontario dan British Columbia di Kanada, Prancis, Belanda, serta wilayah Krimea, Donetsk, Luhansk, Zaporizhzhia, dan Kherson. Penggunaan VPN untuk mengakali pembatasan ini dilarang.",
   faqs: [
     {
       topic: "referral",
@@ -150,7 +155,7 @@ export const kucoin: ExchangeText = {
     {
       topic: "referral",
       q: "Di negara mana program referral KuCoin tidak berlaku?",
-      a: "KuCoin menyatakan bahwa program ini tidak tersedia bagi penduduk Belgia, Prancis, Belanda, serta negara atau wilayah lain tempat layanan KuCoin dibatasi.",
+      a: "KuCoin menyatakan bahwa program ini tidak tersedia bagi penduduk Belgia, Prancis, Belanda, serta negara atau wilayah lain tempat layanan KuCoin dibatasi. Sejak 18 Desember 2026, hukum Uni Eropa juga melarang transaksi apa pun dengan KuCoin Global.",
     },
     {
       topic: "signup",
@@ -200,7 +205,7 @@ export const kucoin: ExchangeText = {
     {
       topic: "fees",
       q: "Berapa leverage maksimum di KuCoin?",
-      a: "Leverage maksimum 125x berlaku untuk akun terverifikasi di tingkat posisi terkecil. Leverage futures KuCoin berjenjang menurut ukuran posisi – tingkat berikutnya dibatasi pada 100x.",
+      a: "Leverage maksimumnya 125x, tetapi hanya untuk akun terverifikasi pada kontrak perpetual BTCUSDT di tingkat posisi terkecil; tingkat berikutnya dibatasi pada 100x. ETHUSDT dimulai dari 100x, dan semua kontrak lain dari 75x atau kurang.",
     },
     {
       topic: "safety",
@@ -210,12 +215,17 @@ export const kucoin: ExchangeText = {
     {
       topic: "safety",
       q: "Apakah KuCoin teregulasi di Eropa?",
-      a: "KuCoin EU Exchange GmbH di Wina adalah penyedia layanan aset kripto berlisensi MiCAR yang diawasi oleh Otoritas Pasar Keuangan Austria. Perusahaan ini melayani Wilayah Ekonomi Eropa (EEA) kecuali Malta.",
+      a: "Tidak dalam bentuk yang bisa Anda pakai. KuCoin EU Exchange GmbH di Wina memegang lisensi berdasarkan MiCAR, tetapi tidak menyediakan trading dan tidak menerima deposit sejak 4 Februari 2026. Pada 7 Desember 2026, Otoritas Pasar Keuangan Austria (FMA) mengumumkan bahwa perusahaan ini dilarang melanjutkan kegiatan usahanya; KuCoin EU mengajukan keberatan atas perintah tersebut. KuCoin Global tidak memiliki lisensi Uni Eropa.",
     },
     {
       topic: "safety",
       q: "Apakah KuCoin pernah diretas?",
       a: "Ya, pada 2020. Dana sekitar US$285 juta terdampak. KuCoin menyatakan bahwa KuCoin bersama dana asuransinya menutup sekitar US$45,55 juta (16%) yang tidak bisa dipulihkan, dan tidak ada pengguna yang mengalami kerugian.",
+    },
+    {
+      topic: "safety",
+      q: "Apakah saya masih bisa memakai KuCoin di Uni Eropa?",
+      a: "Tidak. Peraturan Dewan (EU) 2026/2846 memasukkan KuCoin (Peken Global Limited) ke dalam daftar Uni Eropa (UE) per 18 Desember 2026. KuCoin sendiri menyatakan bahwa hukum UE kini melarang pengguna di UE bertransaksi dengan KuCoin Global, termasuk deposit dan penarikan. Peraturan itu masih mengizinkan transaksi yang diperlukan untuk mengakhiri hubungan hingga 7 Januari 2027. KuCoin menyatakan bahwa aset pelanggan tidak dibekukan dan bahwa KuCoin akan menentang keputusan tersebut.",
     },
   ],
 };

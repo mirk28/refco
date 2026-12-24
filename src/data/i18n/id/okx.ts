@@ -12,11 +12,11 @@ export const okx: ExchangeText = {
     afterSignup:
       "Tidak. OKX menyatakan bahwa kode undangan hanya berlaku saat pendaftaran dan tidak bisa ditambahkan secara retroaktif; FAQ program referral OKX menyebutkan bahwa kode umumnya tidak bisa ditambahkan atau diubah setelahnya. Menghapus akun lalu mendaftar ulang tidak membuat Anda kembali memenuhi syarat dan bisa dianggap sebagai pelanggaran. Tautan berformat okx.com/join/… tidak bisa dikaitkan dengan akun yang sudah ada.",
     inviteeReward:
-      "Sebagai pengguna yang diundang, Anda mendapatkan Welcome Rewards OKX (hadiah selamat datang), yang juga disebut New User Bonus. Hadiah ini terpisah dari hadiah untuk pengundang dan bergantung pada negara Anda, kampanye yang berjalan, dan tautan yang Anda pakai; penawarannya ditetapkan saat Anda mendaftar. Saat kami memeriksa, halaman undangan untuk kode ini menampilkan hadiah selamat datang hingga €400 di OKX Europe, dan halaman undangan global OKX menjanjikan hingga 100 USDT untuk pendaftaran dan penyelesaian tugas.",
+      "Sebagai pengguna yang diundang, Anda mendapatkan Welcome Rewards OKX (hadiah selamat datang), yang juga disebut New User Bonus. Hadiah ini terpisah dari hadiah untuk pengundang dan bergantung pada negara Anda, kampanye yang berjalan, dan tautan yang Anda pakai; penawarannya ditetapkan saat Anda mendaftar. Pada 16 November 2026, halaman undangan untuk kode ini menampilkan hadiah selamat datang hingga €400 di OKX Europe, dan halaman undangan global OKX menjanjikan hingga 100 USDT untuk pendaftaran dan penyelesaian tugas. Ketentuan OKX tidak menyebut nominal apa pun dan menyatakan bahwa jumlahnya bisa berbeda antarpengguna.",
     guide: [
       "Kode referral OKX menautkan akun baru Anda dengan orang yang mengundang Anda. Dampak praktisnya bagi Anda adalah akses ke Welcome Rewards: serangkaian tugas deposit dan trading yang nominal hadiahnya ditetapkan OKX per negara, kampanye, dan kelompok pengguna. Penawaran yang Anda dapatkan ditentukan saat pendaftaran, karena itu kode harus sudah terpasang pada saat itu.",
       "Versi OKX yang Anda buka bergantung pada tempat tinggal Anda. Pengunjung dari Wilayah Ekonomi Eropa (EEA) – dan dari beberapa negara Eropa lainnya – diarahkan ke OKX Europe (okx.com/en-eu), platform yang dijalankan OKX Europe Limited di Malta berdasarkan MiCA. Di sana, hadiah dibayarkan dalam bentuk kripto, voucher X-Perps, atau VIP Pass; hadiah kripto terkunci hingga 45 hari (bisa dipakai trading, tetapi tidak bisa ditarik), dan volume X-Perps tidak dihitung untuk tugas trading.",
-      "Di situs global, hadiah masuk dalam bentuk kripto atau kartu rebate yang harus dibuka dalam 30 hari, tugas trading harus dipenuhi dengan satu transaksi saja, dan tugas yang belum selesai hilang 180 hari setelah pendaftaran.",
+      "Di situs global, hadiah masuk dalam bentuk kripto atau kartu rebate yang harus dibuka dalam 30 hari, tugas trading harus dipenuhi dengan satu transaksi saja, dan 180 hari setelah pendaftaran tugas serta hadiah tidak bisa dilihat lagi.",
     ],
   },
   signup: {
@@ -90,7 +90,7 @@ export const okx: ExchangeText = {
     "Bukti cadangan (proof of reserves) bulanan yang bisa Anda cocokkan dengan saldo sendiri",
   ],
   benefitNote:
-    "Welcome Rewards mensyaratkan pendaftaran lewat tautan yang ditentukan dan verifikasi identitas yang sudah selesai, lalu tugas deposit dan trading. Di OKX Europe, transfer internal tidak dihitung sebagai deposit, pasangan trading tanpa biaya dan volume X-Perps tidak dihitung sebagai transaksi, hadiah kripto terkunci hingga 45 hari, dan pengkreditan bisa memakan waktu hingga 48 jam. Di situs global, hadiah harus dibuka dalam 30 hari dan tugas kedaluwarsa 180 hari setelah pendaftaran. Nominal dan tugas berbeda menurut negara dan kampanye.",
+    "Welcome Rewards mensyaratkan pendaftaran lewat tautan yang ditentukan dan verifikasi identitas yang sudah selesai, lalu tugas deposit dan trading. Di OKX Europe, transfer internal tidak dihitung sebagai deposit, pasangan trading tanpa biaya dan volume X-Perps tidak dihitung sebagai transaksi, hadiah kripto terkunci hingga 45 hari, dan pengkreditan bisa memakan waktu hingga 48 jam. Di situs global, hadiah harus dibuka dalam 30 hari, dan 180 hari setelah pendaftaran tugas serta hadiah tidak bisa dilihat lagi. Nominal dan tugas berbeda menurut negara dan kampanye.",
   headquarters:
     "Aux Cayes FinTech Co. Ltd. (Seychelles) untuk situs global; OKX Europe Limited (Malta); OKX Middle East Fintech FZE (Dubai)",
   regulation: "Izin MiCA lewat OKX Europe Limited (Malta, MFSA); lisensi VARA di Dubai",
@@ -98,15 +98,15 @@ export const okx: ExchangeText = {
   assets: "270+ koin (menurut OKX Europe)",
   maxLeverage: "Hingga 100x (situs global; hingga 10x di OKX Europe)",
   feeNote:
-    "Di OKX Europe, tarif spot bergantung pada jenis akun: maker 0,08% / taker 0,10% pada “Spot & derivatives account” (akun dengan derivatif aktif), dan 0,10% / 0,20% pada “Spot-only account” – akun tanpa derivatif – sejak 25 September 2026; untuk pasangan stablecoin, akun khusus spot membayar 0% / 0,05%, sedangkan pasangan tanpa biaya tidak dikenai biaya sama sekali. Tarif ini berlaku untuk pengguna level Regular; level di atasnya dimulai dari aset 100.000 atau volume spot 30 hari sebesar 1.000.000 (5.000.000 untuk futures), dihitung dalam EUR di OKX Europe dan dalam USD di situs global. Futures dengan jatuh tempo dikenai biaya penyelesaian (settlement) 0,01%.",
+    "Di OKX Europe, tarif spot bergantung pada jenis akun: maker 0,08% / taker 0,10% pada “Spot & derivatives account” (akun dengan derivatif aktif), dan 0,10% / 0,20% pada “Spot-only account” – akun tanpa derivatif – sejak 25 September 2026; untuk pasangan stablecoin, akun khusus spot membayar 0% / 0,05%, sedangkan pasangan tanpa biaya tidak dikenai biaya sama sekali. Tarif ini berlaku untuk pengguna level Regular; level di atasnya dimulai dari aset 100.000 atau volume spot 30 hari sebesar 1.000.000 (5.000.000 untuk futures), dihitung dalam EUR di OKX Europe dan dalam USD di situs global. Pada akun khusus spot, level itu sudah dimulai dari volume 30 hari sebesar 100.000 EUR. Futures dengan jatuh tempo dikenai biaya penyelesaian (settlement) 0,01%.",
   products: ["Spot", "Swap perpetual", "Futures dengan jatuh tempo", "Opsi", "Bot trading"],
   tagline: "Spot dan derivatif dengan bukti cadangan (proof of reserves) bulanan",
   quickAnswer:
     "Kode referral OKX adalah T7IRGAR3. Di situs web, kode ini dimasukkan ke kolom “Referral code (optional)” pada langkah email saat pendaftaran; tombol di halaman ini sudah membawanya untuk Anda. Kode hanya berlaku saat pendaftaran – OKX tidak menambahkan kode undangan secara retroaktif. Pengguna baru mendapatkan Welcome Rewards OKX: hingga €400 di OKX Europe atau hingga 100 USDT di situs global, setelah verifikasi identitas serta tugas deposit dan trading.",
   about: [
-    "OKX didirikan pada 2017 dan merupakan salah satu exchange kripto terbesar, baik untuk spot maupun derivatif. Halaman OKX Europe menyebut lebih dari 120 juta pengguna dan mencantumkan lebih dari 270 koin. Pengguna Regular membayar maker 0,02% dan taker 0,05% untuk futures dan swap perpetual serta 0,03% untuk opsi; untuk spot, OKX Europe mengenakan 0,08% / 0,10% pada akun dengan derivatif aktif dan 0,10% / 0,20% pada akun khusus spot.",
+    "OKX didirikan pada 2017 dan berada di posisi kedua dalam peringkat derivatif CoinMarketCap pada tanggal data pasar kami. Halaman OKX Europe menyebut lebih dari 120 juta pengguna dan mencantumkan lebih dari 270 koin. Pengguna Regular membayar maker 0,02% dan taker 0,05% untuk futures dan swap perpetual serta 0,03% untuk opsi; untuk spot, OKX Europe mengenakan 0,08% / 0,10% pada akun dengan derivatif aktif dan 0,10% / 0,20% pada akun khusus spot.",
     "Produknya mencakup spot, swap perpetual, futures dengan jatuh tempo, opsi, dan bot trading, tetapi produk yang bisa Anda gunakan bergantung pada tempat tinggal Anda. Di situs global, leverage tertinggi adalah 100x, tersedia untuk kontrak perpetual seperti BTC-USDT, ETH-USDT, SOL-USDT, dan XRP-USDT. Di OKX Europe, produk perpetual bernama X-Perps dan dibatasi hingga 10x, lebih rendah untuk posisi yang lebih besar.",
-    "OKX menerbitkan bukti cadangan (proof of reserves) setiap bulan. Laporan ke-49 mencakup US$33,87 miliar dalam 21 aset; verifikasi 1 November 2026 menunjukkan rasio cadangan 108% untuk BTC, 101% untuk ETH, 106% untuk USDT, dan 100% untuk USDC. Sistemnya dibangun di atas zk-STARK dan Merkle tree, sehingga pengguna yang sudah masuk ke akunnya bisa memastikan saldonya sendiri ikut tercakup. OKX Europe Limited mendapat izin dari Malta Financial Services Authority sebagai penyedia layanan aset kripto berdasarkan MiCA, dan OKX Middle East Fintech FZE memegang lisensi dari VARA Dubai.",
+    "OKX menerbitkan bukti cadangan (proof of reserves) setiap bulan. Laporan ke-50 mencakup US$29,92 miliar dalam 21 aset; verifikasi 3 Desember 2026 menunjukkan rasio cadangan 108% untuk BTC, 100% untuk ETH, 106% untuk USDT, dan 103% untuk USDC. Sistemnya dibangun di atas zk-STARK dan Merkle tree, sehingga pengguna yang sudah masuk ke akunnya bisa memastikan saldonya sendiri ikut tercakup. OKX Europe Limited mendapat izin dari Malta Financial Services Authority sebagai penyedia layanan aset kripto berdasarkan MiCA, dan OKX Middle East Fintech FZE memegang lisensi dari VARA Dubai.",
   ],
   highlights: [
     {
@@ -115,13 +115,13 @@ export const okx: ExchangeText = {
     },
     {
       title: "Bukti cadangan (proof of reserves) bulanan",
-      text: "Sejauh ini sudah ada 49 laporan, yang bisa diverifikasi dengan zk-STARK dan Merkle tree.",
+      text: "Sejauh ini sudah ada 50 laporan, yang bisa diverifikasi dengan zk-STARK dan Merkle tree.",
     },
     { title: "Berizin MiCA di Wilayah Ekonomi Eropa (EEA)", text: "OKX Europe Limited mendapat izin dari regulator Malta, MFSA." },
   ],
   pros: [
     "Biaya standar rendah untuk futures, kontrak perpetual, dan opsi",
-    "Bukti cadangan (proof of reserves) bulanan yang bisa diverifikasi sendiri, dengan rasio di atas 100%",
+    "Bukti cadangan (proof of reserves) bulanan yang bisa diverifikasi sendiri, dengan rasio minimal 100%",
     "Entitas berizin MiCA untuk pengguna Wilayah Ekonomi Eropa (EEA) dan lisensi VARA di Dubai",
     "Opsi dan futures dengan jatuh tempo, selain swap perpetual",
   ],
@@ -139,9 +139,9 @@ export const okx: ExchangeText = {
   signupTip:
     "Di ponsel, masukkan email Anda di halaman undangan terlebih dahulu, lalu instal aplikasi lewat tautan tersebut – jika Anda mengunduh aplikasi secara terpisah dan mendaftar di sana, kode referral bisa saja tidak terbawa.",
   safety:
-    "OKX menerbitkan bukti cadangan (proof of reserves) setiap bulan – rasionya 108% untuk BTC, 101% untuk ETH, 106% untuk USDT, dan 100% untuk USDC pada verifikasi 1 November 2026 – dan memungkinkan pengguna yang sudah masuk ke akunnya memeriksa saldo sendiri lewat “View my report”, dengan alat open-source dan alamat dompet yang dipublikasikan. Setiap akun wajib terhubung dengan alamat email sekaligus nomor telepon. Seperti di exchange mana pun, simpan di platform hanya modal yang Anda pakai untuk trading.",
+    "OKX menerbitkan bukti cadangan (proof of reserves) setiap bulan – rasionya 108% untuk BTC, 100% untuk ETH, 106% untuk USDT, dan 103% untuk USDC pada verifikasi 3 Desember 2026 – dan memungkinkan pengguna yang sudah masuk ke akunnya memeriksa lewat “View my report” apakah saldonya sendiri ikut tercakup. Alat verifikasi OKX tidak lagi memeriksa saldo alamat dompet. Setiap akun wajib terhubung dengan alamat email sekaligus nomor telepon. Seperti di exchange mana pun, simpan di platform hanya modal yang Anda pakai untuk trading.",
   restricted:
-    "OKX mencantumkan lokasi berikut sebagai wilayah yang dibatasi: Afganistan, Kanada, Kuba, Hong Kong, Iran, India, Jepang, Malaysia, Nepal, Korea Utara, Suriah, Uzbekistan, wilayah Krimea, Donetsk, dan Luhansk, serta yurisdiksi tertentu di Amerika Serikat, termasuk semua wilayah teritori AS. Pembatasan sebagian berlaku di Australia, Brasil, Korea Selatan, dan Inggris (tanpa derivatif), serta untuk pembayaran fiat di Rusia. Daftar ini terakhir diperbarui pada 14 November 2026.",
+    "OKX mencantumkan lokasi berikut sebagai wilayah yang dibatasi: Afganistan, Kanada, Kuba, Hong Kong, Iran, India, Jepang, Malaysia, Nepal, Korea Utara, Suriah, Uzbekistan, wilayah Krimea, Donetsk, dan Luhansk, serta yurisdiksi tertentu di Amerika Serikat, termasuk semua wilayah teritori AS. OKX juga menyebut pembatasan untuk layanan tertentu: derivatif di Australia, Brasil, Korea Selatan, dan Inggris, produk ritel di Bahama, trading P2P di Eritrea, serta pembayaran fiat di Rusia. Daftar ini terakhir diperbarui pada 14 November 2026.",
   faqs: [
     {
       topic: "referral",
@@ -186,7 +186,7 @@ export const okx: ExchangeText = {
     {
       topic: "bonus",
       q: "Apa itu bonus selamat datang OKX?",
-      a: "Pengguna baru yang mendaftar lewat tautan referral mendapatkan Welcome Rewards OKX (New User Bonus). Saat kami memeriksa, halaman undangan menampilkan hingga €400 di OKX Europe, dan halaman undangan global menampilkan hingga 100 USDT. Hadiah ini dibuka dengan menyelesaikan verifikasi identitas, tugas deposit, dan tugas trading, serta berbeda menurut negara dan kampanye.",
+      a: "Pengguna baru yang mendaftar lewat tautan referral mendapatkan Welcome Rewards OKX (New User Bonus). Pada 16 November 2026, halaman undangan menampilkan hingga €400 di OKX Europe, dan halaman undangan global menampilkan hingga 100 USDT. Hadiah ini dibuka dengan menyelesaikan verifikasi identitas, tugas deposit, dan tugas trading, serta berbeda menurut negara dan kampanye.",
     },
     {
       topic: "bonus",
@@ -211,7 +211,7 @@ export const okx: ExchangeText = {
     {
       topic: "fees",
       q: "Bagaimana cara mendapatkan biaya lebih rendah di OKX?",
-      a: "Level biaya OKX bergantung pada saldo aset atau volume trading 30 hari Anda. Level Regular berakhir pada aset 100.000, atau pada volume 30 hari sebesar 1.000.000 untuk spot dan 5.000.000 untuk futures; di atas itu, berlaku tarif VIP.",
+      a: "Level biaya OKX bergantung pada saldo aset atau volume trading 30 hari Anda. Level Regular berakhir pada aset 100.000, atau pada volume 30 hari sebesar 1.000.000 untuk spot dan 5.000.000 untuk futures; di atas itu, berlaku tarif VIP. Pada akun khusus spot di OKX Europe, level ini sudah berakhir pada volume 30 hari sebesar 100.000 EUR.",
     },
     {
       topic: "safety",
@@ -226,7 +226,7 @@ export const okx: ExchangeText = {
     {
       topic: "safety",
       q: "Apakah OKX menerbitkan bukti cadangan (proof of reserves)?",
-      a: "Ya, setiap bulan. Laporan ke-49 mencakup US$33,87 miliar dalam 21 aset, dan verifikasi 1 November 2026 menunjukkan 108% untuk BTC, 101% untuk ETH, 106% untuk USDT, dan 100% untuk USDC.",
+      a: "Ya, setiap bulan. Laporan ke-50 mencakup US$29,92 miliar dalam 21 aset, dan verifikasi 3 Desember 2026 menunjukkan 108% untuk BTC, 100% untuk ETH, 106% untuk USDT, dan 103% untuk USDC.",
     },
   ],
 };

@@ -53,7 +53,7 @@ export const sw: Dictionary = {
     homeLabel: `${site.name} – ukurasa wa mwanzo wa ${site.domain}`,
     language: "Lugha",
     footerAbout:
-      "Misimbo ya rufaa iliyothibitishwa kwa majukwaa makubwa zaidi ya crypto – bonasi za ukaribisho na marejesho ya ada kwa spot na futures. Taarifa wazi kutoka vyanzo rasmi.",
+      "Misimbo ya rufaa iliyothibitishwa ya Binance, OKX, Bybit, Bitget, Gate, KuCoin na MEXC – bonasi za ukaribisho na marejesho ya ada kwa spot na futures. Taarifa wazi kutoka vyanzo rasmi.",
     referralCodes: "Misimbo ya rufaa",
     referralCodeOf: (name) => `Msimbo wa Rufaa ${name}`,
     alternatives: "Majukwaa mbadala",
@@ -163,9 +163,9 @@ export const sw: Dictionary = {
     ),
     lead: (
       <>
-        Pata bonasi za ukaribisho na marejesho ya ada kwenye majukwaa makubwa zaidi ya crypto (exchange) duniani – msimbo mmoja wa rufaa (referral code;
-        pia huitwa msimbo wa mwaliko) unatumika kwa spot <em>na</em> futures. Pia utapata taarifa unazohitaji ili kuchagua: ada, leverage, leseni pamoja na
-        faida na hasara zilizoelezwa kwa uwazi.
+        Pata bonasi za ukaribisho na marejesho ya ada kwenye majukwaa ya crypto (exchange) Binance, OKX, Bybit, Bitget, Gate, KuCoin na MEXC – msimbo mmoja
+        wa rufaa (referral code; pia huitwa msimbo wa mwaliko) unatumika kwa spot <em>na</em> futures. Pia utapata taarifa unazohitaji
+        ili kuchagua: ada, leverage, leseni pamoja na faida na hasara zilizoelezwa kwa uwazi.
       </>
     ),
     browse: "Tazama misimbo ya rufaa",
@@ -174,7 +174,7 @@ export const sw: Dictionary = {
     featured: "Majukwaa yaliyoangaziwa",
     ticketName: (name) => `Msimbo wa Rufaa ${name}`,
     ticketTag: "SPOT + FUTURES",
-    stats: ["Majukwaa bora ya spot na futures", "Jumla ya open interest", "Masoko ya derivatives yaliyojumuishwa", "Ada ya maker ya chini zaidi (MEXC)"],
+    stats: ["Majukwaa ya spot na futures", "Jumla ya open interest", "Masoko ya derivatives yaliyojumuishwa", "Ada ya maker ya chini zaidi (MEXC)"],
     marketData: (date) => `Takwimu za soko: orodha ya viwango vya derivatives ya CoinMarketCap, kama ilivyokuwa ${date}.`,
 
     benefitsEyebrow: "Faida zako",
@@ -247,11 +247,11 @@ export const sw: Dictionary = {
         slug: "okx",
         why: "0.02% / 0.05% kwenye futures, 0.03% kwenye options na uthibitisho wa akiba (proof of reserves) kila mwezi.",
       },
-      { label: "Biashara amilifu ya futures kwenye simu", slug: "bybit", why: "Injini ya biashara yenye kasi na mojawapo ya app bora zaidi za biashara." },
-      { label: "Copy trading", slug: "bitget", why: "Nakili kiotomatiki nafasi za wafanyabiashara wazoefu wa futures." },
-      { label: "Altcoin nyingi zaidi", slug: "gate", why: "Sarafu za kidijitali (crypto) 5,400+ na futures za tokeni zisizojulikana sana." },
-      { label: "Roboti za biashara", slug: "kucoin", why: "Roboti za biashara (trading bots) bila malipo kwa spot na futures." },
-      { label: "Ada za chini zaidi", slug: "mexc", why: "Ada ya maker ya 0% kwenye spot na kwenye mikataba mingi ya futures." },
+      { label: "Perpetual, inverse na options", slug: "bybit", why: "Aina zote tatu za mikataba, pamoja na spot, kwenye akaunti moja ya biashara iliyounganishwa." },
+      { label: "Copy trading", slug: "bitget", why: "Nakili kiotomatiki nafasi za wafanyabiashara wazoefu wa futures – haipokei wakazi wa EU." },
+      { label: "Uteuzi mpana wa altcoin", slug: "gate", why: "Sarafu 5,500+ zilizoorodheshwa kwa hesabu ya Gate yenyewe, pamoja na futures za altcoin." },
+      { label: "Roboti za biashara", slug: "kucoin", why: "Roboti za biashara (trading bots) bila malipo kwa spot na futures – haiwezi kutumika katika EU." },
+      { label: "Ada za kawaida za chini zaidi", slug: "mexc", why: "Ada ya maker ya 0% kwenye spot na kwenye mikataba mingi ya futures – viwango vya chini zaidi kati ya majukwaa saba." },
     ],
 
     howEyebrow: "Jinsi inavyofanya kazi",
@@ -294,7 +294,7 @@ export const sw: Dictionary = {
       },
       {
         q: "Faida za kutumia msimbo wa rufaa ni zipi?",
-        a: "Watumiaji wapya wanaojisajili kupitia rufaa hupata ofa ya ukaribisho ya jukwaa – kwa mfano zawadi za rufaa za hadi 250 USDT kwenye Bybit au zawadi za watumiaji wapya za hadi 10,000 USDT kwenye MEXC. Pale mwalikaji anapogawana kamisheni yake, pia hurejeshewa sehemu ya ada zao za biashara, kama 10% kwa mwaka mmoja kwenye Gate. Haigharimu chochote cha ziada.",
+        a: "Watumiaji wapya wanaojisajili kupitia rufaa hupata ofa ya ukaribisho ya jukwaa – kwa mfano zawadi za rufaa za hadi 250 USDT kwenye Bybit au zawadi za watumiaji wapya za hadi 10,000 USDT kwenye MEXC. Pale mwalikaji anapogawana kamisheni yake, pia hurejeshewa sehemu ya ada zao za biashara, kama kwenye Gate kwa mwaka mmoja. Haigharimu chochote cha ziada.",
       },
       {
         q: "Je, msimbo mmoja wa rufaa unatumika kwa biashara ya spot na futures?",
@@ -310,15 +310,15 @@ export const sw: Dictionary = {
       },
       {
         q: "Jukwaa lipi la crypto lina ada za chini zaidi za futures?",
-        a: `Katika ukaguzi wetu wa mwisho (${reviewed}), MEXC ndiyo iliyokuwa na ada za kawaida za futures zilizo chini zaidi: 0% maker na 0.02% taker kwenye BTCUSDT. Binance, OKX na Gate zinatoza 0.02% maker / 0.05% taker katika kiwango cha kawaida, Bybit inatoza 0.02% / 0.055%, huku Bitget na KuCoin zikitoza 0.02% / 0.06%.`,
+        a: `Katika ukaguzi wetu wa mwisho (${reviewed}), MEXC ndiyo iliyokuwa na ada za kawaida za futures zilizo chini zaidi: 0% maker na 0.02% taker kwenye ETHUSDT; kwenye BTCUSDT kiwango chake kinategemea eneo. Binance, OKX na Gate zinatoza 0.02% maker / 0.05% taker katika kiwango cha kawaida, Bybit inatoza 0.02% / 0.055%, huku Bitget na KuCoin zikitoza 0.02% / 0.06%.`,
       },
       {
         q: "Jukwaa lipi ni bora kwa derivatives za crypto?",
-        a: "Inategemea unafanya biashara ya nini. Binance ina soko kubwa zaidi la derivatives kwa open interest na OKX inachanganya ada za chini za futures na options. Bybit imejengwa kwa ajili ya biashara ya haraka ya mikataba ya perpetual, Bitget inafaa kwa copy trading, Gate kwa futures za altcoin, KuCoin kwa roboti za biashara na MEXC kwa ada za chini zaidi.",
+        a: "Inategemea unafanya biashara ya nini. Binance ina soko kubwa zaidi la derivatives kwa open interest na OKX inachanganya ada za chini za futures na options. Bybit ina mikataba ya perpetual, mikataba ya inverse na options kwenye akaunti moja iliyounganishwa, Bitget imejengwa juu ya copy trading, Gate inatoa futures za altcoin nyingi, KuCoin ina roboti za biashara za bure na MEXC ina ada za kawaida za chini zaidi kati ya majukwaa haya saba.",
       },
       {
         q: "Je, majukwaa haya yanapatikana Marekani?",
-        a: "Kwa sehemu kubwa, hapana. Binance, Bybit, Bitget, Gate, KuCoin na MEXC zinaorodhesha Marekani kama nchi iliyozuiwa au iliyopigwa marufuku, huku OKX ikizuia baadhi ya maeneo ya kisheria nchini Marekani. Upatikanaji pia unatofautiana nchini Uingereza, Kanada na katika Umoja wa Ulaya (EU) – ukurasa wa kila jukwaa unaorodhesha nchi zilizozuiwa kulingana na masharti ya jukwaa lenyewe.",
+        a: "Kwa sehemu kubwa, hapana. Binance, Bybit, Bitget, Gate, KuCoin na MEXC zinaorodhesha Marekani kama nchi iliyozuiwa au iliyopigwa marufuku, huku OKX ikizuia baadhi ya maeneo ya kisheria nchini Marekani. Upatikanaji pia unatofautiana nchini Uingereza na Kanada. Katika Umoja wa Ulaya (EU), Bitget haipokei wakazi, na tangu 18 Desemba 2026 sheria ya EU inapiga marufuku miamala na KuCoin. Ukurasa wa kila jukwaa unaorodhesha nchi zilizozuiwa kulingana na masharti ya jukwaa lenyewe.",
       },
       {
         q: "Taarifa hizi husasishwa mara ngapi?",

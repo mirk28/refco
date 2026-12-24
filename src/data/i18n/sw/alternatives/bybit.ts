@@ -1,12 +1,12 @@
 import type { AlternativesText } from "../../../types";
 
 export const bybit: AlternativesText = {
-  role: "Biashara ya perpetual yenye kasi",
-  pick: "Bybit imeundwa kwa ajili ya biashara ya perpetual ya mara kwa mara, ikiwa na leverage ya hadi 150x na zawadi za rufaa za hadi 250 USDT",
+  role: "Perpetual, inverse na options",
+  pick: "Bybit inaunganisha mikataba ya perpetual, mikataba ya inverse na options kwenye akaunti moja, ikiwa na leverage ya hadi 150x na zawadi za rufaa za hadi 250 USDT",
   pitch:
-    "Bybit ilianza mwaka 2018 kama jukwaa la derivatives na hadi leo inaonyesha wazi kwamba imeundwa kwa ajili ya wafanyabiashara wa mara kwa mara: mikataba ya perpetual ya USDT na USDC, mikataba ya inverse na options, leverage ya hadi 150x kwenye mkataba wa perpetual wa BTCUSDT, na ada za kawaida za 0.02% maker / 0.055% taker kwenye futures. Watumiaji walioalikwa wanaweza kupata hadi 250 USDT kwa hatua tatu za biashara.",
+    "Bybit ilianza mwaka 2018 kama jukwaa la derivatives na hadi leo derivatives ndizo kiini chake: mikataba ya perpetual ya USDT na USDC, mikataba ya inverse na options, leverage ya hadi 150x kwenye mkataba wa perpetual wa BTCUSDT, na ada za kawaida za 0.02% maker / 0.055% taker kwenye futures. Watumiaji walioalikwa wanaweza kupata hadi 250 USDT kwa hatua tatu za biashara.",
   chooseIf: [
-    "Unafanya biashara ya perpetual zaidi na unataka injini yenye kasi pamoja na app imara ya simu",
+    "Unafanya biashara ya perpetual zaidi na unataka spot, derivatives na options kwenye akaunti moja ya biashara iliyounganishwa",
     "Unataka zawadi za rufaa zenye kiasi kilicho wazi: 50, 100 na 100 USDT kwa hatua tatu za biashara",
     "Unataka kujizoeza kwanza – biashara ya demo ya Bybit inahusu spot na derivatives",
   ],
@@ -16,7 +16,7 @@ export const bybit: AlternativesText = {
     "Unaishi katika Eneo la Kiuchumi la Ulaya (EEA) – huduma yako inatoka Bybit EU, jukwaa tofauti lenye ada zake, bidhaa zake na ofa yake ya rufaa",
   ],
   intro:
-    "Bybit ni mojawapo ya majukwaa matatu makubwa zaidi kwenye orodha ya derivatives ya CoinMarketCap na ni chaguo pendwa la wafanyabiashara wa futures wa mara kwa mara. Watu hutafuta mbadala wa Bybit hasa baada ya udukuzi wa Februari 2025, kwa sababu Bybit haiwahudumii tena wakazi wa Uingereza, au kwa sababu ada yake ya taker kwenye futures, 0.055%, si ya chini zaidi sokoni. Ukurasa huu unalinganisha Bybit na majukwaa mbadala sita yanayokaribiana nayo zaidi, kwa takwimu kutoka tovuti za majukwaa yenyewe.",
+    "Bybit ni mojawapo ya majukwaa matatu ya juu kwenye orodha ya derivatives ya CoinMarketCap, na ilianza mwaka 2018 kama jukwaa la derivatives. Watu hutafuta mbadala wa Bybit hasa baada ya udukuzi wa Februari 2025, kwa sababu Bybit haiwahudumii tena wakazi wa Uingereza, au kwa sababu ada yake ya taker kwenye futures, 0.055%, si ya chini zaidi sokoni. Ukurasa huu unalinganisha Bybit na majukwaa mbadala sita yanayokaribiana nayo zaidi, kwa takwimu kutoka tovuti za majukwaa yenyewe.",
   reasons: [
     {
       title: "Tukio la usalama la Februari 2025",
@@ -44,7 +44,7 @@ export const bybit: AlternativesText = {
     },
   ],
   stayIf: [
-    "Unafanya biashara ya perpetual mara kwa mara na unathamini injini ya Bybit, akaunti yake ya biashara iliyounganishwa na app ya simu",
+    "Unafanya biashara ya perpetual mara kwa mara na unathamini akaunti moja ya biashara iliyounganishwa kwa spot, derivatives na options",
     "Unataka bidhaa zote chini ya akaunti moja: options, copy trading, roboti, biashara ya demo, P2P na kadi",
     "Ungali ndani ya muda wa zawadi za rufaa – zawadi za hadi 250 USDT zinategemea biashara zako katika siku 14 na 30 za kwanza",
   ],
@@ -62,7 +62,7 @@ export const bybit: AlternativesText = {
       a: "Hapana. Bybit EU GmbH ya Vienna (bybit.eu) inawahudumia wakazi wa Eneo la Kiuchumi la Ulaya (EEA); ina leseni chini ya MiCAR na inasimamiwa na Mamlaka ya Masoko ya Fedha ya Austria. Huduma zake zinashughulikia EEA isipokuwa Malta, na ni jukwaa tofauti lenye ada zake, bidhaa zake na ofa yake ya rufaa. Kwa mujibu wa Bybit, watumiaji wapya wa EEA hawawezi tena kujisajili kwenye jukwaa la kimataifa.",
     },
   ],
-  reserves: "Akiba ya 1:1 kwa mujibu wa Bybit (snapshot ya 27 Oktoba 2026, pamoja na ukaguzi binafsi kwa Merkle tree)",
+  reserves: "Akiba ya 1:1 kwa mujibu wa Bybit (snapshot ya 16 Desemba 2026, pamoja na ukaguzi binafsi kwa Merkle tree)",
   fund: "Mfuko wa bima (Insurance Fund) kwa derivatives pekee – unafidia hasara zinazotokana na liquidation",
   featureNotes: {
     copyTrading: "Copy Trading Classic na Copy Trading TradFi",
@@ -70,7 +70,7 @@ export const bybit: AlternativesText = {
     options: "Options kwa 0.02% maker / 0.03% taker",
     demoTrading: "Akaunti ya demo ya spot na derivatives, pamoja na testnet tofauti",
     margin: "Hadi 10x kwenye Unified Trading Account",
-    p2p: "Soko la P2P lenye huduma ya escrow",
+    p2p: "Soko la P2P",
     fiat: "Uhamisho wa benki, SEPA, FPS, Visa na Mastercard",
     earn: "Easy Earn, On-Chain Earn na Advanced Earn",
     launchpad: "Launchpad na Launchpool",

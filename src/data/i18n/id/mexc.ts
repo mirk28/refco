@@ -64,7 +64,7 @@ export const mexc: ExchangeText = {
   ],
   tokenDiscount:
     "Membayar biaya dengan MX memberi diskon 20% untuk biaya spot dan futures; untuk futures, MX harus berada di dompet Futures Anda. Diskon 50% sebelumnya untuk pemegang 500 MX atau lebih ditangguhkan sejak 9 Februari 2026.",
-  extraFeeMarkets: ["Futures Coin-M (BTCUSD, ETHUSD)"],
+  extraFeeMarkets: ["Futures Coin-M (ETHUSD)"],
   sourceLabels: [
     "MEXC: Proses pendaftaran akun (web)",
     "MEXC: Proses pendaftaran akun (aplikasi)",
@@ -83,6 +83,12 @@ export const mexc: ExchangeText = {
     "MEXC: Tentang MEXC",
     "MEXC: Mengapa MEXC (pasangan trading dan kontrak)",
     "MEXC: Bukti cadangan (proof of reserves)",
+    "MEXC: Transparency Hub (Guardian Fund)",
+    "MEXC: Biaya futures BTCUSDT di wilayah tertentu (23 November 2026)",
+    "MEXC: Biaya futures di negara tertentu (23 Oktober 2026)",
+    "MEXC: Pernyataan tentang perintah FinCEN",
+    "Federal Register: Perintah FinCEN tentang MEXC Global (10 November 2026)",
+    "Federal Register: Tanggal berlaku baru perintah itu, 9 Januari 2027",
   ],
   feeDiscount: "",
   referralCovers: ["Spot", "Futures"],
@@ -98,32 +104,34 @@ export const mexc: ExchangeText = {
   headquarters: "MEXC (Comoros) Ltd, terdaftar di Uni Komoro",
   regulation: "Tidak ada lisensi yang disebutkan di situs MEXC sendiri; MEXC menyatakan tidak memiliki lisensi kelas satu maupun izin MiCA",
   users: "40 juta+ pengguna (menurut MEXC)",
-  assets: "1.384 pasangan spot dan 1.152 kontrak futures (menurut MEXC)",
-  maxLeverage: "Hingga 500x (futures BTCUSDT dan ETHUSDT)",
+  assets: "1.224 pasangan spot dan 1.157 kontrak futures (menurut MEXC)",
+  maxLeverage: "Hingga 500x (futures BTCUSDT dan ETHUSDT; emas dan perak 1000x)",
   feeNote:
-    "Tarif futures yang ditampilkan adalah tarif MEXC untuk BTCUSDT dan ETHUSDT; untuk semua kontrak, halaman biaya MEXC menyebut rentang 0% hingga 0,04% untuk maker dan 0% hingga 0,1% untuk taker, sementara beberapa pasangan diperdagangkan tanpa biaya. MEXC mencatat bahwa tarif maker bisa berbeda tergantung event platform atau wilayah Anda.",
+    "Tarif futures yang ditampilkan adalah tarif MEXC untuk ETHUSDT. Untuk BTCUSDT, tarifnya bergantung pada wilayah Anda: halaman biaya menunjukkan maker 0% dan taker 0,01% saat kami membukanya, sedangkan di negara-negara tertentu MEXC mengenakan 0,01% / 0,04% sejak 26 Oktober 2026. Untuk semua kontrak, halaman biaya menyebut rentang 0% hingga 0,04% untuk maker dan 0% hingga 0,1% untuk taker. Tarif spot berlaku untuk pasangan seperti BTC/USDT dan ETH/USDT; di banyak pasangan lain, taker membayar 0,08% atau 0,20%.",
   products: ["Futures USDT-M & Coin-M", "Spot", "Copy trading", "Launchpad", "Earn"],
-  tagline: "Biaya maker nol dan leverage hingga 500x",
+  tagline: "Biaya maker nol dan leverage hingga 500x di futures BTC dan ETH",
   quickAnswer:
     "Kode referral MEXC adalah 4E3xM – kode ini membedakan huruf besar dan kecil. Masukkan kode ini di kolom “Referral Code (Optional)” saat mendaftar, atau gunakan tombol di halaman ini yang mengisinya sekaligus menguncinya. Jika Anda lupa, MEXC mengizinkan Anda menautkan pengundang sendiri dalam 30 hari setelah pendaftaran. Pengguna baru bisa membuka hadiah hingga 10.000 USDT, dan halaman undangan MEXC menampilkan bonus tambahan hingga 140 USDT bagi pendaftar lewat referral.",
   about: [
-    "MEXC beroperasi sejak 2018 dan menyatakan melayani lebih dari 40 juta pengguna di lebih dari 170 negara dan wilayah. Exchange ini bersaing lewat harga dan keragaman pasar: pengguna reguler tidak membayar biaya maker untuk spot dan sebagian besar kontrak futures, sementara MEXC mencantumkan 1.384 pasangan spot serta 1.152 kontrak futures.",
-    "Platform futures MEXC menawarkan kontrak bermargin USDT dan bermargin koin dengan leverage hingga 500x untuk BTCUSDT dan ETHUSDT. Leverage maksimum ini tidak tersedia di semua negara – MEXC mengecualikan Australia, Austria, Belgia, Kanada, Prancis, Hong Kong, Italia, Rusia, Inggris, dan Yaman – dan copy trading tidak mendukung 250x maupun 500x. Tersedia juga copy trading, launchpad, dan produk Earn.",
-    "Pihak yang berkontrak dengan pengguna adalah MEXC (Comoros) Ltd, terdaftar di Uni Komoro. MEXC tidak menyebut lisensi apa pun di situsnya sendiri dan menyatakan sendiri bahwa exchange ini tidak memiliki lisensi kelas satu maupun izin MiCA; panduan MEXC sendiri mencatat bahwa MEXC tercantum dalam daftar sementara ESMA untuk entitas yang tidak patuh. MEXC memublikasikan bukti cadangan (proof of reserves) – snapshot 9 November 2026 menunjukkan 122,42% untuk USDT, 109,84% untuk USDC, 317,61% untuk BTC, dan 112,41% untuk ETH – serta mengelola Guardian Fund senilai US$100 juta dan dana asuransi futures.",
+    "MEXC beroperasi sejak 2018 dan menyatakan melayani lebih dari 40 juta pengguna di lebih dari 170 negara dan wilayah. Exchange ini bersaing lewat harga dan keragaman pasar: pengguna reguler tidak membayar biaya maker untuk spot dan sebagian besar kontrak futures (sebagian tarif futures bergantung pada wilayah), sementara MEXC mencantumkan 1.224 pasangan spot serta 1.157 kontrak futures.",
+    "Platform futures MEXC menawarkan kontrak bermargin USDT dan bermargin koin dengan leverage hingga 500x untuk BTCUSDT dan ETHUSDT serta hingga 1000x untuk emas dan perak. Leverage 500x tidak tersedia di semua negara – MEXC mengecualikan Australia, Austria, Belgia, Kanada, Prancis, Hong Kong, Italia, Rusia, Inggris, dan Yaman – dan copy trading tidak mendukung 250x maupun 500x. Tersedia juga copy trading, launchpad, dan produk Earn.",
+    "Pihak yang berkontrak dengan pengguna adalah MEXC (Comoros) Ltd, terdaftar di Uni Komoro. MEXC tidak menyebut lisensi apa pun di situsnya sendiri dan menyatakan sendiri bahwa exchange ini tidak memiliki lisensi kelas satu maupun izin MiCA; panduan MEXC sendiri mencatat bahwa MEXC tercantum dalam daftar sementara ESMA untuk entitas yang tidak patuh. MEXC memublikasikan bukti cadangan (proof of reserves) – snapshot 9 Desember 2026 menunjukkan 130% untuk USDT, 134% untuk USDC, 411% untuk BTC, dan 111% untuk ETH – serta mengelola Guardian Fund sebesar US$100 juta plus 2.000 BTC dan dana asuransi futures.",
+    "Dalam perintah tertanggal 6 November 2026, FinCEN, otoritas pemberantasan kejahatan keuangan di Departemen Keuangan AS, menetapkan MEXC Global sebagai kekhawatiran utama pencucian uang (primary money laundering concern) terkait aliran keuangan gelap Rusia. Mulai 9 Januari 2027, lembaga keuangan AS tidak boleh mengirim dana ke MEXC Global maupun menerima dana dari MEXC Global. MEXC menyatakan bahwa operasinya berjalan normal, aset pengguna aman, dan peninjauan independen atas sistem pengendaliannya sudah dimulai.",
   ],
   highlights: [
     { title: "Biaya maker 0%", text: "Biaya maker nol untuk spot dan sebagian besar kontrak futures." },
     { title: "Bisa ditautkan dalam 30 hari", text: "Lupa kodenya? MEXC mengizinkan Anda menautkan pengundang selama 30 hari setelah pendaftaran." },
-    { title: "Cadangan di atas 100%", text: "USDT 122%, BTC 318%, ETH 112% pada snapshot 9 November 2026." },
+    { title: "Cadangan di atas 100%", text: "USDT 130%, BTC 411%, ETH 111% pada snapshot 9 Desember 2026." },
   ],
   pros: [
-    "Biaya trading termasuk yang terendah di industri: maker 0%, taker 0,02% di futures BTCUSDT",
+    "Biaya standar terendah dari ketujuh exchange di situs ini: maker 0%, taker 0,02% di futures ETHUSDT",
     "Kode referral bisa ditautkan hingga 30 hari setelah pendaftaran",
-    "1.384 pasangan spot dan 1.152 kontrak futures",
-    "Bukti cadangan di atas 100% dan Guardian Fund senilai US$100 juta",
+    "1.224 pasangan spot dan 1.157 kontrak futures",
+    "Bukti cadangan di atas 100% dan Guardian Fund sebesar US$100 juta plus 2.000 BTC",
   ],
   cons: [
     "Tidak memiliki lisensi kelas satu maupun izin MiCA, menurut pernyataan MEXC sendiri",
+    "Perintah otoritas AS: mulai 9 Januari 2027, lembaga keuangan AS tidak boleh memproses transfer dari atau ke MEXC Global",
     "Tidak tersedia di Amerika Serikat, Inggris, Kanada, Prancis, Belanda, Singapura, dan Hong Kong",
     "Bonus tidak bisa ditarik dan hangus jika Anda memindahkan dana terlalu cepat",
     "Leverage 500x berisiko sangat tinggi",
@@ -134,11 +142,11 @@ export const mexc: ExchangeText = {
     "Pengguna berpengalaman yang nyaman dengan exchange offshore",
   ],
   signupTip:
-    "Selesaikan Primary KYC dalam 7 hari setelah mendaftar – langkah ini membuka airdrop posisi BTCUSDT senilai US$200 – dan jangan memindahkan dana keluar dari akun Futures selama bonus futures masih terpakai, karena bonusnya akan hangus.",
+    "Selesaikan Primary KYC segera setelah mendaftar karena hadiah bergantung pada langkah ini, dan jangan memindahkan dana keluar dari akun Futures selama bonus futures masih terpakai, karena bonusnya akan hangus.",
   safety:
-    "MEXC memublikasikan bukti cadangan (proof of reserves) – 122,42% untuk USDT, 109,84% untuk USDC, 317,61% untuk BTC, dan 112,41% untuk ETH pada snapshot 9 November 2026 – serta mengelola Guardian Fund senilai US$100 juta dan dana asuransi futures. MEXC sendiri menyatakan tidak memegang lisensi kelas satu maupun izin MiCA, jadi gunakan pengamanan akun yang kuat dan jangan simpan tabungan jangka panjang di sana. Untuk token yang sangat baru, periksa likuiditas dan spesifikasi kontraknya sebelum trading token tersebut dengan leverage.",
+    "MEXC memublikasikan bukti cadangan (proof of reserves) – 130% untuk USDT, 134% untuk USDC, 411% untuk BTC, dan 111% untuk ETH pada snapshot 9 Desember 2026 – serta mengelola Guardian Fund sebesar US$100 juta plus 2.000 BTC dan dana asuransi futures. MEXC sendiri menyatakan tidak memegang lisensi kelas satu maupun izin MiCA, dan mulai 9 Januari 2027 perintah otoritas AS melarang lembaga keuangan AS melakukan transfer yang melibatkan MEXC Global, jadi gunakan pengamanan akun yang kuat dan jangan simpan tabungan jangka panjang di sana. Untuk token yang sangat baru, periksa likuiditas dan spesifikasi kontraknya sebelum trading token tersebut dengan leverage.",
   restricted:
-    "Perjanjian Pengguna MEXC (terakhir diperbarui 13 Oktober 2026) melarang pengguna dari Korea Utara, Kuba, Sudan, Iran, Tiongkok daratan, Singapura, Malaysia, Amerika Serikat, Inggris, Hong Kong, Kazakhstan, Rusia, wilayah Ukraina yang dikuasai Rusia, Belarus, Kanada, Prancis, dan Belanda, serta dari negara yang terkena sanksi dan negara dalam daftar hitam FATF.",
+    "Perjanjian Pengguna MEXC (terakhir diperbarui 9 Desember 2026) melarang pengguna dari Korea Utara, Kuba, Sudan, Iran, Tiongkok daratan, Singapura, Malaysia, Amerika Serikat, Inggris, Hong Kong, Kazakhstan, Rusia, wilayah Ukraina yang dikuasai Rusia, Belarus, Kanada, Prancis, dan Belanda, serta dari negara yang terkena sanksi dan negara dalam daftar hitam FATF.",
   faqs: [
     {
       topic: "referral",
@@ -183,7 +191,7 @@ export const mexc: ExchangeText = {
     {
       topic: "bonus",
       q: "Apa saja bonus selamat datang MEXC?",
-      a: "MEXC mengiklankan hadiah pengguna baru hingga 10.000 USDT. Contoh dari Rewards Hub MEXC: voucher 10 USDT untuk pendaftaran, voucher 10 USDT untuk login pertama di aplikasi, airdrop posisi BTCUSDT senilai US$200 untuk menyelesaikan Primary KYC dalam 7 hari, dan bonus futures hingga 7.620 USDT untuk trading kumulatif, dengan level tertinggi pada volume 1.000.000 USDT.",
+      a: "MEXC mengiklankan hadiah pengguna baru hingga 10.000 USDT. Contoh dari Rewards Hub MEXC: voucher 10 USDT untuk pendaftaran, voucher 10 USDT untuk login pertama di aplikasi, dan bonus futures hingga 7.620 USDT untuk trading kumulatif, dengan level tertinggi pada volume 1.000.000 USDT.",
     },
     {
       topic: "bonus",
@@ -203,7 +211,7 @@ export const mexc: ExchangeText = {
     {
       topic: "fees",
       q: "Berapa biaya futures MEXC?",
-      a: "Untuk BTCUSDT dan ETHUSDT, pengguna reguler membayar maker 0% dan taker 0,02%. Untuk semua kontrak, halaman biaya MEXC menyebut rentang 0% hingga 0,04% untuk maker dan 0% hingga 0,1% untuk taker, sementara beberapa pasangan bebas biaya.",
+      a: "Untuk ETHUSDT, pengguna reguler membayar maker 0% dan taker 0,02%. Untuk BTCUSDT, tarifnya bergantung pada wilayah Anda: pada 24 Desember 2026 halaman biaya menunjukkan kepada kami maker 0% dan taker 0,01%, sedangkan di sejumlah negara yang tidak disebutkan namanya MEXC mengenakan 0,01% / 0,04%. Untuk semua kontrak, halaman biaya menyebut rentang 0% hingga 0,04% untuk maker dan 0% hingga 0,1% untuk taker, sementara beberapa pasangan bebas biaya.",
     },
     {
       topic: "fees",
@@ -213,12 +221,17 @@ export const mexc: ExchangeText = {
     {
       topic: "fees",
       q: "Apakah MEXC benar-benar menawarkan leverage 500x?",
-      a: "Ya, untuk futures BTCUSDT dan ETHUSDT. Leverage ini tidak tersedia di Australia, Austria, Belgia, Kanada, Prancis, Hong Kong, Italia, Rusia, Inggris, dan Yaman, serta tidak didukung untuk copy trading. Pada 500x, pergerakan harga 0,2% yang berlawanan dengan posisi Anda bisa menghapus seluruh posisi.",
+      a: "Ya, untuk futures BTCUSDT dan ETHUSDT. Leverage ini tidak tersedia di Australia, Austria, Belgia, Kanada, Prancis, Hong Kong, Italia, Rusia, Inggris, dan Yaman, serta tidak didukung untuk copy trading. Untuk futures emas dan perak, MEXC menyediakan leverage hingga 1000x. Pada 500x, pergerakan harga 0,2% yang berlawanan dengan posisi Anda bisa menghapus seluruh posisi.",
     },
     {
       topic: "safety",
       q: "Apakah MEXC teregulasi?",
       a: "MEXC tidak menyebut lisensi apa pun di situsnya sendiri dan menyatakan tidak memiliki lisensi kelas satu maupun izin MiCA. Pihak yang berkontrak dengan pengguna adalah MEXC (Comoros) Ltd, terdaftar di Uni Komoro.",
+    },
+    {
+      topic: "safety",
+      q: "Apa arti perintah otoritas AS FinCEN terhadap MEXC?",
+      a: "Pada 6 November 2026, FinCEN, otoritas pemberantasan kejahatan keuangan di Departemen Keuangan AS, menetapkan MEXC Global sebagai kekhawatiran utama pencucian uang (primary money laundering concern) terkait aliran keuangan gelap Rusia. Lembaga keuangan AS tidak boleh mengirim dana ke MEXC Global maupun menerima dana dari MEXC Global, termasuk kripto. Tanggal mulainya diundur dari 10 Desember 2026 ke 9 Januari 2027. Perintah ini ditujukan kepada lembaga di AS, bukan kepada pelanggan perorangan, tetapi sejak tanggal itu transfer antara MEXC dan bank atau exchange yang diatur di AS bisa ditolak. Pada 7 November 2026, MEXC menyatakan bahwa operasinya berjalan normal, aset pengguna aman, dan peninjauan independen atas pengendalian terkait pencucian uang dan sanksi di MEXC sudah dimulai.",
     },
     {
       topic: "safety",
@@ -228,7 +241,7 @@ export const mexc: ExchangeText = {
     {
       topic: "safety",
       q: "Apakah MEXC memublikasikan bukti cadangan (proof of reserves)?",
-      a: "Ya. Snapshot 9 November 2026 menunjukkan rasio cadangan 122,42% untuk USDT, 109,84% untuk USDC, 317,61% untuk BTC, dan 112,41% untuk ETH. MEXC juga mengelola Guardian Fund senilai US$100 juta.",
+      a: "Ya. Snapshot 9 Desember 2026 menunjukkan rasio cadangan 130% untuk USDT, 134% untuk USDC, 411% untuk BTC, dan 111% untuk ETH. MEXC juga mengelola Guardian Fund sebesar US$100 juta plus 2.000 BTC.",
     },
   ],
 };

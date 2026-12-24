@@ -64,7 +64,7 @@ export const mexc: ExchangeText = {
   ],
   tokenDiscount:
     "Zahlst du die Gebühren mit MX, bekommst du 20 % Rabatt auf Spot- und Futures-Gebühren; bei Futures muss das MX in deinem Futures-Wallet liegen. Der frühere Rabatt von 50 % für das Halten von 500 MX oder mehr ist seit dem 9. Februar 2026 ausgesetzt.",
-  extraFeeMarkets: ["Coin-M-Futures (BTCUSD, ETHUSD)"],
+  extraFeeMarkets: ["Coin-M-Futures (ETHUSD)"],
   sourceLabels: [
     "MEXC: Ablauf der Kontoregistrierung (Web)",
     "MEXC: Ablauf der Kontoregistrierung (App)",
@@ -83,6 +83,12 @@ export const mexc: ExchangeText = {
     "MEXC: Über MEXC",
     "MEXC: Warum MEXC (Handelspaare und Kontrakte)",
     "MEXC: Reservenachweis",
+    "MEXC: Transparenzseite “Transparency Hub” (Guardian Fund)",
+    "MEXC: Gebühren für BTCUSDT-Futures in ausgewählten Regionen (23. November 2026)",
+    "MEXC: Futures-Gebühren in ausgewählten Ländern (23. Oktober 2026)",
+    "MEXC: Stellungnahme zur FinCEN-Anordnung",
+    "Federal Register: FinCEN-Anordnung zu MEXC Global (10. November 2026)",
+    "Federal Register: Neuer Geltungsbeginn der Anordnung, 9. Januar 2027",
   ],
   feeDiscount: "",
   referralCovers: ["Spot", "Futures"],
@@ -99,32 +105,34 @@ export const mexc: ExchangeText = {
   regulation:
     "Auf den eigenen Seiten von MEXC keine Lizenz genannt; MEXC erklärt, keine Lizenz einer erstklassigen Aufsichtsbehörde und keine MiCA-Zulassung zu haben",
   users: "40 Mio.+ Nutzer (laut MEXC)",
-  assets: "1.384 Spot-Paare und 1.152 Futures-Kontrakte (laut MEXC)",
-  maxLeverage: "Bis zu 500x (BTCUSDT- und ETHUSDT-Futures)",
+  assets: "1.224 Spot-Paare und 1.157 Futures-Kontrakte (laut MEXC)",
+  maxLeverage: "Bis zu 500x (BTCUSDT- und ETHUSDT-Futures; Gold und Silber 1000x)",
   feeNote:
-    "Der angegebene Futures-Satz gilt bei MEXC für BTCUSDT und ETHUSDT; über alle Kontrakte hinweg nennt die Gebührenseite eine Spanne von 0 % bis 0,04 % für Maker und 0 % bis 0,1 % für Taker, und einige Paare werden ganz ohne Gebühren gehandelt. MEXC weist darauf hin, dass die Maker-Sätze je nach Plattform-Events oder deiner Region abweichen können.",
+    "Der angegebene Futures-Satz gilt bei MEXC für ETHUSDT. Bei BTCUSDT hängt er von deiner Region ab: Uns zeigte die Gebührenseite 0 % Maker und 0,01 % Taker, in ausgewählten Ländern berechnet MEXC dagegen seit dem 26. Oktober 2026 0,01 % / 0,04 %. Über alle Kontrakte hinweg nennt die Gebührenseite eine Spanne von 0 % bis 0,04 % für Maker und 0 % bis 0,1 % für Taker. Der Spot-Satz gilt für Paare wie BTC/USDT und ETH/USDT; bei vielen anderen Paaren zahlen Taker 0,08 % oder 0,20 %.",
   products: ["USDT-M- und Coin-M-Futures", "Spot", "Copy Trading", "Launchpad", "Earn"],
-  tagline: "Keine Maker-Gebühren und bis zu 500x Hebel",
+  tagline: "Keine Maker-Gebühren und bis zu 500x auf BTC- und ETH-Futures",
   quickAnswer:
     "Der MEXC Empfehlungscode lautet 4E3xM – Groß- und Kleinschreibung beachten. Gib ihn bei der Registrierung in das Feld “Referral Code (Optional)” ein oder nutze den Button auf dieser Seite, der ihn einträgt und das Feld sperrt. Falls du ihn vergessen hast, kannst du bei MEXC innerhalb von 30 Tagen nach der Registrierung selbst einen Werber verknüpfen. Neukunden können Prämien von bis zu 10.000 USDT freischalten, und die Einladungsseite von MEXC zeigt allen, die sich über eine Empfehlung registrieren, einen Extrabonus von bis zu 140 USDT.",
   about: [
-    "MEXC ist seit 2018 am Markt und gibt an, mehr als 40 Millionen Nutzer in über 170 Ländern und Regionen zu bedienen. Die Börse punktet mit Preis und Auswahl: Normale Nutzer zahlen auf Spot und auf die meisten Futures-Kontrakte keine Maker-Gebühr, und MEXC listet 1.384 Spot-Paare und 1.152 Futures-Kontrakte.",
-    "Die Futures-Plattform bietet Kontrakte mit Margin in USDT und in Coins, mit einem Hebel von bis zu 500x auf BTCUSDT und ETHUSDT. Dieses Maximum gibt es nicht überall – MEXC nimmt Australien, Österreich, Belgien, Kanada, Frankreich, Hongkong, Italien, Russland, das Vereinigte Königreich und den Jemen davon aus –, und beim Copy Trading werden 250x und 500x nicht unterstützt. Daneben stehen Copy Trading, ein Launchpad und Earn-Produkte zur Verfügung.",
-    "Vertragspartner ist die MEXC (Comoros) Ltd, eingetragen in der Union der Komoren. MEXC nennt auf den eigenen Seiten keine Lizenz und erklärt selbst, weder eine Lizenz einer erstklassigen Aufsichtsbehörde noch eine MiCA-Zulassung zu besitzen; im eigenen Leitfaden weist MEXC darauf hin, dass die Börse im vorläufigen ESMA-Register nicht konformer Unternehmen geführt wird. MEXC veröffentlicht einen Reservenachweis – der Snapshot vom 9. November 2026 zeigte 122,42 % für USDT, 109,84 % für USDC, 317,61 % für BTC und 112,41 % für ETH – und unterhält einen Guardian Fund über 100 Mio. US-Dollar sowie einen Versicherungsfonds für Futures.",
+    "MEXC ist seit 2018 am Markt und gibt an, mehr als 40 Millionen Nutzer in über 170 Ländern und Regionen zu bedienen. Die Börse punktet mit Preis und Auswahl: Normale Nutzer zahlen auf Spot und auf die meisten Futures-Kontrakte keine Maker-Gebühr (einige Futures-Sätze hängen von der Region ab), und MEXC listet 1.224 Spot-Paare und 1.157 Futures-Kontrakte.",
+    "Die Futures-Plattform bietet Kontrakte mit Margin in USDT und in Coins, mit einem Hebel von bis zu 500x auf BTCUSDT und ETHUSDT und bis zu 1000x auf Gold und Silber. Die 500x gibt es nicht überall – MEXC nimmt Australien, Österreich, Belgien, Kanada, Frankreich, Hongkong, Italien, Russland, das Vereinigte Königreich und den Jemen davon aus –, und beim Copy Trading werden 250x und 500x nicht unterstützt. Daneben stehen Copy Trading, ein Launchpad und Earn-Produkte zur Verfügung.",
+    "Vertragspartner ist die MEXC (Comoros) Ltd, eingetragen in der Union der Komoren. MEXC nennt auf den eigenen Seiten keine Lizenz und erklärt selbst, weder eine Lizenz einer erstklassigen Aufsichtsbehörde noch eine MiCA-Zulassung zu besitzen; im eigenen Leitfaden weist MEXC darauf hin, dass die Börse im vorläufigen ESMA-Register nicht konformer Unternehmen geführt wird. MEXC veröffentlicht einen Reservenachweis – der Snapshot vom 9. Dezember 2026 zeigte 130 % für USDT, 134 % für USDC, 411 % für BTC und 111 % für ETH – und unterhält einen Guardian Fund über 100 Mio. US-Dollar plus 2.000 BTC sowie einen Versicherungsfonds für Futures.",
+    "Mit einer Anordnung vom 6. November 2026 hat FinCEN, die Behörde des US-Finanzministeriums gegen Finanzkriminalität, MEXC Global als “primary money laundering concern” (vorrangiges Geldwäscherisiko) im Zusammenhang mit illegalen russischen Finanzgeschäften eingestuft. Ab dem 9. Januar 2027 dürfen US-Finanzinstitute weder Gelder an MEXC Global senden noch Gelder von dort empfangen. MEXC erklärt, der Betrieb laufe normal, die Vermögenswerte der Nutzer seien sicher und eine unabhängige Überprüfung der eigenen Kontrollen habe begonnen.",
   ],
   highlights: [
     { title: "0 % Maker-Gebühren", text: "Keine Maker-Gebühren auf Spot und auf die meisten Futures-Kontrakte." },
     { title: "Verknüpfung binnen 30 Tagen", text: "Code vergessen? Bei MEXC kannst du noch 30 Tage nach der Registrierung einen Werber verknüpfen." },
-    { title: "Reserven über 100 %", text: "USDT 122 %, BTC 318 %, ETH 112 % beim Snapshot vom 9. November 2026." },
+    { title: "Reserven über 100 %", text: "USDT 130 %, BTC 411 %, ETH 111 % beim Snapshot vom 9. Dezember 2026." },
   ],
   pros: [
-    "Einige der niedrigsten Handelsgebühren der Branche: 0 % Maker, 0,02 % Taker auf BTCUSDT-Futures",
+    "Niedrigste Standardgebühren der sieben Börsen auf dieser Website: 0 % Maker, 0,02 % Taker auf ETHUSDT-Futures",
     "Ein Empfehlungscode lässt sich bis zu 30 Tage nach der Registrierung verknüpfen",
-    "1.384 Spot-Paare und 1.152 Futures-Kontrakte",
-    "Reservenachweis über 100 % und ein Guardian Fund über 100 Mio. US-Dollar",
+    "1.224 Spot-Paare und 1.157 Futures-Kontrakte",
+    "Reservenachweis über 100 % und ein Guardian Fund über 100 Mio. US-Dollar plus 2.000 BTC",
   ],
   cons: [
     "Keine Lizenz einer erstklassigen Aufsichtsbehörde und keine MiCA-Zulassung – nach eigener Aussage von MEXC",
+    "US-Anordnung: Ab dem 9. Januar 2027 dürfen US-Finanzinstitute keine Transfers von oder an MEXC Global abwickeln",
     "Nicht verfügbar in den USA, im Vereinigten Königreich, in Kanada, Frankreich, den Niederlanden, Singapur und Hongkong",
     "Boni sind nicht auszahlbar und verfallen, wenn du vorzeitig Guthaben abziehst",
     "Ein Hebel von 500x ist extrem riskant",
@@ -135,11 +143,11 @@ export const mexc: ExchangeText = {
     "Erfahrene Nutzer, die Offshore-Börsen nicht scheuen",
   ],
   signupTip:
-    "Schließe Primary KYC innerhalb von 7 Tagen nach der Registrierung ab – damit schaltest du den BTCUSDT-Positions-Airdrop über 200 US-Dollar frei – und zieh kein Guthaben aus deinem Futures-Konto ab, solange ein Futures-Bonus noch in Gebrauch ist, sonst verfällt der Bonus.",
+    "Schließe Primary KYC bald nach der Registrierung ab, denn davon hängen die Prämien ab, und zieh kein Guthaben aus deinem Futures-Konto ab, solange ein Futures-Bonus noch in Gebrauch ist, sonst verfällt der Bonus.",
   safety:
-    "MEXC veröffentlicht einen Reservenachweis – 122,42 % für USDT, 109,84 % für USDC, 317,61 % für BTC und 112,41 % für ETH beim Snapshot vom 9. November 2026 – und unterhält einen Guardian Fund über 100 Mio. US-Dollar sowie einen Versicherungsfonds für Futures. MEXC selbst erklärt, keine Lizenz einer erstklassigen Aufsichtsbehörde und keine MiCA-Zulassung zu besitzen. Sichere dein Konto deshalb gut ab und bewahre dort keine langfristigen Ersparnisse auf. Prüfe bei sehr neuen Token Liquidität und Kontraktspezifikationen, bevor du sie mit Hebel handelst.",
+    "MEXC veröffentlicht einen Reservenachweis – 130 % für USDT, 134 % für USDC, 411 % für BTC und 111 % für ETH beim Snapshot vom 9. Dezember 2026 – und unterhält einen Guardian Fund über 100 Mio. US-Dollar plus 2.000 BTC sowie einen Versicherungsfonds für Futures. MEXC selbst erklärt, keine Lizenz einer erstklassigen Aufsichtsbehörde und keine MiCA-Zulassung zu besitzen, und ab dem 9. Januar 2027 untersagt eine US-Anordnung US-Finanzinstituten Transfers mit MEXC Global. Sichere dein Konto deshalb gut ab und bewahre dort keine langfristigen Ersparnisse auf. Prüfe bei sehr neuen Token Liquidität und Kontraktspezifikationen, bevor du sie mit Hebel handelst.",
   restricted:
-    "Die Nutzungsvereinbarung von MEXC (zuletzt aktualisiert am 13. Oktober 2026) untersagt die Nutzung für Personen aus Nordkorea, Kuba, dem Sudan, dem Iran, Festlandchina, Singapur, Malaysia, den USA, dem Vereinigten Königreich, Hongkong, Kasachstan, Russland, den von Russland kontrollierten Gebieten der Ukraine, Belarus, Kanada, Frankreich und den Niederlanden sowie aus sanktionierten Ländern und Ländern auf der schwarzen Liste der FATF.",
+    "Die Nutzungsvereinbarung von MEXC (zuletzt aktualisiert am 9. Dezember 2026) untersagt die Nutzung für Personen aus Nordkorea, Kuba, dem Sudan, dem Iran, Festlandchina, Singapur, Malaysia, den USA, dem Vereinigten Königreich, Hongkong, Kasachstan, Russland, den von Russland kontrollierten Gebieten der Ukraine, Belarus, Kanada, Frankreich und den Niederlanden sowie aus sanktionierten Ländern und Ländern auf der schwarzen Liste der FATF.",
   faqs: [
     {
       topic: "referral",
@@ -184,7 +192,7 @@ export const mexc: ExchangeText = {
     {
       topic: "bonus",
       q: "Welchen Willkommensbonus bietet MEXC?",
-      a: "MEXC bewirbt Neukundenprämien von bis zu 10.000 USDT. Beispiele aus dem Rewards Hub: ein 10-USDT-Gutschein für die Registrierung, ein 10-USDT-Gutschein für den ersten Login in der App, ein BTCUSDT-Positions-Airdrop über 200 US-Dollar, wenn du Primary KYC innerhalb von 7 Tagen abschließt, und ein Futures-Bonus von bis zu 7.620 USDT für kumuliertes Handelsvolumen, wobei die höchste Stufe bei 1.000.000 USDT Volumen liegt.",
+      a: "MEXC bewirbt Neukundenprämien von bis zu 10.000 USDT. Beispiele aus dem Rewards Hub: ein 10-USDT-Gutschein für die Registrierung, ein 10-USDT-Gutschein für den ersten Login in der App und ein Futures-Bonus von bis zu 7.620 USDT für kumuliertes Handelsvolumen, wobei die höchste Stufe bei 1.000.000 USDT Volumen liegt.",
     },
     {
       topic: "bonus",
@@ -204,7 +212,7 @@ export const mexc: ExchangeText = {
     {
       topic: "fees",
       q: "Wie hoch sind die Futures-Gebühren bei MEXC?",
-      a: "Auf BTCUSDT und ETHUSDT zahlen normale Nutzer 0 % Maker- und 0,02 % Taker-Gebühr. Über alle Kontrakte hinweg nennt die Gebührenseite von MEXC eine Spanne von 0 % bis 0,04 % für Maker und 0 % bis 0,1 % für Taker, und einige Paare sind gebührenfrei.",
+      a: "Auf ETHUSDT zahlen normale Nutzer 0 % Maker- und 0,02 % Taker-Gebühr. Bei BTCUSDT hängt der Satz von deiner Region ab: Am 24. Dezember 2026 zeigte uns die Gebührenseite 0 % Maker und 0,01 % Taker, in ausgewählten Ländern, die MEXC nicht nennt, sind es dagegen 0,01 % / 0,04 %. Über alle Kontrakte hinweg nennt die Gebührenseite von MEXC eine Spanne von 0 % bis 0,04 % für Maker und 0 % bis 0,1 % für Taker, und einige Paare sind gebührenfrei.",
     },
     {
       topic: "fees",
@@ -214,12 +222,17 @@ export const mexc: ExchangeText = {
     {
       topic: "fees",
       q: "Bietet MEXC wirklich 500x Hebel?",
-      a: "Ja, auf BTCUSDT- und ETHUSDT-Futures. In Australien, Österreich, Belgien, Kanada, Frankreich, Hongkong, Italien, Russland, im Vereinigten Königreich und im Jemen wird er nicht angeboten, und Copy Trading unterstützt ihn nicht. Bei 500x kann eine Bewegung von 0,2 % gegen dich die Position auslöschen.",
+      a: "Ja, auf BTCUSDT- und ETHUSDT-Futures. In Australien, Österreich, Belgien, Kanada, Frankreich, Hongkong, Italien, Russland, im Vereinigten Königreich und im Jemen wird er nicht angeboten, und Copy Trading unterstützt ihn nicht. Auf Gold- und Silber-Futures geht MEXC bis 1000x. Bei 500x kann eine Bewegung von 0,2 % gegen dich die Position auslöschen.",
     },
     {
       topic: "safety",
       q: "Ist MEXC reguliert?",
       a: "MEXC nennt auf den eigenen Seiten keine Lizenz und erklärt, keine Lizenz einer erstklassigen Aufsichtsbehörde und keine MiCA-Zulassung zu haben. Vertragspartner ist die MEXC (Comoros) Ltd, eingetragen in der Union der Komoren.",
+    },
+    {
+      topic: "safety",
+      q: "Was bedeutet die US-Anordnung von FinCEN gegen MEXC?",
+      a: "Am 6. November 2026 hat FinCEN, die Behörde des US-Finanzministeriums gegen Finanzkriminalität, MEXC Global als “primary money laundering concern” (vorrangiges Geldwäscherisiko) im Zusammenhang mit illegalen russischen Finanzgeschäften eingestuft. US-Finanzinstitute dürfen weder Gelder an MEXC Global senden noch Gelder von dort empfangen, Kryptowährungen eingeschlossen. Der Beginn wurde vom 10. Dezember 2026 auf den 9. Januar 2027 verschoben. Die Anordnung richtet sich an US-Institute, nicht an einzelne Kunden; Transfers zwischen MEXC und in den USA regulierten Banken oder Börsen können ab dann aber abgelehnt werden. MEXC erklärte am 7. November 2026, der Betrieb laufe normal, die Vermögenswerte der Nutzer seien sicher und eine unabhängige Überprüfung der eigenen Kontrollen zu Geldwäsche und Sanktionen habe begonnen.",
     },
     {
       topic: "safety",
@@ -229,7 +242,7 @@ export const mexc: ExchangeText = {
     {
       topic: "safety",
       q: "Veröffentlicht MEXC einen Reservenachweis (Proof of Reserves)?",
-      a: "Ja. Der Snapshot vom 9. November 2026 zeigte Reservequoten von 122,42 % für USDT, 109,84 % für USDC, 317,61 % für BTC und 112,41 % für ETH. Außerdem unterhält MEXC einen Guardian Fund über 100 Mio. US-Dollar.",
+      a: "Ja. Der Snapshot vom 9. Dezember 2026 zeigte Reservequoten von 130 % für USDT, 134 % für USDC, 411 % für BTC und 111 % für ETH. Außerdem unterhält MEXC einen Guardian Fund über 100 Mio. US-Dollar plus 2.000 BTC.",
     },
   ],
 };

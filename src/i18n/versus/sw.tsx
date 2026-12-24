@@ -238,7 +238,7 @@ function buildVersusFaqs(a: Exchange, b: Exchange, s: ScoreSummary, differing: C
 
 /* ------------------------------ comparison hub ------------------------------ */
 
-const hubAnswer = ({ lowF, hi, oi, mica }: HubFacts) =>
+const hubAnswer = ({ lowF, hi, oi, micaUsable: mica }: HubFacts) =>
   `${names(lowF)} ${verb(lowF, "ina", "zina")} ada za kawaida za futures zilizo chini zaidi (${feePair(lowF[0].futuresFees)} maker / taker), ${names(hi)} ${verb(hi, "ina", "zina")} leverage ya juu zaidi (${leverageOf(hi[0])}x) na ${names(oi)} ${verb(oi, "ina", "zina")} open interest (jumla ya mikataba iliyo wazi) kubwa zaidi kwenye derivatives (${formatBn(oi[0].market.openInterestBn)}). ${names(mica)} ${verb(mica, "inataja", "zinataja")} jukwaa lililoidhinishwa chini ya MiCA kwa wakazi wa Eneo la Kiuchumi la Ulaya (EEA). Jukwaa lipi linakufaa zaidi hutegemea majukwaa mawili unayoamua kati yake – chagua jozi hiyo hapa chini.`;
 
 function hubFaqs({ all, ranked, lowF, lowS, hi, mica, date, marketDate }: HubFacts): Faq[] {

@@ -20,7 +20,7 @@ export const bitget: ExchangeText = {
     ],
   },
   signup: {
-    methods: ["e-posta adresi", "cep telefonu numarası", "Google", "Telegram", "kripto cüzdan"],
+    methods: ["e-posta adresi", "cep telefonu numarası", "Google", "Apple", "Telegram", "kripto cüzdan"],
     steps: [
       {
         title: "Bitget kayıt sayfasını aç",
@@ -28,7 +28,7 @@ export const bitget: ExchangeText = {
       },
       {
         title: "E-posta adresini veya cep telefonu numaranı gir",
-        text: "Bitget'in kayıt rehberinde Google, Telegram veya cüzdanla kayıt seçeneği de yer alıyor.",
+        text: "Kayıt sayfasında Google, Apple, Telegram veya cüzdanla kayıt seçeneği de var.",
       },
       {
         title: "Referans kodunu kontrol et ve şartları kabul et",
@@ -74,11 +74,13 @@ export const bitget: ExchangeText = {
     "Bitget: İşlem komisyonlarını BGB ile ödeme",
     "Bitget: Kimlik doğrulama (KYC)",
     "Bitget: Para çekme limitleri",
-    "Bitget: Kullanım Koşulları (yasaklı ülkeler)",
+    "Bitget: Kullanım Koşulları",
+    "Bitget: Yasaklı yargı bölgeleri (Prohibited Jurisdictions)",
     "Bitget: Hakkımızda",
     "Bitget: Düzenleyici lisanslar",
     "Bitget: Rezerv kanıtı (Proof of Reserves)",
     "Bitget: Koruma Fonu (Protection Fund)",
+    "Bitget: 24 Eylül 2026 tarihli güvenlik olayı",
     "Bitget: Takipçiler için kopya işlem",
   ],
   feeDiscount: "",
@@ -93,34 +95,35 @@ export const bitget: ExchangeText = {
   benefitNote:
     "6.200 USDT bir üst sınırdır: 200 USDT vadeli işlem pozisyon artırma kuponu olarak verilir, geri kalanı ise yalnızca ulaştığın en yüksek kademenin ödendiği bir para yatırma ve işlem görevinden gelir; yani en büyük ödül için 100.000 USDT net para yatırma ve 80 milyon USDT vadeli işlem hacmi gerekir. Şartların yedi gün içinde karşılanması gerekir; vadeli işlemlerde yalnızca taker emirleri sayılır, kopya, API ve bot işlemleri hariç tutulur. Ödüller manuel olarak talep edilir ve işlem bonusları nakit olarak çekilemez. Referans ödülleri, davet edenin Bitget kampanyasına kayıtlı olmasına bağlıdır ve affiliate hesaplarına ya da bu hesaplar üzerinden ödenmez.",
   headquarters: "Bitget belirtmiyor (Kullanım Koşulları'nda adı geçen işletmeci: BTG Technology Holdings Limited)",
-  regulation: "Avustralya (AUSTRAC), El Salvador (BSP, DASP), Arjantin (VASP), Güney Afrika, Meksika, Mauritius ve Gürcistan'da kayıt veya lisanslar",
+  regulation: "Avustralya (AUSTRAC), El Salvador (BSP, DASP), Arjantin (VASP), Güney Afrika, Meksika, Mauritius ve Gürcistan'da kayıt veya lisanslar; yetki alındı ama henüz açılmadı: AB (MiCAR, Avusturya FMA) ve Dubai (VARA)",
   users: "150 milyon kayıtlı kullanıcı (Bitget'e göre)",
   assets: "600+ Spot işlem çifti, 200+ vadeli işlem çifti",
   maxLeverage: "150x'e kadar (BTC ve ETH vadeli işlemleri)",
   feeNote: "VIP seviyesi yükseldikçe komisyon düşer.",
   products: ["USDT-M, Coin-M ve USDC-M vadeli işlemler", "Spot", "Marjin", "Kopya işlem", "Trading botları", "Tokenize hisseler ve CFD'ler", "Earn", "Bitget Wallet"],
-  tagline: "Kripto kopya işlemin adresi",
+  tagline: "50 USDT'den başlayan kripto kopya işlem",
   quickAnswer:
     "Bitget referans kodu: JZVEV1M3. Kayıt olurken kodu “Referral code” alanına gir – bu sayfadaki düğme alanı senin yerine doldurur ve kilitler. Kodun kayıt sırasında girilmesi şart: Bitget Yardım Merkezi'ne göre kodlar sonradan eklenemez veya değiştirilemez, tek istisna destek talebi. Yeni kullanıcılar 6.200 USDT'ye kadar hoş geldin paketi alabilir; ilk adım, üç gün check-in yapınca verilen 200 USDT'lik vadeli işlem kuponu.",
   about: [
     "2018'de kurulan Bitget, 150 milyon kayıtlı kullanıcıya ve günlük 20 milyar USDT'yi aşan işlem hacmine ulaştığını açıklıyor. Adını kopya işlemle (copy trading) duyuran borsa, kendini en büyük kripto kopya işlem platformu olarak tanımlıyor: Takipçiler bir lider trader seçer, 50 USDT'den başlayan bir tutar belirler ve Bitget o trader'ın pozisyonlarını otomatik olarak kopyalar; lider trader ise takipçinin kârından pay alır.",
     "Platformda 600'den fazla Spot işlem çifti ve 200'ü aşkın vadeli işlem çifti listeleniyor; kaldıraç BTC ve ETH'de 150x'e, marjin işlemlerde 10x'e kadar çıkıyor. Standart kullanıcılar Spot'ta %0,1 – BGB ile %0,08 – öder; USDT-M, Coin-M ve USDC-M vadeli işlemlerde ise maker %0,02 / taker %0,06 komisyon uygulanır. Trading botları, Earn ürünleri, tokenize hisseler, CFD'ler ve kendi kendine saklamalı (self-custody) Bitget Wallet yelpazeyi tamamlıyor.",
-    "Bitget her ay Merkle ağacı tabanlı bir rezerv kanıtı yayımlıyor; 12 Kasım 2026 tarihli anlık görüntü toplam rezerv oranını %124 olarak gösterdi: BTC için %127, USDT için %114 ve ETH için %103. Koruma Fonu'nun (Protection Fund) değeri 274 milyon ABD doları; fon, kullanıcının kusurundan kaynaklanmayan ve tüm platformu etkileyen olaylardaki kayıpları karşılamak için tutuluyor. Bitget; Avustralya, El Salvador, Arjantin, Güney Afrika, Meksika, Mauritius ve Gürcistan'daki kayıt ve lisanslarını listeliyor, Kullanım Koşulları ise aralarında ABD, Kanada, Almanya, Fransa ve Avusturya'nın da bulunduğu uzun bir ülke listesini kapsam dışı bırakıyor.",
+    "Bitget her ay Merkle ağacı tabanlı bir rezerv kanıtı yayımlıyor; 14 Aralık 2026 tarihli anlık görüntü toplam rezerv oranını %128 olarak gösterdi: BTC için %118, USDT için %107 ve ETH için %138. 24 Eylül 2026'da saldırganlar borsanın sıcak ve ılık (warm) cüzdanlarından yaklaşık 388 milyon ABD doları çaldı; Bitget, kaybı Koruma Fonu'nun (Protection Fund) karşıladığını söylüyor. Para çekme işlemlerinin tamamı 2 Ekim'e kadar yeniden açıldı. Fonun güncel değeri 348 milyon ABD doları. Bitget; Avustralya, El Salvador, Arjantin, Güney Afrika, Meksika, Mauritius ve Gürcistan'daki kayıt ve lisanslarını listeliyor. Yasaklı yargı bölgeleri listesi AB ve AEA'nın tamamının yanı sıra ABD, Kanada ve Japonya'yı da kapsıyor; Bitget EU GmbH Aralık 2026'da MiCAR kapsamında yetki aldı, ancak hizmetleri henüz başlamadı.",
   ],
   highlights: [
-    { title: "Kopya işlemde lider", text: "Lider trader'ları 50 USDT'den itibaren takip et ve pozisyonlarını otomatik olarak kopyala." },
-    { title: "274 milyon ABD dolarlık Koruma Fonu", text: "Platform genelindeki olaylardan doğan kayıplar için ayrılmış özel bir fon." },
-    { title: "Rezerv oranı %124", text: "Aylık Merkle ağacı rezerv kanıtı, son anlık görüntü 12 Kasım 2026." },
+    { title: "Kopya işlem üzerine kurulu", text: "Lider trader'ları 50 USDT'den itibaren takip et ve pozisyonlarını otomatik olarak kopyala." },
+    { title: "348 milyon ABD dolarlık Koruma Fonu", text: "Platform genelindeki olaylardan doğan kayıplar için – Eylül 2026'daki hack saldırısından sonra kullanıldı." },
+    { title: "Rezerv oranı %128", text: "Aylık Merkle ağacı rezerv kanıtı, son anlık görüntü 14 Aralık 2026." },
   ],
   pros: [
     "50 USDT'den başlayan vadeli işlem ve Spot kopya işlemi",
-    "%124 oranında aylık rezerv kanıtı ve 274 milyon ABD dolarlık Koruma Fonu",
+    "%128 oranında aylık rezerv kanıtı ve 348 milyon ABD dolarlık Koruma Fonu",
     "Maker %0,02 / taker %0,06 standart vadeli işlem komisyonu ve BGB ile Spot komisyonlarında %20 indirim",
     "Referans bağlantısı kodu otomatik doldurup kilitler, bu yüzden yanlış yazılamaz",
   ],
   cons: [
     "Referans kodu kayıttan sonra eklenemez – tek istisna bir destek talebi açmak",
-    "ABD, Kanada, Almanya, Fransa, Avusturya, Japonya ve Singapur'da kullanılamıyor",
+    "AB ve AEA'da, ABD, Kanada, Japonya, Singapur, Hong Kong ve Birleşik Arap Emirlikleri'nde kullanılamıyor",
+    "Eylül 2026'da saldırganlar Bitget cüzdanlarından yaklaşık 388 milyon ABD doları çaldı ve para çekme işlemleri birkaç gün kapalı kaldı",
     "En yüksek hoş geldin ödülü çok büyük bir para yatırma ve işlem hacmi gerektiriyor",
     "Kopya işlem yanıltıcı bir güvenlik hissi yaratabilir – geçmiş sonuçlar gelecekteki getirilerin garantisi değildir",
   ],
@@ -132,9 +135,9 @@ export const bitget: ExchangeText = {
   signupTip:
     "Kayıt olur olmaz kimliğini doğrula – Bitget doğrulama olmadan para yatırmaya, işlem yapmaya ve para çekmeye izin vermiyor – ve 200 USDT'lik vadeli işlem pozisyon artırma kuponunu almak için üç gün check-in yap.",
   safety:
-    "Bitget her ay Merkle ağacı tabanlı bir rezerv kanıtı yayımlıyor – 12 Kasım 2026 anlık görüntüsünde toplam %124 – ve değeri 274 milyon ABD doları olan bir Koruma Fonu tutuyor; fona yapılan talepleri Bitget değerlendiriyor. Kayıt olurken iki faktörlü kimlik doğrulamayı etkinleştir. Kopya işlem sonuçları geçmiş performansı gösterir ve gelecekteki getirileri garanti etmez.",
+    "Bitget her ay Merkle ağacı tabanlı bir rezerv kanıtı yayımlıyor – 14 Aralık 2026 anlık görüntüsünde toplam %128 – ve değeri 348 milyon ABD doları olan bir Koruma Fonu tutuyor; fona yapılan talepleri Bitget değerlendiriyor. 24 Eylül 2026'da saldırganlar sıcak ve ılık (warm) cüzdanlardan yaklaşık 388 milyon ABD doları çaldı. Bitget'e göre özel anahtarlar ve soğuk cüzdanlar etkilenmedi, kaybı fon karşılıyor ve para çekme işlemleri 28 Eylül ile 2 Ekim arasında kademeli olarak yeniden açıldı. Kayıt olurken iki faktörlü kimlik doğrulamayı etkinleştir. Kopya işlem sonuçları geçmiş performansı gösterir ve gelecekteki getirileri garanti etmez.",
   restricted:
-    "Bitget'in Kullanım Koşulları (son güncelleme: 4 Kasım 2026) yasaklı ülkeler arasında diğerlerinin yanı sıra şunları sayıyor: Avusturya, Belarus, Kanada, Küba, Fransa, Almanya, Hong Kong, İran, Japonya, Kazakistan, Malezya, Kuzey Kore, Rusya, Singapur, Sudan, Tayland, Birleşik Arap Emirlikleri ve toprakları dahil ABD. Bitget'in doğrulama sayfası bunlara ek olarak Hindistan, İtalya ve İspanya'yı da sayıyor. Kısıtlamayı aşmak için VPN kullanmak yasaktır.",
+    "Bitget'in yasaklı yargı bölgeleri listesinde (son güncelleme: 18 Aralık 2026) AB ve AEA ülkelerinin tamamı, bunların dışında da diğerlerinin yanı sıra şunlar yer alıyor: Belarus, Kanada, Küba, Hong Kong, İran, Japonya, Kazakistan, Malezya, Kuzey Kore, Rusya, Singapur, Sudan, Tayland, Birleşik Arap Emirlikleri ve toprakları dahil ABD. Bitget'in doğrulama sayfası bunlara ek olarak Hindistan'ı da sayıyor. Kısıtlamayı aşmak için VPN kullanmak yasaktır.",
   faqs: [
     {
       topic: "referral",
@@ -169,7 +172,7 @@ export const bitget: ExchangeText = {
     {
       topic: "signup",
       q: "Bitget'e Google veya Telegram ile kayıt olabilir miyim?",
-      a: "Evet. Bitget'in kayıt rehberine göre e-posta adresi veya cep telefonu numarasının yanı sıra doğrudan Google, Telegram ya da bir cüzdanla da kayıt olabilirsin.",
+      a: "Evet. Kayıt sayfasında e-posta adresi ve cep telefonu numarasının yanı sıra Google, Apple, Telegram ve cüzdan seçenekleri de var.",
     },
     {
       topic: "signup",
@@ -214,17 +217,22 @@ export const bitget: ExchangeText = {
     {
       topic: "safety",
       q: "Bitget Koruma Fonu (Protection Fund) nedir?",
-      a: "Bitget'in, kullanıcının kendi eyleminden kaynaklanmayan, platform genelindeki olaylarda oluşan kullanıcı kayıplarını karşılamak için tuttuğu fon. Bitget, 4.204,71 BTC olarak tutulan fonun değerini 274 milyon ABD doları olarak açıklıyor ve talepleri kendisi değerlendiriyor.",
+      a: "Bitget'in, kullanıcının kendi eyleminden kaynaklanmayan, platform genelindeki olaylarda oluşan kullanıcı kayıplarını karşılamak için tuttuğu fon. Bitget, 4.204,71 BTC ve 150 milyon USDGO olarak tutulan fonun değerini 348 milyon ABD doları olarak açıklıyor ve talepleri kendisi değerlendiriyor. Bitget'e göre fon, 24 Eylül 2026'daki hack saldırısının yol açtığı yaklaşık 388 milyon ABD dolarlık kaybı karşılıyor ve o tarihten sonra yeniden takviye edildi.",
     },
     {
       topic: "safety",
       q: "Bitget ABD'de veya Almanya'da kullanılabilir mi?",
-      a: "Hayır. ABD, Almanya, Fransa, Avusturya, Kanada, Japonya ve Singapur'un hepsi Bitget Kullanım Koşulları'ndaki yasaklı ülkeler listesinde yer alıyor.",
+      a: "Hayır. ABD de Almanya da Bitget'in yasaklı yargı bölgeleri listesinde; diğer bütün AB ve AEA ülkeleri de öyle. Bitget EU GmbH Aralık 2026'da MiCAR kapsamında yetki aldı, ancak hizmetleri henüz başlamadı.",
     },
     {
       topic: "safety",
       q: "Bitget rezerv kanıtı yayımlıyor mu?",
-      a: "Evet, her ay Merkle ağacı kanıtı olarak. 12 Kasım 2026 tarihli anlık görüntü toplam rezerv oranını %124 olarak gösterdi: BTC için %127, USDT için %114 ve ETH için %103.",
+      a: "Evet, her ay Merkle ağacı kanıtı olarak. 14 Aralık 2026 tarihli anlık görüntü toplam rezerv oranını %128 olarak gösterdi: BTC için %118, USDT için %107 ve ETH için %138.",
+    },
+    {
+      topic: "safety",
+      q: "Bitget hacklendi mi?",
+      a: "Evet. 24 Eylül 2026'da saldırganlar, üçüncü taraf bir güvenlik ürünündeki açıktan yararlanarak Bitget'in sıcak ve ılık (warm) cüzdanlarından yaklaşık 388 milyon ABD doları çıkardı. Bitget para çekme işlemlerini aynı gün durdurdu ve kademeli olarak yeniden açtı: 28 Eylül'de BTC, 29 Eylül'de ETH, 30 Eylül'de USDT, 2 Ekim'de ise diğer tüm coinler. Bitget'e göre soğuk cüzdanlar ve özel anahtarlar etkilenmedi, hesap bakiyeleri de değişmedi. Mandiant ve SlowMist inceleme raporları yayımladı.",
     },
   ],
 };

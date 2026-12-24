@@ -271,7 +271,7 @@ function buildVersusFaqs(a: Exchange, b: Exchange, s: ScoreSummary, differing: C
 
 /* ------------------------------ comparison hub ------------------------------ */
 
-const hubAnswer = ({ lowF, hi, oi, mica }: HubFacts) =>
+const hubAnswer = ({ lowF, hi, oi, micaUsable: mica }: HubFacts) =>
   `${names(lowF)} ang may pinakamababang standard futures fees (${feePair(lowF[0].futuresFees)} maker / taker), ${names(hi)} ang may pinakamataas na leverage (${leverageOf(hi[0])}x) at ${names(oi)} ang may pinakamalaking open interest sa derivatives (${formatBn(oi[0].market.openInterestBn)}). ${names(mica)} ang may binabanggit na platform na awtorisado sa ilalim ng MiCA para sa mga residente ng EEA (European Economic Area). Nakadepende sa pares na pinagpipilian mo kung aling exchange ang mas bagay sa iyo – piliin ito sa ibaba.`;
 
 function hubFaqs({ all, ranked, lowF, lowS, hi, mica, date, marketDate }: HubFacts): Faq[] {

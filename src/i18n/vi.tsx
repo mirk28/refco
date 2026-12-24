@@ -61,7 +61,7 @@ export const vi: Dictionary = {
     homeLabel: `${site.name} – trang chủ ${site.domain}`,
     language: "Ngôn ngữ",
     footerAbout:
-      "Mã giới thiệu đã kiểm chứng cho những sàn giao dịch tiền mã hóa lớn nhất – thưởng chào mừng và hoàn phí giao dịch cho Spot và Futures. Thông tin rõ ràng từ nguồn chính thức.",
+      "Mã giới thiệu đã kiểm chứng cho Binance, OKX, Bybit, Bitget, Gate, KuCoin và MEXC – thưởng chào mừng và hoàn phí giao dịch cho Spot và Futures. Thông tin rõ ràng từ nguồn chính thức.",
     referralCodes: "Mã giới thiệu",
     referralCodeOf: (name) => `Mã giới thiệu ${name}`,
     alternatives: "Sàn thay thế",
@@ -165,9 +165,9 @@ export const vi: Dictionary = {
     ),
     lead: (
       <>
-        Nhận thưởng chào mừng và hoàn phí giao dịch trên những sàn giao dịch tiền mã hóa lớn nhất thế giới – chỉ cần một mã giới thiệu (còn gọi là mã
-        mời hoặc ID giới thiệu) cho cả giao dịch giao ngay (Spot) <em>và</em> hợp đồng tương lai (Futures). Kèm theo đó là thông tin bạn cần để chọn sàn:
-        phí, đòn bẩy, giấy phép, cùng ưu điểm và nhược điểm được nêu thẳng thắn.
+        Nhận thưởng chào mừng và hoàn phí giao dịch trên Binance, OKX, Bybit, Bitget, Gate, KuCoin và MEXC – chỉ cần một mã giới thiệu (còn gọi là mã mời
+        hoặc ID giới thiệu) cho cả giao dịch giao ngay (Spot) <em>và</em> hợp đồng tương lai (Futures). Kèm theo đó là thông tin bạn cần để chọn sàn: phí,
+        đòn bẩy, giấy phép, cùng ưu điểm và nhược điểm được nêu thẳng thắn.
       </>
     ),
     browse: "Xem mã giới thiệu",
@@ -176,7 +176,7 @@ export const vi: Dictionary = {
     featured: "Sàn nổi bật",
     ticketName: (name) => `Mã giới thiệu ${name}`,
     ticketTag: "SPOT + FUTURES",
-    stats: ["Sàn Spot & Futures hàng đầu", "Tổng hợp đồng mở", "Thị trường phái sinh được thống kê", "Phí maker thấp nhất (MEXC)"],
+    stats: ["Sàn Spot & Futures", "Tổng hợp đồng mở", "Thị trường phái sinh được thống kê", "Phí maker thấp nhất (MEXC)"],
     marketData: (date) => `Dữ liệu thị trường: bảng xếp hạng phái sinh của CoinMarketCap, số liệu ngày ${date}.`,
 
     benefitsEyebrow: "Lợi ích của bạn",
@@ -244,11 +244,11 @@ export const vi: Dictionary = {
         slug: "okx",
         why: "0,02% / 0,05% cho Futures, 0,03% cho quyền chọn và bằng chứng dự trữ (Proof of Reserves) hằng tháng.",
       },
-      { label: "Giao dịch Futures trên di động", slug: "bybit", why: "Bộ máy khớp lệnh nhanh và một trong những ứng dụng giao dịch tốt nhất." },
-      { label: "Copy trading", slug: "bitget", why: "Tự động sao chép lệnh của nhà giao dịch Futures giàu kinh nghiệm." },
-      { label: "Nhiều altcoin nhất", slug: "gate", why: "5.400+ tài sản số và Futures cho cả token ngách." },
-      { label: "Bot giao dịch", slug: "kucoin", why: "Bot giao dịch miễn phí cho Spot và Futures." },
-      { label: "Phí thấp nhất", slug: "mexc", why: "Phí maker 0% cho Spot và phần lớn hợp đồng Futures." },
+      { label: "Hợp đồng vĩnh cửu, nghịch đảo và quyền chọn", slug: "bybit", why: "Cả ba loại hợp đồng, cùng với Spot, trong một tài khoản giao dịch hợp nhất." },
+      { label: "Copy trading", slug: "bitget", why: "Tự động sao chép lệnh của nhà giao dịch Futures giàu kinh nghiệm – không nhận người cư trú tại EU." },
+      { label: "Danh mục altcoin rộng", slug: "gate", why: "Hơn 5.500 tài sản niêm yết theo số liệu của chính Gate, cùng Futures altcoin." },
+      { label: "Bot giao dịch", slug: "kucoin", why: "Bot giao dịch miễn phí cho Spot và Futures – không dùng được tại EU." },
+      { label: "Phí tiêu chuẩn thấp nhất", slug: "mexc", why: "Phí maker 0% cho Spot và phần lớn hợp đồng Futures – mức phí thấp nhất trong bảy sàn." },
     ],
 
     howEyebrow: "Cách hoạt động",
@@ -285,7 +285,7 @@ export const vi: Dictionary = {
       },
       {
         q: "Dùng mã giới thiệu có lợi ích gì?",
-        a: "Người dùng mới đăng ký qua mã giới thiệu được tham gia ưu đãi chào mừng của sàn – ví dụ phần thưởng giới thiệu lên đến 250 USDT trên Bybit hoặc phần thưởng người dùng mới lên đến 10.000 USDT trên MEXC – và, nếu người giới thiệu chia sẻ hoa hồng, được hoàn lại một phần phí giao dịch, chẳng hạn 10% trong một năm trên Gate. Bạn không tốn thêm chi phí nào.",
+        a: "Người dùng mới đăng ký qua mã giới thiệu được tham gia ưu đãi chào mừng của sàn – ví dụ phần thưởng giới thiệu lên đến 250 USDT trên Bybit hoặc phần thưởng người dùng mới lên đến 10.000 USDT trên MEXC – và, nếu người giới thiệu chia sẻ hoa hồng, được hoàn lại một phần phí giao dịch, như trên Gate trong một năm. Bạn không tốn thêm chi phí nào.",
       },
       {
         q: "Một mã giới thiệu có dùng được cho cả giao dịch Spot và Futures không?",
@@ -301,15 +301,15 @@ export const vi: Dictionary = {
       },
       {
         q: "Sàn giao dịch tiền mã hóa nào có phí Futures thấp nhất?",
-        a: `Ở lần kiểm tra gần nhất (ngày ${reviewed}), MEXC có phí Futures tiêu chuẩn thấp nhất: phí maker 0% và taker 0,02% cho BTCUSDT. Binance, OKX và Gate thu 0,02% maker / 0,05% taker ở mức phí tiêu chuẩn, Bybit 0,02% / 0,055%, còn Bitget và KuCoin 0,02% / 0,06%.`,
+        a: `Ở lần kiểm tra gần nhất (ngày ${reviewed}), MEXC có phí Futures tiêu chuẩn thấp nhất: phí maker 0% và taker 0,02% cho ETHUSDT; với BTCUSDT, mức phí của sàn tùy khu vực. Binance, OKX và Gate thu 0,02% maker / 0,05% taker ở mức phí tiêu chuẩn, Bybit 0,02% / 0,055%, còn Bitget và KuCoin 0,02% / 0,06%.`,
       },
       {
         q: "Sàn nào tốt nhất để giao dịch phái sinh tiền mã hóa?",
-        a: "Tùy vào việc bạn giao dịch gì. Binance có thị trường phái sinh lớn nhất xét theo hợp đồng mở, OKX kết hợp phí Futures thấp với quyền chọn, Bybit hướng đến giao dịch hợp đồng tương lai vĩnh cửu tốc độ cao, Bitget mạnh về copy trading, Gate về Futures altcoin, KuCoin về bot và MEXC về mức phí thấp nhất.",
+        a: "Tùy vào việc bạn giao dịch gì. Binance có thị trường phái sinh lớn nhất xét theo hợp đồng mở, OKX kết hợp phí Futures thấp với quyền chọn, Bybit có hợp đồng vĩnh cửu, hợp đồng nghịch đảo và quyền chọn trong một tài khoản hợp nhất, Bitget lấy copy trading làm trọng tâm, Gate có Futures trên nhiều altcoin, KuCoin có bot giao dịch miễn phí, còn MEXC có mức phí tiêu chuẩn thấp nhất trong bảy sàn.",
       },
       {
         q: "Các sàn này có dùng được ở Mỹ không?",
-        a: "Phần lớn là không. Binance, Bybit, Bitget, Gate, KuCoin và MEXC xếp Mỹ vào nhóm quốc gia bị hạn chế hoặc bị cấm, còn OKX hạn chế một số khu vực pháp lý tại Mỹ. Phạm vi phục vụ tại Vương quốc Anh, Canada và EU cũng khác nhau – trang của từng sàn liệt kê quốc gia bị hạn chế theo điều khoản của chính sàn đó.",
+        a: "Phần lớn là không. Binance, Bybit, Bitget, Gate, KuCoin và MEXC xếp Mỹ vào nhóm quốc gia bị hạn chế hoặc bị cấm, còn OKX hạn chế một số khu vực pháp lý tại Mỹ. Phạm vi phục vụ tại Vương quốc Anh và Canada cũng khác nhau. Tại EU, Bitget không nhận người cư trú, còn với KuCoin, luật EU cấm giao dịch từ ngày 18 tháng 12 năm 2026. Trang của từng sàn liệt kê quốc gia bị hạn chế theo điều khoản của chính sàn đó.",
       },
       {
         q: "Thông tin trên trang được cập nhật bao lâu một lần?",

@@ -286,7 +286,7 @@ function buildVersusFaqs(a: Exchange, b: Exchange, s: ScoreSummary, differing: C
 
 /* ------------------------------ comparison hub ------------------------------ */
 
-const hubAnswer = ({ lowF, hi, oi, mica }: HubFacts) => {
+const hubAnswer = ({ lowF, hi, oi, micaUsable: mica }: HubFacts) => {
   const first = firstMentions();
   const lowest = first(lowF);
   const highest = first(hi);

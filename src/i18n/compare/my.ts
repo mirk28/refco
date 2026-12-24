@@ -44,6 +44,7 @@ import {
   spotPair,
   spotRivals,
   withFeature,
+  hasUsableMica,
   withMica,
 } from "@/lib/compare";
 import { formatBn as formatBnIn, prettyDate as prettyDateIn } from "@/lib/seo";
@@ -225,7 +226,7 @@ function advantages(a: Exchange, x: Exchange): string[] {
   if (notFound.length)
     out.push(`${joinList(notFound.map((f) => f.noun))} ရှိသည်၊ ${x.name} ၏ ကိုယ်ပိုင် ဝက်ဘ်ဆိုက်တွင်မူ ထိုကဲ့သို့သော ထုတ်ကုန်ကို ကျွန်ုပ်တို့ မတွေ့ခဲ့ရ`);
 
-  if (altInfo(a).mica && !altInfo(x).mica) out.push(`ဥရောပ စီးပွားရေးဒေသ (EEA) အတွက် MiCA ခွင့်ပြုချက်ရ ပလက်ဖောင်း ရှိသည် (${bare(altInfo(a).mica)})`);
+  if (hasUsableMica(a) && !hasUsableMica(x)) out.push(`ဥရောပ စီးပွားရေးဒေသ (EEA) အတွက် MiCA ခွင့်ပြုချက်ရ ပလက်ဖောင်း ရှိသည် (${bare(altInfo(a).mica)})`);
 
   const ca = altInfo(a).countries;
   const cx = altInfo(x).countries;

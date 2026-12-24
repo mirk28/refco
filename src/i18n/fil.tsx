@@ -51,7 +51,7 @@ export const fil: Dictionary = {
     homeLabel: `${site.name} – home page ng ${site.domain}`,
     language: "Wika",
     footerAbout:
-      "Mga verified na referral code para sa pinakamalalaking crypto exchange – welcome bonus at fee rebate para sa spot at futures. Malinaw na datos mula sa mga opisyal na sanggunian.",
+      "Mga verified na referral code para sa Binance, OKX, Bybit, Bitget, Gate, KuCoin at MEXC – welcome bonus at fee rebate para sa spot at futures. Malinaw na datos mula sa mga opisyal na sanggunian.",
     referralCodes: "Mga referral code",
     referralCodeOf: (name) => `${name} referral code`,
     alternatives: "Mga alternatibo",
@@ -155,9 +155,9 @@ export const fil: Dictionary = {
     ),
     lead: (
       <>
-        Kunin ang welcome bonus at fee rebate sa pinakamalalaking crypto exchange sa mundo – iisang referral code (tinatawag ding invite code o referral
-        ID) para sa spot <em>at</em> futures. Kasama rin ang mga datos na kailangan mo sa pagpili: fees, leverage, lisensya, pati tapat na kalamangan at
-        kahinaan.
+        Kunin ang welcome bonus at fee rebate sa Binance, OKX, Bybit, Bitget, Gate, KuCoin at MEXC – iisang referral code (tinatawag ding invite code o
+        referral ID) para sa spot <em>at</em> futures. Kasama rin ang mga datos na kailangan mo sa pagpili: fees, leverage, lisensya, pati tapat na
+        kalamangan at kahinaan.
       </>
     ),
     browse: "Tingnan ang mga referral code",
@@ -166,7 +166,7 @@ export const fil: Dictionary = {
     featured: "Mga tampok na exchange",
     ticketName: (name) => `${name} referral code`,
     ticketTag: "SPOT + FUTURES",
-    stats: ["Nangungunang spot & futures exchange", "Kabuuang open interest", "Saklaw na derivatives market", "Pinakamababang maker fee (MEXC)"],
+    stats: ["Spot & futures exchange", "Kabuuang open interest", "Saklaw na derivatives market", "Pinakamababang maker fee (MEXC)"],
     marketData: (date) => `Market data: derivatives ranking ng CoinMarketCap, kuha noong ${date}.`,
 
     benefitsEyebrow: "Mga benepisyo mo",
@@ -237,11 +237,11 @@ export const fil: Dictionary = {
     picks: [
       { label: "Pinakamalaking derivatives market", slug: "binance", why: "Rank 1 batay sa open interest sa derivatives ranking ng CoinMarketCap." },
       { label: "Mababang futures fees & options", slug: "okx", why: "0.02% / 0.05% sa futures, 0.03% sa options at buwanang proof of reserves." },
-      { label: "Aktibong futures sa mobile", slug: "bybit", why: "Mabilis na engine at isa sa pinakamahusay na trading app." },
-      { label: "Copy trading", slug: "bitget", why: "Awtomatikong gayahin ang mga bihasang futures trader." },
-      { label: "Pinakamaraming altcoin", slug: "gate", why: "5,400+ asset at futures sa mga niche token." },
-      { label: "Trading bot", slug: "kucoin", why: "Libreng trading bot para sa spot at futures." },
-      { label: "Pinakamababang fees", slug: "mexc", why: "0% maker fee sa spot at sa karamihan ng futures contract." },
+      { label: "Perpetual, inverse & options", slug: "bybit", why: "Lahat ng tatlong uri ng kontrata, pati spot, sa iisang unified trading account." },
+      { label: "Copy trading", slug: "bitget", why: "Awtomatikong gayahin ang mga bihasang futures trader – hindi bukas sa mga residente ng EU." },
+      { label: "Malawak na pagpipilian ng altcoin", slug: "gate", why: "5,500+ nakalistang asset ayon sa sariling bilang ng Gate, pati altcoin futures." },
+      { label: "Trading bot", slug: "kucoin", why: "Libreng trading bot para sa spot at futures – hindi magagamit sa EU." },
+      { label: "Pinakamababang standard fees", slug: "mexc", why: "0% maker fee sa spot at sa karamihan ng futures contract – ang pinakamababang fees sa pitong exchange." },
     ],
 
     howEyebrow: "Paano ito gumagana",
@@ -290,7 +290,7 @@ export const fil: Dictionary = {
       },
       {
         q: "Ano ang mga benepisyo ng paggamit ng referral code?",
-        a: "Makukuha ng mga bagong user na nag-sign up gamit ang referral ang welcome offer ng exchange – halimbawa, hanggang 250 USDT na referral reward sa Bybit o hanggang 10,000 USDT na reward para sa bagong user sa MEXC – at, kung ibinabahagi ng referrer ang komisyon, bumabalik sa kanila ang bahagi ng trading fees nila, gaya ng 10% sa loob ng isang taon sa Gate. Wala itong dagdag na bayad.",
+        a: "Makukuha ng mga bagong user na nag-sign up gamit ang referral ang welcome offer ng exchange – halimbawa, hanggang 250 USDT na referral reward sa Bybit o hanggang 10,000 USDT na reward para sa bagong user sa MEXC – at, kung ibinabahagi ng referrer ang komisyon, bumabalik sa kanila ang bahagi ng trading fees nila, gaya ng sa Gate sa loob ng isang taon. Wala itong dagdag na bayad.",
       },
       {
         q: "Gumagana ba ang iisang referral code sa spot at futures trading?",
@@ -306,15 +306,15 @@ export const fil: Dictionary = {
       },
       {
         q: "Aling crypto exchange ang may pinakamababang futures fees?",
-        a: `Sa huling pagsusuri namin (${reviewed}), ang MEXC ang may pinakamababang standard futures fees: 0% maker at 0.02% taker sa BTCUSDT. Naniningil ang Binance, OKX at Gate ng 0.02% maker / 0.05% taker sa standard tier, ang Bybit ng 0.02% / 0.055%, at ang Bitget at KuCoin ng 0.02% / 0.06%.`,
+        a: `Sa huling pagsusuri namin (${reviewed}), ang MEXC ang may pinakamababang standard futures fees: 0% maker at 0.02% taker sa ETHUSDT; sa BTCUSDT, nakadepende sa rehiyon ang rate nito. Naniningil ang Binance, OKX at Gate ng 0.02% maker / 0.05% taker sa standard tier, ang Bybit ng 0.02% / 0.055%, at ang Bitget at KuCoin ng 0.02% / 0.06%.`,
       },
       {
         q: "Aling exchange ang pinakamaganda para sa crypto derivatives?",
-        a: "Depende sa uri ng trading mo. Nasa Binance ang pinakamalaking derivatives market batay sa open interest, pinagsasama ng OKX ang mababang futures fees at options, ginawa ang Bybit para sa mabilis na perpetual trading, ang Bitget para sa copy trading, ang Gate para sa altcoin futures, ang KuCoin para sa mga bot at ang MEXC para sa pinakamababang fees.",
+        a: "Depende sa uri ng trading mo. Nasa Binance ang pinakamalaking derivatives market batay sa open interest, pinagsasama ng OKX ang mababang futures fees at options, may perpetual, inverse contract at options ang Bybit sa iisang unified account, nakasentro sa copy trading ang Bitget, may futures sa maraming altcoin ang Gate, may libreng trading bot ang KuCoin, at ang MEXC ang may pinakamababang standard fees sa pito.",
       },
       {
         q: "Available ba ang mga exchange na ito sa US?",
-        a: "Sa karamihan, hindi. Nakalista ang United States bilang restricted o ipinagbabawal na bansa sa Binance, Bybit, Bitget, Gate, KuCoin at MEXC, at nililimitahan ng OKX ang ilang hurisdiksyon sa US. Iba-iba rin ang availability sa UK, Canada at EU – nakalista sa bawat pahina ng exchange ang mga restricted na bansa mula sa sariling mga tuntunin ng exchange.",
+        a: "Sa karamihan, hindi. Nakalista ang United States bilang restricted o ipinagbabawal na bansa sa Binance, Bybit, Bitget, Gate, KuCoin at MEXC, at nililimitahan ng OKX ang ilang hurisdiksyon sa US. Iba-iba rin ang availability sa UK at Canada. Sa EU, hindi tumatanggap ng mga residente ang Bitget, at ipinagbabawal ng batas ng EU ang mga transaction sa KuCoin mula Disyembre 18, 2026. Nakalista sa bawat pahina ng exchange ang mga restricted na bansa mula sa sariling mga tuntunin ng exchange.",
       },
       {
         q: "Gaano kadalas sinusuri ulit ang impormasyong ito?",

@@ -61,7 +61,7 @@ export const id: Dictionary = {
     homeLabel: `${site.name} – beranda ${site.domain}`,
     language: "Bahasa",
     footerAbout:
-      "Kode referral terverifikasi untuk exchange kripto terbesar – bonus selamat datang dan rebate biaya untuk spot dan futures. Fakta yang jelas dari sumber resmi.",
+      "Kode referral terverifikasi untuk Binance, OKX, Bybit, Bitget, Gate, KuCoin, dan MEXC – bonus selamat datang dan rebate biaya untuk spot dan futures. Fakta yang jelas dari sumber resmi.",
     referralCodes: "Kode referral",
     referralCodeOf: (name) => `Kode referral ${name}`,
     alternatives: "Alternatif",
@@ -164,9 +164,9 @@ export const id: Dictionary = {
     ),
     lead: (
       <>
-        Dapatkan bonus selamat datang dan rebate biaya di exchange kripto terbesar dunia – satu kode referral (disebut juga kode undangan atau ID
-        referral) untuk spot <em>dan</em> futures. Lengkap dengan fakta yang Anda perlukan untuk memilih: biaya, leverage, lisensi, serta kelebihan &amp;
-        kekurangan yang jujur.
+        Dapatkan bonus selamat datang dan rebate biaya di Binance, OKX, Bybit, Bitget, Gate, KuCoin, dan MEXC – satu kode referral (disebut juga kode
+        undangan atau ID referral) untuk spot <em>dan</em> futures. Lengkap dengan fakta yang Anda perlukan untuk memilih: biaya, leverage, lisensi, serta
+        kelebihan &amp; kekurangan yang jujur.
       </>
     ),
     browse: "Lihat kode referral",
@@ -175,7 +175,7 @@ export const id: Dictionary = {
     featured: "Exchange pilihan",
     ticketName: (name) => `Kode referral ${name}`,
     ticketTag: "SPOT + FUTURES",
-    stats: ["Exchange spot & futures teratas", "Total open interest", "Pasar derivatif yang tercakup", "Biaya maker terendah (MEXC)"],
+    stats: ["Exchange spot & futures", "Total open interest", "Pasar derivatif yang tercakup", "Biaya maker terendah (MEXC)"],
     marketData: (date) => `Data pasar: peringkat derivatif CoinMarketCap, per ${date}.`,
 
     benefitsEyebrow: "Manfaat untuk Anda",
@@ -239,11 +239,11 @@ export const id: Dictionary = {
     picks: [
       { label: "Pasar derivatif terbesar", slug: "binance", why: "Posisi 1 berdasarkan open interest di peringkat derivatif CoinMarketCap." },
       { label: "Biaya futures rendah & opsi", slug: "okx", why: "Futures 0,02% / 0,05%, opsi 0,03%, dan bukti cadangan (proof of reserves) setiap bulan." },
-      { label: "Futures aktif di ponsel", slug: "bybit", why: "Mesin trading yang cepat dan salah satu aplikasi trading terbaik." },
-      { label: "Copy trading", slug: "bitget", why: "Ikuti posisi trader futures berpengalaman secara otomatis." },
-      { label: "Altcoin terbanyak", slug: "gate", why: "Lebih dari 5.400 aset dan futures untuk token yang kurang populer." },
-      { label: "Bot trading", slug: "kucoin", why: "Bot trading gratis untuk spot dan futures." },
-      { label: "Biaya terendah", slug: "mexc", why: "Biaya maker 0% untuk spot dan sebagian besar kontrak futures." },
+      { label: "Perpetual, inverse & opsi", slug: "bybit", why: "Ketiga jenis kontrak, ditambah spot, dalam satu akun trading terpadu." },
+      { label: "Copy trading", slug: "bitget", why: "Ikuti posisi trader futures berpengalaman secara otomatis – tidak tersedia bagi penduduk Uni Eropa." },
+      { label: "Pilihan altcoin yang luas", slug: "gate", why: "5.500+ aset terdaftar menurut hitungan Gate sendiri, ditambah futures altcoin." },
+      { label: "Bot trading", slug: "kucoin", why: "Bot trading gratis untuk spot dan futures – tidak bisa dipakai di Uni Eropa." },
+      { label: "Biaya standar terendah", slug: "mexc", why: "Maker 0% untuk spot dan sebagian besar kontrak futures – tarif terendah dari ketujuh exchange." },
     ],
 
     howEyebrow: "Cara kerja",
@@ -280,7 +280,7 @@ export const id: Dictionary = {
       },
       {
         q: "Apa keuntungan memakai kode referral?",
-        a: "Pengguna baru yang mendaftar dengan referral mendapat akses ke penawaran pengguna baru dari exchange – misalnya hadiah referral hingga 250 USDT di Bybit atau hadiah pengguna baru hingga 10.000 USDT di MEXC – dan, jika pengundang membagi komisinya, sebagian biaya trading kembali ke pengguna baru, misalnya 10% selama satu tahun di Gate. Semua ini tanpa biaya tambahan.",
+        a: "Pengguna baru yang mendaftar dengan referral mendapat akses ke penawaran pengguna baru dari exchange – misalnya hadiah referral hingga 250 USDT di Bybit atau hadiah pengguna baru hingga 10.000 USDT di MEXC – dan, jika pengundang membagi komisinya, sebagian biaya trading kembali ke pengguna baru, seperti di Gate selama satu tahun. Semua ini tanpa biaya tambahan.",
       },
       {
         q: "Apakah satu kode referral berlaku untuk trading spot dan futures?",
@@ -296,15 +296,15 @@ export const id: Dictionary = {
       },
       {
         q: "Exchange kripto mana dengan biaya futures terendah?",
-        a: `Pada pemeriksaan terakhir kami (${reviewed}), MEXC memiliki biaya futures standar terendah: maker 0% dan taker 0,02% untuk BTCUSDT. Binance, OKX, dan Gate mengenakan maker 0,02% / taker 0,05% di level standar, Bybit 0,02% / 0,055%, serta Bitget dan KuCoin 0,02% / 0,06%.`,
+        a: `Pada pemeriksaan terakhir kami (${reviewed}), MEXC memiliki biaya futures standar terendah: maker 0% dan taker 0,02% untuk ETHUSDT; untuk BTCUSDT, tarifnya bergantung pada wilayah. Binance, OKX, dan Gate mengenakan maker 0,02% / taker 0,05% di level standar, Bybit 0,02% / 0,055%, serta Bitget dan KuCoin 0,02% / 0,06%.`,
       },
       {
         q: "Exchange mana yang terbaik untuk derivatif kripto?",
-        a: "Tergantung pada apa yang Anda perdagangkan. Binance memiliki pasar derivatif terbesar berdasarkan open interest, OKX memadukan biaya futures rendah dengan opsi, Bybit dirancang untuk trading kontrak perpetual yang cepat, Bitget untuk copy trading, Gate untuk futures altcoin, KuCoin untuk bot, dan MEXC untuk biaya terendah.",
+        a: "Tergantung pada apa yang Anda perdagangkan. Binance memiliki pasar derivatif terbesar berdasarkan open interest, OKX memadukan biaya futures rendah dengan opsi, Bybit menyediakan kontrak perpetual, kontrak inverse, dan opsi dalam satu akun terpadu, Bitget berfokus pada copy trading, Gate menawarkan futures untuk banyak altcoin, KuCoin memiliki bot trading gratis, dan MEXC mengenakan biaya standar terendah dari ketujuh exchange.",
       },
       {
         q: "Apakah exchange ini tersedia di Amerika Serikat?",
-        a: "Sebagian besar tidak. Binance, Bybit, Bitget, Gate, KuCoin, dan MEXC mencantumkan Amerika Serikat sebagai negara yang dibatasi atau terlarang, dan OKX membatasi yurisdiksi tertentu di AS. Ketersediaan juga berbeda di Inggris, Kanada, dan Uni Eropa – setiap halaman exchange mencantumkan negara yang dibatasi menurut ketentuan exchange itu sendiri.",
+        a: "Sebagian besar tidak. Binance, Bybit, Bitget, Gate, KuCoin, dan MEXC mencantumkan Amerika Serikat sebagai negara yang dibatasi atau terlarang, dan OKX membatasi yurisdiksi tertentu di AS. Ketersediaan juga berbeda di Inggris dan Kanada. Di Uni Eropa, Bitget tidak menerima penduduk setempat, dan hukum Uni Eropa melarang transaksi dengan KuCoin sejak 18 Desember 2026. Setiap halaman exchange mencantumkan negara yang dibatasi menurut ketentuan exchange itu sendiri.",
       },
       {
         q: "Seberapa sering informasi ini diperbarui?",

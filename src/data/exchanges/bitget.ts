@@ -1,12 +1,21 @@
 import type { Exchange } from "../types";
 
-/** Facts checked against bitget.com on 2026-11-16 (global site, operator named in the Terms: BTG Technology Holdings Limited). */
+/**
+ * Facts checked against bitget.com on 2026-12-24 (global site, operator named in the Terms: BTG Technology Holdings Limited).
+ * Not read again: the referral sign-up page behind our own link (last opened on 2026-11-16).
+ */
 export const bitget: Exchange = {
   slug: "bitget",
   name: "Bitget",
   homepage: "https://www.bitget.com/",
   affiliateUrl: "https://share.bitget.com/u/19MAJ6SK?clacCode=JZVEV1M3",
   referralCode: "JZVEV1M3",
+  factsChecked: "2026-12-24",
+  needsReview: [
+    { field: "restricted", status: "needs_review", confirmed: "2026-12-24", reason: "India: named as unsupported on the verification page, but not on the list of prohibited jurisdictions of 18 December 2026." },
+    { field: "referral.afterSignup", status: "needs_review", confirmed: "2026-12-24", reason: "The support-ticket route stands only in the automatic answer of Bitget's help search, not in an article." },
+    { field: "signup.kyc", status: "needs_review", confirmed: "2026-12-24", reason: "Bitget's pages differ on whether withdrawals are possible without identity verification." },
+  ],
   referral: {
     codeName: "Referral code",
     whereShort: "“Referral code” field on the sign-up form (optional)",
@@ -26,7 +35,7 @@ export const bitget: Exchange = {
     ],
   },
   signup: {
-    methods: ["an email address", "a mobile number", "Google", "Telegram", "a crypto wallet"],
+    methods: ["an email address", "a mobile number", "Google", "Apple", "Telegram", "a crypto wallet"],
     steps: [
       {
         title: "Open the Bitget sign-up page",
@@ -34,7 +43,7 @@ export const bitget: Exchange = {
       },
       {
         title: "Enter your email address or mobile number",
-        text: "Bitget's registration guide also lists sign-up with Google, Telegram or a wallet.",
+        text: "The sign-up page also offers Google, Apple, Telegram or a wallet.",
       },
       {
         title: "Check the referral code and accept the terms",
@@ -83,11 +92,13 @@ export const bitget: Exchange = {
     { label: "Bitget: Using BGB to pay trading fees", url: "https://www.bitget.com/support/articles/12560603820584" },
     { label: "Bitget: Identity verification (KYC)", url: "https://www.bitget.com/events/kyc" },
     { label: "Bitget: Withdrawal limits", url: "https://www.bitget.com/support/articles/12560603808893" },
-    { label: "Bitget: Terms of Use (prohibited countries)", url: "https://www.bitget.com/support/articles/360014944032-terms-of-use" },
+    { label: "Bitget: Terms of Use", url: "https://www.bitget.com/support/articles/360014944032-terms-of-use" },
+    { label: "Bitget: Prohibited Jurisdictions", url: "https://www.bitget.com/terms/legal/12560603875153" },
     { label: "Bitget: About us", url: "https://www.bitget.com/promotion/aboutus" },
     { label: "Bitget: Regulatory licences", url: "https://www.bitget.com/promotion/regulatory-license" },
     { label: "Bitget: Proof of reserves", url: "https://www.bitget.com/promotion/proof-of-reserves" },
     { label: "Bitget: Protection Fund", url: "https://www.bitget.com/promotion/protection-fund" },
+    { label: "Bitget: Security incident of 24 September 2026", url: "https://www.bitget.com/campaigns/bitget-security-incident-2026" },
     { label: "Bitget: Copy trading for followers", url: "https://www.bitget.com/support/articles/12560603826748" },
   ],
   feeDiscount: "",
@@ -107,7 +118,7 @@ export const bitget: Exchange = {
   logo: "/logos/bitget.svg",
   founded: "2018",
   headquarters: "Not stated by Bitget (operator named in the Terms: BTG Technology Holdings Limited)",
-  regulation: "Registrations or licences in Australia (AUSTRAC), El Salvador (BSP, DASP), Argentina (VASP), South Africa, Mexico, Mauritius and Georgia",
+  regulation: "Registrations or licences in Australia (AUSTRAC), El Salvador (BSP, DASP), Argentina (VASP), South Africa, Mexico, Mauritius and Georgia; authorised but not open yet: EU (MiCAR, Austrian FMA) and Dubai (VARA)",
   users: "150M registered users (per Bitget)",
   assets: "600+ spot trading pairs, 200+ futures pairs",
   maxLeverage: "Up to 150x (BTC and ETH futures)",
@@ -115,29 +126,30 @@ export const bitget: Exchange = {
   futuresFees: { maker: "0.02%", taker: "0.06%", entity: "bitget.com" },
   feeNote: "Higher VIP levels pay less.",
   products: ["USDT-M, Coin-M & USDC-M futures", "Spot", "Margin", "Copy trading", "Trading bots", "Tokenized stocks & CFDs", "Earn", "Bitget Wallet"],
-  market: { rank: 5, openInterestBn: 4.26, volume24hBn: 3.45, markets: 739 },
-  tagline: "The home of crypto copy trading",
+  market: { rank: 5, openInterestBn: 2.82, volume24hBn: 5.74, markets: 792 },
+  tagline: "Crypto copy trading from 50 USDT",
   quickAnswer:
     "The Bitget referral code is JZVEV1M3. Enter it in the “Referral code” field when you sign up – the button on this page fills it in and locks it. It has to be entered during registration: Bitget's Help Centre says codes cannot be added or changed afterwards, except through a support ticket. New users can claim a welcome package of up to 6,200 USDT, starting with a 200 USDT futures voucher for checking in three days.",
   about: [
     "Bitget was founded in 2018 and reports 150 million registered users and more than 20 billion USDT in daily trading volume. It made its name with copy trading and calls itself the largest crypto copy-trading platform: followers pick a lead trader, set an amount from 50 USDT and Bitget mirrors that trader's positions automatically, with the lead trader receiving a share of the follower's profits.",
     "The platform lists over 600 spot trading pairs and more than 200 futures pairs, with leverage of up to 150x on BTC and ETH and up to 10x on margin. Standard users pay 0.1% on spot – 0.08% with BGB – and 0.02% maker / 0.06% taker on USDT-M, Coin-M and USDC-M futures. Trading bots, Earn products, tokenized stocks, CFDs and the self-custody Bitget Wallet complete the offer.",
-    "Bitget publishes a Merkle-tree proof of reserves every month; the snapshot of 12 November 2026 showed a total reserve ratio of 124%, with 127% for BTC, 114% for USDT and 103% for ETH. Its Protection Fund is valued at $274 million and is meant to cover losses from platform-wide events that are not the user's fault. Bitget lists registrations or licences in Australia, El Salvador, Argentina, South Africa, Mexico, Mauritius and Georgia, and its Terms of Use exclude a long list of countries, including the United States, Canada, Germany, France and Austria.",
+    "Bitget publishes a Merkle-tree proof of reserves every month; the snapshot of 14 December 2026 showed a total reserve ratio of 128%, with 118% for BTC, 107% for USDT and 138% for ETH. On 24 September 2026 attackers stole about $388 million from its hot and warm wallets; Bitget says its Protection Fund covered the loss, and all withdrawals were open again by 2 October. The fund is now valued at $348 million. Bitget lists registrations or licences in Australia, El Salvador, Argentina, South Africa, Mexico, Mauritius and Georgia. Its list of prohibited jurisdictions covers the whole EU and EEA as well as the United States, Canada and Japan; Bitget EU GmbH was authorised under MiCAR in December 2026, but its services are not live yet.",
   ],
   highlights: [
-    { title: "Copy trading leader", text: "Follow lead traders from 50 USDT and mirror their positions automatically." },
-    { title: "$274M Protection Fund", text: "A dedicated fund for losses from platform-wide events." },
-    { title: "Reserves at 124%", text: "Monthly Merkle-tree proof of reserves, latest snapshot 12 November 2026." },
+    { title: "Built around copy trading", text: "Follow lead traders from 50 USDT and mirror their positions automatically." },
+    { title: "$348M Protection Fund", text: "For losses from platform-wide events – used after the hack of September 2026." },
+    { title: "Reserves at 128%", text: "Monthly Merkle-tree proof of reserves, latest snapshot 14 December 2026." },
   ],
   pros: [
     "Copy trading for futures and spot from 50 USDT",
-    "Monthly proof of reserves at 124% and a $274 million Protection Fund",
+    "Monthly proof of reserves at 128% and a $348 million Protection Fund",
     "Standard futures fees of 0.02% maker / 0.06% taker and 20% off spot fees with BGB",
     "The referral link fills in the code and locks it, so it cannot be mistyped",
   ],
   cons: [
     "A referral code cannot be added after registration, except through a support ticket",
-    "Not available in the United States, Canada, Germany, France, Austria, Japan and Singapore",
+    "Not available in the EU and EEA, the United States, Canada, Japan, Singapore, Hong Kong and the United Arab Emirates",
+    "Attackers stole about $388 million from Bitget's wallets in September 2026, and withdrawals were blocked for several days",
     "The top welcome reward needs a very large deposit and trading volume",
     "Copy trading can create a false sense of safety – past results do not guarantee future returns",
   ],
@@ -145,9 +157,9 @@ export const bitget: Exchange = {
   signupTip:
     "Verify your identity straight after registering – Bitget does not allow deposits, trades or withdrawals without it – and check in on three days to collect the 200 USDT futures position boost voucher.",
   safety:
-    "Bitget publishes a monthly Merkle-tree proof of reserves – 124% in total at the snapshot of 12 November 2026 – and keeps a Protection Fund valued at $274 million; claims on the fund are assessed by Bitget. Set up two-factor authentication when you register. Copy-trading results are past performance and do not guarantee future returns.",
+    "Bitget publishes a monthly Merkle-tree proof of reserves – 128% in total at the snapshot of 14 December 2026 – and keeps a Protection Fund valued at $348 million; claims on the fund are assessed by Bitget. On 24 September 2026 attackers stole about $388 million from hot and warm wallets. According to Bitget, private keys and cold wallets were not affected, the fund covers the loss, and withdrawals reopened in stages from 28 September to 2 October. Set up two-factor authentication when you register. Copy-trading results are past performance and do not guarantee future returns.",
   restricted:
-    "Bitget's Terms of Use (last updated 4 November 2026) list as prohibited countries, among others: Austria, Belarus, Canada, Cuba, France, Germany, Hong Kong, Iran, Japan, Kazakhstan, Malaysia, North Korea, Russia, Singapore, Sudan, Thailand, the United Arab Emirates and the United States including its territories. Bitget's verification page additionally names India, Italy and Spain. Using a VPN to get around the restriction is forbidden.",
+    "Bitget's list of prohibited jurisdictions (last updated 18 December 2026) names every country of the EU and the EEA and, among others, Belarus, Canada, Cuba, Hong Kong, Iran, Japan, Kazakhstan, Malaysia, North Korea, Russia, Singapore, Sudan, Thailand, the United Arab Emirates and the United States including its territories. Bitget's verification page additionally names India. Using a VPN to get around the restriction is forbidden.",
   faqs: [
     {
       topic: "referral",
@@ -182,7 +194,7 @@ export const bitget: Exchange = {
     {
       topic: "signup",
       q: "Can I sign up to Bitget with Google or Telegram?",
-      a: "Yes. Bitget's registration guide says you can also register directly using Google, Telegram or a wallet, in addition to an email address or mobile number.",
+      a: "Yes. The sign-up page offers Google, Apple, Telegram and a wallet in addition to an email address or mobile number.",
     },
     {
       topic: "signup",
@@ -227,17 +239,22 @@ export const bitget: Exchange = {
     {
       topic: "safety",
       q: "What is the Bitget Protection Fund?",
-      a: "A fund Bitget keeps to cover user losses from platform-wide events that are not caused by the user's own actions. Bitget values it at $274 million, held as 4,204.71 BTC, and assesses claims itself.",
+      a: "A fund Bitget keeps to cover user losses from platform-wide events that are not caused by the user's own actions. Bitget values it at $348 million, held as 4,204.71 BTC and 150 million USDGO, and assesses claims itself. According to Bitget the fund covers the loss of about $388 million from the hack of 24 September 2026 and has been topped up since.",
     },
     {
       topic: "safety",
       q: "Is Bitget available in the US or in Germany?",
-      a: "No. The United States, Germany, France, Austria, Canada, Japan and Singapore are all on the list of prohibited countries in Bitget's Terms of Use.",
+      a: "No. The United States and Germany are both on Bitget's list of prohibited jurisdictions, as is every other country of the EU and the EEA. Bitget EU GmbH was authorised under MiCAR in December 2026, but its services are not live yet.",
     },
     {
       topic: "safety",
       q: "Does Bitget publish proof of reserves?",
-      a: "Yes, every month, as a Merkle-tree proof. The snapshot of 12 November 2026 showed a total reserve ratio of 124%: 127% for BTC, 114% for USDT and 103% for ETH.",
+      a: "Yes, every month, as a Merkle-tree proof. The snapshot of 14 December 2026 showed a total reserve ratio of 128%: 118% for BTC, 107% for USDT and 138% for ETH.",
+    },
+    {
+      topic: "safety",
+      q: "Was Bitget hacked?",
+      a: "Yes. On 24 September 2026 attackers used a hole in a third-party security product to move about $388 million out of Bitget's hot and warm wallets. Bitget blocked withdrawals the same day and reopened them in stages: BTC on 28 September, ETH on 29 September, USDT on 30 September and all other coins on 2 October. According to Bitget, cold wallets and private keys were not affected and account balances did not change. Mandiant and SlowMist have published investigation reports.",
     },
   ],
 };

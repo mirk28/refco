@@ -59,7 +59,7 @@ export const de: Dictionary = {
     homeLabel: `${site.name} – Startseite von ${site.domain}`,
     language: "Sprache",
     footerAbout:
-      "Geprüfte Empfehlungscodes für die größten Kryptobörsen – Willkommensboni und Gebührenrabatte für Spot und Futures. Klare Fakten aus offiziellen Quellen.",
+      "Geprüfte Empfehlungscodes für Binance, OKX, Bybit, Bitget, Gate, KuCoin und MEXC – Willkommensboni und Gebührenrabatte für Spot und Futures. Klare Fakten aus offiziellen Quellen.",
     referralCodes: "Empfehlungscodes",
     referralCodeOf: (name) => `${name} Empfehlungscode`,
     alternatives: "Alternativen",
@@ -162,8 +162,8 @@ export const de: Dictionary = {
     ),
     lead: (
       <>
-        Sichere dir Willkommensboni und Gebührenrabatte bei den größten Kryptobörsen der Welt – mit einer Empfehlung für Spot <em>und</em> Futures. Dazu
-        die Fakten, die du für deine Wahl brauchst: Gebühren, Hebel, Lizenzen und ehrliche Vor- und Nachteile.
+        Sichere dir Willkommensboni und Gebührenrabatte bei Binance, OKX, Bybit, Bitget, Gate, KuCoin und MEXC – mit einer Empfehlung für Spot <em>und</em>{" "}
+        Futures. Dazu die Fakten, die du für deine Wahl brauchst: Gebühren, Hebel, Lizenzen und ehrliche Vor- und Nachteile.
       </>
     ),
     browse: "Empfehlungscodes ansehen",
@@ -172,7 +172,7 @@ export const de: Dictionary = {
     featured: "Ausgewählte Börsen",
     ticketName: (name) => `${name} Empfehlungscode`,
     ticketTag: "SPOT + FUTURES",
-    stats: ["Top-Börsen für Spot & Futures", "Open Interest zusammen", "Erfasste Derivatemärkte", "Niedrigste Maker-Gebühr (MEXC)"],
+    stats: ["Börsen für Spot & Futures", "Open Interest zusammen", "Erfasste Derivatemärkte", "Niedrigste Maker-Gebühr (MEXC)"],
     marketData: (date) => `Marktdaten: Derivate-Ranking von CoinMarketCap, Stand vom ${date}.`,
 
     benefitsEyebrow: "Deine Vorteile",
@@ -240,11 +240,11 @@ export const de: Dictionary = {
     picks: [
       { label: "Größter Derivatemarkt", slug: "binance", why: "Platz 1 nach Open Interest im Derivate-Ranking von CoinMarketCap." },
       { label: "Niedrige Futures-Gebühren & Optionen", slug: "okx", why: "0,02 % / 0,05 % bei Futures, 0,03 % auf Optionen und ein monatlicher Reservenachweis." },
-      { label: "Aktives Futures-Trading per App", slug: "bybit", why: "Schnelle Handels-Engine und eine der besten Trading-Apps." },
-      { label: "Copy Trading", slug: "bitget", why: "Kopiere erfahrene Futures-Trader automatisch." },
-      { label: "Die meisten Altcoins", slug: "gate", why: "5.400+ Kryptowerte und Futures auf Nischen-Token." },
-      { label: "Trading-Bots", slug: "kucoin", why: "Kostenlose Trading-Bots für Spot und Futures." },
-      { label: "Niedrigste Gebühren", slug: "mexc", why: "0 % Maker-Gebühr im Spot-Handel und bei den meisten Futures-Kontrakten." },
+      { label: "Perpetuals, inverse Kontrakte & Optionen", slug: "bybit", why: "Alle drei Kontraktarten plus Spot in einem einheitlichen Trading-Konto." },
+      { label: "Copy Trading", slug: "bitget", why: "Kopiere erfahrene Futures-Trader automatisch – nicht für Einwohner der EU." },
+      { label: "Breite Altcoin-Auswahl", slug: "gate", why: "5.500+ gelistete Assets nach eigener Zählung von Gate, dazu Altcoin-Futures." },
+      { label: "Trading-Bots", slug: "kucoin", why: "Kostenlose Trading-Bots für Spot und Futures – in der EU nicht nutzbar." },
+      { label: "Niedrigste Standardgebühren", slug: "mexc", why: "0 % Maker im Spot-Handel und bei den meisten Futures-Kontrakten – die niedrigsten Sätze der sieben Börsen." },
     ],
 
     howEyebrow: "So funktioniert’s",
@@ -284,7 +284,7 @@ export const de: Dictionary = {
       },
       {
         q: "Welche Vorteile bringt ein Empfehlungscode?",
-        a: "Wer sich über eine Empfehlung registriert, erhält Zugang zum Willkommensangebot der Börse – etwa bis zu 250 USDT an Empfehlungsprämien bei Bybit oder bis zu 10.000 USDT an Neukundenprämien bei MEXC – und, wenn der Werber seine Provision teilt, einen Teil der Handelsgebühren zurück, zum Beispiel 10 % für ein Jahr bei Gate. Zusätzliche Kosten entstehen dabei nicht.",
+        a: "Wer sich über eine Empfehlung registriert, erhält Zugang zum Willkommensangebot der Börse – etwa bis zu 250 USDT an Empfehlungsprämien bei Bybit oder bis zu 10.000 USDT an Neukundenprämien bei MEXC – und, wenn der Werber seine Provision teilt, einen Teil der Handelsgebühren zurück, wie bei Gate ein Jahr lang. Zusätzliche Kosten entstehen dabei nicht.",
       },
       {
         q: "Gilt ein Empfehlungscode für Spot und Futures?",
@@ -300,15 +300,15 @@ export const de: Dictionary = {
       },
       {
         q: "Welche Kryptobörse hat die niedrigsten Futures-Gebühren?",
-        a: `Bei unserer letzten Prüfung (${reviewed}) hatte MEXC die niedrigsten Standardgebühren für Futures: 0 % Maker und 0,02 % Taker auf BTCUSDT. Binance, OKX und Gate verlangen in der Standardstufe 0,02 % Maker / 0,05 % Taker, Bybit 0,02 % / 0,055 %, Bitget und KuCoin 0,02 % / 0,06 %.`,
+        a: `Bei unserer letzten Prüfung (${reviewed}) hatte MEXC die niedrigsten Standardgebühren für Futures: 0 % Maker und 0,02 % Taker auf ETHUSDT; bei BTCUSDT hängt der Satz von der Region ab. Binance, OKX und Gate verlangen in der Standardstufe 0,02 % Maker / 0,05 % Taker, Bybit 0,02 % / 0,055 %, Bitget und KuCoin 0,02 % / 0,06 %.`,
       },
       {
         q: "Welche Börse ist die beste für Krypto-Derivate?",
-        a: "Das hängt davon ab, was du handelst. Binance hat gemessen am Open Interest den größten Derivatemarkt, OKX verbindet niedrige Futures-Gebühren mit Optionen, und Bybit ist für den schnellen Handel mit Perpetual Futures gebaut. Bitget steht für Copy Trading, Gate für Altcoin-Futures, KuCoin für Bots und MEXC für die niedrigsten Gebühren.",
+        a: "Das hängt davon ab, was du handelst. Binance hat gemessen am Open Interest den größten Derivatemarkt, OKX verbindet niedrige Futures-Gebühren mit Optionen, und Bybit bietet Perpetuals, inverse Kontrakte und Optionen in einem einheitlichen Konto. Bitget ist auf Copy Trading ausgerichtet, Gate bietet Futures auf viele Altcoins, KuCoin hat kostenlose Trading-Bots, und bei MEXC sind die Standardgebühren die niedrigsten der sieben Börsen.",
       },
       {
         q: "Sind diese Börsen in den USA verfügbar?",
-        a: "Größtenteils nicht. Binance, Bybit, Bitget, Gate, KuCoin und MEXC führen die USA als gesperrtes oder verbotenes Land, und OKX schränkt bestimmte Rechtsgebiete der USA ein. Auch im Vereinigten Königreich, in Kanada und in der EU unterscheidet sich die Verfügbarkeit – jede Börsenseite nennt die gesperrten Länder aus den eigenen Bedingungen der Börse.",
+        a: "Größtenteils nicht. Binance, Bybit, Bitget, Gate, KuCoin und MEXC führen die USA als gesperrtes oder verbotenes Land, und OKX schränkt bestimmte Rechtsgebiete der USA ein. Auch im Vereinigten Königreich und in Kanada unterscheidet sich die Verfügbarkeit. In der EU nimmt Bitget keine Einwohner an, und EU-Recht verbietet seit dem 18. Dezember 2026 Transaktionen mit KuCoin. Jede Börsenseite nennt die gesperrten Länder aus den eigenen Bedingungen der Börse.",
       },
       {
         q: "Wie oft werden diese Informationen aktualisiert?",

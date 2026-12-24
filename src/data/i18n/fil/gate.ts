@@ -12,10 +12,10 @@ export const gate: ExchangeText = {
     afterSignup:
       "Walang inilalathalang paraan ang Gate para magdagdag ng referral code sa exchange account na mayroon ka na. Ayon sa mga tuntunin ng referral program nito, sa iisang paraan ng referral lang puwedeng mag-sign up ang bawat user, at nagbababala mismo ang gabay ng Gate na baka hindi maitala ang ugnayan ng referral kung mag-sign up ang bagong user nang walang link o code ng imbitasyon. Gamitin ang link bago ka gumawa ng account.",
     inviteeReward:
-      "Kapag nag-sign up ka sa link na ito, mapapasama ka sa Super Commission program ng Gate: nakasaad sa registration page ng Gate na makakatanggap ka ng 10% na komisyon bilang reward sa trading fees mo. Ayon sa mga tuntunin ng program, kinukuwenta ang rebate batay sa trading fees mo sa loob ng 1 taon, at hindi kasama ang mga fiat transaction.",
+      "Kapag nag-sign up ka sa link na ito, mapapasama ka sa Super Commission program ng Gate: bumabalik sa iyo ang bahagi ng trading fees mo sa loob ng 1 taon. Hanggang Disyembre 31, 2026, 10% ang bahaging ipinapakita ng Gate para sa inimbitahang kaibigan. Mula Enero 1, 2027, ibababa ng Gate sa 20% ang kabuuang rate para sa referrer at kaibigan; makikita na ang bahagi ng kaibigan sa Gate account mo sa ilalim ng Invite Friends – Super Rebate – Commission Rate. Hindi kasama ang mga fiat transaction.",
     guide: [
-      "Sabay-sabay na nagpapatakbo ang Gate ng ilang referral program. Kabilang ang code na VAAXAW9YVA sa Super Commission, kung saan ibinabahagi ng referrer ang bahagi ng komisyon niya sa mga taong inimbitahan niya: sa hatiang ipinapakita ng Gate, 30% ang para sa referrer at 10% ang para sa inimbitahang kaibigan, batay sa trading fees ng kaibigan sa loob ng isang taon. Hindi kasama ang mga fiat transaction.",
-      "Sakop ng iisang pag-sign up ang Spot, Margin, Futures at Trenches (ang seksyong tinatawag ding Gate Alpha ng Gate). Voucher naman ang gamit ng iba pang referral campaign ng Gate – “Earn Voucher” at “Token Crew” – pero nakasaad sa mga tuntunin ng Super Commission na hindi puwedeng makakuha ng reward mula sa ibang event ang mga account na inimbitahan sa ganitong paraan, kaya huwag umasang mapagsasabay mo ang mga ito.",
+      "Sabay-sabay na nagpapatakbo ang Gate ng ilang referral program. Kabilang ang code na VAAXAW9YVA sa Super Commission, kung saan ibinabahagi ng referrer ang bahagi ng komisyon niya sa mga taong inimbitahan niya: sa program page ng Gate, 30% ang nakasaad para sa referrer at 10% para sa inimbitahang kaibigan, batay sa trading fees ng kaibigan sa loob ng isang taon. Inanunsyo ng Gate noong Disyembre 14, 2026, na bababa sa 20% ang kabuuang rate sa Enero 1, 2027, at na 20% na ang kabuuan para sa futures. Hindi kasama ang mga fiat transaction.",
+      "Sakop ng iisang pag-sign up ang Spot, Margin, Futures at Trenches (ang seksyong tinatawag ding Gate Alpha ng Gate). Voucher at reward chest naman ang gamit ng iba pang referral campaign ng Gate – “Earn Voucher” at “New User Challenge” – pero nakasaad sa mga tuntunin ng Super Commission na hindi puwedeng makakuha ng reward mula sa ibang event ang mga account na inimbitahan sa ganitong paraan, kaya huwag umasang mapagsasabay mo ang mga ito.",
       "Hindi sinusuportahan ng Gate ang imbitasyon sa pagitan ng magkakaibang site nito. Kung nakatira ka sa EEA (European Economic Area), isang hiwalay na entity ng Gate sa Malta (gate.com/en-eu) ang nagsisilbi sa iyo; doon, sa spot trading lang binabayaran ang komisyon, at hindi nadadala roon ang referral na ginawa sa global site. Hindi rin available ang Super Commission sa mga user mula sa Belgium, United Kingdom, France, Germany, Netherlands, Turkey, Austria at South Korea.",
     ],
   },
@@ -24,7 +24,7 @@ export const gate: ExchangeText = {
     steps: [
       {
         title: "Buksan ang registration page ng Gate",
-        text: "Gamitin ang sign-up button sa pahinang ito. Sa itaas ng form, may banner ang Gate na nagpapakita ng nag-imbita at ng 10% na reward sa fees – iyan ang kumpirmasyon mo na nakakabit na ang referral.",
+        text: "Gamitin ang sign-up button sa pahinang ito. Sa itaas ng form, may banner ang Gate na nagpapakita ng nag-imbita at ng reward sa fees – iyan ang kumpirmasyon mo na nakakabit na ang referral.",
       },
       {
         title: "Piliin ang bansa o rehiyong tinitirhan mo",
@@ -54,10 +54,9 @@ export const gate: ExchangeText = {
     minAge: "18 taong gulang (User Agreement ng Gate)",
   },
   welcomeTasks: [
-    { task: "Mag-sign up", reward: "50 USDT na voucher" },
-    { task: "Kumpletuhin ang identity verification", reward: "50 USDT na voucher" },
-    { task: "Unang deposit na hindi bababa sa 10 USDT", reward: "10 USDT na voucher" },
-    { task: "Unang trade na hindi bababa sa 10 USDT", reward: "5 USDT na voucher" },
+    { task: "Kumpletuhin ang identity at face verification", reward: "15 USDT na voucher" },
+    { task: "Unang deposit na hindi bababa sa 100 USDT", reward: "10 USDT na voucher" },
+    { task: "Unang spot o futures trade na hindi bababa sa 50 USDT", reward: "20 USDT na voucher" },
     { task: "Unang pag-download ng app", reward: "10 USDT na voucher" },
     {
       task: "Advanced task, unang yugto: net deposit na hindi bababa sa 50 USDT at 500 USDT na trading volume",
@@ -70,7 +69,8 @@ export const gate: ExchangeText = {
   sourceLabels: [
     "Gate: Super Commission referral program at mga tuntunin nito",
     "Gate: referral campaign na Earn Voucher",
-    "Gate: referral campaign na Token Crew",
+    "Gate: referral campaign na New User Challenge",
+    "Gate: Rate ng Super Commission mula Enero 1, 2027 (anunsyo)",
     "Gate Learn: gabay sa referral program ng Gate",
     "Gate: Rewards Hub (mga newbie task)",
     "Gate: Mga tuntunin ng newbie task",
@@ -87,43 +87,43 @@ export const gate: ExchangeText = {
     "Gate: Proof of reserves",
     "Gate: Paglipat sa domain na gate.com (anunsyo)",
   ],
-  feeDiscount: "10% ng trading fees mo ang ibinabalik sa loob ng 1 taon",
+  feeDiscount: "Bahagi ng trading fees mo, ibinabalik sa loob ng 1 taon",
   referralCovers: ["Spot", "Margin", "Futures", "Trenches (Gate Alpha)"],
-  bonusHeadline: "10% na fee rebate, dagdag pa ang mga newbie task na nagkakahalaga ng 125 USDT",
+  bonusHeadline: "Fee rebate sa loob ng 1 taon, dagdag pa ang mga newbie task na nagkakahalaga ng hanggang 125 USDT",
   benefits: [
-    "Nakalista sa Rewards Hub ng Gate ang mga newbie task na may voucher na nagkakahalaga ng 125 USDT (pag-sign up, verification, unang deposit, unang trade, pag-download ng app)",
+    "Inaanunsyo ng Rewards Hub ng Gate ang mga newbie task na may voucher na nagkakahalaga ng 125 USDT (verification, unang deposit, unang trade, pag-download ng app)",
     "Sakop ng iisang referral ang Spot, Margin, Futures at Trenches sa loob ng isang taon",
     "Spot fees na 0.1%, o 0.09% kapag GT ang ipinambayad mo",
-    "Mag-trade ng mahigit 5,400 digital asset gamit ang iisang account",
+    "Mag-trade ng mahigit 5,500 digital asset (ayon sa Gate) gamit ang iisang account",
   ],
   benefitNote:
-    "Ang 10% na rebate ang reward na ipinapakita ng Gate sa registration page na nabubuksan ng link na ito; hindi kasama rito ang mga fiat transaction, at hindi ito available sa mga user mula sa Belgium, United Kingdom, France, Germany, Netherlands, Turkey, Austria at South Korea. Dapat matapos ang mga newbie task sa loob ng 15 araw mula sa pag-sign up, puwedeng mag-iba ang mga ito depende sa rehiyon, at hindi kasama ang mga institutional, API at affiliate account. Ayon sa mga tuntunin ng Gate, hindi puwedeng makakuha ng reward mula sa ibang event ang mga account na inimbitahan sa ilalim ng commission sharing – makikita sa Rewards Hub ng account mo kung ano talaga ang puwede mong i-claim.",
+    "Hanggang Disyembre 31, 2026, 10% ng trading fees mo ang rebate; mula Enero 1, 2027, ibababa ng Gate sa 20% ang kabuuang rate para sa referrer at kaibigan, at makikita sa account mo ang bahagi mo. Hindi kasama sa rebate ang mga fiat transaction, at hindi ito available sa mga user mula sa Belgium, United Kingdom, France, Germany, Netherlands, Turkey, Austria at South Korea. Dapat matapos ang mga newbie task sa loob ng 15 araw mula sa pag-sign up, puwedeng mag-iba ang mga ito depende sa rehiyon, at hindi kasama ang mga institutional, API at affiliate account. Ayon sa mga tuntunin ng Gate, hindi puwedeng makakuha ng reward mula sa ibang event ang mga account na inimbitahan sa ilalim ng commission sharing – makikita sa Rewards Hub ng account mo kung ano talaga ang puwede mong i-claim.",
   headquarters: "Gate Group na may mga lisensyadong entity sa ilang rehiyon",
   regulation:
     "Mga lisensya o rehistro sa Malta (MFSA, MiCA), Gibraltar, Bahamas, Hong Kong, Dubai (VARA, DMCC), Australia (AUSTRAC), Japan at Cyprus",
-  users: "Mahigit 63 milyong user (ayon sa Gate)",
-  assets: "5,400+ digital asset",
+  users: "Mahigit 64 milyong user (ayon sa Gate)",
+  assets: "5,500+ digital asset (ayon sa Gate)",
   maxLeverage: "Hanggang 200x (BTCUSDT perpetual contract)",
   feeNote:
     "Mas mababa ang fees sa mas matataas na VIP level. Kung papaganahin mo ang Points Deduction sa halip na GT, nakapirming fee ang sinisingil ng Gate: 0.2% sa spot at 0.075% na taker fee sa futures.",
   products: ["Perpetual futures", "Delivery futures", "Options", "Spot", "Margin", "Copy trading", "Launchpad", "Earn"],
-  tagline: "Pinakamalawak na pagpipilian ng altcoin, mula pa noong 2013",
+  tagline: "Mahigit 5,500 nakalistang asset, mula pa noong 2013",
   quickAnswer:
-    "Ang Gate referral code ay VAAXAW9YVA. Buksan ang link sa pag-sign up sa pahinang ito at awtomatiko itong ikinakabit ng Gate – pagkatapos, may lalabas na banner sa registration form na nangangakong 10% na komisyon bilang reward sa trading fees mo. Tumatagal nang isang taon ang rebate, at sakop nito ang Spot, Margin, Futures at Trenches. Walang dokumentadong paraan ang Gate para magdagdag ng code sa ibang pagkakataon, kaya gamitin ang link bago ka gumawa ng account.",
+    "Ang Gate referral code ay VAAXAW9YVA. Buksan ang link sa pag-sign up sa pahinang ito at awtomatiko itong ikinakabit ng Gate – pagkatapos, may lalabas na banner sa registration form na nagpapakita ng nag-imbita. Bumabalik sa iyo ang bahagi ng trading fees mo sa loob ng isang taon: 10% hanggang Disyembre 31, 2026, at pagkatapos niyon, ang rate na makikita sa Gate account mo. Sakop ng rebate ang Spot, Margin, Futures at Trenches. Walang dokumentadong paraan ang Gate para magdagdag ng code sa ibang pagkakataon, kaya gamitin ang link bago ka gumawa ng account.",
   about: [
-    "Itinatag ang Gate noong 2013 – nagsimula ito bilang Bter.com, naging Gate.io, at lumipat sa international domain na gate.com noong Mayo 2025. Lawak ng pagpipilian ang tatak nito: ayon sa Gate, mahigit 5,400 digital asset ang nakalista rito at mahigit 63 milyong user ang pinagsisilbihan nito, at madalas lumalabas dito ang mga bagong token matagal bago pa ilista ng ibang malalaking exchange.",
-    "Sa derivatives, ang Gate ang may ikalawang pinakamalaking open interest sa ranking ng CoinMarketCap noong petsa ng market data namin, kabilang ang USDT-margined perpetual contract sa daan-daang altcoin, delivery futures at options. Umaabot hanggang 200x ang leverage sa BTCUSDT perpetual contract sa pinakamababang risk tier, pero 20x ang limit ng mga bagong futures account sa unang tatlong araw nila. Katabi ng mga trading screen ang copy trading, isang launchpad para sa mga bagong token at mga Earn product.",
-    "Naglalathala ang Gate ng proof of reserves mula pa noong Mayo 2020. Ipinakita ng batch noong Oktubre 18, 2026 ang kabuuang reserba na $8.68 bilyon sa 496 asset at reserve ratio na 118%. Naglilista ang grupo ng mga lisensya at rehistro sa Malta (MFSA, sa ilalim ng MiCA), Gibraltar, Bahamas, Hong Kong, Dubai, Australia, Japan at Cyprus. Sarado ang global site na gate.com sa mga residente ng United States at ng mahabang listahan ng iba pang bansa; ang entity ng Gate sa Malta ang nagsisilbi sa mga residente ng EEA.",
+    "Itinatag ang Gate noong 2013 – nagsimula ito bilang Bter.com, naging Gate.io, at lumipat sa international domain na gate.com noong Mayo 2025. Lawak ng pagpipilian ang pokus nito: ayon sa Gate, mahigit 5,500 digital asset ang sinusuportahan nito at mahigit 64 milyong user ang pinagsisilbihan nito.",
+    "Sa derivatives, ang Gate ang may ikalawang pinakamalaking open interest sa pitong exchange sa site na ito noong petsa ng market data namin (CoinMarketCap). Nag-aalok ito ng USDT-margined perpetual contract sa daan-daang altcoin, delivery futures at options. Umaabot hanggang 200x ang leverage sa BTCUSDT perpetual contract sa pinakamababang risk tier, pero 20x ang limit ng mga bagong futures account sa unang tatlong araw nila. Katabi ng mga trading screen ang copy trading, isang launchpad para sa mga bagong token at mga Earn product.",
+    "Naglalathala ang Gate ng proof of reserves mula pa noong Mayo 2020. Ipinakita ng batch noong Disyembre 22, 2026 ang kabuuang reserba na $6.2 bilyon sa 493 asset at reserve ratio na 114%. Naglilista ang grupo ng mga lisensya at rehistro sa Malta (MFSA, sa ilalim ng MiCA), Gibraltar, Bahamas, Hong Kong, Dubai, Australia, Japan at Cyprus. Sarado ang global site na gate.com sa mga residente ng United States at ng mahabang listahan ng iba pang bansa; ang entity ng Gate sa Malta ang nagsisilbi sa mga residente ng EEA.",
   ],
   highlights: [
-    { title: "5,400+ asset", text: "Isa sa pinakamalalaking katalogo ng altcoin sa lahat ng exchange." },
-    { title: "10% ng fees mo, ibinabalik", text: "Ipinapakita ng Gate sa registration page na nabubuksan ng link na ito." },
-    { title: "Reserba na 118%", text: "Proof of reserves mula 2020; pinakabagong batch noong Oktubre 18, 2026." },
+    { title: "5,500+ asset", text: "Sariling bilang ng Gate sa mga digital asset na nakalista rito." },
+    { title: "Bahagi ng fees mo, ibinabalik", text: "Sa loob ng isang taon: 10% hanggang Disyembre 31, 2026, pagkatapos ay ang rate na makikita sa Gate account mo." },
+    { title: "Reserba na 114%", text: "Proof of reserves mula 2020; pinakabagong batch noong Disyembre 22, 2026." },
   ],
   pros: [
-    "Futures sa maraming altcoin na hindi mo makikita sa ibang exchange",
+    "Mahigit 5,500 nakalistang asset ayon sa sariling bilang ng Gate, at futures sa daan-daang altcoin",
     "Standard spot fee na 0.1%, 0.09% kapag GT ang ipinambayad, at 0.02% / 0.05% sa USDT perpetual contract",
-    "Proof of reserves mula 2020, na may 118% na reserve ratio",
+    "Proof of reserves mula 2020, na may 114% na reserve ratio",
     "Mahabang kasaysayan mula 2013 at lumalaking listahan ng mga regional na lisensya",
   ],
   cons: [
@@ -140,9 +140,9 @@ export const gate: ExchangeText = {
   signupTip:
     "Tapusin ang mga newbie task sa loob ng 15 araw mula sa pag-sign up – pagkatapos nito, mawawalan na ng bisa ang mga beginner voucher – at pag-isipang ipambayad ang GT sa spot fees para bumaba ang mga ito sa 0.09%.",
   safety:
-    "Naglalathala ang Gate ng proof of reserves na may reserve ratio na lampas 100% – 118% sa batch noong Oktubre 18, 2026 – at nakadokumento sa help center nito ang two-factor authentication, anti-phishing code, withdrawal whitelist at fund password. Paganahin ang mga ito bago ka mag-deposit. Sa mga small-cap na altcoin, laging suriin ang liquidity bago magbukas ng posisyong may leverage.",
+    "Naglalathala ang Gate ng proof of reserves na may reserve ratio na lampas 100% – 114% sa batch noong Disyembre 22, 2026 – at nakadokumento sa help center nito ang two-factor authentication, anti-phishing code, withdrawal whitelist at fund password. Paganahin ang mga ito bago ka mag-deposit. Sa mga small-cap na altcoin, laging suriin ang liquidity bago magbukas ng posisyong may leverage.",
   restricted:
-    "Naglilista ang User Agreement ng Gate (huling na-update noong Hulyo 22, 2026) ng mga restricted na lokasyon para sa global site, kabilang ang United States, mainland China, Singapore, Canada, France, Germany, Hong Kong, Malaysia, Malta, Spain, Netherlands, United Kingdom, Austria, India, Indonesia, Japan, Argentina, UAE, Thailand, South Korea, Philippines, Pakistan, Vietnam, Russia at Belarus, pati na ang mga rehiyong may sanctions. May mga hiwalay na entity ng Gate, na may sariling site at tuntunin, na nagsisilbi sa ilan sa mga bansang ito.",
+    "Naglilista ang User Agreement ng Gate (huling na-update noong Hulyo 22, 2026) ng mga restricted na lokasyon para sa global site, kabilang ang United States, mainland China, Singapore, Canada, France, Germany, Hong Kong, Malaysia, Malta, Spain, Netherlands, United Kingdom, Austria, India, Indonesia, Cambodia, Myanmar, Japan, Argentina, UAE, Thailand, South Korea, Philippines, Pakistan, Vietnam, Russia at Belarus, pati na ang mga rehiyong may sanctions. May mga hiwalay na entity ng Gate, na may sariling site at tuntunin, na nagsisilbi sa ilan sa mga bansang ito.",
   faqs: [
     {
       topic: "referral",
@@ -152,7 +152,7 @@ export const gate: ExchangeText = {
     {
       topic: "referral",
       q: "Gaano katagal ang rebate ng Gate referral code?",
-      a: "Isang taon. Ayon sa mga tuntunin ng Super Commission ng Gate, batay sa trading fees mo sa loob ng 1 taon ang fee rebate, at hindi kasama ang mga fiat transaction.",
+      a: "Isang taon. Ayon sa mga tuntunin ng Super Commission ng Gate, batay sa trading fees mo sa loob ng 1 taon ang fee rebate, at hindi kasama ang mga fiat transaction. Nagbabago ang rate sa loob ng panahong iyon: hanggang Disyembre 31, 2026, 10% ang bahagi ng kaibigan, at mula Enero 1, 2027, 20% ang kabuuan para sa referrer at kaibigan. Inanunsyo ng Gate na sakop din nito ang mga dati nang referral; makikita sa account mo ang sarili mong bahagi.",
     },
     {
       topic: "referral",
@@ -167,7 +167,7 @@ export const gate: ExchangeText = {
     {
       topic: "referral",
       q: "Puwede ko bang pagsabayin ang rebate ng Gate referral code at ang mga referral voucher ng Gate?",
-      a: "Huwag umasa rito. Nakasaad sa mga tuntunin ng Super Commission ng Gate na hindi puwedeng makakuha ng reward mula sa ibang event ang mga account na inimbitahan sa ganitong paraan, at sakop nito ang mga voucher campaign na “Earn Voucher” at “Token Crew”.",
+      a: "Huwag umasa rito. Nakasaad sa mga tuntunin ng Super Commission ng Gate na hindi puwedeng makakuha ng reward mula sa ibang event ang mga account na inimbitahan sa ganitong paraan, at sakop nito ang mga campaign na “Earn Voucher” at “New User Challenge”.",
     },
     {
       topic: "signup",
@@ -187,12 +187,12 @@ export const gate: ExchangeText = {
     {
       topic: "bonus",
       q: "Ano ang welcome bonus ng Gate para sa mga bagong user?",
-      a: "Nakalista sa Rewards Hub ng Gate ang mga newbie task na may voucher na nagkakahalaga ng 125 USDT: 50 para sa pag-sign up, 50 para sa identity verification, 10 para sa unang deposit na hindi bababa sa 10 USDT, 5 para sa unang trade na hindi bababa sa 10 USDT at 10 para sa unang pag-download ng app. Umaabot hanggang 10,000 USDT ang mga advanced task. Hanggang 135 USDT naman ang inaalok mismo ng registration page, kaya ang mga halagang nakikita sa account mo ang masusunod.",
+      a: "Inaanunsyo ng Rewards Hub ng Gate ang mga newbie task na nagkakahalaga ng 125 USDT. Kapag hindi ka naka-log in, apat na voucher ang makikita: 15 USDT para sa identity at face verification, 10 para sa unang deposit na hindi bababa sa 100 USDT, 20 para sa unang trade na hindi bababa sa 50 USDT at 10 para sa unang pag-download ng app. Hindi ipinapaliwanag ng Gate ang pagkakaiba, kaya ang mga halagang nakikita sa account mo ang masusunod. Umaabot hanggang 10,000 USDT ang mga advanced task.",
     },
     {
       topic: "bonus",
       q: "Hanggang kailan ko dapat tapusin ang mga newbie task ng Gate?",
-      a: "Dapat matapos ang mga beginner task sa loob ng 15 araw mula sa pag-sign up. Hindi binibilang sa mga trading task ang mga trade ng stablecoin, at hindi kasama ang mga institutional, API at affiliate account.",
+      a: "Dapat matapos ang mga beginner task sa loob ng 15 araw mula sa pag-sign up; sa tatlo sa mga ito, may 3 araw na countdown din para i-claim ang voucher. Hindi binibilang sa mga trading task ang mga trade ng stablecoin, at hindi kasama ang mga institutional, API at affiliate account.",
     },
     {
       topic: "fees",
@@ -217,7 +217,7 @@ export const gate: ExchangeText = {
     {
       topic: "safety",
       q: "Naglalathala ba ang Gate ng proof of reserves?",
-      a: "Oo, mula pa noong Mayo 2020. Ipinakita ng batch noong Oktubre 18, 2026 ang kabuuang reserba na $8.68 bilyon sa 496 asset at reserve ratio na 118%.",
+      a: "Oo, mula pa noong Mayo 2020. Ipinakita ng batch noong Disyembre 22, 2026 ang kabuuang reserba na $6.2 bilyon sa 493 asset at reserve ratio na 114%.",
     },
     {
       topic: "safety",

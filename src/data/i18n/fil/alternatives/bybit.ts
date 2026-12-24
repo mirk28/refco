@@ -1,12 +1,12 @@
 import type { AlternativesText } from "../../../types";
 
 export const bybit: AlternativesText = {
-  role: "Mabilis na perpetual trading",
-  pick: "Ang Bybit ay ginawa para sa aktibong perpetual trading, na may leverage na hanggang 150x at referral reward na hanggang 250 USDT",
+  role: "Perpetual, inverse & options",
+  pick: "Ang Bybit ay may perpetual contract, inverse contract at options sa iisang account, na may leverage na hanggang 150x at referral reward na hanggang 250 USDT",
   pitch:
-    "Nagsimula ang Bybit bilang derivatives exchange noong 2018, at halatang para pa rin ito sa mga aktibong trader: mga USDT at USDC perpetual contract, inverse contract at options, hanggang 150x sa BTCUSDT perpetual contract, at standard futures fees na 0.02% maker / 0.055% taker. Puwedeng kumita ang mga inimbitahang user ng hanggang 250 USDT sa tatlong yugto ng trading.",
+    "Nagsimula ang Bybit bilang derivatives exchange noong 2018, at derivatives pa rin ang sentro nito: mga USDT at USDC perpetual contract, inverse contract at options, hanggang 150x sa BTCUSDT perpetual contract, at standard futures fees na 0.02% maker / 0.055% taker. Puwedeng kumita ang mga inimbitahang user ng hanggang 250 USDT sa tatlong yugto ng trading.",
   chooseIf: [
-    "Madalas kang mag-trade ng perpetual contract at gusto mo ng mabilis na engine at mahusay na mobile app",
+    "Madalas kang mag-trade ng perpetual contract at gusto mo ng spot, derivatives at options sa iisang unified trading account",
     "Gusto mo ng referral reward na malinaw ang halaga: 50, 100 at 100 USDT sa tatlong yugto ng trading",
     "Gusto mo munang magsanay – saklaw ng demo trading ng Bybit ang spot at derivatives",
   ],
@@ -16,7 +16,7 @@ export const bybit: AlternativesText = {
     "Residente ka ng EEA (European Economic Area) – Bybit EU ang hahawak sa iyo, isang hiwalay na platform na may sariling fees, produkto at referral offer",
   ],
   intro:
-    "Kabilang ang Bybit sa tatlong pinakamalaking exchange sa derivatives ranking ng CoinMarketCap, at paborito ito ng mga aktibong futures trader. Naghahanap ang mga tao ng mga alternatibo sa Bybit pangunahin dahil sa hack noong Pebrero 2025, dahil hindi na naglilingkod ang Bybit sa United Kingdom, o dahil hindi pinakamababa sa market ang futures taker fee nito na 0.055%. Ikinukumpara ng page na ito ang anim na pinakamalapit na alternatibo sa Bybit, gamit ang mga numero mula sa sariling website ng bawat exchange.",
+    "Kabilang ang Bybit sa tatlong nangungunang exchange sa derivatives ranking ng CoinMarketCap, at nagsimula ito bilang derivatives exchange noong 2018. Naghahanap ang mga tao ng mga alternatibo sa Bybit pangunahin dahil sa hack noong Pebrero 2025, dahil hindi na naglilingkod ang Bybit sa United Kingdom, o dahil hindi pinakamababa sa market ang futures taker fee nito na 0.055%. Ikinukumpara ng page na ito ang anim na pinakamalapit na alternatibo sa Bybit, gamit ang mga numero mula sa sariling website ng bawat exchange.",
   reasons: [
     {
       title: "Ang insidente sa seguridad noong Pebrero 2025",
@@ -44,7 +44,7 @@ export const bybit: AlternativesText = {
     },
   ],
   stayIf: [
-    "Aktibo kang nagte-trade ng perpetual contract at pinahahalagahan mo ang engine ng Bybit, ang unified trading account nito at ang mobile app",
+    "Aktibo kang nagte-trade ng perpetual contract at pinahahalagahan mo ang iisang unified trading account para sa spot, derivatives at options",
     "Gusto mo ang buong hanay ng produkto sa iisang login: options, copy trading, mga bot, demo trading, P2P at card",
     "Nasa loob ka pa ng panahon ng referral reward – nakadepende ang hanggang 250 USDT sa trading mo sa unang 14 at 30 araw",
   ],
@@ -62,7 +62,7 @@ export const bybit: AlternativesText = {
       a: "Hindi. Ang Bybit EU GmbH sa Vienna (bybit.eu) ang humahawak sa mga residente ng EEA; lisensyado ito sa ilalim ng MiCAR at pinangangasiwaan ng Financial Market Authority ng Austria. Saklaw nito ang EEA maliban sa Malta, at hiwalay itong platform na may sariling fees, hanay ng produkto at referral offer. Ayon sa Bybit, hindi na puwedeng mag-sign up sa global platform ang mga bagong user mula sa EEA.",
     },
   ],
-  reserves: "1:1 na backing ayon sa Bybit (snapshot noong Oktubre 27, 2026, may self-check gamit ang Merkle tree)",
+  reserves: "1:1 na backing ayon sa Bybit (snapshot noong Disyembre 16, 2026, may self-check gamit ang Merkle tree)",
   fund: "Insurance Fund para sa derivatives lang – sinasagot nito ang mga lugi mula sa liquidation",
   featureNotes: {
     copyTrading: "Copy Trading Classic at Copy Trading TradFi",
@@ -70,7 +70,7 @@ export const bybit: AlternativesText = {
     options: "Options na 0.02% maker / 0.03% taker",
     demoTrading: "Demo account para sa spot at derivatives, at hiwalay na testnet",
     margin: "Hanggang 10x sa Unified Trading Account",
-    p2p: "P2P marketplace na may escrow",
+    p2p: "P2P marketplace",
     fiat: "Bank transfer, SEPA, FPS, Visa at Mastercard",
     earn: "Easy Earn, On-Chain Earn at Advanced Earn",
     launchpad: "Launchpad at Launchpool",

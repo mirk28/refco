@@ -256,7 +256,7 @@ function buildVersusFaqs(a: Exchange, b: Exchange, s: ScoreSummary, differing: C
 
 /* ------------------------------ comparison hub ------------------------------ */
 
-const hubAnswer = ({ lowF, hi, oi, mica }: HubFacts) =>
+const hubAnswer = ({ lowF, hi, oi, micaUsable: mica }: HubFacts) =>
   `${names(lowF)} က ပုံမှန် Futures အခကြေးငွေ အနည်းဆုံး (${feePair(lowF[0].futuresFees)} Maker / Taker)၊ ${names(hi)} က Leverage အမြင့်ဆုံး (${leverageOf(hi[0])}x) ဖြစ်ပြီး ${names(oi)} က ${attach(formatBn(oi[0].market.openInterestBn), "ဖြင့်")} Derivatives ${oiGloss} အများဆုံး ဖြစ်ပါသည်။ ${names(mica)} သည် ဥရောပ စီးပွားရေးဒေသ (EEA) တွင် နေထိုင်သူများအတွက် MiCA ခွင့်ပြုချက်ရ ပလက်ဖောင်းကို ဖော်ပြထားပါသည်။ သင့်အတွက် မည်သည့် Exchange က ပိုကောင်းသည်ဆိုသည်မှာ သင် ချင့်ချိန်နေသော Exchange အတွဲပေါ် မူတည်ပါသည်။ အောက်တွင် ထိုအတွဲကို ရွေးပါ။`;
 
 function hubFaqs({ all, ranked, lowF, lowS, hi, mica, date, marketDate }: HubFacts): Faq[] {

@@ -12,10 +12,10 @@ export const bybit: ExchangeText = {
     afterSignup:
       "No. La guía de registro de Bybit indica que, después de registrarte, no podrás añadir, modificar ni eliminar tu código de referido o de afiliado. La única excepción que Bybit documenta se refiere a los códigos de afiliado, que pueden añadirse en un plazo de 14 días en una cuenta principal que todavía no tenga código; Bybit dice expresamente que ahí no se admiten los códigos del programa de referidos como VN3KGLE.",
     inviteeReward:
-      "Con el programa de referidos de Bybit, el usuario invitado puede ganar hasta 250 USDT: 50 USDT por una primera operación de al menos 50 dólares en los 14 días siguientes al registro, 100 USDT por al menos 500 dólares de volumen de trading acumulado en los 30 días posteriores a esa primera operación y otros 100 USDT por al menos 10,000 dólares en esos mismos 30 días. La página de invitación de Bybit anuncia además recompensas para el invitado por registrarse y completar la verificación de identidad, y los nuevos usuarios reciben los Welcome Gifts de 100 USDT en el Rewards Hub.",
+      "Con el programa de referidos de Bybit, el usuario invitado puede ganar hasta 250 USDT: 50 USDT por una primera operación de al menos 50 dólares en los 14 días siguientes al registro, 100 USDT por al menos 500 dólares de volumen de trading acumulado en los 30 días posteriores a esa primera operación y otros 100 USDT por al menos 10,000 dólares en esos mismos 30 días. Las recompensas se pagan como Position Airdrop o Spot Fee Saver, no como USDT de libre disposición. La página de invitación de Bybit anuncia además recompensas para el invitado por registrarse y completar la verificación de identidad, y los nuevos usuarios reciben los Welcome Gifts de 100 USDT en el Rewards Hub.",
     guide: [
-      "El programa de referidos de Bybit recompensa a ambas partes con los mismos importes, y por eso Bybit lo anuncia como “up to 500 USDT combined” (hasta 500 USDT en conjunto). Como usuario invitado desbloqueas tu parte en tres etapas ligadas a tu propio trading: una primera operación de al menos 50 dólares en los 14 días siguientes al registro y, después, 500 dólares y 10,000 dólares de volumen acumulado en los 30 días que siguen. Cuenta el volumen de spot, derivados y opciones; las operaciones en pares sin comisiones, no.",
-      "Cada recompensa pasa por una revisión de riesgo de 3 días y después hay que reclamarla en un plazo de 10 días; de lo contrario, expira. Bybit limita el programa con un fondo mensual de 500,000 USDT que se reparte por orden de llegada. Estas condiciones se aplican a las cuentas registradas en el sitio global a partir del 10 de octubre de 2026.",
+      "El programa de referidos de Bybit recompensa a ambas partes con los mismos importes, y por eso Bybit lo anuncia como “up to 500 USDT combined” (hasta 500 USDT en conjunto). Como usuario invitado desbloqueas tu parte en tres etapas ligadas a tu propio trading: una primera operación de al menos 50 dólares en los 14 días siguientes al registro y, después, 500 dólares y 10,000 dólares de volumen acumulado en los 30 días que siguen. Cuenta el volumen de spot, derivados y opciones; las operaciones en pares sin comisiones, no. Para cada recompensa eliges entre un “TradFi Derivatives Position Airdrop”, un “Crypto Derivatives Position Airdrop” y un “Spot Fee Saver”; cuáles de ellos se te ofrecen depende de tu región.",
+      "Cada recompensa pasa por una revisión de riesgo de 3 días y después hay que reclamarla en un plazo de 10 días; de lo contrario, expira. Bybit indica que las recompensas son limitadas y las paga por orden de llegada, sin mencionar un importe total. Además, las tareas y las recompensas pueden variar de un usuario a otro – lo que vale es lo que muestre tu propia cuenta después del registro.",
       "Tu país de residencia decide si el código sirve de algo. Las condiciones del programa de referidos de Bybit establecen que no hay programa de referidos en Alemania, el Reino Unido, Francia, Bélgica ni Hong Kong, y que el programa no está abierto a los residentes del Espacio Económico Europeo (EEE) invitados dentro del EEE. Los residentes del EEE usan Bybit EU (bybit.eu), una plataforma independiente gestionada por Bybit EU GmbH en Viena, con su propia oferta de referidos, más reducida.",
     ],
   },
@@ -90,17 +90,17 @@ export const bybit: ExchangeText = {
   referralCovers: ["Spot", "Derivados", "Opciones"],
   bonusHeadline: "Hasta 250 USDT en recompensas por referido",
   benefits: [
-    "Hasta 250 USDT para el usuario invitado: 50 USDT tras una primera operación de 50 dólares o más en un plazo de 14 días, más 100 USDT en cada caso al alcanzar 500 dólares y 10,000 dólares de volumen",
+    "Hasta 250 USDT para el usuario invitado, pagados como Position Airdrop o Spot Fee Saver: 50 USDT tras una primera operación de 50 dólares o más en un plazo de 14 días, más 100 USDT en cada caso al alcanzar 500 dólares y 10,000 dólares de volumen",
     "Welcome Gifts de 100 USDT en el Rewards Hub por verificarte, depositar 10 dólares y operar por 10 dólares",
     "Un solo código de referido para toda la cuenta – cuenta el volumen de spot, derivados y opciones",
     "25% de descuento en las comisiones de spot y 10% en las de futuros si pagas las comisiones en MNT",
   ],
   benefitNote:
-    "Las recompensas por referido se aplican a las cuentas registradas en el sitio global de Bybit a partir del 10 de octubre de 2026, pasan una revisión de riesgo de 3 días, deben reclamarse en un plazo de 10 días y proceden de un fondo mensual de 500,000 USDT (por orden de llegada). Bybit no tiene programa de referidos en Alemania, el Reino Unido, Francia, Bélgica ni Hong Kong y no lo abre a los residentes del EEE invitados dentro del EEE. Los Welcome Gifts exigen la verificación de identidad Lv. 1, varían según el usuario y la región, expiran y no se pueden retirar.",
+    "Las recompensas por referido se aplican a las cuentas del sitio global de Bybit, se pagan como Position Airdrop o Spot Fee Saver, pasan una revisión de riesgo de 3 días, deben reclamarse en un plazo de 10 días y son limitadas (por orden de llegada). Las tareas y las recompensas pueden variar de un usuario a otro. Bybit no tiene programa de referidos en Alemania, el Reino Unido, Francia, Bélgica ni Hong Kong y no lo abre a los residentes del EEE invitados dentro del EEE. Los Welcome Gifts exigen la verificación de identidad Lv. 1, varían según el usuario y la región, expiran y no se pueden retirar.",
   headquarters: "Dubái, EAU",
   regulation: "Autorización MiCAR a través de Bybit EU GmbH, Viena (supervisada por la FMA de Austria), para el EEE excepto Malta",
   users: "90M+ usuarios (según Bybit)",
-  assets: "390 monedas, 509 pares spot (API de Bybit)",
+  assets: "377 monedas, 489 pares spot (API de Bybit)",
   maxLeverage: "Hasta 150x (perpetuo BTCUSDT)",
   feeNote:
     "Las comisiones bajan con el nivel VIP – Supreme VIP paga 0% maker en derivados – y pueden variar según la región; la referencia válida es la página “My Fee Rate” de tu cuenta.",
@@ -113,21 +113,21 @@ export const bybit: ExchangeText = {
     "Bots de trading",
     "Cuenta de trading unificada",
   ],
-  tagline: "Motor de trading rápido, pensado ante todo para derivados",
+  tagline: "Derivados, spot y opciones en una sola cuenta unificada",
   quickAnswer:
     "El código de referido de Bybit es VN3KGLE. Introdúcelo en el campo “Referral Code (Optional)” al registrarte – el botón de esta página lo completa por ti. Tiene que estar puesto en el momento del registro: Bybit no permite añadir ni cambiar un código de referido después. Los usuarios invitados pueden ganar hasta 250 USDT en tres etapas de trading, empezando por 50 USDT por una primera operación de 50 dólares en un plazo de 14 días.",
   about: [
-    "Bybit nació en 2018 como exchange de derivados y trasladó su sede a Dubái en 2023. Hoy declara más de 90 millones de usuarios en más de 181 países y se describe como el segundo mayor exchange del mundo por volumen de trading. La plataforma sigue pareciendo hecha para traders activos: entrada de órdenes rápida, una cuenta de trading unificada y una app móvil muy cuidada.",
+    "Bybit nació en 2018 como exchange de derivados y trasladó su sede a Dubái en 2023. Hoy declara más de 90 millones de usuarios en más de 181 países y se describe como el segundo mayor exchange del mundo por volumen de trading. Spot, derivados y opciones se operan desde una sola cuenta de trading unificada, en la web y en la app móvil.",
     "Además de perpetuos USDT y USDC, Bybit ofrece contratos inversos, opciones, spot, copy trading y bots de trading. Los usuarios estándar pagan 0.02% maker y 0.055% taker en perpetuos y futuros y 0.1% en spot. El apalancamiento llega hasta 150x en el perpetuo BTCUSDT en el nivel de riesgo más bajo y disminuye a medida que crece la posición. A los clientes europeos los atiende Bybit EU GmbH en Viena, que está supervisada por la FMA de Austria bajo MiCAR y cubre el EEE excepto Malta.",
     "El 21 de febrero de 2025, unos atacantes se llevaron alrededor de 1.46 mil millones de dólares de una de las cold wallets de Ethereum de Bybit – el mayor hackeo de la historia cripto. Bybit mantuvo abiertos los retiros, repuso el ETH que faltaba mediante préstamos puente, grandes depósitos y compras OTC, y una auditoría de prueba de reservas realizada por Hacken el 24 de febrero mostró que el déficit quedó cubierto en 72 horas. Según Bybit, los activos de los clientes estuvieron respaldados 1:1 en todo momento.",
   ],
   highlights: [
-    { title: "ADN de derivados", text: "Creado para traders de futuros desde el primer día, con un motor de emparejamiento rápido." },
+    { title: "ADN de derivados", text: "Nació en 2018 como exchange de derivados y hoy ofrece perpetuos, contratos inversos y opciones." },
     { title: "Hasta 250 USDT", text: "Recompensas por referido en tres etapas, ligadas a tu propio volumen de trading." },
     { title: "Déficit cubierto en 72 horas", text: "Tras el hackeo de 2025, Bybit mantuvo abiertos los retiros y repuso las reservas." },
   ],
   pros: [
-    "Motor rápido y estable y app móvil de primer nivel",
+    "Una sola cuenta de trading unificada para spot, derivados y opciones",
     "Amplia gama de contratos perpetuos, inversos y de opciones",
     "Recompensas por referido claras de hasta 250 USDT para el usuario invitado",
     "Prueba de reservas con autoverificación mediante árbol de Merkle",
@@ -140,13 +140,13 @@ export const bybit: ExchangeText = {
   ],
   bestFor: [
     "Traders activos de futuros perpetuos",
-    "Traders que operan sobre todo desde el teléfono",
+    "Traders que quieren spot, futuros y opciones en una sola cuenta",
     "Usuarios que quieren copy trading con derivados",
   ],
   signupTip:
     "Revisa el campo “Referral Code (Optional)” antes de pulsar “Sign Up Now” – después no se puede corregir. Luego haz tu primera operación de al menos 50 dólares en un plazo de 14 días para desbloquear los primeros 50 USDT.",
   safety:
-    "Bybit guarda los activos de los clientes en cold wallets multifirma y publica una prueba de reservas que, según afirma, muestra un respaldo 1:1; en nuestra revisión, la instantánea más reciente era del 27 de octubre de 2026, y puedes verificar tu propio saldo con una comprobación mediante árbol de Merkle y una herramienta de código abierto. Para tu cuenta, Bybit ofrece Google Authenticator y un código antiphishing. El hackeo de febrero de 2025 demuestra que incluso los grandes exchanges pueden ser vulnerados – mantén en la plataforma solo el capital que uses para operar.",
+    "Bybit guarda los activos de los clientes en cold wallets multifirma y publica una prueba de reservas que, según afirma, muestra un respaldo 1:1; en nuestra revisión, la instantánea más reciente era del 16 de diciembre de 2026, y puedes verificar tu propio saldo con una comprobación mediante árbol de Merkle y una herramienta de código abierto. Para tu cuenta, Bybit ofrece Google Authenticator y un código antiphishing. El hackeo de febrero de 2025 demuestra que incluso los grandes exchanges pueden ser vulnerados – mantén en la plataforma solo el capital que uses para operar.",
   restricted:
     "Bybit incluye entre los lugares con servicio restringido: Estados Unidos, China continental, Hong Kong, Singapur, Canadá, Corea del Norte, Cuba, Irán, Uzbekistán, Sudán, Siria, así como Crimea, Sebastopol y las zonas de Donetsk, Lugansk, Jersón y Zaporiyia no controladas por el gobierno. En el Reino Unido, Bybit no acepta nuevos registros, y desde el 21 de octubre de 2026 las cuentas del Reino Unido están limitadas a retiros.",
   faqs: [
@@ -183,12 +183,12 @@ export const bybit: ExchangeText = {
     {
       topic: "signup",
       q: "¿Cuáles son los niveles de KYC y los límites de retiro de Bybit?",
-      a: "La verificación Standard (documento de identidad más evaluación de identidad) permite retiros de hasta 1 millón de USDT al día. La verificación Advanced, que añade un comprobante de domicilio, eleva el límite a 2 millones de USDT al día. Para límites más altos existe un nivel Pro con diligencia debida reforzada.",
+      a: "La verificación Standard (documento de identidad más evaluación de identidad) permite retiros de hasta 1 millón de USDT al día. La verificación Advanced, que añade un comprobante de domicilio, eleva el límite a 2 millones de USDT al día. También existe un nivel Pro con diligencia debida reforzada; para los usuarios regulares, la tabla de Bybit indica en ese nivel los mismos 2 millones de USDT.",
     },
     {
       topic: "bonus",
       q: "¿De cuánto es el bono de referido de Bybit para nuevos usuarios?",
-      a: "Hasta 250 USDT para el usuario invitado: 50 USDT por una primera operación de al menos 50 dólares en los 14 días siguientes al registro, 100 USDT por 500 dólares de volumen acumulado en los 30 días posteriores a esa operación y 100 USDT por 10,000 dólares en el mismo periodo. Quien invita recibe los mismos importes, y por eso Bybit anuncia hasta 500 USDT en conjunto.",
+      a: "Hasta 250 USDT para el usuario invitado: 50 USDT por una primera operación de al menos 50 dólares en los 14 días siguientes al registro, 100 USDT por 500 dólares de volumen acumulado en los 30 días posteriores a esa operación y 100 USDT por 10,000 dólares en el mismo periodo. Bybit los paga como Position Airdrop o Spot Fee Saver. Quien invita recibe los mismos importes, y por eso Bybit anuncia hasta 500 USDT en conjunto.",
     },
     {
       topic: "bonus",
@@ -198,7 +198,7 @@ export const bybit: ExchangeText = {
     {
       topic: "bonus",
       q: "¿Tengo que reclamar las recompensas por referido de Bybit?",
-      a: "Sí. Cada recompensa pasa primero por una revisión de riesgo de 3 días y después hay que reclamarla en un plazo de 10 días; de lo contrario, expira. Las recompensas proceden de un fondo mensual de 500,000 USDT y se pagan por orden de llegada.",
+      a: "Sí. Cada recompensa pasa primero por una revisión de riesgo de 3 días y después hay que reclamarla en un plazo de 10 días; de lo contrario, expira. Bybit indica además que las recompensas son limitadas y las paga por orden de llegada.",
     },
     {
       topic: "bonus",

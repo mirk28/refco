@@ -12,10 +12,10 @@ export const gate: ExchangeText = {
     afterSignup:
       "Gate haichapishi njia yoyote ya kuongeza msimbo wa rufaa kwenye akaunti ambayo tayari ipo. Kanuni zake za rufaa zinasema kwamba kila mtumiaji anaweza kujisajili kupitia njia moja tu ya rufaa. Mwongozo wa Gate wenyewe pia unaonya kwamba uhusiano wa rufaa huenda usirekodiwe ikiwa mtumiaji mpya atajisajili bila kiungo au msimbo wa mwaliko. Tumia kiungo kabla ya kufungua akaunti.",
     inviteeReward:
-      "Ukijisajili kupitia kiungo hiki, unaingia kwenye mpango wa Super Commission wa Gate: ukurasa wa usajili wa Gate unasema kwamba unapata zawadi ya kamisheni ya 10% kwenye ada zako za biashara. Kwa mujibu wa kanuni za mpango huo, marejesho hayo yanakokotolewa kwa ada zako za biashara za mwaka 1 na hayahusu miamala ya fiat.",
+      "Ukijisajili kupitia kiungo hiki, unaingia kwenye mpango wa Super Commission wa Gate: sehemu ya ada zako za biashara hurudi kwako kwa mwaka 1. Hadi 31 Desemba 2026, Gate inaonyesha mgao wa 10% kwa rafiki aliyealikwa. Kuanzia 1 Januari 2027, Gate inapunguza kiwango cha jumla cha mwalikaji na rafiki kwa pamoja hadi 20%; baada ya hapo mgao wa rafiki unaonyeshwa kwenye akaunti yako ya Gate chini ya Invite Friends – Super Rebate – Commission Rate. Miamala ya fiat haihusiki.",
     guide: [
-      "Gate inaendesha mipango kadhaa ya rufaa kwa wakati mmoja. Msimbo VAAXAW9YVA ni wa Super Commission, ambapo mwalikaji hugawana sehemu ya kamisheni yake na watu anaowaalika: Gate inaonyesha mgawanyo wa 30% kwa mwalikaji na 10% kwa rafiki aliyealikwa, kwa kuzingatia ada za biashara za rafiki huyo kwa mwaka mmoja. Miamala ya fiat haihusiki.",
-      "Usajili mmoja unahusu spot, margin, futures na Trenches (sehemu ambayo Gate pia huiita Gate Alpha). Kampeni nyingine za rufaa za Gate zinatumia vocha badala yake – “Earn Voucher” na “Token Crew” – lakini kanuni za Super Commission zinasema kwamba akaunti zilizoalikwa kwa njia hii hazistahili zawadi za kampeni nyingine, kwa hivyo usitegemee kuzichanganya.",
+      "Gate inaendesha mipango kadhaa ya rufaa kwa wakati mmoja. Msimbo VAAXAW9YVA ni wa Super Commission, ambapo mwalikaji hugawana sehemu ya kamisheni yake na watu anaowaalika: ukurasa wa mpango wa Gate unaonyesha 30% kwa mwalikaji na 10% kwa rafiki aliyealikwa, kwa kuzingatia ada za biashara za rafiki huyo kwa mwaka mmoja. Mnamo 14 Desemba 2026 Gate ilitangaza kwamba kiwango cha jumla kinashuka hadi 20% kuanzia 1 Januari 2027, na kwamba kiwango cha jumla cha futures tayari ni 20%. Miamala ya fiat haihusiki.",
+      "Usajili mmoja unahusu spot, margin, futures na Trenches (sehemu ambayo Gate pia huiita Gate Alpha). Kampeni nyingine za rufaa za Gate zinatumia vocha na masanduku ya zawadi (chests) badala yake – “Earn Voucher” na “New User Challenge” – lakini kanuni za Super Commission zinasema kwamba akaunti zilizoalikwa kwa njia hii hazistahili zawadi za kampeni nyingine, kwa hivyo usitegemee kuzichanganya.",
       "Gate haiwezeshi mialiko kati ya tovuti zake tofauti. Ikiwa unaishi katika Eneo la Kiuchumi la Ulaya (EEA), kampuni tofauti ya Gate iliyoko Malta (gate.com/en-eu) ndiyo inayokuhudumia; huko kamisheni hulipwa kwa biashara ya spot pekee na rufaa iliyofanywa kwenye tovuti ya kimataifa haihamishiwi. Super Commission pia haipatikani kwa watumiaji kutoka Ubelgiji, Uingereza, Ufaransa, Ujerumani, Uholanzi, Uturuki, Austria na Korea Kusini.",
     ],
   },
@@ -24,7 +24,7 @@ export const gate: ExchangeText = {
     steps: [
       {
         title: "Fungua ukurasa wa usajili wa Gate",
-        text: "Tumia kitufe cha kujisajili kilicho kwenye ukurasa huu. Juu ya fomu, Gate inaonyesha bango lenye mwalikaji na zawadi ya 10% kwenye ada – hiyo ndiyo ishara kwamba rufaa imeunganishwa.",
+        text: "Tumia kitufe cha kujisajili kilicho kwenye ukurasa huu. Juu ya fomu, Gate inaonyesha bango lenye mwalikaji na zawadi ya ada – hiyo ndiyo ishara kwamba rufaa imeunganishwa.",
       },
       {
         title: "Chagua nchi au eneo unakoishi",
@@ -54,10 +54,9 @@ export const gate: ExchangeText = {
     minAge: "Miaka 18 (Makubaliano ya Mtumiaji ya Gate)",
   },
   welcomeTasks: [
-    { task: "Kujisajili", reward: "Vocha yenye thamani ya 50 USDT" },
-    { task: "Kukamilisha uthibitishaji wa utambulisho", reward: "Vocha yenye thamani ya 50 USDT" },
-    { task: "Amana ya kwanza ya angalau 10 USDT", reward: "Vocha yenye thamani ya 10 USDT" },
-    { task: "Biashara ya kwanza ya angalau 10 USDT", reward: "Vocha yenye thamani ya 5 USDT" },
+    { task: "Kukamilisha uthibitishaji wa utambulisho na wa uso", reward: "Vocha yenye thamani ya 15 USDT" },
+    { task: "Amana ya kwanza ya angalau 100 USDT", reward: "Vocha yenye thamani ya 10 USDT" },
+    { task: "Biashara ya kwanza ya spot au futures ya angalau 50 USDT", reward: "Vocha yenye thamani ya 20 USDT" },
     { task: "Kupakua app kwa mara ya kwanza", reward: "Vocha yenye thamani ya 10 USDT" },
     {
       task: "Kazi ya kiwango cha juu, hatua ya kwanza: amana halisi (net deposit) ya angalau 50 USDT na kiasi cha biashara cha 500 USDT",
@@ -69,7 +68,8 @@ export const gate: ExchangeText = {
   sourceLabels: [
     "Gate: Mpango wa rufaa wa Super Commission na kanuni zake",
     "Gate: Kampeni ya rufaa ya Earn Voucher",
-    "Gate: Kampeni ya rufaa ya Token Crew",
+    "Gate: Kampeni ya rufaa ya New User Challenge",
+    "Gate: Viwango vya Super Commission kuanzia 1 Januari 2027 (tangazo)",
     "Gate Learn: Mwongozo wa mpango wa rufaa wa Gate",
     "Gate: Rewards Hub (kazi za watumiaji wapya)",
     "Gate: Kanuni za kazi za watumiaji wapya",
@@ -86,43 +86,43 @@ export const gate: ExchangeText = {
     "Gate: Uthibitisho wa akiba",
     "Gate: Kuhamia kikoa cha gate.com (tangazo)",
   ],
-  feeDiscount: "Marejesho ya 10% ya ada zako za biashara kwa mwaka 1",
+  feeDiscount: "Marejesho ya sehemu ya ada zako za biashara kwa mwaka 1",
   referralCovers: ["Spot", "Margin", "Futures", "Trenches (Gate Alpha)"],
-  bonusHeadline: "Marejesho ya 10% ya ada pamoja na kazi za watumiaji wapya zenye thamani ya 125 USDT",
+  bonusHeadline: "Marejesho ya ada kwa mwaka 1 pamoja na kazi za watumiaji wapya zenye thamani ya hadi 125 USDT",
   benefits: [
-    "Rewards Hub ya Gate inaorodhesha kazi za watumiaji wapya zenye thamani ya 125 USDT katika vocha (kujisajili, kuthibitisha utambulisho, amana ya kwanza, biashara ya kwanza, kupakua app)",
+    "Rewards Hub ya Gate inatangaza kazi za watumiaji wapya zenye thamani ya 125 USDT katika vocha (kuthibitisha utambulisho, amana ya kwanza, biashara ya kwanza, kupakua app)",
     "Rufaa moja inahusu spot, margin, futures na Trenches kwa mwaka mmoja",
     "Ada za spot za 0.1% au 0.09% ukizilipa kwa GT",
-    "Fanya biashara ya sarafu za kidijitali zaidi ya 5,400 kwa akaunti moja tu",
+    "Fanya biashara ya sarafu za kidijitali zaidi ya 5,500 (kwa mujibu wa Gate) kwa akaunti moja tu",
   ],
   benefitNote:
-    "Marejesho ya 10% ni zawadi ambayo Gate inaonyesha kwenye ukurasa wa usajili unaofunguka kupitia kiungo hiki; hayahusu miamala ya fiat na hayapatikani kwa watumiaji kutoka Ubelgiji, Uingereza, Ufaransa, Ujerumani, Uholanzi, Uturuki, Austria na Korea Kusini. Kazi za watumiaji wapya lazima zikamilishwe ndani ya siku 15 baada ya kujisajili, zinaweza kutofautiana kulingana na eneo na hazihusu akaunti za taasisi, za API wala za ushirika (affiliate). Kanuni za Gate zinasema kwamba akaunti zilizoalikwa kupitia ugawanaji wa kamisheni hazistahili zawadi za kampeni nyingine – Rewards Hub iliyo kwenye akaunti yako ndiyo inayoonyesha kile unachoweza kudai kwa kweli.",
+    "Marejesho ni 10% ya ada zako za biashara hadi 31 Desemba 2026; kuanzia 1 Januari 2027 Gate inapunguza kiwango cha jumla cha mwalikaji na rafiki hadi 20% na inaonyesha mgao wako kwenye akaunti yako. Marejesho hayahusu miamala ya fiat na hayapatikani kwa watumiaji kutoka Ubelgiji, Uingereza, Ufaransa, Ujerumani, Uholanzi, Uturuki, Austria na Korea Kusini. Kazi za watumiaji wapya lazima zikamilishwe ndani ya siku 15 baada ya kujisajili, zinaweza kutofautiana kulingana na eneo na hazihusu akaunti za taasisi, za API wala za ushirika (affiliate). Kanuni za Gate zinasema kwamba akaunti zilizoalikwa kupitia ugawanaji wa kamisheni hazistahili zawadi za kampeni nyingine – Rewards Hub iliyo kwenye akaunti yako ndiyo inayoonyesha kile unachoweza kudai kwa kweli.",
   headquarters: "Gate Group, yenye kampuni zenye leseni katika maeneo kadhaa",
   regulation:
     "Leseni au usajili nchini Malta (MFSA, MiCA), Gibraltar, Bahamas, Hong Kong, Dubai (VARA, DMCC), Australia (AUSTRAC), Japani na Cyprus",
-  users: "Watumiaji milioni 63+ (kwa mujibu wa Gate)",
-  assets: "Sarafu za kidijitali 5,400+",
+  users: "Watumiaji milioni 64+ (kwa mujibu wa Gate)",
+  assets: "Sarafu za kidijitali 5,500+ (kwa mujibu wa Gate)",
   maxLeverage: "Hadi 200x (mkataba wa perpetual wa BTCUSDT)",
   feeNote:
     "Ngazi za juu za VIP hulipa ada ndogo zaidi. Ukiwasha Points Deduction badala ya GT, Gate inatumia viwango visivyobadilika: 0.2% kwenye spot na ada ya taker ya 0.075% kwenye futures.",
   products: ["Mikataba ya perpetual", "Delivery futures", "Options", "Spot", "Margin", "Copy trading", "Launchpad", "Earn"],
-  tagline: "Uteuzi mpana zaidi wa altcoin, tangu 2013",
+  tagline: "Sarafu zaidi ya 5,500 zilizoorodheshwa, tangu 2013",
   quickAnswer:
-    "Msimbo wa rufaa wa Gate ni VAAXAW9YVA. Fungua kiungo cha usajili kilicho kwenye ukurasa huu na Gate itauunganisha yenyewe – kisha fomu ya usajili inaonyesha bango linalokuahidi zawadi ya kamisheni ya 10% kwenye ada zako za biashara. Marejesho hayo yanadumu kwa mwaka mmoja na yanahusu spot, margin, futures na Trenches. Gate haielezi njia yoyote ya kuongeza msimbo baadaye, kwa hivyo tumia kiungo kabla ya kufungua akaunti.",
+    "Msimbo wa rufaa wa Gate ni VAAXAW9YVA. Fungua kiungo cha usajili kilicho kwenye ukurasa huu na Gate itauunganisha yenyewe – kisha fomu ya usajili inaonyesha bango lenye mwalikaji. Sehemu ya ada zako za biashara hurudi kwako kwa mwaka mmoja: 10% hadi 31 Desemba 2026, na baada ya hapo kiwango kinachoonyeshwa kwenye akaunti yako ya Gate. Marejesho yanahusu spot, margin, futures na Trenches. Gate haielezi njia yoyote ya kuongeza msimbo baadaye, kwa hivyo tumia kiungo kabla ya kufungua akaunti.",
   about: [
-    "Gate ilianzishwa mwaka 2013 – ilianza kama Bter.com, ikawa Gate.io na mwezi Mei 2025 ikahamia kwenye kikoa cha kimataifa gate.com. Sifa yake kuu ni wigo mpana: Gate inasema inaorodhesha sarafu za kidijitali zaidi ya 5,400 na inahudumia watumiaji zaidi ya milioni 63. Mara nyingi tokeni mpya huonekana humo muda mrefu kabla majukwaa mengine makubwa hayajaziorodhesha.",
-    "Kwenye derivatives, Gate ilikuwa na open interest (jumla ya mikataba iliyo wazi) ya pili kwa ukubwa katika orodha ya CoinMarketCap katika tarehe ya takwimu zetu za soko, ikiwa na mikataba ya perpetual yenye margin ya USDT kwa mamia ya altcoin, delivery futures na options. Leverage kwenye mkataba wa perpetual wa BTCUSDT inafika hadi 200x katika kiwango cha chini kabisa cha hatari, lakini akaunti mpya za futures zinaanza na kikomo cha 20x katika siku zao tatu za kwanza. Copy trading, launchpad ya tokeni mpya na bidhaa za Earn ziko kando ya skrini za biashara.",
-    "Gate imechapisha uthibitisho wa akiba (proof of reserves) tangu Mei 2020. Ripoti ya 18 Oktoba 2026 ilionyesha akiba ya jumla ya dola bilioni 8.68 za Marekani katika sarafu 496 na uwiano wa akiba wa 118%. Kundi hilo linataja leseni na usajili nchini Malta (MFSA, chini ya MiCA), Gibraltar, Bahamas, Hong Kong, Dubai, Australia, Japani na Cyprus. Tovuti ya kimataifa gate.com imefungwa kwa wakazi wa Marekani na orodha ndefu ya nchi nyingine; kampuni ya Gate iliyoko Malta ndiyo inayowahudumia wakazi wa Eneo la Kiuchumi la Ulaya (EEA).",
+    "Gate ilianzishwa mwaka 2013 – ilianza kama Bter.com, ikawa Gate.io na mwezi Mei 2025 ikahamia kwenye kikoa cha kimataifa gate.com. Lengo lake kuu ni wigo mpana: Gate inasema inaunga mkono sarafu za kidijitali zaidi ya 5,500 na inahudumia watumiaji zaidi ya milioni 64.",
+    "Kwenye derivatives, Gate ilikuwa na open interest (jumla ya mikataba iliyo wazi) ya pili kwa ukubwa kati ya majukwaa saba yaliyo kwenye tovuti hii katika tarehe ya takwimu zetu za soko (CoinMarketCap), ikiwa na mikataba ya perpetual yenye margin ya USDT kwa mamia ya altcoin, delivery futures na options. Leverage kwenye mkataba wa perpetual wa BTCUSDT inafika hadi 200x katika kiwango cha chini kabisa cha hatari, lakini akaunti mpya za futures zinaanza na kikomo cha 20x katika siku zao tatu za kwanza. Copy trading, launchpad ya tokeni mpya na bidhaa za Earn ziko kando ya skrini za biashara.",
+    "Gate imechapisha uthibitisho wa akiba (proof of reserves) tangu Mei 2020. Ripoti ya 22 Desemba 2026 ilionyesha akiba ya jumla ya dola bilioni 6.2 za Marekani katika sarafu 493 na uwiano wa akiba wa 114%. Kundi hilo linataja leseni na usajili nchini Malta (MFSA, chini ya MiCA), Gibraltar, Bahamas, Hong Kong, Dubai, Australia, Japani na Cyprus. Tovuti ya kimataifa gate.com imefungwa kwa wakazi wa Marekani na orodha ndefu ya nchi nyingine; kampuni ya Gate iliyoko Malta ndiyo inayowahudumia wakazi wa Eneo la Kiuchumi la Ulaya (EEA).",
   ],
   highlights: [
-    { title: "Sarafu 5,400+", text: "Mojawapo ya orodha kubwa zaidi za altcoin kati ya majukwaa yote." },
-    { title: "Unarudishiwa 10% ya ada zako", text: "Gate inaonyesha zawadi hii kwenye ukurasa wa usajili unaofunguka kupitia kiungo hiki." },
-    { title: "Akiba ya 118%", text: "Uthibitisho wa akiba tangu 2020; ripoti ya karibuni ni ya 18 Oktoba 2026." },
+    { title: "Sarafu 5,500+", text: "Hesabu ya Gate yenyewe ya sarafu za kidijitali inazoorodhesha." },
+    { title: "Unarudishiwa sehemu ya ada zako", text: "Kwa mwaka mmoja: 10% hadi 31 Desemba 2026, kisha kiwango kinachoonyeshwa kwenye akaunti yako ya Gate." },
+    { title: "Akiba ya 114%", text: "Uthibitisho wa akiba tangu 2020; ripoti ya karibuni ni ya 22 Desemba 2026." },
   ],
   pros: [
-    "Futures kwenye altcoin nyingi ambazo huzipati kwingine",
+    "Sarafu zaidi ya 5,500 zilizoorodheshwa kwa hesabu ya Gate yenyewe, na futures za mamia ya altcoin",
     "Ada ya kawaida ya spot ni 0.1% (0.09% ukitumia GT); kwenye mikataba ya perpetual ya USDT ni 0.02% / 0.05%",
-    "Uthibitisho wa akiba tangu 2020, wenye uwiano wa akiba wa 118%",
+    "Uthibitisho wa akiba tangu 2020, wenye uwiano wa akiba wa 114%",
     "Historia ndefu tangu 2013 na orodha inayokua ya leseni za kikanda",
   ],
   cons: [
@@ -139,9 +139,9 @@ export const gate: ExchangeText = {
   signupTip:
     "Kamilisha kazi za watumiaji wapya ndani ya siku 15 baada ya kujisajili – baada ya hapo vocha za wanaoanza zinaisha muda – na fikiria kulipa ada za spot kwa GT ili zishuke hadi 0.09%.",
   safety:
-    "Gate inachapisha uthibitisho wa akiba wenye uwiano wa akiba wa zaidi ya 100% – 118% katika ripoti ya 18 Oktoba 2026 – na kituo chake cha msaada kinaeleza uthibitishaji wa hatua mbili, msimbo wa kuzuia ulaghai (anti-phishing code), orodha ya anwani zinazoruhusiwa kutoa pesa (withdrawal whitelist) na nenosiri la fedha (fund password). Washa vipengele hivi kabla ya kuweka pesa. Kwa altcoin zenye thamani ndogo ya soko, kagua ukwasi (liquidity) kila mara kabla ya kufungua nafasi zenye leverage.",
+    "Gate inachapisha uthibitisho wa akiba wenye uwiano wa akiba wa zaidi ya 100% – 114% katika ripoti ya 22 Desemba 2026 – na kituo chake cha msaada kinaeleza uthibitishaji wa hatua mbili, msimbo wa kuzuia ulaghai (anti-phishing code), orodha ya anwani zinazoruhusiwa kutoa pesa (withdrawal whitelist) na nenosiri la fedha (fund password). Washa vipengele hivi kabla ya kuweka pesa. Kwa altcoin zenye thamani ndogo ya soko, kagua ukwasi (liquidity) kila mara kabla ya kufungua nafasi zenye leverage.",
   restricted:
-    "Makubaliano ya Mtumiaji ya Gate (yaliyosasishwa mwisho 22 Julai 2026) yanaorodhesha maeneo yaliyozuiwa kwa tovuti ya kimataifa, yakiwemo Marekani, China bara, Singapore, Kanada, Ufaransa, Ujerumani, Hong Kong, Malaysia, Malta, Uhispania, Uholanzi, Uingereza, Austria, India, Indonesia, Japani, Argentina, UAE, Thailand, Korea Kusini, Ufilipino, Pakistan, Vietnam, Urusi na Belarus, pamoja na maeneo yaliyowekewa vikwazo. Kampuni tofauti za Gate, zenye tovuti na kanuni zake, zinahudumia baadhi ya nchi hizi.",
+    "Makubaliano ya Mtumiaji ya Gate (yaliyosasishwa mwisho 22 Julai 2026) yanaorodhesha maeneo yaliyozuiwa kwa tovuti ya kimataifa, yakiwemo Marekani, China bara, Singapore, Kanada, Ufaransa, Ujerumani, Hong Kong, Malaysia, Malta, Uhispania, Uholanzi, Uingereza, Austria, India, Indonesia, Kambodia, Myanmar, Japani, Argentina, UAE, Thailand, Korea Kusini, Ufilipino, Pakistan, Vietnam, Urusi na Belarus, pamoja na maeneo yaliyowekewa vikwazo. Kampuni tofauti za Gate, zenye tovuti na kanuni zake, zinahudumia baadhi ya nchi hizi.",
   faqs: [
     {
       topic: "referral",
@@ -151,7 +151,7 @@ export const gate: ExchangeText = {
     {
       topic: "referral",
       q: "Marejesho ya rufaa ya Gate hudumu kwa muda gani?",
-      a: "Mwaka mmoja. Kwa mujibu wa kanuni za Super Commission za Gate, marejesho ya ada yanakokotolewa kwa ada zako za biashara za mwaka 1 na hayahusu miamala ya fiat.",
+      a: "Mwaka mmoja. Kwa mujibu wa kanuni za Super Commission za Gate, marejesho ya ada yanakokotolewa kwa ada zako za biashara za mwaka 1 na hayahusu miamala ya fiat. Kiwango hubadilika katika kipindi hicho: hadi 31 Desemba 2026 mgao wa rafiki ni 10%, na kuanzia 1 Januari 2027 jumla ya mwalikaji na rafiki ni 20%. Gate ilitangaza kwamba hii inahusu pia rufaa zilizopo; mgao wako unaonyeshwa kwenye akaunti yako.",
     },
     {
       topic: "referral",
@@ -166,7 +166,7 @@ export const gate: ExchangeText = {
     {
       topic: "referral",
       q: "Je, naweza kuchanganya marejesho ya rufaa ya Gate na vocha za rufaa za Gate?",
-      a: "Usitegemee hilo. Kanuni za Super Commission za Gate zinasema kwamba akaunti zilizoalikwa kwa njia hii hazistahili zawadi za kampeni nyingine – zikiwemo kampeni za vocha “Earn Voucher” na “Token Crew”.",
+      a: "Usitegemee hilo. Kanuni za Super Commission za Gate zinasema kwamba akaunti zilizoalikwa kwa njia hii hazistahili zawadi za kampeni nyingine – zikiwemo kampeni za “Earn Voucher” na “New User Challenge”.",
     },
     {
       topic: "signup",
@@ -186,12 +186,12 @@ export const gate: ExchangeText = {
     {
       topic: "bonus",
       q: "Bonasi ya ukaribisho ya Gate kwa watumiaji wapya ni ipi?",
-      a: "Rewards Hub ya Gate inaorodhesha kazi za watumiaji wapya zenye thamani ya 125 USDT katika vocha: 50 kwa kujisajili, 50 kwa kuthibitisha utambulisho, 10 kwa amana ya kwanza ya angalau 10 USDT, 5 kwa biashara ya kwanza ya angalau 10 USDT na 10 kwa kupakua app kwa mara ya kwanza. Kazi za kiwango cha juu hufika hadi 10,000 USDT. Ukurasa wa usajili wenyewe unatangaza hadi 135 USDT, kwa hivyo kiasi kinachoonyeshwa kwenye akaunti yako ndicho kinachohesabika.",
+      a: "Rewards Hub ya Gate inatangaza kazi za watumiaji wapya zenye thamani ya 125 USDT. Bila kuingia kwenye akaunti, inaonyesha vocha nne: 15 USDT kwa uthibitishaji wa utambulisho na wa uso, 10 kwa amana ya kwanza ya angalau 100 USDT, 20 kwa biashara ya kwanza ya angalau 50 USDT na 10 kwa kupakua app kwa mara ya kwanza. Gate haielezi sababu ya tofauti hiyo, kwa hivyo kiasi kinachoonyeshwa kwenye akaunti yako ndicho kinachohesabika. Kazi za kiwango cha juu hufika hadi 10,000 USDT.",
     },
     {
       topic: "bonus",
       q: "Nina muda gani wa kukamilisha kazi za watumiaji wapya za Gate?",
-      a: "Kazi za wanaoanza lazima zikamilishwe ndani ya siku 15 baada ya kujisajili. Biashara za stablecoin hazihesabiwi kwenye kazi za biashara. Akaunti za taasisi, za API na za ushirika haziruhusiwi.",
+      a: "Kazi za wanaoanza lazima zikamilishwe ndani ya siku 15 baada ya kujisajili; tatu kati yake zinaonyesha pia muda wa siku 3 unaohesabiwa kurudi nyuma wa kudai vocha. Biashara za stablecoin hazihesabiwi kwenye kazi za biashara. Akaunti za taasisi, za API na za ushirika haziruhusiwi.",
     },
     {
       topic: "fees",
@@ -216,7 +216,7 @@ export const gate: ExchangeText = {
     {
       topic: "safety",
       q: "Je, Gate inachapisha uthibitisho wa akiba (proof of reserves)?",
-      a: "Ndiyo, tangu Mei 2020. Ripoti ya 18 Oktoba 2026 ilionyesha akiba ya jumla ya dola bilioni 8.68 za Marekani katika sarafu 496 na uwiano wa akiba wa 118%.",
+      a: "Ndiyo, tangu Mei 2020. Ripoti ya 22 Desemba 2026 ilionyesha akiba ya jumla ya dola bilioni 6.2 za Marekani katika sarafu 493 na uwiano wa akiba wa 114%.",
     },
     {
       topic: "safety",

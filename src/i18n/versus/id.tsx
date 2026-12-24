@@ -273,7 +273,7 @@ function buildVersusFaqs(a: Exchange, b: Exchange, s: ScoreSummary, differing: C
 
 /* ------------------------------ comparison hub ------------------------------ */
 
-const hubAnswer = ({ lowF, hi, oi, mica }: HubFacts) =>
+const hubAnswer = ({ lowF, hi, oi, micaUsable: mica }: HubFacts) =>
   `${names(lowF)} memiliki biaya futures standar terendah (${makerTaker(lowF[0].futuresFees)}), ${names(hi)} leverage tertinggi (${leverageOf(hi[0])}x), dan ${names(oi)} open interest derivatif terbesar (${formatBn(oi[0].market.openInterestBn)}). ${names(mica)} menyebutkan platform berizin MiCA untuk penduduk Wilayah Ekonomi Eropa (EEA). Exchange mana yang lebih baik untuk Anda bergantung pada pasangan yang sedang Anda pertimbangkan – pilih di bawah.`;
 
 function hubFaqs({ all, ranked, lowF, lowS, hi, mica, date, marketDate }: HubFacts): Faq[] {

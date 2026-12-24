@@ -16,7 +16,7 @@ export const okx: AlternativesText = {
     "vous risquez d'oublier le code de parrainage – OKX ne l'ajoute pas après l'inscription",
   ],
   intro:
-    "OKX est l'une des plus grandes plateformes d'échange de cryptomonnaies pour le spot et les produits dérivés, avec des frais standard bas sur les futures et une preuve de réserves mensuelle. Si l'on cherche une alternative à OKX, c'est surtout parce que ce que l'on peut trader dépend fortement du lieu de résidence (les contrats perpétuels sont limités à 10x sur OKX Europe), parce que le site mondial s'arrête à 100x, ou parce qu'OKX reste fermée au Canada, en Inde, au Japon et à Hong Kong. Cette page compare OKX aux six alternatives les plus proches, avec des chiffres tirés des sites des plateformes elles-mêmes.",
+    "OKX figure parmi les trois premières plateformes du classement des produits dérivés de CoinMarketCap, avec des frais standard bas sur les futures et une preuve de réserves mensuelle. Si l'on cherche une alternative à OKX, c'est surtout parce que ce que l'on peut trader dépend fortement du lieu de résidence (les contrats perpétuels sont limités à 10x sur OKX Europe), parce que le site mondial s'arrête à 100x, ou parce qu'OKX reste fermée au Canada, en Inde, au Japon et à Hong Kong. Cette page compare OKX aux six alternatives les plus proches, avec des chiffres tirés des sites des plateformes elles-mêmes.",
   reasons: [
     {
       title: "Le levier est plafonné, surtout en Europe",
@@ -32,7 +32,7 @@ export const okx: AlternativesText = {
     },
     {
       title: "Les récompenses de bienvenue sont bloquées",
-      text: "Sur OKX Europe, les récompenses en crypto restent bloquées jusqu'à 45 jours : vous pouvez les trader, mais pas les retirer. Sur le site mondial, les récompenses doivent être ouvertes dans les 30 jours, et les tâches non terminées expirent 180 jours après l'inscription.",
+      text: "Sur OKX Europe, les récompenses en crypto restent bloquées jusqu'à 45 jours : vous pouvez les trader, mais pas les retirer. Sur le site mondial, les récompenses doivent être ouvertes dans les 30 jours, et les tâches comme les récompenses ne sont plus consultables 180 jours après l'inscription.",
     },
     {
       title: "Un code de parrainage oublié ne peut pas être ajouté",
@@ -62,7 +62,7 @@ export const okx: AlternativesText = {
       a: "En partie seulement. OKX restreint au Royaume-Uni les services liés aux produits dérivés, à la CeFi et au P2P. Les résidents du Royaume-Uni utilisent les pages britanniques de la plateforme mondiale (okx.com/en-gb), sans toute la gamme de produits.",
     },
   ],
-  reserves: "BTC 108 %, ETH 101 %, USDT 106 %, USDC 100 % (rapport mensuel, vérification du 1er novembre 2026)",
+  reserves: "BTC 108 %, ETH 100 %, USDT 106 %, USDC 103 % (rapport mensuel, vérification du 3 décembre 2026)",
   fund: "Fonds de sécurité réservé au trading sur marge et aux produits dérivés, qui couvre les déficits liés aux liquidations",
   featureNotes: {
     copyTrading: "Copy trading spot et futures sur le site mondial",
@@ -90,7 +90,7 @@ export const okx: AlternativesText = {
     ae: "OKX Middle East à Dubaï",
   },
   regional:
-    "OKX exploite des plateformes distinctes pour plusieurs régions : OKX Europe Limited à Malte (okx.com/en-eu), agréée par la MFSA au titre de MiCA, pour les résidents de l'EEE ; OKX US (OKX INC., entreprise de services monétaires enregistrée auprès du FinCEN) pour les zones autorisées des États-Unis ; OKX Australia ; OKX Singapore (OKX SG Pte. Ltd.) ; OKX Middle East Fintech FZE à Dubaï, titulaire d'une licence de la VARA ; et OKX Brazil. Tous les autres utilisateurs sont servis par Aux Cayes FinTech Co. Ltd., aux Seychelles. Chaque plateforme régionale a sa propre gamme de produits : OKX Europe, par exemple, limite les contrats perpétuels à 10x.",
+    "OKX exploite des plateformes distinctes pour plusieurs régions : OKX Europe Limited à Malte (okx.com/en-eu), agréée par la MFSA au titre de MiCA, pour les résidents de l'EEE ; OKX US (OKX INC., entreprise de services monétaires enregistrée auprès du FinCEN) pour les zones autorisées des États-Unis ; OKX Australia ; OKX Singapore (OKX SG Pte. Ltd.) ; OKX Middle East Fintech FZE à Dubaï, titulaire d'une licence de la VARA ; OKX Brazil ; et OKX Fintech, S.A. de C.V., au Salvador, pour une grande partie de l'Amérique latine (comptes ouverts depuis le 19 février 2026). La plupart des autres utilisateurs sont servis par Aux Cayes FinTech Co. Ltd., aux Seychelles. Chaque plateforme régionale a sa propre gamme de produits : OKX Europe, par exemple, limite les contrats perpétuels à 10x.",
   mica: "OKX Europe Limited, Malte, agréée par la MFSA",
   sourceLabels: [
     "OKX : copy trading spot",

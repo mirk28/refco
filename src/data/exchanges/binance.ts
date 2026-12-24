@@ -174,7 +174,7 @@ export const binance: Exchange = {
   futuresFees: { maker: "0.02%", taker: "0.05%", entity: "binance.com" },
   feeNote: "Higher VIP levels lower the rates further.",
   products: ["Spot", "Margin", "USDⓈ-M & COIN-M futures", "Options", "Copy trading", "Trading bots", "Earn & Launchpool"],
-  market: { rank: 1, openInterestBn: 34.09, volume24hBn: 27.59, markets: 819 },
+  market: { rank: 1, openInterestBn: 24.89, volume24hBn: 45.2, markets: 867 },
   tagline: "The largest derivatives market by open interest",
   quickAnswer:
     "The Binance referral code is NAKAMOTOS. It gives you back up to 20% of your trading fees and unlocks Binance's welcome bonus of up to 19,800 USD in vouchers: up to 100 USD after registration, the rest in deposit-and-trading tasks after identity verification. Enter it in the “Referral ID (Optional)” field on the last step of registration; the button on this page fills it in for you. Forgot it? Binance's standard binding takes it within 30 days, before any deposit or trade. EEA residents are excluded since 1 July 2026. Code checked on 17 December 2026. NAKAMOTOS is our code: Binance pays us a commission, at no extra cost to you.",

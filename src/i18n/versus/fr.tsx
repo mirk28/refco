@@ -252,7 +252,7 @@ function buildVersusFaqs(a: Exchange, b: Exchange, s: ScoreSummary, differing: C
 
 /* ------------------------------ comparison hub ------------------------------ */
 
-const hubAnswer = ({ lowF, hi, oi, mica }: HubFacts) =>
+const hubAnswer = ({ lowF, hi, oi, micaUsable: mica }: HubFacts) =>
   `${names(lowF)} ${verb(lowF, "a", "ont")} les frais futures standard les plus bas (${feePair(lowF[0].futuresFees)} maker / taker), ${names(hi)} le levier le plus élevé (${leverageOf(hi[0])}x) et ${names(oi)} l'open interest (intérêt ouvert) le plus élevé sur les dérivés, avec ${formatBn(oi[0].market.openInterestBn)}. ${names(mica)} ${verb(mica, "dispose", "disposent")} d'une plateforme agréée MiCA pour les utilisateurs résidant dans l'Espace économique européen (EEE). La plateforme qui vous convient le mieux dépend des deux entre lesquelles vous hésitez : choisissez la paire ci-dessous.`;
 
 function hubFaqs({ all, ranked, lowF, lowS, hi, mica, date, marketDate }: HubFacts): Faq[] {

@@ -15,7 +15,7 @@ import type { FeatureKey } from "@/data/alternatives";
 import type { Locale } from "@/i18n/config";
 import { versusText } from "@/i18n/versus";
 import { formatBn } from "./seo";
-import { addLater, altInfo, byFees, feePair, largerMarket, spotEdge, spotPair } from "./compare";
+import { addLater, altInfo, byFees, feePair, hasUsableMica, largerMarket, spotEdge, spotPair } from "./compare";
 
 export type { VersusFaqGroup } from "@/i18n/versus";
 
@@ -27,7 +27,7 @@ export type Edge = "a" | "b" | "tie" | null;
 export type ScoreRow = { label: string; topic: string; a: string; b: string; edge: Edge; noteA?: string; noteB?: string };
 
 const byNumber = (va: number, vb: number, higherWins: boolean): Edge => (va === vb ? "tie" : va > vb === higherWins ? "a" : "b");
-/** Platform and, where the rate is limited to them, the contracts a fee was read for ("mexc.com · BTCUSDT, ETHUSDT"). */
+/** Platform and, where the rate is limited to them, the contracts a fee was read for ("mexc.com · ETHUSDT"). */
 export const feeScope = (f: Fee) => [f.entity, f.pairGroup].filter(Boolean).join(" · ") || undefined;
 const laterRank = { yes: 2, request: 1, no: 0 } as const;
 const offer = (e: Exchange) => e.feeDiscount || e.bonusHeadline;
@@ -49,7 +49,8 @@ export function scoreRows(a: Exchange, b: Exchange, locale: Locale = "en"): Scor
   const ia = altInfo(a, locale);
   const ib = altInfo(b, locale);
   const bn = (n: number) => formatBn(n, locale);
-  const micaEdge: Edge = ia.mica && !ib.mica ? "a" : ib.mica && !ia.mica ? "b" : "tie";
+  // Only an entity that can be used today is a point; one that is not open yet or suspended is shown, not scored.
+  const micaEdge: Edge = hasUsableMica(a) === hasUsableMica(b) ? "tie" : hasUsableMica(a) ? "a" : "b";
   const size = (e: Exchange) => [bn(e.market.openInterestBn), bn(e.market.volume24hBn), String(e.market.markets)].join(" · ");
   const sameSize = (x: Exchange, y: Exchange) =>
     x.market.openInterestBn === y.market.openInterestBn && x.market.volume24hBn === y.market.volume24hBn && x.market.markets === y.market.markets;

@@ -12,10 +12,10 @@ export const bybit: ExchangeText = {
     afterSignup:
       "Hapana. Mwongozo wa usajili wa Bybit unasema kwamba baada ya kujisajili hutaweza kuongeza, kubadilisha wala kufuta msimbo wako wa rufaa au wa ushirika (affiliate). Hali pekee ya tofauti ambayo Bybit imeiandika inahusu misimbo ya ushirika, ambayo inaweza kuongezwa ndani ya siku 14 kwenye akaunti kuu isiyo na msimbo bado; Bybit inasema wazi kwamba njia hiyo haikubali misimbo ya mpango wa rufaa (Referral Program) kama VN3KGLE.",
     inviteeReward:
-      "Katika mpango wa rufaa wa Bybit, mtumiaji aliyealikwa anaweza kupata hadi 250 USDT: 50 USDT kwa biashara ya kwanza ya angalau dola 50 ndani ya siku 14 tangu kujisajili, 100 USDT jumla ya biashara zake ikifikia angalau dola 500 ndani ya siku 30 baada ya biashara hiyo ya kwanza, na 100 USDT nyingine jumla hiyo ikifikia angalau dola 10,000 ndani ya siku hizo hizo 30. Ukurasa wa mwaliko wa Bybit pia unatangaza zawadi kwa mwalikwa anayejisajili na kukamilisha uthibitishaji wa utambulisho, na watumiaji wapya hupata Welcome Gifts za 100 USDT kwenye Rewards Hub.",
+      "Katika mpango wa rufaa wa Bybit, mtumiaji aliyealikwa anaweza kupata hadi 250 USDT: 50 USDT kwa biashara ya kwanza ya angalau dola 50 ndani ya siku 14 tangu kujisajili, 100 USDT jumla ya biashara zake ikifikia angalau dola 500 ndani ya siku 30 baada ya biashara hiyo ya kwanza, na 100 USDT nyingine jumla hiyo ikifikia angalau dola 10,000 ndani ya siku hizo hizo 30. Zawadi hizi hulipwa kama Position Airdrop (airdrop ya nafasi) au Spot Fee Saver (nafuu ya ada za spot), si kama USDT taslimu. Ukurasa wa mwaliko wa Bybit pia unatangaza zawadi kwa mwalikwa anayejisajili na kukamilisha uthibitishaji wa utambulisho, na watumiaji wapya hupata Welcome Gifts za 100 USDT kwenye Rewards Hub.",
     guide: [
-      "Mpango wa rufaa wa Bybit huzawadia pande zote mbili kiasi kilekile, ndiyo maana Bybit inautangaza kama “up to 500 USDT combined” – yaani kiasi hicho kwa pande zote mbili kwa pamoja. Ukiwa mtumiaji uliyealikwa, unafungua fungu lako kwa hatua tatu zinazotegemea biashara zako mwenyewe: biashara ya kwanza ya angalau dola 50 ndani ya siku 14 tangu kujisajili, kisha jumla ya biashara ya dola 500 na dola 10,000 ndani ya siku 30 zinazofuata. Kiasi cha biashara ya spot, derivatives na options kinahesabiwa, lakini biashara kwenye jozi zisizo na ada hazihesabiwi.",
-      "Kila zawadi hupitia ukaguzi wa hatari wa siku 3, kisha lazima uidai ndani ya siku 10, la sivyo muda wake unaisha. Bybit imeweka kikomo cha mpango huu kwa mfuko wa kila mwezi wa 500,000 USDT, unaolipwa kwa utaratibu wa anayewahi kwanza ndiye hupata. Masharti haya yanahusu akaunti zilizosajiliwa kwenye tovuti ya kimataifa kuanzia 10 Oktoba 2026.",
+      "Mpango wa rufaa wa Bybit huzawadia pande zote mbili kiasi kilekile, ndiyo maana Bybit inautangaza kama “up to 500 USDT combined” – yaani kiasi hicho kwa pande zote mbili kwa pamoja. Ukiwa mtumiaji uliyealikwa, unafungua fungu lako kwa hatua tatu zinazotegemea biashara zako mwenyewe: biashara ya kwanza ya angalau dola 50 ndani ya siku 14 tangu kujisajili, kisha jumla ya biashara ya dola 500 na dola 10,000 ndani ya siku 30 zinazofuata. Kiasi cha biashara ya spot, derivatives na options kinahesabiwa, lakini biashara kwenye jozi zisizo na ada hazihesabiwi. Kwa kila zawadi unachagua kati ya TradFi Derivatives Position Airdrop, Crypto Derivatives Position Airdrop na Spot Fee Saver; zipi kati ya hizo unazopewa hutegemea eneo lako.",
+      "Kila zawadi hupitia ukaguzi wa hatari wa siku 3, kisha lazima uidai ndani ya siku 10, la sivyo muda wake unaisha. Bybit inasema zawadi ni chache na huzilipa kwa utaratibu wa anayewahi kwanza ndiye hupata, bila kutaja jumla yake. Kazi na zawadi pia zinaweza kutofautiana kati ya mtumiaji mmoja na mwingine – kinachohesabika ni kile ambacho akaunti yako mwenyewe inaonyesha baada ya kujisajili.",
       "Nchi unayoishi ndiyo inayoamua kama msimbo una manufaa yoyote. Masharti ya rufaa ya Bybit yanasema kwamba hakuna mpango wa rufaa nchini Ujerumani, Uingereza, Ufaransa na Ubelgiji, wala huko Hong Kong, na kwamba mpango huo haupo wazi kwa wakazi wa Eneo la Kiuchumi la Ulaya (EEA) walioalikwa ndani ya EEA. Wakazi wa EEA hutumia Bybit EU (bybit.eu), jukwaa tofauti linaloendeshwa na Bybit EU GmbH mjini Vienna, lenye ofa yake ya rufaa iliyo ndogo zaidi.",
     ],
   },
@@ -87,17 +87,17 @@ export const bybit: ExchangeText = {
   referralCovers: ["Spot", "Derivatives", "Options"],
   bonusHeadline: "Zawadi za rufaa za hadi 250 USDT",
   benefits: [
-    "Hadi 250 USDT kwa mtumiaji aliyealikwa: 50 USDT baada ya biashara ya kwanza ya dola 50+ ndani ya siku 14, pamoja na 100 USDT kwa kila hatua ya kiasi cha biashara: dola 500 na dola 10,000",
+    "Hadi 250 USDT kwa mtumiaji aliyealikwa, zinazolipwa kama Position Airdrop au Spot Fee Saver: 50 USDT baada ya biashara ya kwanza ya dola 50+ ndani ya siku 14, pamoja na 100 USDT kwa kila hatua ya kiasi cha biashara: dola 500 na dola 10,000",
     "Welcome Gifts za 100 USDT kwenye Rewards Hub kwa kuthibitisha utambulisho, kuweka dola 10 na kufanya biashara ya dola 10",
     "Msimbo mmoja wa rufaa kwa akaunti nzima – kiasi cha biashara ya spot, derivatives na options chote kinahesabiwa",
     "Punguzo la 25% kwenye ada za spot na 10% kwenye ada za futures unapolipa ada kwa MNT",
   ],
   benefitNote:
-    "Zawadi za rufaa zinahusu akaunti zilizosajiliwa kwenye tovuti ya kimataifa ya Bybit kuanzia 10 Oktoba 2026, hupitia ukaguzi wa hatari wa siku 3, lazima zidaiwe ndani ya siku 10 na hutoka kwenye mfuko wa kila mwezi wa 500,000 USDT (anayewahi kwanza ndiye hupata). Bybit haina mpango wa rufaa nchini Ujerumani, Uingereza, Ufaransa na Ubelgiji, wala huko Hong Kong, na haiufungui kwa wakazi wa EEA walioalikwa ndani ya EEA. Welcome Gifts zinahitaji uthibitishaji wa utambulisho wa Lv. 1, hutofautiana kulingana na mtumiaji na eneo, huisha muda wake na haziwezi kutolewa kama pesa.",
+    "Zawadi za rufaa zinahusu akaunti za tovuti ya kimataifa ya Bybit, hulipwa kama Position Airdrop au Spot Fee Saver, hupitia ukaguzi wa hatari wa siku 3, lazima zidaiwe ndani ya siku 10 na ni chache (anayewahi kwanza ndiye hupata). Kazi na zawadi zinaweza kutofautiana kati ya mtumiaji mmoja na mwingine. Bybit haina mpango wa rufaa nchini Ujerumani, Uingereza, Ufaransa na Ubelgiji, wala huko Hong Kong, na haiufungui kwa wakazi wa EEA walioalikwa ndani ya EEA. Welcome Gifts zinahitaji uthibitishaji wa utambulisho wa Lv. 1, hutofautiana kulingana na mtumiaji na eneo, huisha muda wake na haziwezi kutolewa kama pesa.",
   headquarters: "Dubai, UAE",
   regulation: "Leseni ya MiCAR kupitia Bybit EU GmbH, Vienna (inasimamiwa na FMA ya Austria) kwa EEA isipokuwa Malta",
   users: "Watumiaji milioni 90+ (kwa mujibu wa Bybit)",
-  assets: "Sarafu 390, jozi 509 za spot (Bybit API)",
+  assets: "Sarafu 377, jozi 489 za spot (Bybit API)",
   maxLeverage: "Hadi 150x (mkataba wa perpetual wa BTCUSDT)",
   feeNote:
     "Ada hushuka kadiri ngazi ya VIP inavyopanda – Supreme VIP hulipa ada ya maker ya 0% kwenye derivatives – na zinaweza kutofautiana kulingana na eneo; ukurasa wa “My Fee Rate” kwenye akaunti yako ndio wenye kauli ya mwisho.",
@@ -110,21 +110,21 @@ export const bybit: ExchangeText = {
     "Roboti za biashara (trading bots)",
     "Akaunti ya biashara iliyounganishwa (unified trading account)",
   ],
-  tagline: "Injini ya biashara yenye kasi, inayolenga derivatives kwanza",
+  tagline: "Derivatives, spot na options kwenye akaunti moja iliyounganishwa",
   quickAnswer:
     "Msimbo wa rufaa wa Bybit ni VN3KGLE. Weka msimbo huu kwenye sehemu ya “Referral Code (Optional)” unapojisajili – kitufe kilicho kwenye ukurasa huu kinakujazia. Ni lazima uwepo wakati wa usajili: Bybit haikuruhusu kuongeza wala kubadilisha msimbo wa rufaa baadaye. Watumiaji walioalikwa wanaweza kupata hadi 250 USDT kwa hatua tatu za biashara, kuanzia 50 USDT kwa biashara ya kwanza ya dola 50 ndani ya siku 14.",
   about: [
-    "Bybit ilianzishwa mwaka 2018 kama jukwaa la derivatives na ikahamishia makao yake makuu Dubai mwaka 2023. Leo inaripoti zaidi ya watumiaji milioni 90 katika zaidi ya nchi 181 na inajieleza kuwa jukwaa la pili kwa ukubwa duniani kwa kiasi cha biashara. Hadi sasa jukwaa hili linaonyesha wazi kwamba limeundwa kwa ajili ya wafanyabiashara wa mara kwa mara: kuweka oda kwa kasi, akaunti ya biashara iliyounganishwa na app ya simu iliyoboreshwa vizuri.",
+    "Bybit ilianzishwa mwaka 2018 kama jukwaa la derivatives na ikahamishia makao yake makuu Dubai mwaka 2023. Leo inaripoti zaidi ya watumiaji milioni 90 katika zaidi ya nchi 181 na inajieleza kuwa jukwaa la pili kwa ukubwa duniani kwa kiasi cha biashara. Biashara ya spot, derivatives na options hufanywa kutoka akaunti moja ya biashara iliyounganishwa, kwenye tovuti na kwenye app ya simu.",
     "Mbali na mikataba ya perpetual ya USDT na USDC, Bybit inatoa mikataba ya inverse, options, spot, copy trading na roboti za biashara. Watumiaji wa kawaida hulipa ada ya maker ya 0.02% na ada ya taker ya 0.055% kwenye perpetual na futures, na 0.1% kwenye spot. Leverage inafika hadi 150x kwenye mkataba wa perpetual wa BTCUSDT katika ngazi ya chini kabisa ya hatari, na hupungua kadiri nafasi inavyokua. Wateja wa Ulaya wanapata huduma kupitia Bybit EU GmbH ya Vienna, ambayo inasimamiwa na FMA ya Austria chini ya MiCAR na inashughulikia EEA isipokuwa Malta.",
     "Mnamo 21 Februari 2025 wadukuzi walichukua takriban dola bilioni 1.46 za Marekani kutoka kwenye mojawapo ya cold wallet za Ethereum za Bybit – udukuzi mkubwa zaidi katika historia ya crypto. Bybit iliendelea kuruhusu watu kutoa pesa, ikafidia ETH iliyopotea kupitia mikopo ya muda mfupi (bridge loans), amana kubwa na ununuzi wa OTC, na ukaguzi wa uthibitisho wa akiba (proof of reserves) ambao Hacken ilifanya 24 Februari ulionyesha kwamba pengo lilizibwa ndani ya saa 72. Kwa mujibu wa Bybit, mali za wateja ziliendelea kuwa na akiba ya 1:1 muda wote.",
   ],
   highlights: [
-    { title: "Asili yake ni derivatives", text: "Imejengwa kwa ajili ya wafanyabiashara wa futures tangu siku ya kwanza, ikiwa na injini ya kulinganisha oda (matching engine) yenye kasi." },
+    { title: "Asili yake ni derivatives", text: "Ilianzishwa mwaka 2018 kama jukwaa la derivatives, na leo ina mikataba ya perpetual, mikataba ya inverse na options." },
     { title: "Hadi 250 USDT", text: "Zawadi za rufaa kwa hatua tatu, zinazotegemea kiasi chako mwenyewe cha biashara." },
     { title: "Pengo lilizibwa ndani ya saa 72", text: "Baada ya udukuzi wa mwaka 2025, Bybit iliendelea kuruhusu kutoa pesa na ikarejesha akiba yake." },
   ],
   pros: [
-    "Injini yenye kasi na thabiti, pamoja na app ya simu ya kiwango cha juu",
+    "Akaunti moja ya biashara iliyounganishwa kwa spot, derivatives na options",
     "Aina nyingi za mikataba ya perpetual, inverse na options",
     "Zawadi za rufaa zilizo wazi, za hadi 250 USDT kwa mtumiaji aliyealikwa",
     "Uthibitisho wa akiba (proof of reserves) unaokuwezesha kujikagua mwenyewe kwa Merkle tree",
@@ -137,13 +137,13 @@ export const bybit: ExchangeText = {
   ],
   bestFor: [
     "Wafanyabiashara wanaofanya biashara ya mikataba ya perpetual mara kwa mara",
-    "Wafanyabiashara wanaotegemea zaidi app ya simu",
+    "Wafanyabiashara wanaotaka spot, futures na options kwenye akaunti moja",
     "Watumiaji wanaotaka copy trading kwenye derivatives",
   ],
   signupTip:
     "Kagua sehemu ya “Referral Code (Optional)” kabla ya kugusa “Sign Up Now” – haiwezi kurekebishwa baadaye. Kisha fanya biashara yako ya kwanza ya angalau dola 50 ndani ya siku 14 ili kufungua 50 USDT za kwanza.",
   safety:
-    "Bybit huhifadhi mali za wateja kwenye cold wallet zenye saini nyingi (multi-signature) na huchapisha uthibitisho wa akiba (proof of reserves) ambao, kwa mujibu wake, unaonyesha akiba ya 1:1; tulipokagua, snapshot ya hivi karibuni zaidi ilikuwa ya 27 Oktoba 2026, na unaweza kuthibitisha salio lako mwenyewe kwa ukaguzi wa Merkle tree na zana ya chanzo huria (open-source). Kwa ajili ya akaunti yako, Bybit inatoa Google Authenticator na msimbo wa kuzuia ulaghai (anti-phishing code). Udukuzi wa Februari 2025 unaonyesha kwamba hata majukwaa makubwa yanaweza kudukuliwa – weka kwenye jukwaa mtaji wa biashara pekee.",
+    "Bybit huhifadhi mali za wateja kwenye cold wallet zenye saini nyingi (multi-signature) na huchapisha uthibitisho wa akiba (proof of reserves) ambao, kwa mujibu wake, unaonyesha akiba ya 1:1; tulipokagua, snapshot ya hivi karibuni zaidi ilikuwa ya 16 Desemba 2026, na unaweza kuthibitisha salio lako mwenyewe kwa ukaguzi wa Merkle tree na zana ya chanzo huria (open-source). Kwa ajili ya akaunti yako, Bybit inatoa Google Authenticator na msimbo wa kuzuia ulaghai (anti-phishing code). Udukuzi wa Februari 2025 unaonyesha kwamba hata majukwaa makubwa yanaweza kudukuliwa – weka kwenye jukwaa mtaji wa biashara pekee.",
   restricted:
     "Kwenye orodha ya Bybit ya maeneo yenye vizuizi vya huduma kuna: Marekani, China bara, Hong Kong, Singapore, Kanada, Korea Kaskazini, Cuba, Iran, Uzbekistan, Sudan, Syria, pamoja na Crimea, Sevastopol na maeneo ya Donetsk, Luhansk, Kherson na Zaporizhzhia yasiyo chini ya udhibiti wa serikali. Nchini Uingereza Bybit haipokei usajili mpya, na tangu 21 Oktoba 2026 akaunti za Uingereza zinaweza kutoa pesa tu.",
   faqs: [
@@ -180,12 +180,12 @@ export const bybit: ExchangeText = {
     {
       topic: "signup",
       q: "Viwango vya KYC vya Bybit ni vipi, na vikomo vya kutoa pesa ni kiasi gani?",
-      a: "Uthibitishaji wa Standard (hati ya utambulisho pamoja na tathmini ya utambulisho) unaruhusu kutoa hadi USDT milioni 1 kwa siku. Uthibitishaji wa Advanced, unaoongeza uthibitisho wa anwani, hupandisha kikomo hadi USDT milioni 2 kwa siku. Kuna pia kiwango cha Pro chenye uchunguzi wa kina (enhanced due diligence) kwa vikomo vya juu zaidi.",
+      a: "Uthibitishaji wa Standard (hati ya utambulisho pamoja na tathmini ya utambulisho) unaruhusu kutoa hadi USDT milioni 1 kwa siku. Uthibitishaji wa Advanced, unaoongeza uthibitisho wa anwani, hupandisha kikomo hadi USDT milioni 2 kwa siku. Kuna pia kiwango cha Pro chenye uchunguzi wa kina (enhanced due diligence); kwa watumiaji wa kawaida, jedwali la Bybit linaonyesha kikomo kilekile cha USDT milioni 2 kwa kiwango hicho.",
     },
     {
       topic: "bonus",
       q: "Bonasi ya rufaa ya Bybit kwa watumiaji wapya ni kiasi gani?",
-      a: "Hadi 250 USDT kwa mtumiaji aliyealikwa: 50 USDT kwa biashara ya kwanza ya angalau dola 50 ndani ya siku 14 tangu kujisajili, 100 USDT jumla ya biashara ikifikia dola 500 ndani ya siku 30 baada ya biashara hiyo, na 100 USDT ikifikia dola 10,000 katika kipindi hicho hicho. Mwalikaji hupata kiasi kilekile, ndiyo maana Bybit inatangaza hadi 500 USDT kwa pamoja.",
+      a: "Hadi 250 USDT kwa mtumiaji aliyealikwa: 50 USDT kwa biashara ya kwanza ya angalau dola 50 ndani ya siku 14 tangu kujisajili, 100 USDT jumla ya biashara ikifikia dola 500 ndani ya siku 30 baada ya biashara hiyo, na 100 USDT ikifikia dola 10,000 katika kipindi hicho hicho. Bybit huzilipa kama Position Airdrop au Spot Fee Saver. Mwalikaji hupata kiasi kilekile, ndiyo maana Bybit inatangaza hadi 500 USDT kwa pamoja.",
     },
     {
       topic: "bonus",
@@ -195,7 +195,7 @@ export const bybit: ExchangeText = {
     {
       topic: "bonus",
       q: "Je, ni lazima nidai zawadi za rufaa za Bybit?",
-      a: "Ndiyo. Kila zawadi kwanza hupitia ukaguzi wa hatari wa siku 3, kisha lazima uidai ndani ya siku 10, la sivyo muda wake unaisha. Zawadi hutoka kwenye mfuko wa kila mwezi wa 500,000 USDT na hulipwa kwa utaratibu wa anayewahi kwanza ndiye hupata.",
+      a: "Ndiyo. Kila zawadi kwanza hupitia ukaguzi wa hatari wa siku 3, kisha lazima uidai ndani ya siku 10, la sivyo muda wake unaisha. Bybit pia inasema zawadi ni chache na huzilipa kwa utaratibu wa anayewahi kwanza ndiye hupata.",
     },
     {
       topic: "bonus",

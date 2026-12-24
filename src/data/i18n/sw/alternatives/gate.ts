@@ -1,14 +1,14 @@
 import type { AlternativesText } from "../../../types";
 
 export const gate: AlternativesText = {
-  role: "Uteuzi mkubwa zaidi wa altcoin",
-  pick: "Gate inaorodhesha sarafu nyingi zaidi (5,400+) na inatoa hadi 200x kwenye mkataba wa perpetual wa BTCUSDT",
+  role: "Uteuzi mpana wa altcoin",
+  pick: "Gate inaorodhesha sarafu zaidi ya 5,500 kwa hesabu yake yenyewe na inatoa hadi 200x kwenye mkataba wa perpetual wa BTCUSDT",
   pitch:
-    "Gate inaorodhesha sarafu za kidijitali zaidi ya 5,400 – mojawapo ya orodha kubwa zaidi za altcoin kati ya majukwaa yote – na inatoa hadi 200x kwenye mkataba wa perpetual wa BTCUSDT kwa 0.02% maker / 0.05% taker. Kupitia kiungo chetu, Gate inaonyesha zawadi ya kamisheni ya 10% kwenye ada zako za biashara kwa mwaka mmoja na imechapisha uthibitisho wa akiba tangu 2020.",
+    "Gate inaorodhesha sarafu za kidijitali zaidi ya 5,500 kwa hesabu yake yenyewe na inatoa hadi 200x kwenye mkataba wa perpetual wa BTCUSDT kwa 0.02% maker / 0.05% taker. Kupitia kiungo chetu, sehemu ya ada zako za biashara hurudi kwako kwa mwaka mmoja (10% hadi 31 Desemba 2026, kisha kiwango kinachoonyeshwa kwenye akaunti yako), na Gate imechapisha uthibitisho wa akiba tangu 2020.",
   chooseIf: [
-    "Unafanya biashara ya altcoin na unataka tokeni na futures ambazo hutazipata kwenye majukwaa mengine makubwa",
-    "Unataka sehemu ya ada zako irudi kwako – ukurasa wa usajili wa Gate unaonyesha zawadi ya kamisheni ya 10% kwa mwaka mmoja",
-    "Unathamini historia ndefu: kuanzishwa mwaka 2013, uthibitisho wa akiba tangu 2020 na 118% katika ripoti ya karibuni",
+    "Unafanya biashara ya altcoin na unataka orodha ndefu ya tokeni na futures za altcoin mahali pamoja",
+    "Unataka sehemu ya ada zako za biashara irudi kwako – kupitia kiungo chetu kwa mwaka mmoja",
+    "Unathamini historia ndefu: kuanzishwa mwaka 2013, uthibitisho wa akiba tangu 2020 na 114% katika ripoti ya karibuni",
   ],
   thinkTwiceIf: [
     "Unaishi katika nchi ambayo tovuti ya kimataifa inaizuia – orodha inajumuisha Marekani, Uingereza, Kanada, Ujerumani, Ufaransa, Uhispania na Uholanzi; tovuti za kikanda za Gate zinazohudumia baadhi ya nchi hizo zina bidhaa chache zaidi",
@@ -16,7 +16,7 @@ export const gate: AlternativesText = {
     "Unafanya biashara hasa ya tokeni ndogo kwa leverage – zina hatari kubwa ya kuyumba kwa bei na ya ukwasi",
   ],
   intro:
-    "Gate – iliyojulikana kama Gate.io hadi 2025 – ina mojawapo ya orodha pana zaidi za altcoin kati ya majukwaa yote na imekuwa ikifanya kazi tangu 2013. Watu hutafuta mbadala wa Gate hasa kwa sababu tovuti ya kimataifa imefungwa kwa orodha ndefu ya nchi, kwa sababu tovuti za kikanda za Gate zina bidhaa chache zaidi au kwa sababu wangependelea jukwaa rahisi zaidi kuliko lile lenye wigo mpana zaidi. Ukurasa huu unalinganisha Gate na majukwaa mbadala sita yanayoikaribia zaidi, kwa takwimu kutoka kwenye tovuti za majukwaa yenyewe.",
+    "Gate – iliyojulikana kama Gate.io hadi 2025 – inaorodhesha sarafu za kidijitali zaidi ya 5,500 kwa hesabu yake yenyewe na imekuwa ikifanya kazi tangu 2013. Watu hutafuta mbadala wa Gate hasa kwa sababu tovuti ya kimataifa imefungwa kwa orodha ndefu ya nchi, kwa sababu tovuti za kikanda za Gate zina bidhaa chache zaidi au kwa sababu wangependelea jukwaa rahisi zaidi lenye masoko machache. Ukurasa huu unalinganisha Gate na majukwaa mbadala sita yanayoikaribia zaidi, kwa takwimu kutoka kwenye tovuti za majukwaa yenyewe.",
   reasons: [
     {
       title: "Tovuti ya kimataifa inazuia nchi nyingi",
@@ -24,7 +24,7 @@ export const gate: AlternativesText = {
     },
     {
       title: "Tovuti za kikanda zinatoa kidogo",
-      text: "Majukwaa tofauti ya Gate ndiyo yanayohudumia wakazi wa Eneo la Kiuchumi la Ulaya (EEA), Marekani, Uingereza, Australia, Dubai na Japani. Tulipokagua, Gate EU ilionyesha spot, convert, OTC, staking na kadi, huku Gate UK ikionyesha spot, convert na OTC.",
+      text: "Majukwaa tofauti ya Gate ndiyo yanayohudumia wakazi wa Eneo la Kiuchumi la Ulaya (EEA), Marekani, Uingereza, Australia na Dubai. Tulipokagua, Gate EU ilionyesha spot, convert, OTC, staking na kadi, huku Gate UK ikionyesha spot, convert na OTC.",
     },
     {
       title: "Rufaa hazivuki kati ya tovuti",
@@ -36,7 +36,7 @@ export const gate: AlternativesText = {
     },
     {
       title: "Tokeni ndogo zina hatari",
-      text: "Kwa kuwa kuna sarafu zaidi ya 5,400, masoko mengi ni madogo. Tokeni ndogo za Gate zina hatari kubwa ya kuyumba kwa bei na ya ukwasi (liquidity), hasa unapozifanyia biashara kwa leverage.",
+      text: "Kwa kuwa kuna sarafu zaidi ya 5,500, masoko mengi ni madogo. Tokeni ndogo za Gate zina hatari kubwa ya kuyumba kwa bei na ya ukwasi (liquidity), hasa unapozifanyia biashara kwa leverage.",
     },
     {
       title: "Muda mfupi kwa akaunti mpya",
@@ -44,8 +44,8 @@ export const gate: AlternativesText = {
     },
   ],
   stayIf: [
-    "Unafanya biashara ya tokeni ambazo Gate pekee inaziorodhesha",
-    "Uko ndani ya mwaka wako wa kwanza – marejesho ya 10% ya ada kutoka Super Commission yanadumu kwa mwaka mmoja",
+    "Unafanya biashara ya tokeni ambazo majukwaa mbadala hayaziorodheshi",
+    "Uko ndani ya mwaka wako wa kwanza – marejesho ya ada kutoka Super Commission yanadumu kwa mwaka mmoja",
     "Unalipa ada za spot kwa GT, jambo linaloshusha kiwango cha kawaida kutoka 0.10% hadi 0.09%",
   ],
   faqs: [
@@ -62,12 +62,12 @@ export const gate: AlternativesText = {
       a: "Ndiyo, kwa jukwaa lake la Ulaya. Malta Financial Services Authority imeipa Gate Technology Ltd ya Malta idhini ya kutoa huduma za crypto (crypto-asset service provider) chini ya MiCA; kampuni hiyo inawahudumia wakazi wa EEA kupitia gate.com/en-eu. Iko tofauti na tovuti ya kimataifa. Huko kamisheni ya rufaa hulipwa kwa biashara ya spot pekee.",
     },
   ],
-  reserves: "118% katika sarafu 496 (ripoti ya 18 Oktoba 2026)",
+  reserves: "114% katika sarafu 493 (ripoti ya 22 Desemba 2026)",
   fund: "Mfuko wa SAFU wa Gate wa dola milioni 500 za Marekani (kufikia 8 Agosti 2025)",
   featureNotes: {
     copyTrading: "Copy trading ya futures, pamoja na vichupo vya CFD na hisa",
     tradingBots: "Roboti za grid ya spot na futures, DCA, grid ya margin, rebalance na arbitrage",
-    options: "Options za crypto kwenye mali 12 za msingi kama BTC, ETH na SOL",
+    options: "Options kwenye mali 12 za msingi kama BTC, ETH na SOL",
     demoTrading: "Biashara ya demo kwa pesa za majaribio kwenye testnet.gate.com",
     margin: "Isolated margin na cross margin",
     p2p: "P2P Express kwa USDT, USDC, BTC na DOGE",
@@ -86,11 +86,11 @@ export const gate: AlternativesText = {
     es: "Gate EU",
     it: "Gate EU",
     au: "Gate Australia",
-    jp: "Gate Japan, kampuni tofauti",
+    jp: "Gate Japan ni kampuni tofauti; tovuti yake haionyeshi huduma yoyote ya biashara",
     ae: "Gate Dubai",
   },
   regional:
-    "Gate inahudumia maeneo kadhaa kupitia majukwaa tofauti: Gate EU (Gate Technology Ltd, Malta, yenye idhini ya MFSA chini ya MiCA na haki ya kutoa huduma kote EEA kupitia passporting), Gate US (Gate US, Inc., leseni za majimbo za money transmitter; si New York, Texas, Washington, North Carolina, Louisiana, Alaska wala Visiwa vya Virgin vya Marekani), Gate UK (spot, convert na OTC), Gate Australia (usajili wa AUSTRAC), Gate Dubai (Gate Technology FZE, yenye leseni ya VARA) na Gate Japan. Tovuti za kikanda zinaonyesha bidhaa chache kuliko ile ya kimataifa. Rufaa hazihamishwi kati ya tovuti hizo.",
+    "Gate inahudumia maeneo kadhaa kupitia majukwaa tofauti: Gate EU (Gate Technology Ltd, Malta, yenye idhini ya MFSA chini ya MiCA na haki ya kutoa huduma kote EEA kupitia passporting), Gate US (Gate US, Inc., leseni za majimbo za money transmitter; si New York, Texas, Washington, North Carolina, Louisiana, Alaska wala Visiwa vya Virgin vya Marekani), Gate UK (spot, convert na OTC), Gate Australia (usajili wa AUSTRAC) na Gate Dubai (Gate Technology FZE, yenye leseni ya VARA). Gate Japan ni kampuni tofauti ambayo tovuti yake haikuonyesha huduma yoyote ya biashara tulipokagua. Tovuti za kikanda zinaonyesha bidhaa chache kuliko ile ya kimataifa. Rufaa hazihamishwi kati ya tovuti hizo.",
   mica: "Gate Technology Ltd, Malta, yenye idhini ya MFSA",
   sourceLabels: [
     "Gate: Copy trading",

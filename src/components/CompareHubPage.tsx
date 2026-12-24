@@ -30,7 +30,7 @@ import {
   shortMonthYearFor,
   translationOfLd,
 } from "@/lib/seo";
-import { altInfo, highestLeverage, largestOpenInterest, lowestFutures, lowestSpot, spotRivals, withMica } from "@/lib/compare";
+import { altInfo, highestLeverage, largestOpenInterest, lowestFutures, lowestSpot, spotRivals, withMica, withUsableMica } from "@/lib/compare";
 
 /*
  * Hub of all head-to-head comparisons, in every language. The words come from `hub` in `versusText(locale)`
@@ -88,6 +88,7 @@ export function CompareHubPage({ locale }: { locale: Locale }) {
     hi: highestLeverage(exchanges),
     oi: largestOpenInterest(exchanges),
     mica: withMica(exchanges),
+    micaUsable: withUsableMica(exchanges),
     date,
     marketDate,
   };

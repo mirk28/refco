@@ -245,7 +245,7 @@ function buildVersusFaqs(a: Exchange, b: Exchange, s: ScoreSummary, differing: C
 
 /* ------------------------------ comparison hub ------------------------------ */
 
-const hubAnswer = ({ lowF, hi, oi, mica }: HubFacts) =>
+const hubAnswer = ({ lowF, hi, oi, micaUsable: mica }: HubFacts) =>
   `${names(lowF)} ${verb(lowF, "hat", "haben")} die niedrigsten Standardgebühren für Futures (${feePair(lowF[0].futuresFees)} Maker / Taker), ${names(hi)} den höchsten Hebel (${leverageOf(hi[0])}x) und ${names(oi)} das größte Open Interest bei Derivaten (${formatBn(oi[0].market.openInterestBn)}). ${names(mica)} ${verb(mica, "nennt", "nennen")} eine nach MiCA zugelassene Plattform für Nutzer mit Wohnsitz im EWR. Welche Börse für dich besser ist, hängt davon ab, zwischen welchen beiden du dich entscheidest – wähle das Paar unten aus.`;
 
 function hubFaqs({ all, ranked, lowF, lowS, hi, mica, date, marketDate }: HubFacts): Faq[] {

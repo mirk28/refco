@@ -214,7 +214,7 @@ function buildVersusFaqs(a: Exchange, b: Exchange, s: ScoreSummary, differing: C
 
 /* ------------------------------ comparison hub ------------------------------ */
 
-const hubAnswer = ({ lowF, hi, oi, mica }: HubFacts) =>
+const hubAnswer = ({ lowF, hi, oi, micaUsable: mica }: HubFacts) =>
   `${names(lowF)} ${verb(lowF, "tiene", "tienen")} las comisiones estándar de futuros más bajas (${feePair(lowF[0].futuresFees)} maker / taker), ${names(hi)} el mayor apalancamiento (${leverageOf(hi[0])}x) y ${names(oi)} el mayor interés abierto en derivados (${formatBn(oi[0].market.openInterestBn)}). ${names(mica)} ${verb(mica, "nombra", "nombran")} una plataforma autorizada bajo MiCA para los residentes del EEE. Qué exchange te conviene más depende de la pareja entre la que estés decidiendo – elígela abajo.`;
 
 function hubFaqs({ all, ranked, lowF, lowS, hi, mica, date, marketDate }: HubFacts): Faq[] {

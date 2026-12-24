@@ -64,7 +64,7 @@ export const mexc: ExchangeText = {
   ],
   tokenDiscount:
     "Kapag MX ang ipinambayad mo sa fees, may 20% diskwento ka sa spot at futures fees; para sa futures, kailangang nasa Futures wallet mo ang MX. Sinuspinde mula Pebrero 9, 2026 ang dating 50% diskwento para sa mga may hawak na 500 MX o higit pa.",
-  extraFeeMarkets: ["Coin-M futures (BTCUSD at ETHUSD)"],
+  extraFeeMarkets: ["Coin-M futures (ETHUSD)"],
   sourceLabels: [
     "MEXC: Proseso ng pag-sign up ng account (web)",
     "MEXC: Proseso ng pag-sign up ng account (app)",
@@ -83,6 +83,12 @@ export const mexc: ExchangeText = {
     "MEXC: Tungkol sa MEXC",
     "MEXC: Bakit MEXC (mga pair at kontrata)",
     "MEXC: Proof of reserves",
+    "MEXC: Transparency Hub (Guardian Fund)",
+    "MEXC: BTCUSDT futures fees sa mga piling rehiyon (Nobyembre 23, 2026)",
+    "MEXC: Futures fees sa mga piling bansa (Oktubre 23, 2026)",
+    "MEXC: Pahayag tungkol sa kautusan ng FinCEN",
+    "Federal Register: Kautusan ng FinCEN tungkol sa MEXC Global (Nobyembre 10, 2026)",
+    "Federal Register: Bagong petsa ng bisa ng kautusan, Enero 9, 2027",
   ],
   feeDiscount: "",
   referralCovers: ["Spot", "Futures"],
@@ -99,32 +105,34 @@ export const mexc: ExchangeText = {
   regulation:
     "Walang lisensyang binabanggit sa sariling mga page ng MEXC; ayon sa MEXC, wala itong tier-one na lisensya at walang awtorisasyon sa ilalim ng MiCA",
   users: "Mahigit 40 milyong user (ayon sa MEXC)",
-  assets: "1,384 spot pair at 1,152 futures contract (ayon sa MEXC)",
-  maxLeverage: "Hanggang 500x (BTCUSDT at ETHUSDT futures)",
+  assets: "1,224 spot pair at 1,157 futures contract (ayon sa MEXC)",
+  maxLeverage: "Hanggang 500x (BTCUSDT at ETHUSDT futures; 1000x ang ginto at pilak)",
   feeNote:
-    "Rate ng MEXC para sa BTCUSDT at ETHUSDT ang futures rate na nakikita rito; para sa lahat ng kontrata, 0% hanggang 0.04% para sa maker at 0% hanggang 0.1% para sa taker ang range na nasa fee page nito, at may mga pair na walang fees. Paalala ng MEXC, puwedeng magbago ang maker rate depende sa mga event ng platform o sa rehiyon mo.",
+    "Rate ng MEXC para sa ETHUSDT ang futures rate na nakikita rito. Sa BTCUSDT, nakadepende ang rate sa rehiyon mo: 0% maker at 0.01% taker ang ipinakita sa amin ng fee page, habang 0.01% / 0.04% ang sinisingil ng MEXC sa mga piling bansa mula Oktubre 26, 2026. Para sa lahat ng kontrata, 0% hanggang 0.04% para sa maker at 0% hanggang 0.1% para sa taker ang range na nasa fee page. Para sa mga pair na gaya ng BTC/USDT at ETH/USDT ang spot rate; sa maraming iba pang pair, 0.08% o 0.20% ang binabayaran ng mga taker.",
   products: ["USDT-M at Coin-M futures", "Spot", "Copy trading", "Launchpad", "Earn"],
-  tagline: "Walang maker fee at leverage na hanggang 500x",
+  tagline: "Walang maker fee at hanggang 500x sa BTC at ETH futures",
   quickAnswer:
     "Ang MEXC referral code ay 4E3xM – case-sensitive ito, kaya mahalaga kung malaki o maliit ang titik. Ilagay ito sa field na “Referral Code (Optional)” sa pag-sign up, o gamitin ang button sa page na ito; awtomatiko nitong inilalagay ang code, at hindi na ito mababago. Kung nakalimutan mo ito, hinahayaan ka ng MEXC na i-link ang referrer nang mag-isa sa loob ng 30 araw pagkatapos mag-sign up. Puwedeng makakuha ang mga bagong user ng hanggang 10,000 USDT na reward, at sa invite page ng MEXC, ipinapakita sa mga nag-sign up gamit ang referral ang dagdag na bonus na hanggang 140 USDT.",
   about: [
-    "Tumatakbo ang MEXC mula pa noong 2018, at ayon dito, mahigit 40 milyong user ang pinagsisilbihan nito sa mahigit 170 bansa at rehiyon. Presyo at lawak ng pagpipilian ang panlaban nito: walang maker fee ang mga regular user sa spot at sa karamihan ng futures contract, at 1,384 spot pair at 1,152 futures contract ang nakalista sa MEXC.",
-    "May USDT-margined at coin-margined na kontrata ang futures platform, na may leverage na hanggang 500x sa BTCUSDT at ETHUSDT. Hindi available sa lahat ng lugar ang maximum na ito – hindi ito iniaalok ng MEXC sa Australia, Austria, Belgium, Canada, France, Hong Kong, Italy, Russia, United Kingdom at Yemen – at hindi sinusuportahan ng copy trading ang 250x o 500x. Mayroon ding copy trading, launchpad at mga Earn product.",
-    "MEXC (Comoros) Ltd ang kumpanyang kakontrata mo, na nakarehistro sa Union of Comoros. Walang lisensyang binabanggit ang MEXC sa sarili nitong mga page, at sinasabi mismo nito na wala itong tier-one na lisensya at walang awtorisasyon sa ilalim ng MiCA; ayon sa sarili nitong gabay, nakalista ito sa interim register ng ESMA ng mga non-compliant na entity. Naglalathala ito ng proof of reserves – sa snapshot noong Nobyembre 9, 2026, 122.42% ang USDT, 109.84% ang USDC, 317.61% ang BTC at 112.41% ang ETH – at may $100 milyong Guardian Fund at futures insurance fund ito.",
+    "Tumatakbo ang MEXC mula pa noong 2018, at ayon dito, mahigit 40 milyong user ang pinagsisilbihan nito sa mahigit 170 bansa at rehiyon. Presyo at lawak ng pagpipilian ang panlaban nito: walang maker fee ang mga regular user sa spot at sa karamihan ng futures contract (nakadepende sa rehiyon ang ilang futures rate), at 1,224 spot pair at 1,157 futures contract ang nakalista sa MEXC.",
+    "May USDT-margined at coin-margined na kontrata ang futures platform, na may leverage na hanggang 500x sa BTCUSDT at ETHUSDT at hanggang 1000x sa ginto at pilak. Hindi available sa lahat ng lugar ang 500x – hindi ito iniaalok ng MEXC sa Australia, Austria, Belgium, Canada, France, Hong Kong, Italy, Russia, United Kingdom at Yemen – at hindi sinusuportahan ng copy trading ang 250x o 500x. Mayroon ding copy trading, launchpad at mga Earn product.",
+    "MEXC (Comoros) Ltd ang kumpanyang kakontrata mo, na nakarehistro sa Union of Comoros. Walang lisensyang binabanggit ang MEXC sa sarili nitong mga page, at sinasabi mismo nito na wala itong tier-one na lisensya at walang awtorisasyon sa ilalim ng MiCA; ayon sa sarili nitong gabay, nakalista ito sa interim register ng ESMA ng mga non-compliant na entity. Naglalathala ito ng proof of reserves – sa snapshot noong Disyembre 9, 2026, 130% ang USDT, 134% ang USDC, 411% ang BTC at 111% ang ETH – at may Guardian Fund itong $100 milyon at 2,000 BTC, pati futures insurance fund.",
+    "Sa isang kautusan noong Nobyembre 6, 2026, tinukoy ng FinCEN, ang awtoridad ng US Treasury laban sa krimeng pinansyal, ang MEXC Global bilang primary money laundering concern (pangunahing alalahanin sa money laundering) kaugnay ng illicit finance ng Russia. Mula Enero 9, 2027, hindi na puwedeng magpadala ng pondo sa MEXC Global o tumanggap ng pondo mula rito ang mga institusyong pinansyal ng US. Ayon sa MEXC, normal ang operasyon nito, ligtas ang mga asset ng user at sinimulan na nito ang isang independent review ng mga kontrol nito.",
   ],
   highlights: [
     { title: "0% maker fee", text: "Walang maker fee sa spot at sa karamihan ng futures contract." },
     { title: "I-link sa loob ng 30 araw", text: "Nakalimutan mo ang code? Hinahayaan ka ng MEXC na i-link ang referrer sa loob ng 30 araw pagkatapos mag-sign up." },
-    { title: "Reserves na lampas sa 100%", text: "USDT 122%, BTC 318%, ETH 112% sa snapshot noong Nobyembre 9, 2026." },
+    { title: "Reserves na lampas sa 100%", text: "USDT 130%, BTC 411%, ETH 111% sa snapshot noong Disyembre 9, 2026." },
   ],
   pros: [
-    "Kabilang sa pinakamababang trading fees sa industriya: 0% maker, 0.02% taker sa BTCUSDT futures",
+    "Pinakamababang standard fees sa pitong exchange sa site na ito: 0% maker, 0.02% taker sa ETHUSDT futures",
     "Puwedeng i-link ang referral code hanggang 30 araw pagkatapos mag-sign up",
-    "1,384 spot pair at 1,152 futures contract",
-    "Proof of reserves na lampas sa 100% at $100 milyong Guardian Fund",
+    "1,224 spot pair at 1,157 futures contract",
+    "Proof of reserves na lampas sa 100% at Guardian Fund na $100 milyon at 2,000 BTC",
   ],
   cons: [
     "Walang tier-one na lisensya at walang awtorisasyon sa ilalim ng MiCA, ayon mismo sa MEXC",
+    "Kautusan ng US: mula Enero 9, 2027, hindi na puwedeng magproseso ang mga institusyong pinansyal ng US ng mga transfer mula o papunta sa MEXC Global",
     "Hindi available sa US, UK, Canada, France, Netherlands, Singapore at Hong Kong",
     "Hindi puwedeng mag-withdraw ng bonus, at mawawala ito kapag maaga kang naglabas ng pondo",
     "Napakataas ng panganib ng 500x leverage",
@@ -135,11 +143,11 @@ export const mexc: ExchangeText = {
     "Mga bihasang user na komportable sa mga offshore na exchange",
   ],
   signupTip:
-    "Tapusin ang Primary KYC sa loob ng 7 araw pagkatapos mag-sign up – ito ang nagbubukas ng $200 na BTCUSDT position airdrop – at huwag maglabas ng pondo mula sa Futures account mo habang ginagamit pa ang isang futures bonus, dahil mawawala ang bonus.",
+    "Tapusin agad ang Primary KYC pagkatapos mag-sign up dahil dito nakadepende ang mga reward, at huwag maglabas ng pondo mula sa Futures account mo habang ginagamit pa ang isang futures bonus, dahil mawawala ang bonus.",
   safety:
-    "Naglalathala ang MEXC ng proof of reserves – 122.42% para sa USDT, 109.84% para sa USDC, 317.61% para sa BTC at 112.41% para sa ETH sa snapshot noong Nobyembre 9, 2026 – at may $100 milyong Guardian Fund at futures insurance fund ito. Sinasabi mismo ng MEXC na wala itong tier-one na lisensya at walang awtorisasyon sa ilalim ng MiCA, kaya gumamit ng matibay na seguridad sa account mo at huwag doon itago ang pangmatagalang ipon mo. Sa mga bagong-bagong token, suriin muna ang liquidity at ang contract specifications bago mag-trade gamit ang leverage.",
+    "Naglalathala ang MEXC ng proof of reserves – 130% para sa USDT, 134% para sa USDC, 411% para sa BTC at 111% para sa ETH sa snapshot noong Disyembre 9, 2026 – at may Guardian Fund itong $100 milyon at 2,000 BTC, pati futures insurance fund. Sinasabi mismo ng MEXC na wala itong tier-one na lisensya at walang awtorisasyon sa ilalim ng MiCA, at mula Enero 9, 2027, ipinagbabawal ng isang kautusan ng US sa mga institusyong pinansyal ng US ang mga transfer na may kinalaman sa MEXC Global, kaya gumamit ng matibay na seguridad sa account mo at huwag doon itago ang pangmatagalang ipon mo. Sa mga bagong-bagong token, suriin muna ang liquidity at ang contract specifications bago mag-trade gamit ang leverage.",
   restricted:
-    "Ipinagbabawal ng User Agreement ng MEXC (huling na-update noong Oktubre 13, 2026) ang mga user mula sa North Korea, Cuba, Sudan, Iran, mainland China, Singapore, Malaysia, United States, United Kingdom, Hong Kong, Kazakhstan, Russia, mga rehiyon ng Ukraine na kontrolado ng Russia, Belarus, Canada, France at Netherlands, pati ang mga bansang may sanctions at nasa blacklist ng FATF.",
+    "Ipinagbabawal ng User Agreement ng MEXC (huling na-update noong Disyembre 9, 2026) ang mga user mula sa North Korea, Cuba, Sudan, Iran, mainland China, Singapore, Malaysia, United States, United Kingdom, Hong Kong, Kazakhstan, Russia, mga rehiyon ng Ukraine na kontrolado ng Russia, Belarus, Canada, France at Netherlands, pati ang mga bansang may sanctions at nasa blacklist ng FATF.",
   faqs: [
     {
       topic: "referral",
@@ -184,7 +192,7 @@ export const mexc: ExchangeText = {
     {
       topic: "bonus",
       q: "Ano ang welcome bonus ng MEXC?",
-      a: "Nag-aalok ang MEXC ng hanggang 10,000 USDT na reward para sa bagong user. Mga halimbawa mula sa Rewards Hub nito: 10 USDT na voucher sa pag-sign up, 10 USDT na voucher sa unang pag-log in sa app, $200 na BTCUSDT position airdrop kapag natapos mo ang Primary KYC sa loob ng 7 araw at futures bonus na hanggang 7,620 USDT para sa kabuuang trading, na 1,000,000 USDT na volume ang pinakamataas na tier.",
+      a: "Nag-aalok ang MEXC ng hanggang 10,000 USDT na reward para sa bagong user. Mga halimbawa mula sa Rewards Hub nito: 10 USDT na voucher sa pag-sign up, 10 USDT na voucher sa unang pag-log in sa app at futures bonus na hanggang 7,620 USDT para sa kabuuang trading, na 1,000,000 USDT na volume ang pinakamataas na tier.",
     },
     {
       topic: "bonus",
@@ -204,7 +212,7 @@ export const mexc: ExchangeText = {
     {
       topic: "fees",
       q: "Magkano ang futures fees sa MEXC?",
-      a: "Sa BTCUSDT at ETHUSDT, 0% maker at 0.02% taker ang binabayaran ng mga regular user. Para sa lahat ng kontrata, 0% hanggang 0.04% para sa maker at 0% hanggang 0.1% para sa taker ang range na nasa fee page ng MEXC, at may mga pair na walang fees.",
+      a: "Sa ETHUSDT, 0% maker at 0.02% taker ang binabayaran ng mga regular user. Sa BTCUSDT, nakadepende ang rate sa rehiyon mo: noong Disyembre 24, 2026, 0% maker at 0.01% taker ang ipinakita sa amin ng fee page, habang 0.01% / 0.04% ang sinisingil ng MEXC sa mga piling bansang hindi nito pinapangalanan. Para sa lahat ng kontrata, 0% hanggang 0.04% para sa maker at 0% hanggang 0.1% para sa taker ang range na nasa fee page, at may mga pair na walang fees.",
     },
     {
       topic: "fees",
@@ -214,12 +222,17 @@ export const mexc: ExchangeText = {
     {
       topic: "fees",
       q: "Totoo bang may 500x leverage ang MEXC?",
-      a: "Oo, sa BTCUSDT at ETHUSDT futures. Hindi ito iniaalok sa Australia, Austria, Belgium, Canada, France, Hong Kong, Italy, Russia, United Kingdom at Yemen, at hindi ito sinusuportahan ng copy trading. Sa 500x, puwedeng maubos ang buong posisyon sa galaw na 0.2% laban sa iyo.",
+      a: "Oo, sa BTCUSDT at ETHUSDT futures. Hindi ito iniaalok sa Australia, Austria, Belgium, Canada, France, Hong Kong, Italy, Russia, United Kingdom at Yemen, at hindi ito sinusuportahan ng copy trading. Sa futures ng ginto at pilak, umaabot hanggang 1000x ang leverage sa MEXC. Sa 500x, puwedeng maubos ang buong posisyon sa galaw na 0.2% laban sa iyo.",
     },
     {
       topic: "safety",
       q: "Regulated ba ang MEXC?",
       a: "Walang lisensyang binabanggit ang MEXC sa sarili nitong mga page, at sinasabi nitong wala itong tier-one na lisensya at walang awtorisasyon sa ilalim ng MiCA. MEXC (Comoros) Ltd ang kumpanyang kakontrata mo, na nakarehistro sa Union of Comoros.",
+    },
+    {
+      topic: "safety",
+      q: "Ano ang ibig sabihin ng kautusan ng US FinCEN tungkol sa MEXC?",
+      a: "Noong Nobyembre 6, 2026, tinukoy ng FinCEN, ang awtoridad ng US Treasury laban sa krimeng pinansyal, ang MEXC Global bilang primary money laundering concern (pangunahing alalahanin sa money laundering) kaugnay ng illicit finance ng Russia. Hindi puwedeng magpadala ng pondo, kasama ang crypto, sa MEXC Global o tumanggap ng pondo mula rito ang mga institusyong pinansyal ng US. Inilipat ang simula nito mula Disyembre 10, 2026 sa Enero 9, 2027. Para sa mga institusyon sa US ang kautusan, hindi para sa mga indibidwal na customer, pero mula sa petsang iyon, puwedeng tanggihan ang mga transfer sa pagitan ng MEXC at ng mga bangko o exchange na regulated sa US. Sinabi ng MEXC noong Nobyembre 7, 2026, na normal ang operasyon nito, ligtas ang mga asset ng user at sinimulan na nito ang isang independent review ng mga kontrol nito para sa money laundering at sanctions.",
     },
     {
       topic: "safety",
@@ -229,7 +242,7 @@ export const mexc: ExchangeText = {
     {
       topic: "safety",
       q: "Naglalabas ba ang MEXC ng proof of reserves?",
-      a: "Oo. Sa snapshot noong Nobyembre 9, 2026, 122.42% ang reserve ratio ng USDT, 109.84% ng USDC, 317.61% ng BTC at 112.41% ng ETH. May $100 milyong Guardian Fund din ang MEXC.",
+      a: "Oo. Sa snapshot noong Disyembre 9, 2026, 130% ang reserve ratio ng USDT, 134% ng USDC, 411% ng BTC at 111% ng ETH. May Guardian Fund din ang MEXC na $100 milyon at 2,000 BTC.",
     },
   ],
 };

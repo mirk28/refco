@@ -1,14 +1,14 @@
 import type { AlternativesText } from "../../../types";
 
 export const gate: AlternativesText = {
-  role: "Maior catálogo de altcoins",
-  pick: "A Gate tem o maior número de ativos (5.400+) e chega a 200x no perpétuo BTCUSDT",
+  role: "Ampla seleção de altcoins",
+  pick: "A Gate lista mais de 5.500 ativos, segundo ela mesma, e chega a 200x no perpétuo BTCUSDT",
   pitch:
-    "A Gate lista mais de 5.400 ativos digitais – um dos maiores catálogos de altcoins entre todas as corretoras – e oferece até 200x no perpétuo BTCUSDT, com taxas de 0,02% maker / 0,05% taker. Pelo nosso link, a Gate mostra uma recompensa de comissão de 10% sobre as suas taxas de negociação durante um ano, e publica prova de reservas desde 2020.",
+    "A Gate lista mais de 5.500 ativos digitais, segundo ela mesma, e oferece até 200x no perpétuo BTCUSDT, com taxas de 0,02% maker / 0,05% taker. Pelo nosso link, parte das suas taxas de negociação volta para você durante um ano (10% até 31 de dezembro de 2026 e, depois disso, o percentual que aparecer na sua conta), e a Gate publica prova de reservas desde 2020.",
   chooseIf: [
-    "Você negocia altcoins e quer tokens e futuros que não encontra em outras grandes corretoras",
-    "Você quer recuperar parte das taxas – a página de cadastro da Gate mostra uma recompensa de comissão de 10% por um ano",
-    "Você valoriza um histórico longo: fundada em 2013, prova de reservas desde 2020 e 118% no último relatório",
+    "Você negocia altcoins e quer uma longa lista de tokens e Futuros de altcoins em um só lugar",
+    "Você quer recuperar parte das suas taxas de negociação – com o nosso link, durante um ano",
+    "Você valoriza um histórico longo: fundada em 2013, prova de reservas desde 2020 e 114% no último relatório",
   ],
   thinkTwiceIf: [
     "Você mora em um país excluído do site global – a lista inclui EUA, Reino Unido, Canadá, Alemanha, França, Espanha e Holanda, e os sites regionais da Gate que atendem alguns deles oferecem menos produtos",
@@ -16,7 +16,7 @@ export const gate: AlternativesText = {
     "Você negocia principalmente tokens pequenos com alavancagem – eles têm alta volatilidade e risco de liquidez",
   ],
   intro:
-    "A Gate – conhecida como Gate.io até 2025 – tem um dos catálogos de altcoins mais amplos entre todas as corretoras e está no mercado desde 2013. Quem procura uma alternativa à Gate costuma fazer isso porque o site global é fechado para uma longa lista de países, porque os sites regionais da Gate oferecem menos produtos ou porque prefere uma plataforma mais simples à mais completa. Esta página compara a Gate com as seis alternativas mais próximas, usando números dos sites das próprias exchanges.",
+    "A Gate – conhecida como Gate.io até 2025 – lista mais de 5.500 ativos digitais, segundo ela mesma, e está no mercado desde 2013. Quem procura uma alternativa à Gate costuma fazer isso porque o site global é fechado para uma longa lista de países, porque os sites regionais da Gate oferecem menos produtos ou porque prefere uma plataforma mais simples, com menos mercados. Esta página compara a Gate com as seis alternativas mais próximas, usando números dos sites das próprias exchanges.",
   reasons: [
     {
       title: "O site global exclui muitos países",
@@ -24,7 +24,7 @@ export const gate: AlternativesText = {
     },
     {
       title: "Os sites regionais oferecem menos",
-      text: "Residentes do EEE, dos EUA, do Reino Unido, da Austrália, de Dubai e do Japão são atendidos por plataformas separadas da Gate. Na nossa verificação, a Gate EU mostrava Spot, conversão, OTC, staking e um cartão, e a Gate UK mostrava Spot, conversão e OTC.",
+      text: "Residentes do EEE, dos EUA, do Reino Unido, da Austrália e de Dubai são atendidos por plataformas separadas da Gate. Na nossa verificação, a Gate EU mostrava Spot, conversão, OTC, staking e um cartão, e a Gate UK mostrava Spot, conversão e OTC.",
     },
     {
       title: "Indicações não passam de um site para outro",
@@ -36,7 +36,7 @@ export const gate: AlternativesText = {
     },
     {
       title: "Tokens pequenos são arriscados",
-      text: "Com mais de 5.400 ativos, muitos mercados são pequenos. Os tokens menores da Gate têm alta volatilidade e risco de liquidez, principalmente quando negociados com alavancagem.",
+      text: "Com mais de 5.500 ativos, muitos mercados são pequenos. Os tokens menores da Gate têm alta volatilidade e risco de liquidez, principalmente quando negociados com alavancagem.",
     },
     {
       title: "Prazos curtos para contas novas",
@@ -44,8 +44,8 @@ export const gate: AlternativesText = {
     },
   ],
   stayIf: [
-    "Você negocia tokens que só a Gate lista",
-    "Você ainda está no primeiro ano – o reembolso de 10% nas taxas do Super Commission dura um ano",
+    "Você negocia tokens que as alternativas não listam",
+    "Você ainda está no primeiro ano – o reembolso de taxas do Super Commission dura um ano",
     "Você paga as taxas de Spot em GT, o que reduz a taxa padrão de 0,10% para 0,09%",
   ],
   faqs: [
@@ -62,12 +62,12 @@ export const gate: AlternativesText = {
       a: "Sim, para a plataforma europeia. A Gate Technology Ltd, em Malta, é autorizada pela Malta Financial Services Authority como prestadora de serviços de criptoativos sob o MiCA e atende residentes do EEE pelo gate.com/en-eu. Ela é separada do site global, e lá a comissão de indicação só é paga sobre negociações no Spot.",
     },
   ],
-  reserves: "118% em 496 ativos (relatório de 18 de outubro de 2026)",
+  reserves: "114% em 493 ativos (relatório de 22 de dezembro de 2026)",
   fund: "Fundo SAFU da Gate de US$ 500 milhões (dados de 8 de agosto de 2025)",
   featureNotes: {
     copyTrading: "Copy trading de Futuros, além de abas de CFD e ações",
     tradingBots: "Robôs de grid em Spot e Futuros, DCA, grid de margem, rebalanceamento e arbitragem",
-    options: "Opções de cripto sobre 12 ativos-base, como BTC, ETH e SOL",
+    options: "Opções sobre 12 ativos-base, como BTC, ETH e SOL",
     demoTrading: "Conta demo com saldo virtual em testnet.gate.com",
     margin: "Margem isolada e cruzada",
     p2p: "P2P Express para USDT, USDC, BTC e DOGE",
@@ -86,11 +86,11 @@ export const gate: AlternativesText = {
     es: "Gate EU",
     it: "Gate EU",
     au: "Gate Australia",
-    jp: "Gate Japan, empresa separada",
+    jp: "a Gate Japan é uma empresa separada, cujo site não mostra nenhum serviço de negociação",
     ae: "Gate Dubai",
   },
   regional:
-    "A Gate atende várias regiões por meio de plataformas separadas: Gate EU (Gate Technology Ltd, Malta, autorizada pela MFSA sob o MiCA e com passaporte para todo o EEE), Gate US (Gate US, Inc., licenças estaduais de transmissor de dinheiro; fora de Nova York, Texas, Washington, Carolina do Norte, Louisiana, Alasca e Ilhas Virgens Americanas), Gate UK (Spot, conversão e OTC), Gate Australia (registrada na AUSTRAC), Gate Dubai (Gate Technology FZE, licenciada pela VARA) e Gate Japan. Os sites regionais mostram menos produtos que o global, e as indicações não são transferidas entre sites.",
+    "A Gate atende várias regiões por meio de plataformas separadas: Gate EU (Gate Technology Ltd, Malta, autorizada pela MFSA sob o MiCA e com passaporte para todo o EEE), Gate US (Gate US, Inc., licenças estaduais de transmissor de dinheiro; fora de Nova York, Texas, Washington, Carolina do Norte, Louisiana, Alasca e Ilhas Virgens Americanas), Gate UK (Spot, conversão e OTC), Gate Australia (registrada na AUSTRAC) e Gate Dubai (Gate Technology FZE, licenciada pela VARA). A Gate Japan é uma empresa separada, cujo site não mostrava nenhum serviço de negociação na nossa verificação. Os sites regionais mostram menos produtos que o global, e as indicações não são transferidas entre sites.",
   mica: "Gate Technology Ltd, Malta, autorizada pela MFSA",
   sourceLabels: [
     "Gate: Copy trading",

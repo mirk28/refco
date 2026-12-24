@@ -1,12 +1,12 @@
 import type { AlternativesText } from "../../../types";
 
 export const bybit: AlternativesText = {
-  role: "Trading perpetual yang cepat",
-  pick: "Bybit dirancang untuk trading perpetual yang aktif, dengan leverage hingga 150x dan hadiah referral hingga 250 USDT",
+  role: "Perpetual, inverse & opsi",
+  pick: "Bybit menggabungkan kontrak perpetual, kontrak inverse, dan opsi dalam satu akun, dengan leverage hingga 150x dan hadiah referral hingga 250 USDT",
   pitch:
-    "Bybit berawal sebagai exchange derivatif pada 2018 dan masih terasa dirancang untuk trader aktif: kontrak perpetual USDT dan USDC, kontrak inverse dan opsi, leverage hingga 150x pada kontrak perpetual BTCUSDT, serta biaya futures standar maker 0,02% / taker 0,055%. Pengguna yang diundang bisa mendapatkan hingga 250 USDT dalam tiga tahap trading.",
+    "Bybit berawal sebagai exchange derivatif pada 2018 dan derivatif tetap menjadi intinya: kontrak perpetual USDT dan USDC, kontrak inverse dan opsi, leverage hingga 150x pada kontrak perpetual BTCUSDT, serta biaya futures standar maker 0,02% / taker 0,055%. Pengguna yang diundang bisa mendapatkan hingga 250 USDT dalam tiga tahap trading.",
   chooseIf: [
-    "Anda lebih banyak trading kontrak perpetual dan menginginkan mesin yang cepat serta aplikasi seluler yang andal",
+    "Anda lebih banyak trading kontrak perpetual dan menginginkan spot, derivatif, dan opsi dalam satu akun trading terpadu",
     "Anda menginginkan hadiah referral dengan jumlah yang jelas: 50, 100, dan 100 USDT dalam tiga tahap trading",
     "Anda ingin berlatih dulu – trading demo Bybit mencakup spot dan derivatif",
   ],
@@ -16,7 +16,7 @@ export const bybit: AlternativesText = {
     "Anda penduduk Wilayah Ekonomi Eropa (EEA) – Anda akan dilayani Bybit EU, platform terpisah dengan biaya, produk, dan penawaran referral sendiri",
   ],
   intro:
-    "Bybit termasuk tiga exchange terbesar dalam peringkat derivatif CoinMarketCap dan menjadi favorit trader futures yang aktif. Orang mencari alternatif Bybit terutama setelah peretasan Februari 2025, karena Bybit tidak lagi melayani Inggris, atau karena biaya taker futures Bybit sebesar 0,055% bukan yang terendah di pasar. Halaman ini membandingkan enam alternatif terdekat dengan Bybit, memakai angka dari situs resmi masing-masing exchange.",
+    "Bybit termasuk tiga exchange teratas dalam peringkat derivatif CoinMarketCap dan berawal sebagai exchange derivatif pada 2018. Orang mencari alternatif Bybit terutama setelah peretasan Februari 2025, karena Bybit tidak lagi melayani Inggris, atau karena biaya taker futures Bybit sebesar 0,055% bukan yang terendah di pasar. Halaman ini membandingkan enam alternatif terdekat dengan Bybit, memakai angka dari situs resmi masing-masing exchange.",
   reasons: [
     {
       title: "Insiden keamanan Februari 2025",
@@ -44,7 +44,7 @@ export const bybit: AlternativesText = {
     },
   ],
   stayIf: [
-    "Anda aktif trading kontrak perpetual dan menghargai mesin Bybit, akun trading terpadu, serta aplikasi selulernya",
+    "Anda aktif trading kontrak perpetual dan menghargai satu akun trading terpadu untuk spot, derivatif, dan opsi",
     "Anda menginginkan seluruh rangkaian produk dalam satu login: opsi, copy trading, bot, trading demo, P2P, dan kartu",
     "Anda masih berada dalam periode hadiah referral – hadiah hingga 250 USDT bergantung pada trading Anda dalam 14 dan 30 hari pertama",
   ],
@@ -62,7 +62,7 @@ export const bybit: AlternativesText = {
       a: "Tidak. Penduduk Wilayah Ekonomi Eropa (EEA) dilayani Bybit EU GmbH di Wina (bybit.eu), yang berlisensi berdasarkan MiCAR dan diawasi oleh Otoritas Pasar Keuangan Austria (FMA). Bybit EU mencakup EEA kecuali Malta dan merupakan platform terpisah dengan biaya, rangkaian produk, dan penawaran referral sendiri. Menurut Bybit, pengguna baru dari EEA tidak bisa lagi mendaftar di platform global.",
     },
   ],
-  reserves: "Dukungan 1:1 menurut Bybit (snapshot 27 Oktober 2026, dengan pemeriksaan mandiri lewat Merkle tree)",
+  reserves: "Dukungan 1:1 menurut Bybit (snapshot 16 Desember 2026, dengan pemeriksaan mandiri lewat Merkle tree)",
   fund: "Dana asuransi (Insurance Fund) khusus untuk derivatif – menutup kerugian akibat likuidasi",
   featureNotes: {
     copyTrading: "Copy Trading Classic dan Copy Trading TradFi",
@@ -70,7 +70,7 @@ export const bybit: AlternativesText = {
     options: "Opsi dengan maker 0,02% / taker 0,03%",
     demoTrading: "Akun demo untuk spot dan derivatif, ditambah testnet terpisah",
     margin: "Hingga 10x di Unified Trading Account",
-    p2p: "Marketplace P2P dengan escrow",
+    p2p: "Marketplace P2P",
     fiat: "Transfer bank, SEPA, FPS, Visa, dan Mastercard",
     earn: "Easy Earn, On-Chain Earn, dan Advanced Earn",
     launchpad: "Launchpad dan Launchpool",

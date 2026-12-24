@@ -213,7 +213,7 @@ export type AlternativesInfo = {
   /* --- this exchange as an alternative to another one --- */
   /** Short label for tables, e.g. "Copy trading". */
   role: string;
-  /** Half sentence for quick answers, starting with the exchange name, e.g. "Gate lists the most assets (5,400+)". */
+  /** Half sentence for quick answers, starting with the exchange name, e.g. "Gate lists more than 5,500 assets by its own count". */
   pick: string;
   /** Two or three sentences on what this exchange offers as an alternative. */
   pitch: string;
@@ -239,6 +239,11 @@ export type AlternativesInfo = {
   regional: string;
   /** The MiCA-authorised entity the exchange names for EEA residents, e.g. "OKX Europe Limited, Malta" ("" if it names none). */
   mica: string;
+  /**
+   * `false` – residents of the EEA cannot use the entity in `mica` at the review date (not open yet, or its business is
+   * suspended); `mica` then says so. It is listed as an entity, but never as a platform to pick or as an advantage.
+   */
+  micaUsable?: false;
   /** Earlier brand name people still search for, e.g. "Gate.io". */
   formerName?: string;
   /** Official pages the features, countries and regional platforms were checked against. */
@@ -345,10 +350,15 @@ export type Exchange = {
   bonusHeadline: string;
   /** Optional short offer for the page title, e.g. "Up to $19,800"; tried first when set. */
   titleOffer?: string;
-  /** ISO date the welcome tasks were read, when later than site.lastReviewed. */
+  /** ISO date the new-user offer and its tasks were read, when it is not the date of the fact check (factsChecked, else site.lastReviewed). */
   tasksChecked?: string;
-  /** ISO date this exchange's facts were last checked, when later than site.lastReviewed (the other exchanges keep that date). */
+  /** ISO date this exchange's facts were last checked, when later than site.lastReviewed, the oldest check of the seven. */
   factsChecked?: string;
+  /**
+   * Values that could not be confirmed at the last fact check, or on which two official pages disagree. Not shown on the
+   * pages: a list for the next check. Fees carry their own `status`. `confirmed` is the day the value was last read.
+   */
+  needsReview?: { field: string; status: "needs_review"; confirmed: string; reason: string }[];
   /** ISO date this exchange's referral and alternatives pages were last edited, when later than site.pagesUpdated and site.allPagesUpdated. */
   pageUpdated?: string;
   /** Concrete new-user benefits (verified at review date). */

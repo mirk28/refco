@@ -4,31 +4,31 @@ export const bitget: AlternativesText = {
   role: "Kopya işlem",
   pick: "Bitget, 50 USDT'den başlayan kopya işlem üzerine kurulu",
   pitch:
-    "Bitget kendini en büyük kripto kopya işlem platformu olarak tanımlıyor: Bir lider trader seçiyor, 50 USDT'den başlayan bir tutar belirliyorsun ve Bitget pozisyonları hesabına yansıtıyor. 600+ Spot ve 200+ vadeli işlem çifti listeleyen borsa, BTC ve ETH'de 150x'e kadar kaldıraç sunuyor, rezervlerini %124 olarak açıklıyor ve 274 milyon ABD doları değerinde bir Koruma Fonu tutuyor.",
+    "Bitget kendini en büyük kripto kopya işlem platformu olarak tanımlıyor: Bir lider trader seçiyor, 50 USDT'den başlayan bir tutar belirliyorsun ve Bitget pozisyonları hesabına yansıtıyor. 600+ Spot ve 200+ vadeli işlem çifti listeleyen borsa, BTC ve ETH'de 150x'e kadar kaldıraç sunuyor, rezervlerini %128 olarak açıklıyor ve 348 milyon ABD doları değerinde bir Koruma Fonu tutuyor.",
   chooseIf: [
     "Her pozisyonu kendin yönetmek yerine deneyimli trader'ları kopyalamak istiyorsan",
-    "Aylık %124 rezerv kanıtı ve 274 milyon ABD dolarlık Koruma Fonu gibi yayımlanmış bir güvenlik ağına önem veriyorsan",
+    "Aylık %128 rezerv kanıtı ve 348 milyon ABD dolarlık Koruma Fonu gibi yayımlanmış bir güvenlik ağına önem veriyorsan",
     "Hisse senetlerinde de pozisyon almak istiyorsan – Bitget tokenize hisseler, stock perps ve CFD'ler sunuyor",
   ],
   thinkTwiceIf: [
-    "ABD, Kanada, Almanya, Fransa, Avusturya, Japonya, Singapur, Hong Kong veya Birleşik Arap Emirlikleri'nde yaşıyorsan – hepsi Bitget Kullanım Koşulları'nda yasaklı ülkeler arasında",
+    "AB'de, AEA'da, ABD, Kanada, Japonya, Singapur, Hong Kong veya Birleşik Arap Emirlikleri'nde yaşıyorsan – hepsi Bitget'in yasaklı yargı bölgeleri listesinde",
     "Vadeli işlemlerde komisyona duyarlıysan – standart seviyede taker'lar %0,06 öder",
-    "AB lisanslı bir platform istiyorsan – Bitget'in Avusturya'daki MiCAR başvurusu, 2 Temmuz 2026 tarihli açıklamasında hâlâ sonuç bekliyordu",
+    "Hemen kullanabileceğin AB lisanslı bir platform istiyorsan – Bitget EU GmbH Aralık 2026'da yetki aldı, ancak hizmetleri henüz başlamadı",
   ],
   intro:
-    "Bitget adını kopya işlemle duyurdu ve CoinMarketCap'in türev piyasalar sıralamasında en büyük beş borsadan biri hâline geldi. Bitget alternatifi arayanların çoğu bunu yaşadıkları ülke yüzünden yapıyor – Bitget Kullanım Koşulları diğerlerinin yanı sıra ABD, Kanada, Almanya, Fransa, Avusturya, Japonya ve Singapur'u kapsam dışı bırakıyor – ya da %0,06'lık vadeli işlem taker komisyonu piyasanın en düşüğü olmadığı için. Bu sayfa, borsaların kendi sitelerindeki rakamlarla Bitget'i en yakın altı alternatifiyle karşılaştırıyor.",
+    "Bitget adını kopya işlemle duyurdu ve CoinMarketCap'in türev piyasalar sıralamasında en büyük beş borsadan biri hâline geldi. Bitget alternatifi arayanların çoğu bunu yaşadıkları ülke yüzünden yapıyor – Bitget'in yasaklı yargı bölgeleri listesi diğerlerinin yanı sıra AB ve AEA'nın tamamını, ABD'yi, Kanada'yı, Japonya'yı ve Singapur'u kapsıyor –, bir kısmı Eylül 2026'daki hack saldırısı nedeniyle, bir kısmı da %0,06'lık vadeli işlem taker komisyonu piyasanın en düşüğü olmadığı için. Bu sayfa, borsaların kendi sitelerindeki rakamlarla Bitget'i en yakın altı alternatifiyle karşılaştırıyor.",
   reasons: [
     {
       title: "Bitget birçok ülkede kapalı",
-      text: "Kullanım Koşulları (4 Kasım 2026'da güncellendi) diğerlerinin yanı sıra ABD, Kanada, Almanya, Fransa, Avusturya, Japonya, Singapur, Hong Kong, Malezya, Tayland, Rusya ve Birleşik Arap Emirlikleri'ni yasaklı ülkeler arasında sayıyor. Bitget'in doğrulama sayfası ayrıca Hindistan, İtalya ve İspanya'yı desteklenmeyen ülkeler olarak gösteriyor.",
+      text: "Yasaklı yargı bölgeleri listesi (18 Aralık 2026'da güncellendi) AB ve AEA ülkelerinin tamamını, ayrıca diğerlerinin yanı sıra ABD, Kanada, Japonya, Singapur, Hong Kong, Malezya, Tayland, Rusya ve Birleşik Arap Emirlikleri'ni kapsıyor. Bitget'in doğrulama sayfası ayrıca Hindistan'ı desteklenmeyen ülke olarak gösteriyor.",
     },
     {
-      title: "Bitget Kanada ve Fransa'dan çekiliyor",
-      text: "Kullanım Koşulları'na eklenen ek metinler, Bitget'in Kanadalı kullanıcılara – 18 Eylül ile 17 Kasım 2026 arasında tanınan bir para çekme süresiyle – ve Fransa'da yaşayanlara hizmet vermeyi bıraktığını belirtiyor.",
+      title: "Bitget Eylül 2026'da hacklendi",
+      text: "24 Eylül 2026'da saldırganlar Bitget'in sıcak ve ılık (warm) cüzdanlarından yaklaşık 388 milyon ABD doları çaldı. Para çekme işlemleri durduruldu ve 28 Eylül ile 2 Ekim arasında kademeli olarak yeniden açıldı. Bitget'e göre kaybı Koruma Fonu karşılıyor ve hesap bakiyeleri değişmedi.",
     },
     {
-      title: "Henüz AB lisansı yok",
-      text: "Bitget EU, Avusturya Finansal Piyasa Otoritesi'ne MiCAR kapsamında yetki başvurusunda bulundu. Bitget'in 2 Temmuz 2026 tarihli açıklamasına göre şirket, bu yetki verildiğinde AB'de hizmet sunmayı planlıyor.",
+      title: "AB lisansı alındı, ama platform henüz açık değil",
+      text: "Bitget, 21 Aralık 2026'da Bitget EU GmbH'nin Avusturya Finans Piyasası Otoritesi'nden MiCAR kapsamında yetki aldığını duyurdu. Hizmetleri henüz başlamadı; AB ve AEA'nın tamamı Bitget'in yasaklı yargı bölgeleri listesinde.",
     },
     {
       title: "Vadeli işlemlerde taker'lar %0,06 öder",
@@ -46,24 +46,24 @@ export const bitget: AlternativesText = {
   stayIf: [
     "Seni Bitget'te tutan şey kopya işlemse – burada vadeli işlemleri, Spot'u, botları ve CFD'leri kapsıyor",
     "BGB tutuyor ve Spot işlem yapıyorsan: komisyonları BGB ile ödemek %20 indirim sağlıyor",
-    "274 milyon ABD dolarlık Koruma Fonu'na ve son anlık görüntüdeki %124 rezerv oranına önem veriyorsan",
+    "348 milyon ABD dolarlık Koruma Fonu'na ve son anlık görüntüdeki %128 rezerv oranına önem veriyorsan",
   ],
   faqs: [
     {
       q: "Bitget Almanya, Fransa veya ABD'de kullanılabilir mi?",
-      a: "Hayır. Üçü de Bitget Kullanım Koşulları'nda (4 Kasım 2026'da güncellendi) yasaklı ülkeler arasında; Avusturya, Kanada, Japonya, Singapur, Hong Kong ve Birleşik Arap Emirlikleri de öyle. Bitget'in doğrulama sayfası ayrıca Hindistan, İtalya ve İspanya'yı desteklenmeyen ülkeler olarak gösteriyor.",
+      a: "Hayır. Üçü de Bitget'in yasaklı yargı bölgeleri listesinde (18 Aralık 2026'da güncellendi); diğer bütün AB ve AEA ülkeleri, Kanada, Japonya, Singapur, Hong Kong ve Birleşik Arap Emirlikleri de öyle. Bitget'in doğrulama sayfası ayrıca Hindistan'ı desteklenmeyen ülke olarak gösteriyor.",
     },
     {
-      q: "Bitget Kanada'dan çekiliyor mu?",
-      a: "Evet. Bitget Kullanım Koşulları'nın Kanadalı kullanıcılara yönelik ek metni, Bitget'in bu kullanıcılara hizmet vermeyi bırakacağını belirtiyor; para çekme süresi 18 Eylül ile 17 Kasım 2026 arasında.",
+      q: "Bitget Kanada'da kapandı mı?",
+      a: "Evet. Bitget Kullanım Koşulları'nın bir ek metnine göre Kanadalı kullanıcıların varlıklarını 18 Eylül ile 17 Kasım 2026 arasında çekmesi gerekiyordu. İçinde hâlâ varlık bulunan hesaplardan üç ayda bir 50 USDT saklama ücreti kesiliyor.",
     },
     {
       q: "Bitget'in MiCA lisansı var mı?",
-      a: "Henüz yok. Bitget EU, Avusturya Finansal Piyasa Otoritesi'ne MiCAR kapsamında kripto varlık hizmet sağlayıcısı olarak yetki başvurusunda bulundu. Bitget'in 2 Temmuz 2026 tarihli açıklamasına göre şirket, yetki verilir verilmez Avrupa Birliği'nde hizmet sunmayı planlıyor.",
+      a: "Evet, ama henüz kullanamazsın. Bitget, 21 Aralık 2026'da Bitget EU GmbH'nin Avusturya Finans Piyasası Otoritesi'nden MiCAR kapsamında yetki aldığını duyurdu. Bitget'e göre hizmetler henüz başlamadı; şimdilik yalnızca bir bekleme listesi var. Global site bitget.com, AB ve AEA'da yaşayanları kabul etmiyor.",
     },
   ],
-  reserves: "Toplam %124 – BTC %127, USDT %114, ETH %103 (12 Kasım 2026 anlık görüntüsü)",
-  fund: "274 milyon ABD doları değerinde Koruma Fonu (Protection Fund)",
+  reserves: "Toplam %128 – BTC %118, USDT %107, ETH %138 (14 Aralık 2026 anlık görüntüsü)",
+  fund: "348 milyon ABD doları değerinde Koruma Fonu (Protection Fund)",
   featureNotes: {
     copyTrading: "Vadeli işlem, Spot, bot ve CFD kopya işlemi, 50 USDT'den itibaren",
     tradingBots: "Grid, martingale, otomatik yatırım ve fonlama oranı (funding rate) arbitraj botları",
@@ -79,15 +79,14 @@ export const bitget: AlternativesText = {
   },
   countryNotes: {
     uk: "bitget.com/en-GB adresinde Birleşik Krallık sürümü",
-    ca: "hizmetler sonlandırılıyor",
+    ca: "hizmetler sonlandırıldı, para çekme süresi 17 Kasım 2026'da doldu",
     fr: "hizmetler sonlandırıldı",
-    es: "Bitget doğrulama sayfasında desteklenmeyen ülkeler arasında",
-    it: "Bitget doğrulama sayfasında desteklenmeyen ülkeler arasında",
     in: "Bitget doğrulama sayfasında desteklenmeyen ülkeler arasında",
+    ae: "Dubai için lisans alındı, hizmetler henüz başlamadı",
   },
   regional:
-    "Bitget, Birleşik Krallık için ayrı bir site sürümü (bitget.com/en-GB) işletiyor; bu sürümdeki promosyonlar, FCA yetkili bir şirket olan Archax tarafından onaylanıyor. AB tarafında Bitget EU, Avusturya FMA'ya MiCAR yetkisi için başvurdu ve Bitget'in 2 Temmuz 2026 tarihli açıklamasına göre ancak bu yetki verildikten sonra hizmet sunacak.",
-  mica: "",
+    "Bitget, Birleşik Krallık için ayrı bir site sürümü (bitget.com/en-GB) işletiyor; bu sürümdeki promosyonlar, FCA yetkili bir şirket olan Archax tarafından onaylanıyor. AB tarafında Bitget EU GmbH, Aralık 2026'da Avusturya FMA'dan MiCAR kapsamında yetki aldı; hizmetleri henüz başlamadı, şimdilik yalnızca bir bekleme listesi var.",
+  mica: "Bitget EU GmbH, Avusturya, FMA tarafından yetkilendirilmiş – hizmetler henüz başlamadı (Aralık 2026)",
   sourceLabels: [
     "Bitget: Kopya işlem",
     "Bitget: Trading botları",
@@ -102,6 +101,7 @@ export const bitget: AlternativesText = {
     "Bitget Wallet Card",
     "Bitget: Kanadalı kullanıcılar için Kullanım Koşulları eki",
     "Bitget: Fransız kullanıcılar için Kullanım Koşulları eki",
-    "Bitget: Bitget EU'nun MiCAR başvurusuna ilişkin açıklama",
+    "Bitget: Bitget EU GmbH'nin MiCAR yetkisi",
+    "Bitget: Dubai için VARA lisansı",
   ],
 };

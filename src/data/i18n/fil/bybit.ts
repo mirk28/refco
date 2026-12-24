@@ -12,10 +12,10 @@ export const bybit: ExchangeText = {
     afterSignup:
       "Hindi. Ayon sa registration guide ng Bybit, hindi mo na maidaragdag, mababago o mabubura ang referral o affiliate code mo pagkatapos mag-sign up. Iisa lang ang exception na dokumentado ng Bybit, at para ito sa mga affiliate code: puwede itong idagdag sa loob ng 14 araw sa main account na wala pang code. Malinaw na sinasabi ng Bybit na hindi suportado roon ang mga code ng Referral Program gaya ng VN3KGLE.",
     inviteeReward:
-      "Sa referral program ng Bybit, puwedeng kumita ang inimbitahang user ng hanggang 250 USDT: 50 USDT para sa unang trade na hindi bababa sa $50 sa loob ng 14 araw mula sa registration, 100 USDT para sa kabuuang trading volume na hindi bababa sa $500 sa loob ng 30 araw pagkatapos ng unang trade na iyon, at isa pang 100 USDT para sa hindi bababa sa $10,000 sa parehong 30 araw. Bukod dito, binabanggit din ng invite page ng Bybit ang mga reward para sa inimbitahang user na nag-sign up at nakatapos ng Identity Verification, at makukuha ng mga bagong user ang 100 USDT na Welcome Gifts sa Rewards Hub.",
+      "Sa referral program ng Bybit, puwedeng kumita ang inimbitahang user ng hanggang 250 USDT: 50 USDT para sa unang trade na hindi bababa sa $50 sa loob ng 14 araw mula sa registration, 100 USDT para sa kabuuang trading volume na hindi bababa sa $500 sa loob ng 30 araw pagkatapos ng unang trade na iyon, at isa pang 100 USDT para sa hindi bababa sa $10,000 sa parehong 30 araw. Ibinibigay ang mga reward bilang Position Airdrop o Spot Fee Saver, hindi bilang libreng USDT. Bukod dito, binabanggit din ng invite page ng Bybit ang mga reward para sa inimbitahang user na nag-sign up at nakatapos ng Identity Verification, at makukuha ng mga bagong user ang 100 USDT na Welcome Gifts sa Rewards Hub.",
     guide: [
-      "Parehong halaga ang ibinibigay ng referral program ng Bybit sa magkabilang panig, kaya ipinapakilala ito ng Bybit bilang “up to 500 USDT combined” (pinagsamang reward ng nag-imbita at ng inimbitahan). Bilang inimbitahang user, makukuha mo ang bahagi mo sa tatlong yugto na nakatali sa sarili mong trading: unang trade na hindi bababa sa $50 sa loob ng 14 araw mula sa registration, saka $500 at $10,000 na kabuuang volume sa loob ng sumunod na 30 araw. Binibilang ang volume sa spot, derivatives at options; hindi kasama ang mga trade sa mga trading pair na walang fee.",
-      "Dumadaan ang bawat reward sa 3 araw na risk review, at pagkatapos nito, kailangan mo itong i-claim sa loob ng 10 araw, kung hindi, mawawalan ito ng bisa. May hangganan ang program: buwanang pool na 500,000 USDT, na ibinibigay sa kung sino ang mauna. Saklaw ng mga tuntuning ito ang mga account na binuksan sa global site mula Oktubre 10, 2026.",
+      "Parehong halaga ang ibinibigay ng referral program ng Bybit sa magkabilang panig, kaya ipinapakilala ito ng Bybit bilang “up to 500 USDT combined” (pinagsamang reward ng nag-imbita at ng inimbitahan). Bilang inimbitahang user, makukuha mo ang bahagi mo sa tatlong yugto na nakatali sa sarili mong trading: unang trade na hindi bababa sa $50 sa loob ng 14 araw mula sa registration, saka $500 at $10,000 na kabuuang volume sa loob ng sumunod na 30 araw. Binibilang ang volume sa spot, derivatives at options; hindi kasama ang mga trade sa mga trading pair na walang fee. Para sa bawat reward, pipili ka sa TradFi Derivatives Position Airdrop, Crypto Derivatives Position Airdrop at Spot Fee Saver; nakadepende sa rehiyon mo kung alin sa mga ito ang iaalok sa iyo.",
+      "Dumadaan ang bawat reward sa 3 araw na risk review, at pagkatapos nito, kailangan mo itong i-claim sa loob ng 10 araw, kung hindi, mawawalan ito ng bisa. Ayon sa Bybit, limitado ang mga reward at ibinibigay sa kung sino ang mauna, pero wala itong binabanggit na kabuuang halaga. Puwede ring mag-iba ang mga task at reward sa bawat user – ang nakikita sa sarili mong account pagkatapos mag-sign up ang masusunod.",
       "Nakadepende sa bansang tinitirhan mo kung may silbi ang code. Ayon sa mga tuntunin ng referral program ng Bybit, walang referral program sa Germany, United Kingdom, France, Belgium at Hong Kong, at hindi bukas ang program sa mga residente ng EEA (European Economic Area) na inimbitahan mula rin sa loob ng EEA. Ginagamit ng mga residente ng EEA ang Bybit EU (bybit.eu), isang hiwalay na platform na pinapatakbo ng Bybit EU GmbH sa Vienna, na may sarili at mas maliit na referral offer.",
     ],
   },
@@ -87,17 +87,17 @@ export const bybit: ExchangeText = {
   referralCovers: ["Spot", "Derivatives", "Options"],
   bonusHeadline: "Hanggang 250 USDT na referral reward",
   benefits: [
-    "Hanggang 250 USDT para sa inimbitahang user: 50 USDT pagkatapos ng unang trade na $50+ sa loob ng 14 araw, dagdag na 100 USDT bawat isa sa $500 at sa $10,000 na volume",
+    "Hanggang 250 USDT para sa inimbitahang user, ibinibigay bilang Position Airdrop o Spot Fee Saver: 50 USDT pagkatapos ng unang trade na $50+ sa loob ng 14 araw, dagdag na 100 USDT bawat isa sa $500 at sa $10,000 na volume",
     "100 USDT na Welcome Gifts sa Rewards Hub para sa pag-verify, pag-deposit ng $10 at pag-trade ng $10",
     "Iisang referral code para sa buong account – binibilang lahat ang volume sa spot, derivatives at options",
     "25% diskwento sa spot fees at 10% diskwento sa futures fees kapag MNT ang ipinambayad mo sa fees",
   ],
   benefitNote:
-    "Para lang ang mga referral reward sa mga account na binuksan sa global site ng Bybit mula Oktubre 10, 2026; dumadaan ang mga ito sa 3 araw na risk review, kailangang i-claim sa loob ng 10 araw at galing sa buwanang pool na 500,000 USDT (kung sino ang mauna, siya ang mabibigyan). Walang referral program ang Bybit sa Germany, United Kingdom, France, Belgium at Hong Kong, at hindi ito bukas sa mga residente ng EEA na inimbitahan mula rin sa loob ng EEA. Kailangan ng Identity Verification Lv. 1 para sa Welcome Gifts; nag-iiba ang mga ito depende sa user at rehiyon, nawawalan ng bisa at hindi puwedeng mag-withdraw ng mga ito.",
+    "Para sa mga account sa global site ng Bybit ang mga referral reward; ibinibigay ang mga ito bilang Position Airdrop o Spot Fee Saver, dumadaan sa 3 araw na risk review, kailangang i-claim sa loob ng 10 araw at limitado (kung sino ang mauna, siya ang mabibigyan). Puwedeng mag-iba ang mga task at reward sa bawat user. Walang referral program ang Bybit sa Germany, United Kingdom, France, Belgium at Hong Kong, at hindi ito bukas sa mga residente ng EEA na inimbitahan mula rin sa loob ng EEA. Kailangan ng Identity Verification Lv. 1 para sa Welcome Gifts; nag-iiba ang mga ito depende sa user at rehiyon, nawawalan ng bisa at hindi puwedeng mag-withdraw ng mga ito.",
   headquarters: "Dubai, UAE",
   regulation: "Awtorisasyon sa ilalim ng MiCAR sa pamamagitan ng Bybit EU GmbH, Vienna (pinangangasiwaan ng FMA ng Austria), para sa EEA maliban sa Malta",
   users: "Mahigit 90 milyong user (ayon sa Bybit)",
-  assets: "390 coin, 509 spot pair (Bybit API)",
+  assets: "377 coin, 489 spot pair (Bybit API)",
   maxLeverage: "Hanggang 150x (BTCUSDT perpetual contract)",
   feeNote:
     "Bumababa ang mga rate habang tumataas ang VIP level – 0% maker fee sa derivatives ang binabayaran ng Supreme VIP – at puwedeng mag-iba depende sa rehiyon; ang page na “My Fee Rate” sa account mo ang masusunod.",
@@ -110,21 +110,21 @@ export const bybit: ExchangeText = {
     "Trading bot",
     "Unified trading account",
   ],
-  tagline: "Mabilis na trading engine na derivatives ang inuuna",
+  tagline: "Derivatives, spot at options sa iisang unified account",
   quickAnswer:
     "Ang Bybit referral code ay VN3KGLE. Ilagay ito sa field na “Referral Code (Optional)” kapag nag-sign up ka – kusa itong inilalagay ng button sa page na ito. Kailangang nandoon na ito sa registration: hindi ka hinahayaan ng Bybit na magdagdag o magpalit ng referral code pagkatapos. Puwedeng kumita ang mga inimbitahang user ng hanggang 250 USDT sa tatlong yugto ng trading, simula sa 50 USDT para sa unang trade na $50 sa loob ng 14 araw.",
   about: [
-    "Inilunsad ang Bybit noong 2018 bilang derivatives exchange, at inilipat nito ang punong-tanggapan sa Dubai noong 2023. Ngayon, mahigit 90 milyong user sa mahigit 181 bansa ang iniuulat nito, at tinatawag nito ang sarili na ikalawang pinakamalaking exchange sa mundo batay sa trading volume. Halatang para pa rin sa mga aktibong trader ang platform: mabilis na paglalagay ng order, isang unified trading account at pulidong mobile app.",
+    "Inilunsad ang Bybit noong 2018 bilang derivatives exchange, at inilipat nito ang punong-tanggapan sa Dubai noong 2023. Ngayon, mahigit 90 milyong user sa mahigit 181 bansa ang iniuulat nito, at tinatawag nito ang sarili na ikalawang pinakamalaking exchange sa mundo batay sa trading volume. Iisang unified trading account ang gamit para sa spot, derivatives at options, sa web man o sa mobile app.",
     "Bukod sa mga USDT at USDC perpetual contract, nag-aalok ang Bybit ng mga inverse contract, options, spot, copy trading at mga trading bot. Nagbabayad ang mga standard user ng 0.02% maker at 0.055% taker sa perpetual at futures, at 0.1% sa spot. Umaabot ang leverage hanggang 150x sa BTCUSDT perpetual contract sa pinakamababang risk tier, at bumababa ito habang lumalaki ang posisyon. Ang Bybit EU GmbH sa Vienna ang humahawak sa mga customer sa Europa; pinangangasiwaan ito ng FMA ng Austria sa ilalim ng MiCAR, at saklaw nito ang EEA maliban sa Malta.",
     "Noong Pebrero 21, 2025, natangay ng mga hacker ang humigit-kumulang $1.46 bilyon mula sa isa sa mga Ethereum cold wallet ng Bybit – ang pinakamalaking hack sa kasaysayan ng crypto. Pinanatiling bukas ng Bybit ang mga withdrawal, pinalitan nito ang nawalang ETH gamit ang mga bridge loan, malalaking deposit at pagbili sa OTC, at ipinakita ng proof-of-reserves audit ng Hacken noong Pebrero 24 na naisara ang kakulangan sa loob ng 72 oras. Ayon sa Bybit, nanatiling may 1:1 na backing ang mga asset ng kliyente sa buong panahong iyon.",
   ],
   highlights: [
-    { title: "Derivatives ang DNA", text: "Ginawa para sa mga futures trader mula pa sa simula, na may mabilis na matching engine." },
+    { title: "Derivatives ang DNA", text: "Inilunsad noong 2018 bilang derivatives exchange; ngayon, may perpetual contract, inverse contract at options na rin." },
     { title: "Hanggang 250 USDT", text: "Referral reward sa tatlong yugto, nakatali sa sarili mong trading volume." },
     { title: "Naisara ang kakulangan sa 72 oras", text: "Matapos ang hack noong 2025, pinanatiling bukas ng Bybit ang mga withdrawal at naibalik nito ang mga reserba." },
   ],
   pros: [
-    "Mabilis at matatag na engine at nangungunang mobile app",
+    "Iisang unified trading account para sa spot, derivatives at options",
     "Maraming uri ng perpetual, inverse at options contract",
     "Malinaw na referral reward na hanggang 250 USDT para sa inimbitahang user",
     "Proof of reserves na may self-check gamit ang Merkle tree",
@@ -137,13 +137,13 @@ export const bybit: ExchangeText = {
   ],
   bestFor: [
     "Mga aktibong trader ng perpetual futures",
-    "Mga trader na mobile ang pangunahing gamit",
+    "Mga trader na gusto ng spot, futures at options sa iisang account",
     "Mga user na gusto ng copy trading sa derivatives",
   ],
   signupTip:
     "Tingnan ang field na “Referral Code (Optional)” bago mo pindutin ang “Sign Up Now” – hindi na ito maitatama pagkatapos. Saka gawin ang unang trade mo na hindi bababa sa $50 sa loob ng 14 araw para makuha ang unang 50 USDT.",
   safety:
-    "Nasa mga multi-signature cold wallet ang mga asset ng kliyente ng Bybit, at naglalathala ito ng proof of reserves na, ayon sa Bybit, nagpapakita ng 1:1 na backing; nang suriin namin, Oktubre 27, 2026 ang petsa ng pinakabagong snapshot, at puwede mong i-verify ang sarili mong balance gamit ang Merkle-tree check at isang open-source tool. Para sa account mo, may Google Authenticator at anti-phishing code ang Bybit. Ipinapakita ng hack noong Pebrero 2025 na kahit ang malalaking exchange ay puwedeng mapasok ng mga hacker – trading capital lang ang iwan mo sa platform.",
+    "Nasa mga multi-signature cold wallet ang mga asset ng kliyente ng Bybit, at naglalathala ito ng proof of reserves na, ayon sa Bybit, nagpapakita ng 1:1 na backing; nang suriin namin, Disyembre 16, 2026 ang petsa ng pinakabagong snapshot, at puwede mong i-verify ang sarili mong balance gamit ang Merkle-tree check at isang open-source tool. Para sa account mo, may Google Authenticator at anti-phishing code ang Bybit. Ipinapakita ng hack noong Pebrero 2025 na kahit ang malalaking exchange ay puwedeng mapasok ng mga hacker – trading capital lang ang iwan mo sa platform.",
   restricted:
     "Ito ang mga lugar na restricted ang serbisyo ayon sa listahan ng Bybit: United States, mainland China, Hong Kong, Singapore, Canada, North Korea, Cuba, Iran, Uzbekistan, Sudan, Syria, pati ang Crimea, Sevastopol at ang mga bahagi ng Donetsk, Luhansk, Kherson at Zaporizhzhia na wala sa kontrol ng gobyerno. Sa United Kingdom, hindi na tumatanggap ang Bybit ng bagong registration, at mula Oktubre 21, 2026, withdrawal na lang ang puwede sa mga UK account.",
   faqs: [
@@ -180,12 +180,12 @@ export const bybit: ExchangeText = {
     {
       topic: "signup",
       q: "Ano ang mga KYC level at withdrawal limit ng Bybit?",
-      a: "Sa Standard verification (ID document at identity assessment), puwede kang mag-withdraw ng hanggang 1 milyong USDT kada araw. Sa Advanced verification, na nangangailangan din ng proof of address, tataas ang limit sa 2 milyong USDT kada araw. May Pro level din na may enhanced due diligence para sa mas matataas na limit.",
+      a: "Sa Standard verification (ID document at identity assessment), puwede kang mag-withdraw ng hanggang 1 milyong USDT kada araw. Sa Advanced verification, na nangangailangan din ng proof of address, tataas ang limit sa 2 milyong USDT kada araw. May Pro level din na may enhanced due diligence; para sa mga regular user, parehong 2 milyong USDT ang nakalagay para dito sa table ng Bybit.",
     },
     {
       topic: "bonus",
       q: "Magkano ang Bybit referral bonus para sa bagong user?",
-      a: "Hanggang 250 USDT para sa inimbitahang user: 50 USDT para sa unang trade na hindi bababa sa $50 sa loob ng 14 araw mula sa registration, 100 USDT para sa $500 na kabuuang volume sa loob ng 30 araw pagkatapos ng trade na iyon, at 100 USDT para sa $10,000 sa parehong panahon. Parehong halaga rin ang natatanggap ng referrer, kaya sinasabi ng Bybit na umaabot sa 500 USDT ang pinagsamang reward.",
+      a: "Hanggang 250 USDT para sa inimbitahang user: 50 USDT para sa unang trade na hindi bababa sa $50 sa loob ng 14 araw mula sa registration, 100 USDT para sa $500 na kabuuang volume sa loob ng 30 araw pagkatapos ng trade na iyon, at 100 USDT para sa $10,000 sa parehong panahon. Ibinibigay ng Bybit ang mga ito bilang Position Airdrop o Spot Fee Saver. Parehong halaga rin ang natatanggap ng referrer, kaya sinasabi ng Bybit na umaabot sa 500 USDT ang pinagsamang reward.",
     },
     {
       topic: "bonus",
@@ -195,7 +195,7 @@ export const bybit: ExchangeText = {
     {
       topic: "bonus",
       q: "Kailangan ko bang i-claim ang Bybit referral reward?",
-      a: "Oo. Dumadaan muna ang bawat reward sa 3 araw na risk review; pagkatapos nito, kailangan mo itong i-claim sa loob ng 10 araw, kung hindi, mawawalan ito ng bisa. Galing ang mga reward sa buwanang pool na 500,000 USDT at ibinibigay sa kung sino ang mauna.",
+      a: "Oo. Dumadaan muna ang bawat reward sa 3 araw na risk review; pagkatapos nito, kailangan mo itong i-claim sa loob ng 10 araw, kung hindi, mawawalan ito ng bisa. Ayon din sa Bybit, limitado ang mga reward at ibinibigay sa kung sino ang mauna.",
     },
     {
       topic: "bonus",

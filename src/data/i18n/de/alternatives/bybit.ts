@@ -1,12 +1,12 @@
 import type { AlternativesText } from "../../../types";
 
 export const bybit: AlternativesText = {
-  role: "Schneller Perpetual-Handel",
-  pick: "Bybit ist auf aktiven Perpetual-Handel ausgelegt, mit bis zu 150x Hebel und Empfehlungsprämien von bis zu 250 USDT",
+  role: "Perpetuals, inverse Kontrakte & Optionen",
+  pick: "Bybit vereint Perpetuals, inverse Kontrakte und Optionen in einem Konto, mit bis zu 150x Hebel und Empfehlungsprämien von bis zu 250 USDT",
   pitch:
-    "Bybit startete 2018 als Derivatebörse und ist bis heute spürbar auf aktive Trader zugeschnitten: USDT- und USDC-Perpetuals, inverse Kontrakte und Optionen, bis zu 150x beim BTCUSDT-Perpetual und Standardgebühren für Futures von 0,02 % Maker / 0,055 % Taker. Eingeladene Nutzer können in drei Trading-Stufen bis zu 250 USDT verdienen.",
+    "Bybit startete 2018 als Derivatebörse, und Derivate stehen bis heute im Mittelpunkt: USDT- und USDC-Perpetuals, inverse Kontrakte und Optionen, bis zu 150x beim BTCUSDT-Perpetual und Standardgebühren für Futures von 0,02 % Maker / 0,055 % Taker. Eingeladene Nutzer können in drei Trading-Stufen bis zu 250 USDT verdienen.",
   chooseIf: [
-    "du hauptsächlich Perpetuals handelst und eine schnelle Engine sowie eine starke mobile App willst",
+    "du hauptsächlich Perpetuals handelst und Spot, Derivate und Optionen in einem einheitlichen Trading-Konto haben willst",
     "du Empfehlungsprämien mit klaren Beträgen willst: 50, 100 und 100 USDT in drei Trading-Stufen",
     "du erst üben willst – das Demo-Trading von Bybit deckt Spot und Derivate ab",
   ],
@@ -16,7 +16,7 @@ export const bybit: AlternativesText = {
     "du im EWR (Europäischer Wirtschaftsraum) wohnst – dann ist Bybit EU für dich zuständig, eine separate Plattform mit eigenen Gebühren, Produkten und eigenem Empfehlungsangebot",
   ],
   intro:
-    "Bybit gehört im Derivate-Ranking von CoinMarketCap zu den drei größten Börsen und ist bei aktiven Futures-Tradern besonders beliebt. Nach einer Bybit Alternative suchen viele vor allem wegen des Hacks vom Februar 2025, weil Bybit das Vereinigte Königreich nicht mehr bedient oder weil die Futures-Taker-Gebühr von 0,055 % nicht die niedrigste am Markt ist. Diese Seite vergleicht die sechs naheliegendsten Alternativen mit Bybit – mit Zahlen von den Websites der Börsen selbst.",
+    "Bybit gehört zu den ersten drei Börsen im Derivate-Ranking von CoinMarketCap und ist 2018 als Derivatebörse gestartet. Nach einer Bybit Alternative suchen viele vor allem wegen des Hacks vom Februar 2025, weil Bybit das Vereinigte Königreich nicht mehr bedient oder weil die Futures-Taker-Gebühr von 0,055 % nicht die niedrigste am Markt ist. Diese Seite vergleicht die sechs naheliegendsten Alternativen mit Bybit – mit Zahlen von den Websites der Börsen selbst.",
   reasons: [
     {
       title: "Der Sicherheitsvorfall vom Februar 2025",
@@ -44,7 +44,7 @@ export const bybit: AlternativesText = {
     },
   ],
   stayIf: [
-    "du aktiv Perpetuals handelst und die Engine von Bybit, das einheitliche Trading-Konto und die mobile App schätzt",
+    "du aktiv Perpetuals handelst und ein einheitliches Trading-Konto für Spot, Derivate und Optionen schätzt",
     "du die ganze Produktpalette unter einem Login willst: Optionen, Copy Trading, Bots, Demo-Trading, P2P und eine Karte",
     "du dich noch im Zeitfenster der Empfehlungsprämien befindest – die bis zu 250 USDT hängen von deinem Trading in den ersten 14 und 30 Tagen ab",
   ],
@@ -62,7 +62,7 @@ export const bybit: AlternativesText = {
       a: "Nein. Einwohner des EWR betreut die Bybit EU GmbH in Wien (bybit.eu), die nach MiCAR zugelassen ist und von der österreichischen Finanzmarktaufsicht beaufsichtigt wird. Sie deckt den EWR außer Malta ab und ist eine separate Plattform mit eigenen Gebühren, eigenem Produktangebot und eigenem Empfehlungsangebot. Laut Bybit können sich neue Nutzer aus dem EWR nicht mehr auf der globalen Plattform registrieren.",
     },
   ],
-  reserves: "1:1-Deckung laut Bybit (Snapshot vom 27. Oktober 2026, mit Selbstprüfung per Merkle-Tree)",
+  reserves: "1:1-Deckung laut Bybit (Snapshot vom 16. Dezember 2026, mit Selbstprüfung per Merkle-Tree)",
   fund: "Versicherungsfonds (Insurance Fund) nur für Derivate – er deckt Verluste aus Liquidationen",
   featureNotes: {
     copyTrading: "Copy Trading Classic und Copy Trading TradFi",
@@ -70,7 +70,7 @@ export const bybit: AlternativesText = {
     options: "Optionen zu 0,02 % Maker / 0,03 % Taker",
     demoTrading: "Demokonto für Spot und Derivate, dazu ein separates Testnet",
     margin: "Bis zu 10x im Unified Trading Account",
-    p2p: "P2P-Marktplatz mit Treuhandabwicklung (Escrow)",
+    p2p: "P2P-Marktplatz",
     fiat: "Banküberweisung, SEPA, FPS, Visa und Mastercard",
     earn: "Easy Earn, On-Chain Earn und Advanced Earn",
     launchpad: "Launchpad und Launchpool",

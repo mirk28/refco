@@ -16,7 +16,7 @@ export const okx: AlternativesText = {
     "Podrías olvidar el código de referido – OKX no lo añade después del registro",
   ],
   intro:
-    "OKX es uno de los mayores exchanges de spot y derivados, con comisiones estándar de futuros bajas y una prueba de reservas mensual. La gente busca una alternativa a OKX sobre todo porque lo que puedes operar depende mucho de dónde vivas – los perpetuos están limitados a 10x en OKX Europe –, porque el sitio global no pasa de 100x o porque OKX está cerrado para Canadá, India, Japón y Hong Kong. Esta página compara las seis alternativas más cercanas con OKX, con cifras de los sitios de los propios exchanges.",
+    "OKX es uno de los tres primeros exchanges del ranking de derivados de CoinMarketCap, con comisiones estándar de futuros bajas y una prueba de reservas mensual. La gente busca una alternativa a OKX sobre todo porque lo que puedes operar depende mucho de dónde vivas – los perpetuos están limitados a 10x en OKX Europe –, porque el sitio global no pasa de 100x o porque OKX está cerrado para Canadá, India, Japón y Hong Kong. Esta página compara las seis alternativas más cercanas con OKX, con cifras de los sitios de los propios exchanges.",
   reasons: [
     {
       title: "El apalancamiento está limitado – sobre todo en Europa",
@@ -32,7 +32,7 @@ export const okx: AlternativesText = {
     },
     {
       title: "Las recompensas de bienvenida están bloqueadas",
-      text: "En OKX Europe las recompensas en criptomonedas permanecen bloqueadas hasta 45 días – se pueden operar, pero no retirar. En el sitio global las recompensas deben abrirse en un plazo de 30 días y las tareas sin completar caducan 180 días después del registro.",
+      text: "En OKX Europe las recompensas en criptomonedas permanecen bloqueadas hasta 45 días – se pueden operar, pero no retirar. En el sitio global las recompensas deben abrirse en un plazo de 30 días y, pasados 180 días desde el registro, las tareas y las recompensas ya no se pueden consultar.",
     },
     {
       title: "Un código de referido olvidado no se puede añadir",
@@ -62,7 +62,7 @@ export const okx: AlternativesText = {
       a: "Solo en parte. OKX restringe en el Reino Unido los servicios relacionados con derivados, los relacionados con CeFi y los servicios P2P. Los residentes del Reino Unido usan las páginas para el Reino Unido de la plataforma global (okx.com/en-gb), sin la gama completa de productos.",
     },
   ],
-  reserves: "BTC 108%, ETH 101%, USDT 106%, USDC 100% (informe mensual, verificación del 1 de noviembre de 2026)",
+  reserves: "BTC 108%, ETH 100%, USDT 106%, USDC 103% (informe mensual, verificación del 3 de diciembre de 2026)",
   fund: "Fondo de seguridad solo para el trading con margen y de derivados – cubre los déficits de liquidación",
   featureNotes: {
     copyTrading: "Copy trading de spot y de futuros en el sitio global",
@@ -90,7 +90,7 @@ export const okx: AlternativesText = {
     ae: "OKX Middle East en Dubái",
   },
   regional:
-    "OKX opera plataformas separadas para varias regiones: OKX Europe Limited en Malta (okx.com/en-eu), autorizada por la MFSA bajo MiCA, para residentes del EEE; OKX US (OKX INC., una empresa de servicios monetarios registrada ante la FinCEN) para ubicaciones aprobadas de Estados Unidos; OKX Australia; OKX Singapore (OKX SG Pte. Ltd.); OKX Middle East Fintech FZE en Dubái, con licencia de la VARA; y OKX Brazil. A todos los demás los atiende Aux Cayes FinTech Co. Ltd. en Seychelles. Una plataforma regional tiene su propia gama de productos – OKX Europe, por ejemplo, limita los perpetuos a 10x.",
+    "OKX opera plataformas separadas para varias regiones: OKX Europe Limited en Malta (okx.com/en-eu), autorizada por la MFSA bajo MiCA, para residentes del EEE; OKX US (OKX INC., una empresa de servicios monetarios registrada ante la FinCEN) para ubicaciones aprobadas de Estados Unidos; OKX Australia; OKX Singapore (OKX SG Pte. Ltd.); OKX Middle East Fintech FZE en Dubái, con licencia de la VARA; OKX Brazil; y OKX Fintech, S.A. de C.V. en El Salvador para gran parte de América Latina (cuentas abiertas desde el 19 de febrero de 2026). A la mayoría de los demás usuarios los atiende Aux Cayes FinTech Co. Ltd. en Seychelles. Una plataforma regional tiene su propia gama de productos – OKX Europe, por ejemplo, limita los perpetuos a 10x.",
   mica: "OKX Europe Limited, Malta, autorizada por la MFSA",
   sourceLabels: [
     "OKX: Copy trading de spot",

@@ -44,6 +44,7 @@ import {
   spotRivals,
   verb,
   withFeature,
+  hasUsableMica,
   withMica,
 } from "@/lib/compare";
 import { formatBn as formatBnIn, prettyDate as prettyDateIn } from "@/lib/seo";
@@ -266,7 +267,7 @@ function advantages(a: Exchange, x: Exchange): string[] {
   if (notFound.length)
     out.push(`Nag-aalok ng ${joinList(notFound.map((f) => f.noun))} – wala kaming nakitang ganitong produkto sa sariling website ng ${x.name}`);
 
-  if (altInfo(a).mica && !altInfo(x).mica)
+  if (hasUsableMica(a) && !hasUsableMica(x))
     out.push(`May platform para sa EEA (European Economic Area) na awtorisado sa ilalim ng MiCA (${bare(altInfo(a).mica)})`);
 
   const ca = altInfo(a).countries;

@@ -16,7 +16,7 @@ export const okx: AlternativesText = {
     "Unaweza kusahau msimbo wa rufaa – OKX haiuongezi baada ya kujisajili",
   ],
   intro:
-    "OKX ni mojawapo ya majukwaa (exchange) makubwa zaidi ya spot na derivatives, yenye ada za kawaida za chini kwenye futures na uthibitisho wa akiba (proof of reserves) kila mwezi. Watu hutafuta mbadala wa OKX hasa kwa sababu unachoweza kufanyia biashara kinategemea sana mahali unapoishi (kwenye OKX Europe mikataba ya perpetual ina kikomo cha 10x), kwa sababu tovuti ya kimataifa inaishia 100x, au kwa sababu OKX imefungwa kwa Kanada, India, Japani na Hong Kong. Ukurasa huu unalinganisha OKX na majukwaa mbadala sita yaliyo karibu zaidi nayo, kwa kutumia takwimu kutoka tovuti za majukwaa yenyewe.",
+    "OKX ni mojawapo ya majukwaa (exchange) matatu ya juu kwenye orodha ya viwango vya derivatives ya CoinMarketCap, yenye ada za kawaida za chini kwenye futures na uthibitisho wa akiba (proof of reserves) kila mwezi. Watu hutafuta mbadala wa OKX hasa kwa sababu unachoweza kufanyia biashara kinategemea sana mahali unapoishi (kwenye OKX Europe mikataba ya perpetual ina kikomo cha 10x), kwa sababu tovuti ya kimataifa inaishia 100x, au kwa sababu OKX imefungwa kwa Kanada, India, Japani na Hong Kong. Ukurasa huu unalinganisha OKX na majukwaa mbadala sita yaliyo karibu zaidi nayo, kwa kutumia takwimu kutoka tovuti za majukwaa yenyewe.",
   reasons: [
     {
       title: "Leverage ina kikomo – hasa barani Ulaya",
@@ -32,7 +32,7 @@ export const okx: AlternativesText = {
     },
     {
       title: "Zawadi za ukaribisho zimefungwa",
-      text: "Kwenye OKX Europe, zawadi za crypto hufungwa kwa hadi siku 45 – unaweza kuzitumia kufanya biashara lakini huwezi kuzitoa. Kwenye tovuti ya kimataifa, zawadi lazima zifunguliwe ndani ya siku 30, na kazi ambazo hazijakamilika huisha muda wake siku 180 baada ya kujisajili.",
+      text: "Kwenye OKX Europe, zawadi za crypto hufungwa kwa hadi siku 45 – unaweza kuzitumia kufanya biashara lakini huwezi kuzitoa. Kwenye tovuti ya kimataifa, zawadi lazima zifunguliwe ndani ya siku 30, na baada ya siku 180 tangu kujisajili huwezi tena kuona kazi wala zawadi.",
     },
     {
       title: "Msimbo wa rufaa uliosahaulika hauwezi kuongezwa",
@@ -62,7 +62,7 @@ export const okx: AlternativesText = {
       a: "Kwa sehemu tu. Nchini Uingereza, OKX inazuia huduma zinazohusiana na derivatives, huduma zinazohusiana na CeFi na huduma za P2P. Wakazi wa Uingereza hutumia kurasa za Uingereza za jukwaa la kimataifa (okx.com/en-gb), bila kupata bidhaa zote.",
     },
   ],
-  reserves: "BTC 108%, ETH 101%, USDT 106%, USDC 100% (ripoti ya kila mwezi, uthibitishaji wa 1 Novemba 2026)",
+  reserves: "BTC 108%, ETH 100%, USDT 106%, USDC 103% (ripoti ya kila mwezi, uthibitishaji wa 3 Desemba 2026)",
   fund: "Mfuko wa usalama kwa biashara ya margin na derivatives pekee – unafidia upungufu unaotokana na liquidation",
   featureNotes: {
     copyTrading: "Copy trading ya spot na futures kwenye tovuti ya kimataifa",
@@ -90,7 +90,7 @@ export const okx: AlternativesText = {
     ae: "OKX Middle East huko Dubai",
   },
   regional:
-    "OKX inaendesha majukwaa tofauti kwa maeneo kadhaa: OKX Europe Limited nchini Malta (okx.com/en-eu), iliyoidhinishwa na MFSA chini ya MiCA, kwa wakazi wa Eneo la Kiuchumi la Ulaya (EEA); OKX US (OKX INC., kampuni ya huduma za fedha – money services business – iliyosajiliwa na FinCEN) kwa maeneo ya Marekani yaliyoidhinishwa; OKX Australia; OKX Singapore (OKX SG Pte. Ltd.); OKX Middle East Fintech FZE huko Dubai, yenye leseni ya VARA; na OKX Brazil. Aux Cayes FinTech Co. Ltd. nchini Ushelisheli inahudumia wateja wengine wote. Kila jukwaa la kikanda lina bidhaa zake – kwa mfano, OKX Europe inaweka kikomo cha 10x kwenye mikataba ya perpetual.",
+    "OKX inaendesha majukwaa tofauti kwa maeneo kadhaa: OKX Europe Limited nchini Malta (okx.com/en-eu), iliyoidhinishwa na MFSA chini ya MiCA, kwa wakazi wa Eneo la Kiuchumi la Ulaya (EEA); OKX US (OKX INC., kampuni ya huduma za fedha – money services business – iliyosajiliwa na FinCEN) kwa maeneo ya Marekani yaliyoidhinishwa; OKX Australia; OKX Singapore (OKX SG Pte. Ltd.); OKX Middle East Fintech FZE huko Dubai, yenye leseni ya VARA; OKX Brazil; na OKX Fintech, S.A. de C.V. nchini El Salvador kwa sehemu kubwa ya Amerika ya Kilatini (akaunti zilizofunguliwa tangu 19 Februari 2026). Aux Cayes FinTech Co. Ltd. nchini Ushelisheli inahudumia sehemu kubwa ya watumiaji wengine. Kila jukwaa la kikanda lina bidhaa zake – kwa mfano, OKX Europe inaweka kikomo cha 10x kwenye mikataba ya perpetual.",
   mica: "OKX Europe Limited, Malta, iliyoidhinishwa na MFSA",
   sourceLabels: [
     "OKX: Copy trading ya spot",

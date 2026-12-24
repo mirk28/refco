@@ -20,7 +20,7 @@ export const bitget: ExchangeText = {
     ],
   },
   signup: {
-    methods: ["une adresse e-mail", "un numéro de mobile", "Google", "Telegram", "un portefeuille crypto"],
+    methods: ["une adresse e-mail", "un numéro de mobile", "Google", "Apple", "Telegram", "un portefeuille crypto"],
     steps: [
       {
         title: "Ouvrez la page d'inscription de Bitget",
@@ -28,7 +28,7 @@ export const bitget: ExchangeText = {
       },
       {
         title: "Saisissez votre adresse e-mail ou votre numéro de mobile",
-        text: "Le guide d'inscription de Bitget mentionne aussi l'inscription avec Google, Telegram ou un portefeuille.",
+        text: "La page d'inscription propose aussi Google, Apple, Telegram ou un portefeuille.",
       },
       {
         title: "Contrôlez le code de parrainage et acceptez les conditions",
@@ -74,11 +74,13 @@ export const bitget: ExchangeText = {
     "Bitget : payer les frais de trading en BGB",
     "Bitget : vérification d'identité (KYC)",
     "Bitget : limites de retrait",
-    "Bitget : conditions d'utilisation (pays interdits)",
+    "Bitget : conditions d'utilisation",
+    "Bitget : juridictions interdites",
     "Bitget : à propos",
     "Bitget : licences réglementaires",
     "Bitget : preuve de réserves",
     "Bitget : fonds de protection",
+    "Bitget : incident de sécurité du 24 septembre 2026",
     "Bitget : copy trading pour les copieurs",
   ],
   feeDiscount: "",
@@ -94,34 +96,35 @@ export const bitget: ExchangeText = {
     "Le montant de 6 200 USDT est un maximum : 200 USDT sont accordés sous forme de bon de boost de position sur les futures, et le reste provient d'un défi de dépôt et de trading dont seul le palier le plus élevé atteint est versé ; la récompense maximale exige donc un dépôt net de 100 000 USDT et 80 millions d'USDT de volume sur les futures. Les conditions doivent être remplies dans un délai de sept jours ; sur les futures, seuls les ordres taker comptent, et les trades en copy trading, via API ou par bot sont exclus. Les récompenses se réclament manuellement, et les bonus de trading ne peuvent pas être retirés en espèces. Les récompenses de parrainage supposent que le parrain participe à l'opération de Bitget et ne sont versées ni à des comptes d'affiliés ni par leur intermédiaire.",
   headquarters: "Non indiqué par Bitget (exploitant désigné dans les conditions d'utilisation : BTG Technology Holdings Limited)",
   regulation:
-    "Enregistrements ou licences en Australie (AUSTRAC), au Salvador (BSP, DASP), en Argentine (VASP), en Afrique du Sud, au Mexique, à Maurice et en Géorgie",
+    "Enregistrements ou licences en Australie (AUSTRAC), au Salvador (BSP, DASP), en Argentine (VASP), en Afrique du Sud, au Mexique, à Maurice et en Géorgie ; agréments obtenus, mais services pas encore ouverts : UE (MiCAR, FMA autrichienne) et Dubaï (VARA)",
   users: "150 millions d'utilisateurs inscrits (selon Bitget)",
   assets: "600+ paires de trading spot, 200+ paires de futures",
   maxLeverage: "Jusqu'à 150x (futures BTC et ETH)",
   feeNote: "Les frais baissent aux niveaux VIP supérieurs.",
   products: ["Futures USDT-M, Coin-M et USDC-M", "Spot", "Trading sur marge", "Copy trading", "Bots de trading", "Actions tokenisées et CFD", "Earn", "Bitget Wallet"],
-  tagline: "La plateforme du copy trading crypto",
+  tagline: "Le copy trading crypto à partir de 50 USDT",
   quickAnswer:
     "Le code de parrainage Bitget est JZVEV1M3. Saisissez-le dans le champ “Referral code” lors de l'inscription : le bouton de cette page le saisit pour vous et verrouille le champ. Il doit être saisi pendant l'inscription, car le centre d'aide de Bitget précise que les codes ne peuvent être ni ajoutés ni modifiés ensuite, sauf via un ticket au support. Les nouveaux utilisateurs peuvent obtenir un pack de bienvenue jusqu'à 6 200 USDT, à commencer par un bon de 200 USDT sur les futures pour trois jours de check-in.",
   about: [
     "Fondée en 2018, Bitget annonce 150 millions d'utilisateurs inscrits et plus de 20 milliards d'USDT de volume de trading quotidien. Elle s'est fait connaître grâce au copy trading et se présente comme la plus grande plateforme de copy trading crypto : les copieurs choisissent un trader principal, fixent un montant à partir de 50 USDT, et Bitget reproduit automatiquement les positions de ce trader, qui perçoit en échange une part des bénéfices du copieur.",
     "La plateforme propose plus de 600 paires de trading spot et plus de 200 paires de futures, avec un effet de levier jusqu'à 150x sur BTC et ETH et jusqu'à 10x sur marge. Les utilisateurs standard paient 0,1 % sur le spot (0,08 % avec BGB) et 0,02 % maker / 0,06 % taker sur les futures USDT-M, Coin-M et USDC-M. Bots de trading, produits Earn, actions tokenisées, CFD et portefeuille non dépositaire Bitget Wallet complètent l'offre.",
-    "Bitget publie chaque mois une preuve de réserves fondée sur un arbre de Merkle ; l'instantané du 12 novembre 2026 affichait un ratio de réserves total de 124 %, avec 127 % pour le BTC, 114 % pour l'USDT et 103 % pour l'ETH. Son fonds de protection, évalué à 274 millions de dollars, doit couvrir les pertes liées à des incidents touchant toute la plateforme et dont l'utilisateur n'est pas responsable. Bitget fait état d'enregistrements ou de licences en Australie, au Salvador, en Argentine, en Afrique du Sud, au Mexique, à Maurice et en Géorgie, et ses conditions d'utilisation excluent une longue liste de pays, dont les États-Unis, le Canada, l'Allemagne, la France et l'Autriche.",
+    "Bitget publie chaque mois une preuve de réserves fondée sur un arbre de Merkle ; l'instantané du 14 décembre 2026 affichait un ratio de réserves total de 128 %, avec 118 % pour le BTC, 107 % pour l'USDT et 138 % pour l'ETH. Le 24 septembre 2026, des pirates ont dérobé environ 388 millions de dollars dans ses portefeuilles chauds et tièdes (hot et warm wallets) ; Bitget affirme que son fonds de protection a couvert la perte, et tous les retraits étaient rouverts au 2 octobre. Ce fonds est aujourd'hui évalué à 348 millions de dollars. Bitget fait état d'enregistrements ou de licences en Australie, au Salvador, en Argentine, en Afrique du Sud, au Mexique, à Maurice et en Géorgie. Sa liste de juridictions interdites couvre toute l'UE et tout l'Espace économique européen (EEE), ainsi que les États-Unis, le Canada et le Japon ; Bitget EU GmbH a été agréée au titre de MiCAR en décembre 2026, mais ses services ne sont pas encore ouverts.",
   ],
   highlights: [
-    { title: "Leader du copy trading", text: "Suivez des traders principaux dès 50 USDT et reproduisez automatiquement leurs positions." },
-    { title: "Fonds de protection de 274 M$", text: "Un fonds dédié aux pertes liées à des incidents touchant toute la plateforme." },
-    { title: "Réserves à 124 %", text: "Preuve de réserves mensuelle par arbre de Merkle, dernier instantané du 12 novembre 2026." },
+    { title: "Le copy trading au cœur de l'offre", text: "Suivez des traders principaux dès 50 USDT et reproduisez automatiquement leurs positions." },
+    { title: "Fonds de protection de 348 M$", text: "Pour les pertes liées à des incidents touchant toute la plateforme ; utilisé après le piratage de septembre 2026." },
+    { title: "Réserves à 128 %", text: "Preuve de réserves mensuelle par arbre de Merkle, dernier instantané du 14 décembre 2026." },
   ],
   pros: [
     "Copy trading sur les futures et le spot dès 50 USDT",
-    "Preuve de réserves mensuelle à 124 % et fonds de protection de 274 millions de dollars",
+    "Preuve de réserves mensuelle à 128 % et fonds de protection de 348 millions de dollars",
     "Frais futures standard de 0,02 % maker / 0,06 % taker, et 20 % de réduction sur les frais spot avec BGB",
     "Le lien de parrainage saisit le code à votre place et le verrouille : aucune faute de frappe possible",
   ],
   cons: [
     "Impossible d'ajouter un code de parrainage après l'inscription, sauf via un ticket au support",
-    "Indisponible aux États-Unis, au Canada, en Allemagne, en France, en Autriche, au Japon et à Singapour",
+    "Indisponible dans l'UE et l'EEE, aux États-Unis, au Canada, au Japon, à Singapour, à Hong Kong et aux Émirats arabes unis",
+    "En septembre 2026, des pirates ont dérobé environ 388 millions de dollars dans les portefeuilles de Bitget, et les retraits sont restés bloqués plusieurs jours",
     "La récompense de bienvenue maximale exige un dépôt et un volume de trading très élevés",
     "Le copy trading peut donner un faux sentiment de sécurité : les résultats passés ne garantissent pas les rendements futurs",
   ],
@@ -133,9 +136,9 @@ export const bitget: ExchangeText = {
   signupTip:
     "Vérifiez votre identité juste après l'inscription, car Bitget n'autorise ni dépôt, ni trade, ni retrait sans elle, puis faites le check-in trois jours pour obtenir le bon de boost de position de 200 USDT sur les futures.",
   safety:
-    "Bitget publie chaque mois une preuve de réserves fondée sur un arbre de Merkle (124 % au total lors de l'instantané du 12 novembre 2026) et dispose d'un fonds de protection évalué à 274 millions de dollars ; c'est Bitget qui examine les demandes d'indemnisation adressées au fonds. Activez la double authentification dès votre inscription. Les résultats du copy trading sont des performances passées et ne garantissent pas les rendements futurs.",
+    "Bitget publie chaque mois une preuve de réserves fondée sur un arbre de Merkle (128 % au total lors de l'instantané du 14 décembre 2026) et dispose d'un fonds de protection évalué à 348 millions de dollars ; c'est Bitget qui examine les demandes d'indemnisation adressées au fonds. Le 24 septembre 2026, des pirates ont dérobé environ 388 millions de dollars dans des portefeuilles chauds et tièdes (hot et warm wallets). Selon Bitget, les clés privées et les portefeuilles froids n'ont pas été touchés, le fonds couvre la perte, et les retraits ont rouvert par étapes du 28 septembre au 2 octobre. Activez la double authentification dès votre inscription. Les résultats du copy trading sont des performances passées et ne garantissent pas les rendements futurs.",
   restricted:
-    "Les conditions d'utilisation de Bitget (dernière mise à jour le 4 novembre 2026) citent notamment comme pays interdits : Autriche, Biélorussie, Canada, Cuba, France, Allemagne, Hong Kong, Iran, Japon, Kazakhstan, Malaisie, Corée du Nord, Russie, Singapour, Soudan, Thaïlande, Émirats arabes unis et États-Unis, territoires compris. La page de vérification de Bitget mentionne en outre l'Inde, l'Italie et l'Espagne. Il est interdit d'utiliser un VPN pour contourner la restriction.",
+    "La liste des juridictions interdites de Bitget (dernière mise à jour le 18 décembre 2026) comprend tous les pays de l'UE et de l'EEE et, entre autres : Biélorussie, Canada, Cuba, Hong Kong, Iran, Japon, Kazakhstan, Malaisie, Corée du Nord, Russie, Singapour, Soudan, Thaïlande, Émirats arabes unis et États-Unis, territoires compris. La page de vérification de Bitget mentionne en outre l'Inde. Il est interdit d'utiliser un VPN pour contourner la restriction.",
   faqs: [
     {
       topic: "referral",
@@ -170,7 +173,7 @@ export const bitget: ExchangeText = {
     {
       topic: "signup",
       q: "Peut-on s'inscrire sur Bitget avec Google ou Telegram ?",
-      a: "Oui. Le guide d'inscription de Bitget indique que vous pouvez aussi vous inscrire directement avec Google, Telegram ou un portefeuille, en plus d'une adresse e-mail ou d'un numéro de mobile.",
+      a: "Oui. La page d'inscription propose Google, Apple, Telegram et un portefeuille, en plus d'une adresse e-mail ou d'un numéro de mobile.",
     },
     {
       topic: "signup",
@@ -215,17 +218,22 @@ export const bitget: ExchangeText = {
     {
       topic: "safety",
       q: "Qu'est-ce que le fonds de protection Bitget ?",
-      a: "Un fonds que Bitget conserve pour couvrir les pertes des utilisateurs liées à des incidents touchant toute la plateforme et qui ne résultent pas de leurs propres actions. Bitget l'évalue à 274 millions de dollars, détenus sous forme de 4 204,71 BTC, et examine elle-même les demandes d'indemnisation.",
+      a: "Un fonds que Bitget conserve pour couvrir les pertes des utilisateurs liées à des incidents touchant toute la plateforme et qui ne résultent pas de leurs propres actions. Bitget l'évalue à 348 millions de dollars, détenus sous forme de 4 204,71 BTC et de 150 millions d'USDGO, et examine elle-même les demandes d'indemnisation. Selon Bitget, le fonds couvre la perte d'environ 388 millions de dollars due au piratage du 24 septembre 2026 et a été réapprovisionné depuis.",
     },
     {
       topic: "safety",
       q: "Bitget est-elle disponible aux États-Unis ou en Allemagne ?",
-      a: "Non. Les conditions d'utilisation de Bitget placent les États-Unis, l'Allemagne, la France, l'Autriche, le Canada, le Japon et Singapour sur la liste des pays interdits.",
+      a: "Non. Les États-Unis et l'Allemagne figurent tous deux sur la liste des juridictions interdites de Bitget, comme tous les autres pays de l'UE et de l'EEE. Bitget EU GmbH a été agréée au titre de MiCAR en décembre 2026, mais ses services ne sont pas encore ouverts.",
     },
     {
       topic: "safety",
       q: "Bitget publie-t-elle une preuve de réserves ?",
-      a: "Oui, chaque mois, sous la forme d'une preuve par arbre de Merkle. L'instantané du 12 novembre 2026 affichait un ratio de réserves total de 124 % : 127 % pour le BTC, 114 % pour l'USDT et 103 % pour l'ETH.",
+      a: "Oui, chaque mois, sous la forme d'une preuve par arbre de Merkle. L'instantané du 14 décembre 2026 affichait un ratio de réserves total de 128 % : 118 % pour le BTC, 107 % pour l'USDT et 138 % pour l'ETH.",
+    },
+    {
+      topic: "safety",
+      q: "Bitget a-t-elle été piratée ?",
+      a: "Oui. Le 24 septembre 2026, des pirates ont exploité une faille dans un produit de sécurité tiers pour transférer environ 388 millions de dollars hors des portefeuilles chauds et tièdes (hot et warm wallets) de Bitget. Bitget a bloqué les retraits le jour même, puis les a rouverts par étapes : BTC le 28 septembre, ETH le 29 septembre, USDT le 30 septembre et toutes les autres cryptos le 2 octobre. Selon Bitget, les portefeuilles froids et les clés privées n'ont pas été touchés et les soldes des comptes n'ont pas changé. Mandiant et SlowMist ont publié des rapports d'enquête.",
     },
   ],
 };

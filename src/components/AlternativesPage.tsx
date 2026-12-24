@@ -48,7 +48,7 @@ import {
   spotPair,
   spotRivals,
   withFeature,
-  withMica,
+  withUsableMica,
 } from "@/lib/compare";
 
 /*
@@ -169,7 +169,7 @@ export function AlternativesPage({ exchange: x, locale }: { exchange: Exchange; 
   const hi = highestLeverage(alts);
   const oi = largestOpenInterest(alts);
   const mm = mostMarkets(alts);
-  const mica = withMica(alts);
+  const mica = withUsableMica(alts);
   const later = alts.filter((a) => addLater(a) !== "no");
   const featureNeed = (key: FeatureKey) => ({ need: ct.features.find((f) => f.key === key)!.label, who: withFeature(alts, key), why: t.whyFeature });
   const needs: { need: string; who: Exchange[]; why: string }[] = [

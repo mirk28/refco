@@ -1,12 +1,12 @@
 import type { AlternativesText } from "../../../types";
 
 export const bybit: AlternativesText = {
-  role: "Hızlı sürekli vadeli işlemler",
-  pick: "Bybit, 150x'e kadar kaldıraç ve 250 USDT'ye kadar referans ödülleriyle aktif sürekli vadeli (perpetual) işlemler için tasarlandı",
+  role: "Perpetual, ters kontrat ve opsiyon",
+  pick: "Bybit, sürekli vadeli (perpetual) kontratları, ters kontratları ve opsiyonları tek hesapta birleştiriyor; 150x'e kadar kaldıraç ve 250 USDT'ye kadar referans ödülü sunuyor",
   pitch:
-    "Bybit 2018'de türev ürün borsası olarak yola çıktı ve hâlâ aktif trader'lar için yapılmış gibi: USDT ve USDC perpetual kontratlar, ters (inverse) kontratlar ve opsiyonlar, BTCUSDT perpetual kontratında 150x'e kadar kaldıraç ve %0,02 maker / %0,055 taker standart vadeli işlem komisyonu. Davet edilen kullanıcılar üç işlem aşamasında 250 USDT'ye kadar kazanabilir.",
+    "Bybit 2018'de türev ürün borsası olarak yola çıktı ve türev ürünler hâlâ merkezinde: USDT ve USDC perpetual kontratlar, ters (inverse) kontratlar ve opsiyonlar, BTCUSDT perpetual kontratında 150x'e kadar kaldıraç ve %0,02 maker / %0,055 taker standart vadeli işlem komisyonu. Davet edilen kullanıcılar üç işlem aşamasında 250 USDT'ye kadar kazanabilir.",
   chooseIf: [
-    "Çoğunlukla perpetual işlem yapıyor, hızlı bir motor ve güçlü bir mobil uygulama istiyorsan",
+    "Çoğunlukla perpetual işlem yapıyor; Spot, türev ürünler ve opsiyonları tek bir birleşik işlem hesabında istiyorsan",
     "Üç işlem aşamasında 50, 100 ve 100 USDT gibi tutarları net referans ödülleri istiyorsan",
     "Önce Bybit'in Spot ve türev ürünleri kapsayan demo hesabıyla pratik yapmak istiyorsan",
   ],
@@ -16,7 +16,7 @@ export const bybit: AlternativesText = {
     "AEA sakini olduğun için kendi komisyonları, ürünleri ve referans teklifi bulunan ayrı bir platform, yani Bybit EU üzerinden hizmet alacaksan",
   ],
   intro:
-    "Bybit, CoinMarketCap türev ürün sıralamasındaki en büyük üç borsadan biri ve aktif vadeli işlem trader'larının gözdesi. Bybit alternatifleri arayanlar bunu çoğunlukla Şubat 2025'teki hack saldırısının ardından, Bybit artık Birleşik Krallık'a hizmet vermediği için ya da %0,055'lik vadeli işlem taker komisyonu piyasanın en düşüğü olmadığı için yapıyor. Bu sayfa, Bybit'i en yakın altı alternatifiyle karşılaştırıyor; rakamlar borsaların kendi sitelerinden alındı.",
+    "Bybit, CoinMarketCap türev ürün sıralamasındaki ilk üç borsadan biri ve 2018'de türev ürün borsası olarak yola çıktı. Bybit alternatifleri arayanlar bunu çoğunlukla Şubat 2025'teki hack saldırısının ardından, Bybit artık Birleşik Krallık'a hizmet vermediği için ya da %0,055'lik vadeli işlem taker komisyonu piyasanın en düşüğü olmadığı için yapıyor. Bu sayfa, Bybit'i en yakın altı alternatifiyle karşılaştırıyor; rakamlar borsaların kendi sitelerinden alındı.",
   reasons: [
     {
       title: "Şubat 2025'teki güvenlik olayı",
@@ -44,7 +44,7 @@ export const bybit: AlternativesText = {
     },
   ],
   stayIf: [
-    "Aktif perpetual işlem yapıyor; Bybit'in motoruna, birleşik işlem hesabına ve mobil uygulamasına değer veriyorsan",
+    "Aktif perpetual işlem yapıyor; Spot, türev ürünler ve opsiyonlar için tek bir birleşik işlem hesabına değer veriyorsan",
     "Opsiyon, kopya işlem, botlar, demo hesap, P2P ve kartla tüm ürün yelpazesini tek bir hesapta istiyorsan",
     "250 USDT'ye varan ödülleri belirleyen ilk 14 ve 30 günlük referans süresinin hâlâ içindeysen",
   ],
@@ -62,7 +62,7 @@ export const bybit: AlternativesText = {
       a: "Hayır. AEA sakinlerine, MiCAR kapsamında lisanslı ve Avusturya Finans Piyasası Otoritesi'nin (FMA) denetimindeki Viyana merkezli Bybit EU GmbH (bybit.eu) hizmet verir. Malta hariç AEA'yı kapsar ve kendi komisyonları, ürün yelpazesi ve referans teklifi olan ayrı bir platformdur. Bybit'e göre yeni AEA kullanıcıları artık global platforma kayıt olamıyor.",
     },
   ],
-  reserves: "Bybit'e göre 1:1 karşılık (27 Ekim 2026 anlık görüntüsü, Merkle ağacıyla bakiye kontrolü)",
+  reserves: "Bybit'e göre 1:1 karşılık (16 Aralık 2026 anlık görüntüsü, Merkle ağacıyla bakiye kontrolü)",
   fund: "Yalnızca türev ürünler için Insurance Fund – likidasyonlardan doğan kayıpları karşılar",
   featureNotes: {
     copyTrading: "Copy Trading Classic ve Copy Trading TradFi",
@@ -70,7 +70,7 @@ export const bybit: AlternativesText = {
     options: "Opsiyonlarda %0,02 maker / %0,03 taker",
     demoTrading: "Spot ve türev ürünler için demo hesap, bunun yanında bağımsız bir testnet",
     margin: "Birleşik işlem hesabında (Unified Trading Account) 10x'e kadar",
-    p2p: "Emanet (escrow) korumalı P2P pazar yeri",
+    p2p: "P2P pazar yeri",
     fiat: "Banka havalesi, SEPA, FPS, Visa ve Mastercard",
     earn: "Easy Earn, On-Chain Earn ve Advanced Earn",
     launchpad: "Launchpad ve Launchpool",

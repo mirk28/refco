@@ -66,7 +66,7 @@ export const fr: Dictionary = {
     homeLabel: `${site.name} – accueil de ${site.domain}`,
     language: "Langue",
     footerAbout:
-      "Codes de parrainage vérifiés pour les plus grandes plateformes crypto : bonus de bienvenue et remises sur les frais en spot et en futures. Des faits clairs, tirés de sources officielles.",
+      "Codes de parrainage vérifiés pour Binance, OKX, Bybit, Bitget, Gate, KuCoin et MEXC : bonus de bienvenue et remises sur les frais en spot et en futures. Des faits clairs, tirés de sources officielles.",
     referralCodes: "Codes de parrainage",
     referralCodeOf: (name) => `Code de parrainage ${name}`,
     alternatives: "Alternatives",
@@ -170,8 +170,8 @@ export const fr: Dictionary = {
     ),
     lead: (
       <>
-        Obtenez les bonus de bienvenue et les remises sur les frais des plus grandes plateformes crypto au monde, avec un seul parrainage pour le spot{" "}
-        <em>et</em> les futures. Vous y trouverez aussi les faits utiles pour choisir : frais, levier, licences, points forts et points faibles, sans
+        Obtenez les bonus de bienvenue et les remises sur les frais de Binance, OKX, Bybit, Bitget, Gate, KuCoin et MEXC, avec un seul parrainage pour
+        le spot <em>et</em> les futures. Vous y trouverez aussi les faits utiles pour choisir : frais, levier, licences, points forts et points faibles, sans
         complaisance.
       </>
     ),
@@ -181,7 +181,7 @@ export const fr: Dictionary = {
     featured: "Plateformes en vedette",
     ticketName: (name) => `Code de parrainage ${name}`,
     ticketTag: "SPOT + FUTURES",
-    stats: ["Grandes plateformes spot et futures", "Open interest cumulé", "Marchés de dérivés suivis", "Frais maker les plus bas (MEXC)"],
+    stats: ["Plateformes spot et futures", "Open interest cumulé", "Marchés de dérivés suivis", "Frais maker les plus bas (MEXC)"],
     marketData: (date) => `Données de marché : classement des dérivés de CoinMarketCap, relevé du ${date}.`,
 
     benefitsEyebrow: "Vos avantages",
@@ -252,11 +252,11 @@ export const fr: Dictionary = {
     picks: [
       { label: "Plus grand marché de dérivés", slug: "binance", why: "N° 1 par l'open interest au classement des dérivés de CoinMarketCap." },
       { label: "Frais futures bas et options", slug: "okx", why: "0,02 % / 0,05 % sur les futures, 0,03 % sur les options et une preuve de réserves chaque mois." },
-      { label: "Trading actif de futures sur mobile", slug: "bybit", why: "Un moteur rapide et l'une des meilleures applications de trading." },
-      { label: "Copy trading", slug: "bitget", why: "Copiez automatiquement des traders de futures expérimentés." },
-      { label: "Le plus d'altcoins", slug: "gate", why: "5 400+ actifs et des futures sur des tokens de niche." },
-      { label: "Bots de trading", slug: "kucoin", why: "Des bots de trading gratuits pour le spot et les futures." },
-      { label: "Frais les plus bas", slug: "mexc", why: "0 % de frais maker sur le spot et sur la plupart des contrats futures." },
+      { label: "Perpétuels, contrats inverses et options", slug: "bybit", why: "Les trois types de contrats, plus le spot, dans un seul compte de trading unifié." },
+      { label: "Copy trading", slug: "bitget", why: "Copiez automatiquement des traders de futures expérimentés (hors résidents de l'UE)." },
+      { label: "Large choix d'altcoins", slug: "gate", why: "5 500+ actifs listés selon le décompte de Gate, et des futures sur altcoins." },
+      { label: "Bots de trading", slug: "kucoin", why: "Des bots de trading gratuits pour le spot et les futures, inutilisables dans l'UE." },
+      { label: "Frais standard les plus bas", slug: "mexc", why: "0 % maker sur le spot et sur la plupart des contrats futures : les taux les plus bas des sept." },
     ],
 
     howEyebrow: "Fonctionnement",
@@ -308,7 +308,7 @@ export const fr: Dictionary = {
       },
       {
         q: "Quels sont les avantages d'un code de parrainage ?",
-        a: "Les nouveaux utilisateurs qui s'inscrivent avec un parrainage accèdent à l'offre de bienvenue de la plateforme, par exemple jusqu'à 250 USDT de récompenses de parrainage sur Bybit ou jusqu'à 10 000 USDT de récompenses pour nouveaux utilisateurs sur MEXC. Lorsque le parrain reverse une partie de sa commission, ils récupèrent aussi une part de leurs frais de trading, comme 10 % pendant un an sur Gate. Cela ne coûte rien de plus.",
+        a: "Les nouveaux utilisateurs qui s'inscrivent avec un parrainage accèdent à l'offre de bienvenue de la plateforme, par exemple jusqu'à 250 USDT de récompenses de parrainage sur Bybit ou jusqu'à 10 000 USDT de récompenses pour nouveaux utilisateurs sur MEXC. Lorsque le parrain reverse une partie de sa commission, ils récupèrent aussi une part de leurs frais de trading, comme sur Gate pendant un an. Cela ne coûte rien de plus.",
       },
       {
         q: "Un même code de parrainage fonctionne-t-il pour le spot et les futures ?",
@@ -324,15 +324,15 @@ export const fr: Dictionary = {
       },
       {
         q: "Quelle plateforme crypto a les frais futures les plus bas ?",
-        a: `Lors de notre dernière vérification (${reviewed}), MEXC affichait les frais standard sur les futures les plus bas, avec 0 % maker et 0,02 % taker sur BTCUSDT. Binance, OKX et Gate facturent 0,02 % maker / 0,05 % taker au niveau standard, Bybit 0,02 % / 0,055 %, et Bitget et KuCoin 0,02 % / 0,06 %.`,
+        a: `Lors de notre dernière vérification (${reviewed}), MEXC affichait les frais standard sur les futures les plus bas, avec 0 % maker et 0,02 % taker sur ETHUSDT ; sur BTCUSDT, son taux dépend de la région. Binance, OKX et Gate facturent 0,02 % maker / 0,05 % taker au niveau standard, Bybit 0,02 % / 0,055 %, et Bitget et KuCoin 0,02 % / 0,06 %.`,
       },
       {
         q: "Quelle est la meilleure plateforme pour les produits dérivés crypto ?",
-        a: "Tout dépend de ce que vous tradez. Binance a le plus grand marché de produits dérivés par l'open interest (intérêt ouvert), OKX associe frais futures bas et options, Bybit mise sur le trading rapide de contrats perpétuels, Bitget sur le copy trading, Gate sur les futures d'altcoins, KuCoin sur les bots et MEXC sur les frais les plus bas.",
+        a: "Tout dépend de ce que vous tradez. Binance a le plus grand marché de produits dérivés par l'open interest (intérêt ouvert), OKX associe frais futures bas et options, Bybit réunit contrats perpétuels, contrats inverses et options dans un seul compte unifié, Bitget est construite autour du copy trading, Gate propose des futures sur de nombreux altcoins, KuCoin offre des bots de trading gratuits et MEXC a les frais standard les plus bas des sept.",
       },
       {
         q: "Ces plateformes sont-elles disponibles aux États-Unis ?",
-        a: "Pour la plupart, non. Binance, Bybit, Bitget, Gate, KuCoin et MEXC classent les États-Unis parmi les pays restreints ou interdits, et OKX restreint certaines juridictions américaines. La disponibilité varie aussi au Royaume-Uni, au Canada et dans l'UE : chaque page de plateforme liste les pays restreints d'après les conditions d'utilisation de la plateforme elle-même.",
+        a: "Pour la plupart, non. Binance, Bybit, Bitget, Gate, KuCoin et MEXC classent les États-Unis parmi les pays restreints ou interdits, et OKX restreint certaines juridictions américaines. La disponibilité varie aussi au Royaume-Uni et au Canada. Dans l'UE, Bitget n'accepte pas les résidents, et le droit de l'UE interdit les transactions avec KuCoin depuis le 18 décembre 2026. Chaque page de plateforme liste les pays restreints d'après les conditions d'utilisation de la plateforme elle-même.",
       },
       {
         q: "À quelle fréquence ces informations sont-elles mises à jour ?",
@@ -343,10 +343,10 @@ export const fr: Dictionary = {
       country: "fr",
       // The answer below states these statuses in words. The home page compares them with the researched
       // data (src/data/alternatives/) and stops the build if one has changed, so the text gets rewritten.
-      expected: { binance: "open", okx: "regional", bybit: "regional", bitget: "restricted", gate: "regional", kucoin: "partial", mexc: "restricted" },
+      expected: { binance: "open", okx: "regional", bybit: "regional", bitget: "restricted", gate: "regional", kucoin: "restricted", mexc: "restricted" },
       faq: (reviewed) => ({
         q: "Ces plateformes sont-elles disponibles en France ?",
-        a: `D'après les pages de chaque plateforme, vérifiées le ${reviewed} : Binance ne fait pas figurer la France sur sa liste de pays interdits. OKX, Bybit et Gate servent les résidents français via leurs plateformes européennes agréées MiCA : OKX Europe et Gate EU à Malte (MFSA), Bybit EU à Vienne (FMA autrichienne). À noter : OKX Europe limite les contrats perpétuels à 10x, Gate EU propose moins de produits que le site mondial, et les nouveaux utilisateurs de l'EEE ne peuvent plus s'inscrire sur la plateforme mondiale de Bybit. KuCoin restreint la France sur son site mondial, et KuCoin EU, qui couvre l'EEE hors Malte, ne cite pas la France. Bitget a cessé ses services en France ; Bitget EU a demandé un agrément MiCAR à la FMA autrichienne et ne proposera ses services qu'une fois celui-ci accordé. MEXC restreint la France, où ses services s'arrêtent progressivement jusqu'au 5 mars 2027. Pour les autres pays, la page de chaque plateforme liste les restrictions d'après ses propres conditions.`,
+        a: `D'après les pages de chaque plateforme, vérifiées le ${reviewed} : Binance ne fait pas figurer la France sur sa liste de pays interdits. OKX, Bybit et Gate servent les résidents français via leurs plateformes européennes agréées MiCA : OKX Europe et Gate EU à Malte (MFSA), Bybit EU à Vienne (FMA autrichienne). À noter : OKX Europe limite les contrats perpétuels à 10x, Gate EU propose moins de produits que le site mondial, et les nouveaux utilisateurs de l'EEE ne peuvent plus s'inscrire sur la plateforme mondiale de Bybit. KuCoin n'est pas utilisable en France : depuis le 18 décembre 2026, le droit de l'UE interdit les transactions avec KuCoin Global, et KuCoin EU, à Vienne, ne propose plus de trading depuis le 4 février 2026. Bitget a cessé ses services en France et classe tous les pays de l'UE et de l'EEE parmi ses juridictions interdites ; Bitget EU GmbH a été agréée au titre de MiCAR par la FMA autrichienne en décembre 2026, mais ses services ne sont pas encore ouverts. MEXC classe la France parmi les juridictions interdites (conditions d'utilisation du 9 décembre 2026) : les inscriptions y sont fermées et les services s'arrêtent par vagues jusqu'au 5 mars 2027. Pour les autres pays, la page de chaque plateforme liste les restrictions d'après ses propres conditions.`,
       }),
     },
 

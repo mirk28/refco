@@ -51,7 +51,7 @@ export const pt: Dictionary = {
     homeLabel: `${site.name} – ${site.domain}, página inicial`,
     language: "Idioma",
     footerAbout:
-      "Códigos de indicação verificados das maiores corretoras de criptomoedas – bônus de boas-vindas e reembolso de taxas em Spot e Futuros. Informações claras, direto das fontes oficiais.",
+      "Códigos de indicação verificados de Binance, OKX, Bybit, Bitget, Gate, KuCoin e MEXC – bônus de boas-vindas e reembolso de taxas em Spot e Futuros. Informações claras, direto das fontes oficiais.",
     referralCodes: "Códigos de indicação",
     referralCodeOf: (name) => `Código de indicação ${name}`,
     alternatives: "Alternativas",
@@ -156,8 +156,8 @@ export const pt: Dictionary = {
     ),
     lead: (
       <>
-        Desbloqueie bônus de boas-vindas e reembolso de taxas nas maiores corretoras de criptomoedas do mundo – uma única indicação vale para Spot{" "}
-        <em>e</em> Futuros. E ainda os dados de que você precisa para escolher: taxas, alavancagem, licenças e prós e contras honestos.
+        Desbloqueie bônus de boas-vindas e reembolso de taxas na Binance, OKX, Bybit, Bitget, Gate, KuCoin e MEXC – uma única indicação vale para Spot <em>e</em> Futuros. E
+        ainda os dados de que você precisa para escolher: taxas, alavancagem, licenças e prós e contras honestos.
       </>
     ),
     browse: "Ver códigos de indicação",
@@ -166,7 +166,7 @@ export const pt: Dictionary = {
     featured: "Corretoras em destaque",
     ticketName: (name) => `Código de indicação ${name}`,
     ticketTag: "SPOT + FUTUROS",
-    stats: ["Principais corretoras de Spot e Futuros", "Open interest somado", "Mercados de derivativos cobertos", "Menor taxa maker (MEXC)"],
+    stats: ["Corretoras de Spot e Futuros", "Open interest somado", "Mercados de derivativos cobertos", "Menor taxa maker (MEXC)"],
     marketData: (date) => `Dados de mercado: ranking de derivativos do CoinMarketCap, posição em ${date}.`,
 
     benefitsEyebrow: "Suas vantagens",
@@ -232,11 +232,11 @@ export const pt: Dictionary = {
     picks: [
       { label: "Maior mercado de derivativos", slug: "binance", why: "1º lugar em open interest no ranking de derivativos do CoinMarketCap." },
       { label: "Taxas de Futuros baixas e opções", slug: "okx", why: "0,02% / 0,05% em Futuros, 0,03% em opções e prova de reservas mensal." },
-      { label: "Futuros ativos no celular", slug: "bybit", why: "Motor de negociação rápido e um dos melhores apps de trading." },
-      { label: "Copy trading", slug: "bitget", why: "Copie automaticamente traders de Futuros experientes." },
-      { label: "Mais altcoins", slug: "gate", why: "5.400+ ativos e Futuros de tokens de nicho." },
-      { label: "Robôs de trading", slug: "kucoin", why: "Robôs de trading gratuitos para Spot e Futuros." },
-      { label: "Taxas mais baixas", slug: "mexc", why: "Taxa maker de 0% no Spot e na maioria dos contratos de Futuros." },
+      { label: "Perpétuos, inversos e opções", slug: "bybit", why: "Os três tipos de contrato, além de Spot, em uma única conta de trading unificada." },
+      { label: "Copy trading", slug: "bitget", why: "Copie automaticamente traders de Futuros experientes – não aceita residentes da UE." },
+      { label: "Ampla seleção de altcoins", slug: "gate", why: "5.500+ ativos listados, pela contagem da própria Gate, além de Futuros de altcoins." },
+      { label: "Robôs de trading", slug: "kucoin", why: "Robôs de trading gratuitos para Spot e Futuros – não pode ser usada na UE." },
+      { label: "Taxas padrão mais baixas", slug: "mexc", why: "0% maker no Spot e na maioria dos contratos de Futuros – as taxas mais baixas das sete." },
     ],
 
     howEyebrow: "Como funciona",
@@ -282,7 +282,7 @@ export const pt: Dictionary = {
       },
       {
         q: "Quais são as vantagens de usar um código de indicação?",
-        a: "Quem se cadastra com uma indicação tem acesso à oferta de boas-vindas da corretora – por exemplo, até 250 USDT em recompensas de indicação na Bybit ou até 10.000 USDT em recompensas para novos usuários na MEXC – e, quando quem indica divide a comissão, recebe de volta parte das taxas de negociação, como 10% durante um ano na Gate. Não custa nada a mais.",
+        a: "Quem se cadastra com uma indicação tem acesso à oferta de boas-vindas da corretora – por exemplo, até 250 USDT em recompensas de indicação na Bybit ou até 10.000 USDT em recompensas para novos usuários na MEXC – e, quando quem indica divide a comissão, recebe de volta parte das taxas de negociação, como acontece na Gate durante um ano. Não custa nada a mais.",
       },
       {
         q: "Um mesmo código de indicação vale para Spot e Futuros?",
@@ -298,15 +298,15 @@ export const pt: Dictionary = {
       },
       {
         q: "Qual corretora de criptomoedas tem as menores taxas de Futuros?",
-        a: `Na nossa última revisão (${reviewed}), a MEXC tinha as menores taxas padrão de Futuros, com 0% maker e 0,02% taker no BTCUSDT. Binance, OKX e Gate cobram 0,02% maker / 0,05% taker no nível padrão, a Bybit 0,02% / 0,055%, e Bitget e KuCoin 0,02% / 0,06%.`,
+        a: `Na nossa última revisão (${reviewed}), a MEXC tinha as menores taxas padrão de Futuros, com 0% maker e 0,02% taker no ETHUSDT; no BTCUSDT, a taxa dela depende da região. Binance, OKX e Gate cobram 0,02% maker / 0,05% taker no nível padrão, a Bybit 0,02% / 0,055%, e Bitget e KuCoin 0,02% / 0,06%.`,
       },
       {
         q: "Qual é a melhor corretora para derivativos de cripto?",
-        a: "Depende do que você negocia. A Binance tem o maior mercado de derivativos em open interest, a OKX combina taxas de Futuros baixas com opções, a Bybit foi feita para negociar contratos perpétuos com agilidade, a Bitget para copy trading, a Gate para Futuros de altcoins, a KuCoin para robôs e a MEXC para as taxas mais baixas.",
+        a: "Depende do que você negocia. A Binance tem o maior mercado de derivativos em open interest, a OKX combina taxas de Futuros baixas com opções, a Bybit reúne perpétuos, contratos inversos e opções em uma conta unificada, a Bitget é voltada para o copy trading, a Gate oferece Futuros de muitas altcoins, a KuCoin tem robôs de trading gratuitos e a MEXC tem as taxas padrão mais baixas das sete.",
       },
       {
         q: "Essas corretoras funcionam nos Estados Unidos?",
-        a: "Na maioria, não. Binance, Bybit, Bitget, Gate, KuCoin e MEXC listam os Estados Unidos como país restrito ou proibido, e a OKX restringe determinadas jurisdições dos EUA. A disponibilidade também varia no Reino Unido, no Canadá e na UE – a página de cada corretora lista os países restritos segundo os próprios termos da corretora.",
+        a: "Na maioria, não. Binance, Bybit, Bitget, Gate, KuCoin e MEXC listam os Estados Unidos como país restrito ou proibido, e a OKX restringe determinadas jurisdições dos EUA. A disponibilidade também varia no Reino Unido e no Canadá. Na UE, a Bitget não aceita residentes, e a legislação da UE proíbe transações com a KuCoin desde 18 de dezembro de 2026. A página de cada corretora lista os países restritos segundo os próprios termos da corretora.",
       },
       {
         q: "Com que frequência essas informações são atualizadas?",

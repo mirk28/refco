@@ -16,7 +16,7 @@ export const okx: AlternativesText = {
     "Bạn có thể quên nhập mã giới thiệu – OKX không bổ sung mã sau khi đăng ký",
   ],
   intro:
-    "OKX là một trong những sàn giao dịch lớn nhất cho giao dịch giao ngay (Spot) và phái sinh, với mức phí Futures tiêu chuẩn thấp và bằng chứng dự trữ (Proof of Reserves) công bố hằng tháng. Người dùng tìm sàn thay thế OKX chủ yếu vì những gì bạn giao dịch được phụ thuộc nhiều vào nơi bạn sống (trên OKX Europe, hợp đồng tương lai vĩnh cửu chỉ có đòn bẩy tối đa 10x), vì trang toàn cầu dừng ở mức 100x hoặc vì OKX không phục vụ người dùng tại Canada, Ấn Độ, Nhật Bản và Hồng Kông. Trang này so sánh OKX với sáu sàn thay thế gần nhất, dựa trên số liệu từ trang web của chính các sàn.",
+    "OKX nằm trong ba sàn dẫn đầu bảng xếp hạng phái sinh của CoinMarketCap, với mức phí Futures tiêu chuẩn thấp và bằng chứng dự trữ (Proof of Reserves) công bố hằng tháng. Người dùng tìm sàn thay thế OKX chủ yếu vì những gì bạn giao dịch được phụ thuộc nhiều vào nơi bạn sống (trên OKX Europe, hợp đồng tương lai vĩnh cửu chỉ có đòn bẩy tối đa 10x), vì trang toàn cầu dừng ở mức 100x hoặc vì OKX không phục vụ người dùng tại Canada, Ấn Độ, Nhật Bản và Hồng Kông. Trang này so sánh OKX với sáu sàn thay thế gần nhất, dựa trên số liệu từ trang web của chính các sàn.",
   reasons: [
     {
       title: "Đòn bẩy bị giới hạn – nhất là tại châu Âu",
@@ -32,7 +32,7 @@ export const okx: AlternativesText = {
     },
     {
       title: "Phần thưởng chào mừng bị khóa",
-      text: "Trên OKX Europe, phần thưởng bằng tiền mã hóa bị khóa tối đa 45 ngày – giao dịch được nhưng không rút được. Trên trang toàn cầu, bạn phải mở phần thưởng trong vòng 30 ngày, còn nhiệm vụ chưa hoàn thành hết hạn sau 180 ngày kể từ khi đăng ký.",
+      text: "Trên OKX Europe, phần thưởng bằng tiền mã hóa bị khóa tối đa 45 ngày – giao dịch được nhưng không rút được. Trên trang toàn cầu, bạn phải mở phần thưởng trong vòng 30 ngày, còn sau 180 ngày kể từ khi đăng ký, bạn không xem được nhiệm vụ và phần thưởng nữa.",
     },
     {
       title: "Quên mã giới thiệu thì không thể bổ sung",
@@ -62,7 +62,7 @@ export const okx: AlternativesText = {
       a: "Chỉ một phần. OKX hạn chế các dịch vụ liên quan đến phái sinh, CeFi và P2P tại Vương quốc Anh. Người cư trú tại Vương quốc Anh dùng trang dành cho Vương quốc Anh của nền tảng toàn cầu (okx.com/en-gb), không có đầy đủ sản phẩm.",
     },
   ],
-  reserves: "BTC 108%, ETH 101%, USDT 106%, USDC 100% (báo cáo hằng tháng, đợt kiểm chứng ngày 1 tháng 11 năm 2026)",
+  reserves: "BTC 108%, ETH 100%, USDT 106%, USDC 103% (báo cáo hằng tháng, đợt kiểm chứng ngày 3 tháng 12 năm 2026)",
   fund: "Quỹ bảo đảm (security fund) chỉ dành cho giao dịch Margin và phái sinh – quỹ bù phần thiếu hụt khi thanh lý",
   featureNotes: {
     copyTrading: "Copy trading cho Spot và Futures trên trang toàn cầu",
@@ -90,7 +90,7 @@ export const okx: AlternativesText = {
     ae: "OKX Middle East tại Dubai",
   },
   regional:
-    "OKX vận hành nền tảng riêng cho nhiều khu vực: OKX Europe Limited tại Malta (okx.com/en-eu), được MFSA cấp phép theo MiCA, dành cho người cư trú tại Khu vực Kinh tế châu Âu (EEA); OKX US (OKX INC., doanh nghiệp dịch vụ tiền tệ đăng ký với FinCEN) cho những khu vực được chấp thuận tại Mỹ; OKX Australia; OKX Singapore (OKX SG Pte. Ltd.); OKX Middle East Fintech FZE tại Dubai, được VARA cấp phép; và OKX Brazil. Aux Cayes FinTech Co. Ltd. tại Seychelles phục vụ người dùng ở mọi nơi khác. Mỗi nền tảng khu vực có danh mục sản phẩm riêng – chẳng hạn OKX Europe giới hạn hợp đồng vĩnh cửu ở 10x.",
+    "OKX vận hành nền tảng riêng cho nhiều khu vực: OKX Europe Limited tại Malta (okx.com/en-eu), được MFSA cấp phép theo MiCA, dành cho người cư trú tại Khu vực Kinh tế châu Âu (EEA); OKX US (OKX INC., doanh nghiệp dịch vụ tiền tệ đăng ký với FinCEN) cho những khu vực được chấp thuận tại Mỹ; OKX Australia; OKX Singapore (OKX SG Pte. Ltd.); OKX Middle East Fintech FZE tại Dubai, được VARA cấp phép; OKX Brazil; và OKX Fintech, S.A. de C.V. tại El Salvador cho một phần lớn Mỹ Latinh (tài khoản mở từ ngày 19 tháng 2 năm 2026). Phần lớn người dùng còn lại do Aux Cayes FinTech Co. Ltd. tại Seychelles phục vụ. Mỗi nền tảng khu vực có danh mục sản phẩm riêng – chẳng hạn OKX Europe giới hạn hợp đồng vĩnh cửu ở 10x.",
   mica: "OKX Europe Limited, Malta, được MFSA cấp phép",
   sourceLabels: [
     "OKX: Copy trading Spot",

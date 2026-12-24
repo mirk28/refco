@@ -12,11 +12,11 @@ export const okx: ExchangeText = {
     afterSignup:
       "Não. A OKX afirma que os códigos de convite só têm efeito durante o cadastro e não podem ser adicionados retroativamente; o FAQ do programa de indicação diz que, em geral, não é possível adicionar ou alterar um código depois. Excluir a conta e se cadastrar de novo não restabelece a elegibilidade e pode ser considerado uma violação. Um link no formato okx.com/join/… não pode ser vinculado a uma conta já existente.",
     inviteeReward:
-      "Como usuário convidado, você recebe as recompensas de boas-vindas da OKX (Welcome Rewards), também chamadas de New User Bonus. Elas são independentes da recompensa de quem convidou você e dependem do seu país, da campanha e do link usado; a oferta fica definida no momento do cadastro. Na nossa verificação, a página de convite deste código mostrava uma recompensa de boas-vindas de até 400 € na OKX Europe, e a página de convite global da OKX prometia até 100 USDT para quem se cadastrasse e concluísse as tarefas.",
+      "Como usuário convidado, você recebe as recompensas de boas-vindas da OKX (Welcome Rewards), também chamadas de New User Bonus. Elas são independentes da recompensa de quem convidou você e dependem do seu país, da campanha e do link usado; a oferta fica definida no momento do cadastro. Em 16 de novembro de 2026, a página de convite deste código mostrava uma recompensa de boas-vindas de até 400 € na OKX Europe, e a página de convite global da OKX prometia até 100 USDT para quem se cadastrasse e concluísse as tarefas. Os termos da OKX não citam nenhum valor e dizem que ele pode variar de um usuário para outro.",
     guide: [
       "O código de indicação da OKX vincula sua nova conta à pessoa que convidou você. Na prática, o que ele garante é o acesso às recompensas de boas-vindas: um conjunto de tarefas de depósito e de negociação cujos valores a OKX define por país, campanha e grupo de usuários. A oferta que você recebe é definida no cadastro – por isso o código precisa estar lá nesse momento.",
       "Qual OKX você vai usar depende de onde você mora. Quem acessa do EEE (Espaço Econômico Europeu) – e de vários outros países europeus – é direcionado para a OKX Europe (okx.com/en-eu), operada pela OKX Europe Limited em Malta sob o MiCA. Lá, as recompensas são pagas em cripto, em vouchers de X-Perps ou em um VIP Pass; as recompensas em cripto ficam bloqueadas por até 45 dias (dá para negociar com elas, mas não sacar), e o volume em X-Perps não conta para as tarefas de negociação.",
-      "No site global, as recompensas chegam em cripto ou como cartões de reembolso, que precisam ser abertos em até 30 dias; cada tarefa de negociação precisa ser cumprida com uma única operação, e as tarefas não concluídas desaparecem 180 dias após o cadastro.",
+      "No site global, as recompensas chegam em cripto ou como cartões de reembolso, que precisam ser abertos em até 30 dias; cada tarefa de negociação precisa ser cumprida com uma única operação, e, 180 dias após o cadastro, as tarefas e recompensas não podem mais ser consultadas.",
     ],
   },
   signup: {
@@ -90,31 +90,31 @@ export const okx: ExchangeText = {
     "Prova de reservas mensal, que você pode conferir com o seu próprio saldo",
   ],
   benefitNote:
-    "As recompensas de boas-vindas exigem cadastro por um link designado e verificação de identidade concluída, seguidos de tarefas de depósito e de negociação. Na OKX Europe, transferências internas não contam como depósito, pares com taxa zero e volume em X-Perps não contam como negociação, as recompensas em cripto ficam bloqueadas por até 45 dias e o crédito pode levar até 48 horas. No site global, as recompensas precisam ser abertas em até 30 dias e as tarefas expiram 180 dias após o cadastro. Valores e tarefas variam conforme o país e a campanha.",
+    "As recompensas de boas-vindas exigem cadastro por um link designado e verificação de identidade concluída, seguidos de tarefas de depósito e de negociação. Na OKX Europe, transferências internas não contam como depósito, pares com taxa zero e volume em X-Perps não contam como negociação, as recompensas em cripto ficam bloqueadas por até 45 dias e o crédito pode levar até 48 horas. No site global, as recompensas precisam ser abertas em até 30 dias e, 180 dias após o cadastro, as tarefas e recompensas não podem mais ser consultadas. Valores e tarefas variam conforme o país e a campanha.",
   headquarters: "Aux Cayes FinTech Co. Ltd. (Seicheles) para o site global; OKX Europe Limited (Malta); OKX Middle East Fintech FZE (Dubai)",
   regulation: "Autorização MiCA pela OKX Europe Limited (Malta, MFSA); licença da VARA em Dubai",
   users: "120M+ usuários (segundo a OKX Europe)",
   assets: "270+ moedas (segundo a OKX Europe)",
   maxLeverage: "Até 100x (site global; até 10x na OKX Europe)",
   feeNote:
-    "Na OKX Europe, a taxa de Spot depende do tipo de conta: 0,08% maker / 0,10% taker em uma “Spot & derivatives account” (conta com derivativos habilitados) e 0,10% / 0,20% em uma “Spot-only account” – conta só de Spot, sem derivativos – desde 25 de setembro de 2026; os pares de stablecoins custam 0% / 0,05% a uma conta só de Spot, e os pares com taxa zero, nada. Estas são as taxas do nível Regular; o nível seguinte começa em 100.000 em ativos ou em 1.000.000 de volume Spot em 30 dias (5.000.000 em Futuros), valores contados em EUR na OKX Europe e em USD no site global. Os futuros com vencimento têm uma taxa de settlement (liquidação no vencimento) de 0,01%.",
+    "Na OKX Europe, a taxa de Spot depende do tipo de conta: 0,08% maker / 0,10% taker em uma “Spot & derivatives account” (conta com derivativos habilitados) e 0,10% / 0,20% em uma “Spot-only account” – conta só de Spot, sem derivativos – desde 25 de setembro de 2026; os pares de stablecoins custam 0% / 0,05% a uma conta só de Spot, e os pares com taxa zero, nada. Estas são as taxas do nível Regular; o nível seguinte começa em 100.000 em ativos ou em 1.000.000 de volume Spot em 30 dias (5.000.000 em Futuros), valores contados em EUR na OKX Europe e em USD no site global. Em uma conta só de Spot, ele já começa em 100.000 EUR de volume em 30 dias. Os futuros com vencimento têm uma taxa de settlement (liquidação no vencimento) de 0,01%.",
   products: ["Spot", "Contratos perpétuos", "Futuros com vencimento", "Opções", "Robôs de trading"],
   tagline: "Spot e derivativos com prova de reservas mensal",
   quickAnswer:
     "O código de indicação da OKX é T7IRGAR3. No site, ele vai no campo “Referral code (optional)”, na etapa do e-mail do cadastro; o botão desta página já aplica o código para você. Ele só funciona durante o cadastro – a OKX não adiciona códigos de convite retroativamente. Novos usuários recebem as recompensas de boas-vindas da OKX: até 400 € na OKX Europe ou até 100 USDT no site global, depois da verificação de identidade e das tarefas de depósito e de negociação.",
   about: [
-    "Fundada em 2017, a OKX é uma das maiores corretoras de criptomoedas tanto no mercado à vista (Spot) quanto em derivativos. As páginas da OKX Europe falam em mais de 120 milhões de usuários e listam mais de 270 moedas. Usuários do nível Regular pagam 0,02% maker e 0,05% taker em Futuros e contratos perpétuos e 0,03% em opções; no Spot, a OKX Europe cobra 0,08% / 0,10% em uma conta com derivativos habilitados e 0,10% / 0,20% em uma conta só de Spot.",
+    "Fundada em 2017, a OKX ocupava o segundo lugar no ranking de derivativos do CoinMarketCap na data dos nossos dados de mercado. As páginas da OKX Europe falam em mais de 120 milhões de usuários e listam mais de 270 moedas. Usuários do nível Regular pagam 0,02% maker e 0,05% taker em Futuros e contratos perpétuos e 0,03% em opções; no Spot, a OKX Europe cobra 0,08% / 0,10% em uma conta com derivativos habilitados e 0,10% / 0,20% em uma conta só de Spot.",
     "A linha de produtos inclui Spot, contratos perpétuos, futuros com vencimento, opções e robôs de trading, mas o que você pode usar depende de onde mora. No site global, a alavancagem máxima é de 100x, disponível em perpétuos como BTC-USDT, ETH-USDT, SOL-USDT e XRP-USDT. Na OKX Europe, o produto perpétuo se chama X-Perps e é limitado a 10x – menos para posições maiores.",
-    "A OKX publica uma prova de reservas todo mês. O 49º relatório cobriu US$ 33,87 bilhões em 21 ativos; a verificação de 1º de novembro de 2026 mostrou índices de reserva de 108% para BTC, 101% para ETH, 106% para USDT e 100% para USDC. A prova usa zk-STARK e uma árvore de Merkle, então qualquer usuário logado pode conferir se o próprio saldo está incluído. A OKX Europe Limited é autorizada pela Malta Financial Services Authority como prestadora de serviços de criptoativos sob o MiCA, e a OKX Middle East Fintech FZE tem licença da VARA, de Dubai.",
+    "A OKX publica uma prova de reservas todo mês. O 50º relatório cobriu US$ 29,92 bilhões em 21 ativos; a verificação de 3 de dezembro de 2026 mostrou índices de reserva de 108% para BTC, 100% para ETH, 106% para USDT e 103% para USDC. A prova usa zk-STARK e uma árvore de Merkle, então qualquer usuário logado pode conferir se o próprio saldo está incluído. A OKX Europe Limited é autorizada pela Malta Financial Services Authority como prestadora de serviços de criptoativos sob o MiCA, e a OKX Middle East Fintech FZE tem licença da VARA, de Dubai.",
   ],
   highlights: [
     { title: "Taxas padrão", text: "0,02% / 0,05% em Futuros e contratos perpétuos; no Spot, 0,08% / 0,10% ou 0,10% / 0,20%, conforme o tipo de conta." },
-    { title: "Prova de reservas mensal", text: "49 relatórios até agora, verificáveis com zk-STARK e árvore de Merkle." },
+    { title: "Prova de reservas mensal", text: "50 relatórios até agora, verificáveis com zk-STARK e árvore de Merkle." },
     { title: "Autorizada sob o MiCA no EEE", text: "A OKX Europe Limited é autorizada pelo regulador maltês MFSA." },
   ],
   pros: [
     "Taxas padrão baixas em Futuros, contratos perpétuos e opções",
-    "Prova de reservas mensal, verificável por você, com índices acima de 100%",
+    "Prova de reservas mensal, verificável por você, com índices de pelo menos 100%",
     "Entidade autorizada sob o MiCA para usuários do EEE e licença da VARA em Dubai",
     "Opções e futuros com vencimento, além de contratos perpétuos",
   ],
@@ -128,9 +128,9 @@ export const okx: ExchangeText = {
   signupTip:
     "No celular, informe primeiro seu e-mail na página de convite e instale o app por esse link – se você baixar o app por conta própria e se cadastrar por lá, o código de indicação pode não ser transferido.",
   safety:
-    "A OKX publica uma prova de reservas mensal – índices de 108% para BTC, 101% para ETH, 106% para USDT e 100% para USDC na verificação de 1º de novembro de 2026 – e permite que usuários logados confiram o próprio saldo em “View my report”, com ferramentas de código aberto e endereços de carteira publicados. Toda conta precisa ter um e-mail e um número de telefone vinculados. Como em qualquer corretora, deixe na plataforma apenas o capital que você usa para operar.",
+    "A OKX publica uma prova de reservas mensal – índices de 108% para BTC, 100% para ETH, 106% para USDT e 103% para USDC na verificação de 3 de dezembro de 2026 – e permite que usuários logados confiram em “View my report” se o próprio saldo está incluído. A ferramenta de verificação da OKX não confere mais os saldos dos endereços de carteira. Toda conta precisa ter um e-mail e um número de telefone vinculados. Como em qualquer corretora, deixe na plataforma apenas o capital que você usa para operar.",
   restricted:
-    "A OKX lista como locais restritos: Afeganistão, Canadá, Cuba, Hong Kong, Irã, Índia, Japão, Malásia, Nepal, Coreia do Norte, Síria, Uzbequistão, as regiões da Crimeia, Donetsk e Luhansk e determinadas jurisdições dos EUA, incluindo todos os territórios norte-americanos. Há restrições parciais na Austrália, no Brasil, na Coreia do Sul e no Reino Unido (sem derivativos) e para pagamentos em moeda fiduciária na Rússia. A lista foi atualizada pela última vez em 14 de novembro de 2026.",
+    "A OKX lista como locais restritos: Afeganistão, Canadá, Cuba, Hong Kong, Irã, Índia, Japão, Malásia, Nepal, Coreia do Norte, Síria, Uzbequistão, as regiões da Crimeia, Donetsk e Luhansk e determinadas jurisdições dos EUA, incluindo todos os territórios norte-americanos. A OKX também cita restrições a serviços específicos: derivativos na Austrália, no Brasil, na Coreia do Sul e no Reino Unido, produtos para clientes de varejo nas Bahamas, negociação P2P na Eritreia e pagamentos em moeda fiduciária na Rússia. A lista foi atualizada pela última vez em 14 de novembro de 2026.",
   faqs: [
     {
       topic: "referral",
@@ -175,7 +175,7 @@ export const okx: ExchangeText = {
     {
       topic: "bonus",
       q: "Qual é o bônus de boas-vindas da OKX?",
-      a: "Novos usuários que se cadastram por um link de indicação recebem as recompensas de boas-vindas da OKX (New User Bonus). Na nossa verificação, a página de convite mostrava até 400 € na OKX Europe, e a página de convite global mostrava até 100 USDT. As recompensas são liberadas com a conclusão da verificação de identidade, das tarefas de depósito e das tarefas de negociação, e variam conforme o país e a campanha.",
+      a: "Novos usuários que se cadastram por um link de indicação recebem as recompensas de boas-vindas da OKX (New User Bonus). Em 16 de novembro de 2026, a página de convite mostrava até 400 € na OKX Europe, e a página de convite global mostrava até 100 USDT. As recompensas são liberadas com a conclusão da verificação de identidade, das tarefas de depósito e das tarefas de negociação, e variam conforme o país e a campanha.",
     },
     {
       topic: "bonus",
@@ -200,7 +200,7 @@ export const okx: ExchangeText = {
     {
       topic: "fees",
       q: "Como pagar menos taxas na OKX?",
-      a: "Os níveis de taxa da OKX dependem do seu saldo em ativos ou do seu volume de negociação em 30 dias. O nível Regular vai até 100.000 em ativos, ou até 1.000.000 de volume em 30 dias no Spot e 5.000.000 em Futuros; acima disso, valem as taxas VIP.",
+      a: "Os níveis de taxa da OKX dependem do seu saldo em ativos ou do seu volume de negociação em 30 dias. O nível Regular vai até 100.000 em ativos, ou até 1.000.000 de volume em 30 dias no Spot e 5.000.000 em Futuros; acima disso, valem as taxas VIP. Em uma conta só de Spot da OKX Europe, ele já termina em 100.000 EUR de volume em 30 dias.",
     },
     {
       topic: "safety",
@@ -215,7 +215,7 @@ export const okx: ExchangeText = {
     {
       topic: "safety",
       q: "A OKX publica prova de reservas?",
-      a: "Sim, todo mês. O 49º relatório cobriu US$ 33,87 bilhões em 21 ativos, e a verificação de 1º de novembro de 2026 mostrou 108% para BTC, 101% para ETH, 106% para USDT e 100% para USDC.",
+      a: "Sim, todo mês. O 50º relatório cobriu US$ 29,92 bilhões em 21 ativos, e a verificação de 3 de dezembro de 2026 mostrou 108% para BTC, 100% para ETH, 106% para USDT e 103% para USDC.",
     },
   ],
 };

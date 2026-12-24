@@ -1,12 +1,12 @@
 import type { AlternativesText } from "../../../types";
 
 export const bybit: AlternativesText = {
-  role: "Giao dịch hợp đồng vĩnh cửu tốc độ cao",
-  pick: "Bybit hướng đến nhà giao dịch hợp đồng vĩnh cửu năng động, với đòn bẩy tối đa 150x và thưởng giới thiệu lên đến 250 USDT",
+  role: "Hợp đồng vĩnh cửu, nghịch đảo & quyền chọn",
+  pick: "Bybit gộp hợp đồng vĩnh cửu, hợp đồng nghịch đảo và quyền chọn trong một tài khoản, với đòn bẩy tối đa 150x và thưởng giới thiệu lên đến 250 USDT",
   pitch:
-    "Bybit khởi đầu là sàn phái sinh vào năm 2018 và đến nay vẫn được thiết kế cho nhà giao dịch năng động: hợp đồng tương lai vĩnh cửu USDT và USDC, hợp đồng nghịch đảo và quyền chọn (Options), đòn bẩy tối đa 150x với hợp đồng vĩnh cửu BTCUSDT và mức phí Futures tiêu chuẩn 0,02% maker / 0,055% taker. Người được giới thiệu có thể nhận lên đến 250 USDT qua ba giai đoạn giao dịch.",
+    "Bybit khởi đầu là sàn phái sinh vào năm 2018 và đến nay phái sinh vẫn là trọng tâm: hợp đồng tương lai vĩnh cửu USDT và USDC, hợp đồng nghịch đảo và quyền chọn (Options), đòn bẩy tối đa 150x với hợp đồng vĩnh cửu BTCUSDT và mức phí Futures tiêu chuẩn 0,02% maker / 0,055% taker. Người được giới thiệu có thể nhận lên đến 250 USDT qua ba giai đoạn giao dịch.",
   chooseIf: [
-    "Bạn chủ yếu giao dịch hợp đồng vĩnh cửu và muốn hệ thống khớp lệnh nhanh cùng ứng dụng di động mạnh",
+    "Bạn chủ yếu giao dịch hợp đồng vĩnh cửu và muốn có Spot, phái sinh và quyền chọn trong một tài khoản giao dịch hợp nhất",
     "Bạn muốn thưởng giới thiệu có số tiền rõ ràng: 50, 100 và 100 USDT qua ba giai đoạn giao dịch",
     "Bạn muốn luyện tập trước – giao dịch demo của Bybit hỗ trợ cả Spot và phái sinh",
   ],
@@ -16,7 +16,7 @@ export const bybit: AlternativesText = {
     "Bạn là người cư trú tại Khu vực Kinh tế châu Âu (EEA) – bạn thuộc phạm vi của Bybit EU, một nền tảng riêng với biểu phí, sản phẩm và ưu đãi giới thiệu riêng",
   ],
   intro:
-    "Bybit nằm trong ba sàn lớn nhất trên bảng xếp hạng phái sinh của CoinMarketCap và được nhà giao dịch Futures năng động ưa chuộng. Người dùng tìm sàn thay thế Bybit chủ yếu sau vụ hack tháng 2 năm 2025, vì Bybit không còn phục vụ Vương quốc Anh hoặc vì phí taker Futures 0,055% không phải mức thấp nhất thị trường. Trang này so sánh sáu sàn thay thế gần nhất với Bybit, dựa trên số liệu từ trang web của chính từng sàn.",
+    "Bybit nằm trong ba sàn đứng đầu bảng xếp hạng phái sinh của CoinMarketCap và khởi đầu là sàn phái sinh vào năm 2018. Người dùng tìm sàn thay thế Bybit chủ yếu sau vụ hack tháng 2 năm 2025, vì Bybit không còn phục vụ Vương quốc Anh hoặc vì phí taker Futures 0,055% không phải mức thấp nhất thị trường. Trang này so sánh sáu sàn thay thế gần nhất với Bybit, dựa trên số liệu từ trang web của chính từng sàn.",
   reasons: [
     {
       title: "Sự cố bảo mật tháng 2 năm 2025",
@@ -44,7 +44,7 @@ export const bybit: AlternativesText = {
     },
   ],
   stayIf: [
-    "Bạn giao dịch hợp đồng vĩnh cửu thường xuyên và đánh giá cao hệ thống khớp lệnh, tài khoản giao dịch hợp nhất cùng ứng dụng di động của Bybit",
+    "Bạn giao dịch hợp đồng vĩnh cửu thường xuyên và coi trọng việc có một tài khoản giao dịch hợp nhất cho Spot, phái sinh và quyền chọn",
     "Bạn muốn có đủ sản phẩm trong cùng một tài khoản: quyền chọn, giao dịch sao chép (copy trading), bot, giao dịch demo, P2P và thẻ",
     "Bạn vẫn đang trong thời hạn nhận thưởng giới thiệu – khoản thưởng lên đến 250 USDT phụ thuộc vào giao dịch của bạn trong 14 ngày và 30 ngày đầu tiên",
   ],
@@ -62,7 +62,7 @@ export const bybit: AlternativesText = {
       a: "Không. Bybit EU GmbH tại Vienna (bybit.eu) phục vụ người cư trú tại EEA; công ty được cấp phép theo MiCAR và chịu sự giám sát của Cơ quan Giám sát Thị trường Tài chính Áo. Bybit EU hoạt động trên toàn EEA trừ Malta và là một nền tảng riêng với biểu phí, danh mục sản phẩm và ưu đãi giới thiệu riêng. Theo Bybit, người dùng mới tại EEA không thể đăng ký trên nền tảng toàn cầu nữa.",
     },
   ],
-  reserves: "Bảo chứng 1:1 theo Bybit (snapshot ngày 27 tháng 10 năm 2026, có tự kiểm tra bằng cây Merkle)",
+  reserves: "Bảo chứng 1:1 theo Bybit (snapshot ngày 16 tháng 12 năm 2026, có tự kiểm tra bằng cây Merkle)",
   fund: "Quỹ bảo hiểm (Insurance Fund) chỉ dành cho phái sinh – bù đắp thua lỗ từ thanh lý",
   featureNotes: {
     copyTrading: "Copy Trading Classic và Copy Trading TradFi",
@@ -70,7 +70,7 @@ export const bybit: AlternativesText = {
     options: "Quyền chọn với phí 0,02% maker / 0,03% taker",
     demoTrading: "Tài khoản demo cho Spot và phái sinh, cùng một testnet riêng",
     margin: "Tối đa 10x trong tài khoản giao dịch hợp nhất (Unified Trading Account)",
-    p2p: "Chợ P2P với cơ chế giữ tiền trung gian (escrow)",
+    p2p: "Chợ P2P",
     fiat: "Chuyển khoản ngân hàng, SEPA, FPS, Visa và Mastercard",
     earn: "Easy Earn, On-Chain Earn và Advanced Earn",
     launchpad: "Launchpad và Launchpool",

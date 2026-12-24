@@ -4,31 +4,31 @@ export const bitget: AlternativesText = {
   role: "Copy trading",
   pick: "Bitget está construido en torno al copy trading, que empieza en 50 USDT",
   pitch:
-    "Bitget se define como la mayor plataforma de copy trading de criptomonedas: eliges un trader líder, fijas un importe a partir de 50 USDT y Bitget replica las posiciones en tu cuenta. Lista 600+ pares de trading spot y 200+ pares de futuros con hasta 150x en BTC y ETH, declara unas reservas del 124% y mantiene un Fondo de Protección valorado en 274 millones de dólares.",
+    "Bitget se define como la mayor plataforma de copy trading de criptomonedas: eliges un trader líder, fijas un importe a partir de 50 USDT y Bitget replica las posiciones en tu cuenta. Lista 600+ pares de trading spot y 200+ pares de futuros con hasta 150x en BTC y ETH, declara unas reservas del 128% y mantiene un Fondo de Protección valorado en 348 millones de dólares.",
   chooseIf: [
     "Quieres copiar a traders con experiencia en lugar de gestionar tú mismo cada posición",
-    "Valoras una red de seguridad publicada: prueba de reservas mensual del 124% y un Fondo de Protección de 274 millones de dólares",
+    "Valoras una red de seguridad publicada: prueba de reservas mensual del 128% y un Fondo de Protección de 348 millones de dólares",
     "También quieres exposición a acciones – Bitget ofrece acciones tokenizadas, stock perps y CFD",
   ],
   thinkTwiceIf: [
-    "Vives en Estados Unidos, Canadá, Alemania, Francia, Austria, Japón, Singapur, Hong Kong o los Emiratos Árabes Unidos – todos son países prohibidos en los Términos de uso de Bitget",
+    "Vives en la UE o el EEE, Estados Unidos, Canadá, Japón, Singapur, Hong Kong o los Emiratos Árabes Unidos – todos figuran en la lista de jurisdicciones prohibidas de Bitget",
     "Eres sensible a las comisiones en futuros – los takers pagan 0.06% en el nivel estándar",
-    "Quieres una plataforma con licencia en la UE – la solicitud MiCAR de Bitget en Austria seguía pendiente en el momento de su comunicado del 2 de julio de 2026",
+    "Quieres una plataforma con licencia en la UE que puedas usar ya – Bitget EU GmbH obtuvo la autorización en diciembre de 2026, pero sus servicios aún no están en funcionamiento",
   ],
   intro:
-    "Bitget se hizo un nombre con el copy trading y ha crecido hasta convertirse en uno de los cinco mayores exchanges del ranking de derivados de CoinMarketCap. La gente busca una alternativa a Bitget sobre todo por el lugar donde vive – los Términos de uso de Bitget excluyen a Estados Unidos, Canadá, Alemania, Francia, Austria, Japón y Singapur, entre otros – o porque su comisión taker de futuros del 0.06% no es la más baja del mercado. Esta página compara las seis alternativas más cercanas con Bitget, con cifras de los sitios de los propios exchanges.",
+    "Bitget se hizo un nombre con el copy trading y ha crecido hasta convertirse en uno de los cinco mayores exchanges del ranking de derivados de CoinMarketCap. La gente busca una alternativa a Bitget sobre todo por el lugar donde vive – la lista de jurisdicciones prohibidas de Bitget abarca toda la UE y el EEE, Estados Unidos, Canadá, Japón y Singapur, entre otros –, por el hackeo de septiembre de 2026 o porque su comisión taker de futuros del 0.06% no es la más baja del mercado. Esta página compara las seis alternativas más cercanas con Bitget, con cifras de los sitios de los propios exchanges.",
   reasons: [
     {
       title: "Bitget está cerrado en muchos países",
-      text: "Los Términos de uso (actualizados el 4 de noviembre de 2026) enumeran como prohibidos, entre otros, Estados Unidos, Canadá, Alemania, Francia, Austria, Japón, Singapur, Hong Kong, Malasia, Tailandia, Rusia y los Emiratos Árabes Unidos. La página de verificación de Bitget menciona además a India, Italia y España como países no admitidos.",
+      text: "La lista de jurisdicciones prohibidas (actualizada el 18 de diciembre de 2026) abarca todos los países de la UE y del EEE y, entre otros, Estados Unidos, Canadá, Japón, Singapur, Hong Kong, Malasia, Tailandia, Rusia y los Emiratos Árabes Unidos. La página de verificación de Bitget menciona además a India como país no admitido.",
     },
     {
-      title: "Bitget se retira de Canadá y Francia",
-      text: "Las adendas a los Términos de uso indican que Bitget deja de prestar sus servicios a los usuarios canadienses – con un periodo de retiro del 18 de septiembre al 17 de noviembre de 2026 – y a los residentes de Francia.",
+      title: "Bitget sufrió un hackeo en septiembre de 2026",
+      text: "El 24 de septiembre de 2026 unos atacantes robaron cerca de 388 millones de dólares de las hot wallets y warm wallets de Bitget. Los retiros se bloquearon y se reabrieron por etapas entre el 28 de septiembre y el 2 de octubre. Según Bitget, el Fondo de Protección cubre la pérdida y los saldos de las cuentas no cambiaron.",
     },
     {
-      title: "Aún sin licencia de la UE",
-      text: "Bitget EU ha solicitado a la Autoridad del Mercado Financiero de Austria una autorización bajo MiCAR. Según el comunicado de Bitget del 2 de julio de 2026, tiene la intención de ofrecer servicios en la UE una vez que se conceda esa autorización.",
+      title: "Licencia de la UE concedida, pero aún sin servicio",
+      text: "El 21 de diciembre de 2026 Bitget anunció que la Autoridad del Mercado Financiero de Austria ha autorizado a Bitget EU GmbH bajo MiCAR. Sus servicios aún no están en funcionamiento, y toda la UE y el EEE figuran en la lista de jurisdicciones prohibidas de Bitget.",
     },
     {
       title: "Los takers de futuros pagan 0.06%",
@@ -46,24 +46,24 @@ export const bitget: AlternativesText = {
   stayIf: [
     "El copy trading es la razón por la que estás ahí – en Bitget abarca futuros, spot, bots y CFD",
     "Tienes BGB y operas en spot: pagar las comisiones en BGB da un 20% de descuento",
-    "Valoras el Fondo de Protección de 274 millones de dólares y unas reservas del 124% en la última instantánea",
+    "Valoras el Fondo de Protección de 348 millones de dólares y unas reservas del 128% en la última instantánea",
   ],
   faqs: [
     {
       q: "¿Bitget está disponible en Alemania, Francia o Estados Unidos?",
-      a: "No. Los tres son países prohibidos en los Términos de uso de Bitget (actualizados el 4 de noviembre de 2026), al igual que Austria, Canadá, Japón, Singapur, Hong Kong y los Emiratos Árabes Unidos. La página de verificación de Bitget también menciona a India, Italia y España como países no admitidos.",
+      a: "No. Los tres figuran en la lista de jurisdicciones prohibidas de Bitget (actualizada el 18 de diciembre de 2026), al igual que todos los demás países de la UE y del EEE, Canadá, Japón, Singapur, Hong Kong y los Emiratos Árabes Unidos. La página de verificación de Bitget también menciona a India como país no admitido.",
     },
     {
-      q: "¿Bitget cierra en Canadá?",
-      a: "Sí. Una adenda a los Términos de uso de Bitget para usuarios canadienses indica que Bitget dejará de prestarles sus servicios, con un periodo de retiro del 18 de septiembre al 17 de noviembre de 2026.",
+      q: "¿Bitget ha cerrado en Canadá?",
+      a: "Sí. Según una adenda a los Términos de uso de Bitget, los usuarios canadienses tenían que retirar sus activos entre el 18 de septiembre y el 17 de noviembre de 2026. A las cuentas que aún conservan activos se les cobra una comisión de custodia de 50 USDT por trimestre.",
     },
     {
       q: "¿Bitget tiene una licencia MiCA?",
-      a: "Todavía no. Bitget EU ha solicitado a la Autoridad del Mercado Financiero de Austria una autorización como proveedor de servicios de criptoactivos bajo MiCAR. Según el comunicado de Bitget del 2 de julio de 2026, tiene la intención de ofrecer servicios en la Unión Europea en cuanto se conceda la autorización.",
+      a: "Sí, pero todavía no puedes usarla. El 21 de diciembre de 2026 Bitget anunció que la Autoridad del Mercado Financiero de Austria ha autorizado a Bitget EU GmbH bajo MiCAR. Bitget indica que los servicios aún no están en funcionamiento; solo hay una lista de espera. El sitio global bitget.com no admite a residentes de la UE ni del EEE.",
     },
   ],
-  reserves: "124% en total – BTC 127%, USDT 114%, ETH 103% (instantánea del 12 de noviembre de 2026)",
-  fund: "Fondo de Protección valorado en 274 millones de dólares",
+  reserves: "128% en total – BTC 118%, USDT 107%, ETH 138% (instantánea del 14 de diciembre de 2026)",
+  fund: "Fondo de Protección valorado en 348 millones de dólares",
   featureNotes: {
     copyTrading: "Copy trading de futuros, spot, bots y CFD, desde 50 USDT",
     tradingBots: "Bots de grid, martingala, inversión automática y arbitraje de tasas de financiación",
@@ -79,15 +79,14 @@ export const bitget: AlternativesText = {
   },
   countryNotes: {
     uk: "versión para el Reino Unido en bitget.com/en-GB",
-    ca: "los servicios se están discontinuando",
+    ca: "servicios discontinuados, plazo de retiro terminado el 17 de noviembre de 2026",
     fr: "servicios discontinuados",
-    es: "aparece como país no admitido en la página de verificación de Bitget",
-    it: "aparece como país no admitido en la página de verificación de Bitget",
     in: "aparece como país no admitido en la página de verificación de Bitget",
+    ae: "licencia para Dubái concedida, servicios aún no disponibles",
   },
   regional:
-    "Bitget opera una versión de su sitio para el Reino Unido (bitget.com/en-GB) cuyas promociones están aprobadas por Archax, una empresa autorizada por la FCA. Para la UE, Bitget EU ha solicitado a la FMA austriaca una autorización MiCAR y, según el comunicado de Bitget del 2 de julio de 2026, solo ofrecerá servicios una vez que se le conceda.",
-  mica: "",
+    "Bitget opera una versión de su sitio para el Reino Unido (bitget.com/en-GB) cuyas promociones están aprobadas por Archax, una empresa autorizada por la FCA. Para la UE, la FMA austriaca autorizó a Bitget EU GmbH bajo MiCAR en diciembre de 2026; sus servicios aún no están en funcionamiento y, por ahora, solo hay una lista de espera.",
+  mica: "Bitget EU GmbH, Austria, autorizada por la FMA – servicios aún no disponibles (diciembre de 2026)",
   sourceLabels: [
     "Bitget: Copy trading",
     "Bitget: Bots de trading",
@@ -102,6 +101,7 @@ export const bitget: AlternativesText = {
     "Bitget Wallet Card",
     "Bitget: Adenda a los Términos de uso para usuarios canadienses",
     "Bitget: Adenda a los Términos de uso para usuarios franceses",
-    "Bitget: Comunicado sobre la solicitud MiCAR de Bitget EU",
+    "Bitget: Autorización MiCAR de Bitget EU GmbH",
+    "Bitget: Licencia de la VARA para Dubái",
   ],
 };

@@ -86,8 +86,8 @@ test("scorecard: the spot row of Binance and OKX has no winner and names what th
   assert.equal(r.noteA, "binance.com");
   assert.equal(r.noteB, "OKX Europe");
   assert.equal(row(mexc, okx, vt.rows.spotFees.label).edge, "a");
-  assert.equal(feeScope(mexc.futuresFees), "mexc.com · BTCUSDT, ETHUSDT");
-  assert.equal(row(binance, mexc, vt.rows.futuresFees.label).noteB, "mexc.com · BTCUSDT, ETHUSDT");
+  assert.equal(feeScope(mexc.futuresFees), "mexc.com · ETHUSDT");
+  assert.equal(row(binance, mexc, vt.rows.futuresFees.label).noteB, "mexc.com · ETHUSDT");
   assert.equal(feeScope(bybit.futuresFees), "bybit.com");
 });
 
@@ -103,12 +103,17 @@ test("scorecard: leverage is not a point, and market size is one point", () => {
     assert.ok(!s.a.concat(s.b, s.tie).some((r) => r.topic === ""), "a counted row has a name for the answer sentence");
   }
   assert.equal(vt.rows.leverage.topic, "");
-  // Binance leads OKX on open interest, volume and markets alike; against Gate the number of markets points the other way.
-  assert.equal(largerMarket(binance, okx), true);
-  assert.equal(row(binance, okx, vt.rows.marketSize.label).edge, "a");
-  assert.equal(largerMarket(binance, gate), false);
-  assert.equal(largerMarket(gate, binance), false);
-  assert.equal(row(binance, gate, vt.rows.marketSize.label).edge, null);
+  // Fixed figures, so that a new market snapshot does not change what is tested: one point when open interest, volume and
+  // markets all agree, none as soon as one of the three points the other way.
+  const sized = (e, openInterestBn, volume24hBn, markets) => ({ ...e, market: { ...e.market, openInterestBn, volume24hBn, markets } });
+  const big = sized(binance, 30, 20, 800);
+  const small = sized(okx, 8, 10, 500);
+  const mixed = sized(gate, 13, 5, 900);
+  assert.equal(largerMarket(big, small), true);
+  assert.equal(row(big, small, vt.rows.marketSize.label).edge, "a");
+  assert.equal(largerMarket(big, mixed), false);
+  assert.equal(largerMarket(mixed, big), false);
+  assert.equal(row(big, mixed, vt.rows.marketSize.label).edge, null);
 });
 
 test("English sentences: spot fees of Binance and OKX are stated as depending on the account type", () => {
@@ -246,7 +251,8 @@ test("every language: the scorecard has one market-size row, leverage is no poin
       lowS: lowestSpot(list),
       hi: list.filter((e) => e.slug === "mexc"),
       oi: list.filter((e) => e.slug === "binance"),
-      mica: list.filter((e) => ["okx", "bybit", "gate", "kucoin"].includes(e.slug)),
+      mica: list.filter((e) => ["okx", "bybit", "bitget", "gate", "kucoin"].includes(e.slug)),
+      micaUsable: list.filter((e) => ["okx", "bybit", "gate"].includes(e.slug)),
       date: "D1",
       marketDate: "D2",
     };

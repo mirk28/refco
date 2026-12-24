@@ -12,10 +12,10 @@ export const bybit: ExchangeText = {
     afterSignup:
       "Non. Le guide d'inscription de Bybit indique qu'une fois inscrit, vous ne pourrez plus ajouter, modifier ni supprimer votre code de parrainage ou d'affiliation. La seule exception que Bybit documente concerne les codes d'affiliation : on peut les ajouter dans les 14 jours sur un compte principal qui n'a pas encore de code. Bybit précise explicitement que les codes du programme de parrainage (Referral Program), comme VN3KGLE, n'y sont pas pris en charge.",
     inviteeReward:
-      "Dans le cadre du programme de parrainage de Bybit, le filleul peut gagner jusqu'à 250 USDT : 50 USDT pour un premier trade d'au moins 50 $ dans les 14 jours suivant l'inscription, 100 USDT pour au moins 500 $ de volume de trading cumulé dans les 30 jours suivant ce premier trade, puis encore 100 USDT pour au moins 10 000 $ sur ces mêmes 30 jours. La page d'invitation de Bybit met aussi en avant des récompenses pour les filleuls qui s'inscrivent et terminent la vérification d'identité, et les nouveaux utilisateurs reçoivent les Welcome Gifts de 100 USDT dans le Rewards Hub.",
+      "Dans le cadre du programme de parrainage de Bybit, le filleul peut gagner jusqu'à 250 USDT : 50 USDT pour un premier trade d'au moins 50 $ dans les 14 jours suivant l'inscription, 100 USDT pour au moins 500 $ de volume de trading cumulé dans les 30 jours suivant ce premier trade, puis encore 100 USDT pour au moins 10 000 $ sur ces mêmes 30 jours. Ces récompenses sont versées sous forme de Position Airdrops ou de Spot Fee Savers, et non en USDT librement utilisables. La page d'invitation de Bybit met aussi en avant des récompenses pour les filleuls qui s'inscrivent et terminent la vérification d'identité, et les nouveaux utilisateurs reçoivent les Welcome Gifts de 100 USDT dans le Rewards Hub.",
     guide: [
-      "Le programme de parrainage de Bybit récompense le parrain et le filleul avec les mêmes montants : c'est pourquoi Bybit l'annonce avec la formule “up to 500 USDT combined”, soit jusqu'à 500 USDT à eux deux. En tant que filleul, vous débloquez votre part en trois étapes liées à votre propre trading : un premier trade d'au moins 50 $ dans les 14 jours suivant l'inscription, puis 500 $ et 10 000 $ de volume cumulé dans les 30 jours qui suivent. Le volume réalisé sur le spot, les dérivés et les options compte ; les trades sur des paires sans frais, non.",
-      "Chaque récompense passe par un examen des risques de 3 jours, puis doit être récupérée dans les 10 jours, faute de quoi elle expire. Bybit plafonne le programme avec une enveloppe mensuelle de 500 000 USDT, distribuée selon le principe du premier arrivé, premier servi. Ces conditions s'appliquent aux comptes ouverts sur le site mondial à partir du 10 octobre 2026.",
+      "Le programme de parrainage de Bybit récompense le parrain et le filleul avec les mêmes montants : c'est pourquoi Bybit l'annonce avec la formule “up to 500 USDT combined”, soit jusqu'à 500 USDT à eux deux. En tant que filleul, vous débloquez votre part en trois étapes liées à votre propre trading : un premier trade d'au moins 50 $ dans les 14 jours suivant l'inscription, puis 500 $ et 10 000 $ de volume cumulé dans les 30 jours qui suivent. Le volume réalisé sur le spot, les dérivés et les options compte ; les trades sur des paires sans frais, non. Pour chaque récompense, vous choisissez entre un TradFi Derivatives Position Airdrop, un Crypto Derivatives Position Airdrop et un Spot Fee Saver ; les options proposées dépendent de votre région.",
+      "Chaque récompense passe par un examen des risques de 3 jours, puis doit être récupérée dans les 10 jours, faute de quoi elle expire. Bybit précise que les récompenses sont limitées et les attribue selon le principe du premier arrivé, premier servi, sans indiquer de montant total. Les tâches et les récompenses peuvent aussi varier d'un utilisateur à l'autre : c'est ce qu'affiche votre propre compte après l'inscription qui fait foi.",
       "C'est votre pays de résidence qui détermine si le code sert à quelque chose. Les conditions du programme de parrainage de Bybit précisent qu'il n'existe pas de programme de parrainage en Allemagne, au Royaume-Uni, en France, en Belgique et à Hong Kong, et que le programme n'est pas ouvert aux résidents de l'Espace économique européen (EEE) parrainés au sein de l'EEE. Les résidents de l'EEE utilisent Bybit EU (bybit.eu), une plateforme distincte exploitée par Bybit EU GmbH à Vienne, avec sa propre offre de parrainage, plus modeste.",
     ],
   },
@@ -87,17 +87,17 @@ export const bybit: ExchangeText = {
   referralCovers: ["Spot", "Dérivés", "Options"],
   bonusHeadline: "Jusqu'à 250 USDT de récompenses de parrainage",
   benefits: [
-    "Jusqu'à 250 USDT pour le filleul : 50 USDT après un premier trade d'au moins 50 $ dans les 14 jours, puis 100 USDT à chacun des paliers de 500 $ et de 10 000 $ de volume",
+    "Jusqu'à 250 USDT pour le filleul, versés en Position Airdrops ou en Spot Fee Savers : 50 USDT après un premier trade d'au moins 50 $ dans les 14 jours, puis 100 USDT à chacun des paliers de 500 $ et de 10 000 $ de volume",
     "100 USDT de Welcome Gifts dans le Rewards Hub pour la vérification d'identité, un dépôt de 10 $ et un trade de 10 $",
     "Un seul code de parrainage pour tout le compte : les volumes en spot, en dérivés et en options comptent tous",
     "25 % de réduction sur les frais spot et 10 % sur les frais des futures si vous payez les frais en MNT",
   ],
   benefitNote:
-    "Les récompenses de parrainage concernent les comptes ouverts sur le site mondial de Bybit à partir du 10 octobre 2026. Elles passent par un examen des risques de 3 jours, doivent être récupérées dans les 10 jours et proviennent d'une enveloppe mensuelle de 500 000 USDT (premier arrivé, premier servi). Bybit ne propose aucun programme de parrainage en Allemagne, au Royaume-Uni, en France, en Belgique et à Hong Kong, et ne l'ouvre pas aux résidents de l'EEE parrainés au sein de l'EEE. Les Welcome Gifts exigent la vérification d'identité de niveau 1, varient selon l'utilisateur et la région, expirent et ne peuvent pas être retirés.",
+    "Les récompenses de parrainage concernent les comptes du site mondial de Bybit et sont versées sous forme de Position Airdrops ou de Spot Fee Savers. Elles passent par un examen des risques de 3 jours, doivent être récupérées dans les 10 jours et sont limitées (premier arrivé, premier servi). Les tâches et les récompenses peuvent varier d'un utilisateur à l'autre. Bybit ne propose aucun programme de parrainage en Allemagne, au Royaume-Uni, en France, en Belgique et à Hong Kong, et ne l'ouvre pas aux résidents de l'EEE parrainés au sein de l'EEE. Les Welcome Gifts exigent la vérification d'identité de niveau 1, varient selon l'utilisateur et la région, expirent et ne peuvent pas être retirés.",
   headquarters: "Dubaï, Émirats arabes unis",
   regulation: "Agrément MiCAR via Bybit EU GmbH, Vienne (supervisée par la FMA autrichienne), pour l'EEE hors Malte",
   users: "Plus de 90 millions d'utilisateurs (selon Bybit)",
-  assets: "390 cryptomonnaies, 509 paires spot (Bybit API)",
+  assets: "377 cryptomonnaies, 489 paires spot (Bybit API)",
   maxLeverage: "Jusqu'à 150x (contrat perpétuel BTCUSDT)",
   feeNote:
     "Les taux baissent avec le niveau VIP (le niveau Supreme VIP paie 0 % maker sur les dérivés) et peuvent varier selon la région ; la page “My Fee Rate” de votre compte fait foi.",
@@ -110,21 +110,21 @@ export const bybit: ExchangeText = {
     "Bots de trading",
     "Compte de trading unifié",
   ],
-  tagline: "Moteur de trading rapide, pensé d'abord pour les dérivés",
+  tagline: "Dérivés, spot et options dans un seul compte unifié",
   quickAnswer:
     "Le code de parrainage Bybit est VN3KGLE. Saisissez-le dans le champ “Referral Code (Optional)” lors de l'inscription : le bouton de cette page le renseigne à votre place. Il doit y figurer dès l'inscription, car Bybit ne permet pas d'ajouter ni de modifier un code de parrainage par la suite. Les filleuls peuvent gagner jusqu'à 250 USDT en trois étapes de trading, à commencer par 50 USDT pour un premier trade de 50 $ dans les 14 jours.",
   about: [
-    "Bybit a vu le jour en 2018 comme plateforme de produits dérivés et a transféré son siège à Dubaï en 2023. Elle revendique aujourd'hui plus de 90 millions d'utilisateurs dans plus de 181 pays et se présente comme la deuxième plateforme mondiale par volume de trading. Elle reste taillée pour les traders actifs : saisie rapide des ordres, compte de trading unifié et application mobile soignée.",
+    "Bybit a vu le jour en 2018 comme plateforme de produits dérivés et a transféré son siège à Dubaï en 2023. Elle revendique aujourd'hui plus de 90 millions d'utilisateurs dans plus de 181 pays et se présente comme la deuxième plateforme mondiale par volume de trading. Le spot, les dérivés et les options se tradent depuis un seul compte de trading unifié, sur le web comme dans l'application mobile.",
     "Outre les contrats perpétuels en USDT et en USDC, Bybit propose des contrats inverses, des options, du spot, du copy trading et des bots de trading. Au niveau standard, vous payez 0,02 % maker et 0,055 % taker sur les contrats perpétuels et les futures (contrats à terme), et 0,1 % sur le spot. L'effet de levier monte jusqu'à 150x sur le contrat perpétuel BTCUSDT dans le palier de risque le plus bas, puis diminue à mesure que la position grossit. Les clients européens dépendent de Bybit EU GmbH, à Vienne : supervisée par la FMA autrichienne au titre de MiCAR, cette entité couvre l'Espace économique européen (EEE) à l'exception de Malte.",
     "Le 21 février 2025, des pirates ont dérobé environ 1,46 milliard de dollars dans l'un des portefeuilles froids Ethereum de Bybit, soit le plus gros piratage de l'histoire de la crypto. Bybit a maintenu les retraits ouverts, a remplacé l'ETH manquant grâce à des prêts relais, à des dépôts importants et à des achats de gré à gré (OTC), et un audit de preuve de réserves mené par Hacken le 24 février a montré que le trou était comblé en 72 heures. Selon Bybit, les actifs des clients sont restés couverts à 1:1 tout au long de l'épisode.",
   ],
   highlights: [
-    { title: "L'ADN des dérivés", text: "Pensée pour les traders de futures dès le premier jour, avec un moteur d'appariement rapide." },
+    { title: "L'ADN des dérivés", text: "Lancée en 2018 comme plateforme de produits dérivés, avec aujourd'hui des contrats perpétuels, des contrats inverses et des options." },
     { title: "Jusqu'à 250 USDT", text: "Des récompenses de parrainage en trois étapes, liées à votre propre volume de trading." },
     { title: "Trou comblé en 72 heures", text: "Après le piratage de 2025, Bybit a maintenu les retraits ouverts et reconstitué ses réserves." },
   ],
   pros: [
-    "Moteur rapide et stable, application mobile de premier plan",
+    "Un seul compte de trading unifié pour le spot, les dérivés et les options",
     "Large choix de contrats perpétuels, de contrats inverses et d'options",
     "Récompenses de parrainage claires, jusqu'à 250 USDT pour le filleul",
     "Preuve de réserves avec auto-vérification par arbre de Merkle",
@@ -135,11 +135,11 @@ export const bybit: ExchangeText = {
     "Pas de programme de parrainage pour les résidents de l'EEE ni pour l'Allemagne, le Royaume-Uni, la France, la Belgique et Hong Kong",
     "Indisponible aux États-Unis, au Canada, à Singapour, à Hong Kong et en Chine continentale",
   ],
-  bestFor: ["Traders actifs de contrats perpétuels", "Traders qui privilégient le mobile", "Utilisateurs qui veulent du copy trading sur les dérivés"],
+  bestFor: ["Traders actifs de contrats perpétuels", "Traders qui veulent le spot, les futures et les options dans un seul compte", "Utilisateurs qui veulent du copy trading sur les dérivés"],
   signupTip:
     "Vérifiez le champ “Referral Code (Optional)” avant d'appuyer sur “Sign Up Now” : il est impossible de le corriger après coup. Faites ensuite votre premier trade d'au moins 50 $ dans les 14 jours pour débloquer les 50 premiers USDT.",
   safety:
-    "Bybit conserve les actifs des clients dans des portefeuilles froids multisignatures et publie une preuve de réserves qui, selon elle, montre une couverture à 1:1. Lors de notre vérification, le dernier instantané datait du 27 octobre 2026, et vous pouvez contrôler votre propre solde grâce à une vérification par arbre de Merkle et à un outil open source. Pour protéger votre compte, Bybit propose Google Authenticator et un code anti-phishing. Le piratage de février 2025 montre que même les grandes plateformes ne sont pas à l'abri d'une intrusion : ne laissez sur la plateforme que le capital destiné au trading.",
+    "Bybit conserve les actifs des clients dans des portefeuilles froids multisignatures et publie une preuve de réserves qui, selon elle, montre une couverture à 1:1. Lors de notre vérification, le dernier instantané datait du 16 décembre 2026, et vous pouvez contrôler votre propre solde grâce à une vérification par arbre de Merkle et à un outil open source. Pour protéger votre compte, Bybit propose Google Authenticator et un code anti-phishing. Le piratage de février 2025 montre que même les grandes plateformes ne sont pas à l'abri d'une intrusion : ne laissez sur la plateforme que le capital destiné au trading.",
   restricted:
     "Bybit classe parmi les pays et régions à service restreint : les États-Unis, la Chine continentale, Hong Kong, Singapour, le Canada, la Corée du Nord, Cuba, l'Iran, l'Ouzbékistan, le Soudan, la Syrie, ainsi que la Crimée, Sébastopol et les parties des régions de Donetsk, Louhansk, Kherson et Zaporijia non contrôlées par le gouvernement. Au Royaume-Uni, Bybit n'accepte aucune nouvelle inscription et, depuis le 21 octobre 2026, les comptes du Royaume-Uni sont limités aux retraits.",
   faqs: [
@@ -176,12 +176,12 @@ export const bybit: ExchangeText = {
     {
       topic: "signup",
       q: "Quels sont les niveaux KYC et les limites de retrait sur Bybit ?",
-      a: "La vérification Standard (pièce d'identité et évaluation d'identité) permet de retirer jusqu'à 1 million d'USDT par jour. La vérification Advanced, qui ajoute un justificatif de domicile, relève la limite à 2 millions d'USDT par jour. Un niveau Pro avec vigilance renforcée existe pour des limites plus élevées.",
+      a: "La vérification Standard (pièce d'identité et évaluation d'identité) permet de retirer jusqu'à 1 million d'USDT par jour. La vérification Advanced, qui ajoute un justificatif de domicile, relève la limite à 2 millions d'USDT par jour. Il existe aussi un niveau Pro avec vigilance renforcée ; pour les utilisateurs standard, le tableau de Bybit y indique la même limite de 2 millions d'USDT.",
     },
     {
       topic: "bonus",
       q: "Combien rapporte le bonus de parrainage Bybit aux nouveaux utilisateurs ?",
-      a: "Jusqu'à 250 USDT pour le filleul : 50 USDT pour un premier trade d'au moins 50 $ dans les 14 jours suivant l'inscription, 100 USDT pour 500 $ de volume cumulé dans les 30 jours suivant ce trade et 100 USDT pour 10 000 $ sur la même période. Le parrain reçoit les mêmes montants, c'est pourquoi Bybit annonce jusqu'à 500 USDT au total.",
+      a: "Jusqu'à 250 USDT pour le filleul : 50 USDT pour un premier trade d'au moins 50 $ dans les 14 jours suivant l'inscription, 100 USDT pour 500 $ de volume cumulé dans les 30 jours suivant ce trade et 100 USDT pour 10 000 $ sur la même période. Bybit les verse sous forme de Position Airdrops ou de Spot Fee Savers. Le parrain reçoit les mêmes montants, c'est pourquoi Bybit annonce jusqu'à 500 USDT au total.",
     },
     {
       topic: "bonus",
@@ -191,7 +191,7 @@ export const bybit: ExchangeText = {
     {
       topic: "bonus",
       q: "Faut-il récupérer soi-même les récompenses de parrainage Bybit ?",
-      a: "Oui. Chaque récompense passe d'abord par un examen des risques de 3 jours, puis doit être récupérée dans les 10 jours, sinon elle expire. Les récompenses proviennent d'une enveloppe mensuelle de 500 000 USDT et sont versées selon le principe du premier arrivé, premier servi.",
+      a: "Oui. Chaque récompense passe d'abord par un examen des risques de 3 jours, puis doit être récupérée dans les 10 jours, sinon elle expire. Bybit précise aussi que les récompenses sont limitées et les verse selon le principe du premier arrivé, premier servi.",
     },
     {
       topic: "bonus",

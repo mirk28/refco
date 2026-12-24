@@ -2,22 +2,26 @@ import type { AlternativesText } from "../../../types";
 
 export const kucoin: AlternativesText = {
   role: "Bots de trading gratuitos",
-  pick: "KuCoin ofrece bots de trading gratuitos y más de 1,000 tokens listados",
+  pick: "KuCoin ofrece bots de trading gratuitos, pero el derecho de la UE prohíbe las transacciones con el exchange",
   pitch:
-    "KuCoin lista más de 1,000 tokens y hace fácil el trading automatizado: sus bots de trading no cuestan nada más allá de la comisión de trading. Los futuros cuestan 0.02% maker / 0.06% taker con un apalancamiento de hasta 125x, y la relación de referido dura 365 días.",
+    "KuCoin lista más de 1,000 tokens y hace fácil el trading automatizado: sus bots de trading no cuestan nada más allá de la comisión de trading. Los futuros cuestan 0.02% maker / 0.06% taker con un apalancamiento de hasta 125x en el perpetuo BTCUSDT, y la relación de referido dura 365 días. Los residentes de la UE no pueden usarlo: desde el 18 de diciembre de 2026 el derecho de la UE prohíbe las transacciones con KuCoin Global.",
   chooseIf: [
     "Quieres automatizar tu trading – usar los bots de KuCoin es gratis",
     "Buscas altcoins: más de 1,000 tokens listados y 1,300+ pares de trading",
     "Puede que se te haya pasado el código de referido – el Centro de ayuda de KuCoin tiene una solicitud “Link Referrer”",
   ],
   thinkTwiceIf: [
-    "Vives en Estados Unidos, Singapur, Hong Kong, Francia, los Países Bajos o las provincias canadienses de Ontario y Columbia Británica",
+    "Vives en la UE, donde las transacciones con KuCoin Global están prohibidas desde el 18 de diciembre de 2026, o en Estados Unidos, Singapur, Hong Kong o las provincias canadienses de Ontario y Columbia Británica",
     "Operas con tokens pequeños – las comisiones spot suben al 0.20% y al 0.30% para los tokens de clase B y de clase C",
     "Quieres opciones – KuCoin cerró su trading de opciones el 15 de enero de 2026",
   ],
   intro:
-    "KuCoin es conocido por listar altcoins pronto y por sus bots de trading gratuitos. La gente busca una alternativa a KuCoin sobre todo porque cerró las cuentas de los usuarios de EE. UU. en enero de 2025, porque Francia, los Países Bajos, Singapur y partes de Canadá están restringidos o porque quiere un mercado de futuros más grande que el de KuCoin. Esta página compara las seis alternativas más cercanas con KuCoin, con cifras de los sitios de los propios exchanges.",
+    "KuCoin destaca por sus bots de trading gratuitos y una larga lista de altcoins. La gente busca una alternativa a KuCoin sobre todo porque el derecho de la UE prohíbe las transacciones con KuCoin Global desde el 18 de diciembre de 2026, porque el exchange cerró las cuentas de los usuarios de EE. UU. en enero de 2025, porque Singapur, Hong Kong y partes de Canadá están restringidos o porque quiere un mercado de futuros más grande que el de KuCoin. Esta página compara las seis alternativas más cercanas con KuCoin, con cifras de los sitios de los propios exchanges.",
   reasons: [
+    {
+      title: "La UE ha prohibido las transacciones con KuCoin",
+      text: "El Reglamento (UE) 2026/2846 del Consejo incluyó a KuCoin (Peken Global Limited) en la lista de la UE de las sanciones contra Rusia con efecto desde el 18 de diciembre de 2026. Según KuCoin, los usuarios de la UE ya no pueden realizar transacciones con KuCoin Global, incluidos los depósitos y los retiros; las transacciones necesarias para poner fin a la relación están permitidas hasta el 7 de enero de 2027. KuCoin rechaza la acusación y recurrirá la decisión.",
+    },
     {
       title: "KuCoin salió de Estados Unidos",
       text: "El 27 de enero de 2025 KuCoin anunció una resolución con el Departamento de Justicia de EE. UU.; ya había cerrado las cuentas de los usuarios de EE. UU. con efecto a partir del 23 de enero de 2025. Estados Unidos, incluidos sus territorios, es una ubicación restringida en los Términos de uso de KuCoin.",
@@ -46,7 +50,7 @@ export const kucoin: AlternativesText = {
   stayIf: [
     "Usas los bots de trading gratuitos de KuCoin y hacen lo que necesitas",
     "Tienes KCS – pagar las comisiones en KCS da un 20% de descuento en las comisiones spot y de margen",
-    "Estás en el EEE y conforme con KuCoin EU, que tiene una licencia MiCAR en Austria",
+    "Vives fuera de la UE, en un país que KuCoin no restringe – según KuCoin, para ti no cambia nada",
   ],
   faqs: [
     {
@@ -59,10 +63,14 @@ export const kucoin: AlternativesText = {
     },
     {
       q: "¿KuCoin EU es lo mismo que KuCoin?",
-      a: "No. KuCoin EU Exchange GmbH, en Viena, atiende a los residentes del EEE excepto Malta con una licencia MiCAR y está supervisada por la Autoridad del Mercado Financiero de Austria. Su centro de ayuda tiene secciones para spot, conversión, margen, Simple Earn, KuCard y depósitos SEPA, pero ninguna para futuros.",
+      a: "No. KuCoin EU Exchange GmbH, en Viena, es una empresa independiente con licencia MiCAR y su propio sitio, kucoin.eu. Desde el 4 de febrero de 2026 no ofrece trading ni admite clientes nuevos, y la Autoridad del Mercado Financiero de Austria le ha prohibido continuar su actividad. Los activos todavía se pueden retirar. La prohibición de transacciones de la UE se dirige a KuCoin Global, no a KuCoin EU.",
+    },
+    {
+      q: "¿A qué países afecta la prohibición de la UE sobre KuCoin?",
+      a: "A todos los Estados miembros de la UE. La prohibición se aplica desde el 18 de diciembre de 2026 y alcanza también a los ciudadanos y las empresas de la UE en otros lugares. Según KuCoin, nada cambia para los usuarios de fuera de la UE, pero Singapur, Hong Kong, Estados Unidos y algunos otros países siguen restringidos según sus Términos de uso.",
     },
   ],
-  reserves: "BTC 112%, ETH 115%, USDT 110%, USDC 127% (datos del 31 de octubre de 2026)",
+  reserves: "BTC 118%, ETH 117%, USDT 108%, USDC 136% (datos del 30 de noviembre de 2026)",
   fund: "",
   featureNotes: {
     copyTrading: "Copy trading de futuros en perpetuos USDT",
@@ -75,20 +83,21 @@ export const kucoin: AlternativesText = {
     earn: "KuCoin Earn, incluidos el ahorro flexible y la inversión dual",
     launchpad: "Ventas de tokens de Spotlight y GemPool",
     web3Wallet: "KuCoin Web3 Wallet, multicadena y de autocustodia",
-    card: "KuCard: Visa para residentes del EEE excepto Malta, Mastercard en Australia",
+    card: "KuCard: Mastercard en Australia; la tarjeta Visa para el EEE pertenece a KuCoin EU, cuyo trading está suspendido",
   },
   countryNotes: {
     ca: "Ontario y Columbia Británica están restringidas",
-    de: "KuCoin EU",
-    fr: "restricción en el sitio global; KuCoin EU cubre el EEE excepto Malta sin nombrar a Francia",
-    nl: "restricción en el sitio global; KuCoin EU cubre el EEE excepto Malta sin nombrar a los Países Bajos",
-    es: "KuCoin EU",
-    it: "KuCoin EU",
+    de: "transacciones prohibidas por la UE desde el 18 de diciembre de 2026",
+    fr: "transacciones prohibidas por la UE desde el 18 de diciembre de 2026",
+    nl: "transacciones prohibidas por la UE desde el 18 de diciembre de 2026",
+    es: "transacciones prohibidas por la UE desde el 18 de diciembre de 2026",
+    it: "transacciones prohibidas por la UE desde el 18 de diciembre de 2026",
     au: "KuCoin AU",
+    ae: "multa del regulador de Dubái a KuCoin en junio de 2026 por operar sin licencia",
   },
   regional:
-    "KuCoin EU Exchange GmbH, en Viena (kucoin.com/en-eu), atiende a los residentes del EEE excepto Malta con una licencia MiCAR y está supervisada por la FMA austriaca. KuCoin AU (Axis One Markets Pty Ltd, registrada ante AUSTRAC) presta servicio en Australia, KuCoin Thailand funciona en kucoin.th y los residentes de Brasil están sujetos a términos separados de KuCoin Brasil.",
-  mica: "KuCoin EU Exchange GmbH, Viena, supervisada por la FMA austriaca",
+    "KuCoin EU Exchange GmbH, en Viena (kucoin.eu), tiene una licencia MiCAR, pero no ofrece trading desde el 4 de febrero de 2026, y la FMA austriaca le ha prohibido continuar su actividad. KuCoin AU (Axis One Markets Pty Ltd, registrada ante AUSTRAC) presta servicio en Australia, KuCoin Thailand funciona en kucoin.th y los residentes de Brasil están sujetos a términos separados de KuCoin Brasil.",
+  mica: "KuCoin EU Exchange GmbH, Viena – con licencia, pero la FMA austriaca le ha prohibido ejercer su actividad (diciembre de 2026)",
   sourceLabels: [
     "KuCoin: Copy trading de futuros",
     "KuCoin: Bots de trading (trading con estrategias)",
@@ -101,6 +110,7 @@ export const kucoin: AlternativesText = {
     "KuCoin: Web3 Wallet",
     "KuCoin: KuCard",
     "KuCoin EU: Términos generales",
+    "VARA: Aviso de las multas a Peken Global Limited (KuCoin)",
     "KuCoin AU",
   ],
 };

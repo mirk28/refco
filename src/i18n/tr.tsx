@@ -80,7 +80,7 @@ export const tr: Dictionary = {
     homeLabel: `${site.name} – ${site.domain} ana sayfası`,
     language: "Dil",
     footerAbout:
-      "En büyük kripto para borsaları için doğrulanmış referans kodları – Spot ve vadeli işlemlerde hoş geldin bonusları ve komisyon iadeleri. Resmi kaynaklardan net bilgiler.",
+      "Binance, OKX, Bybit, Bitget, Gate, KuCoin ve MEXC için doğrulanmış referans kodları – Spot ve vadeli işlemlerde hoş geldin bonusları ve komisyon iadeleri. Resmi kaynaklardan net bilgiler.",
     referralCodes: "Referans kodları",
     referralCodeOf: (name) => `${name} referans kodu`,
     alternatives: "Alternatifler",
@@ -185,8 +185,8 @@ export const tr: Dictionary = {
     ),
     lead: (
       <>
-        Dünyanın en büyük kripto para borsalarında hoş geldin bonuslarından ve komisyon iadelerinden yararlan – Spot <em>ve</em> vadeli işlemler için tek
-        referans. Üstelik seçim yapman için gereken bilgiler de burada: komisyonlar, kaldıraç, lisanslar ve dürüst artılar ile eksiler.
+        Binance, OKX, Bybit, Bitget, Gate, KuCoin ve MEXC&apos;de hoş geldin bonuslarından ve komisyon iadelerinden yararlan – Spot <em>ve</em> vadeli
+        işlemler için tek referans. Üstelik seçim yapman için gereken bilgiler de burada: komisyonlar, kaldıraç, lisanslar ve dürüst artılar ile eksiler.
       </>
     ),
     browse: "Referans kodlarına göz at",
@@ -195,7 +195,7 @@ export const tr: Dictionary = {
     featured: "Öne çıkan borsalar",
     ticketName: (name) => `${name} referans kodu`,
     ticketTag: "SPOT + VADELİ",
-    stats: ["Önde gelen Spot ve vadeli işlem borsası", "Toplam açık pozisyon", "Kapsanan türev piyasası", "En düşük maker komisyonu (MEXC)"],
+    stats: ["Spot ve vadeli işlem borsası", "Toplam açık pozisyon", "Kapsanan türev piyasası", "En düşük maker komisyonu (MEXC)"],
     marketData: (date) => `Piyasa verileri: CoinMarketCap türev sıralaması, ${date} tarihli anlık görüntü.`,
 
     benefitsEyebrow: "Avantajların",
@@ -259,11 +259,11 @@ export const tr: Dictionary = {
     picks: [
       { label: "En büyük türev piyasası", slug: "binance", why: "CoinMarketCap türev sıralamasında açık pozisyona göre 1. sırada." },
       { label: "Düşük vadeli işlem komisyonu ve opsiyonlar", slug: "okx", why: "Vadeli işlemlerde %0,02 / %0,05, opsiyonlarda %0,03 ve aylık rezerv kanıtı." },
-      { label: "Mobilde aktif vadeli işlem", slug: "bybit", why: "Hızlı eşleştirme motoru ve en iyi trading uygulamalarından biri." },
-      { label: "Kopya işlem", slug: "bitget", why: "Deneyimli vadeli işlem trader'larını otomatik olarak kopyala." },
-      { label: "En fazla altcoin", slug: "gate", why: "5.400+ varlık ve niş token vadeli işlemleri." },
-      { label: "Trading botları", slug: "kucoin", why: "Spot ve vadeli işlemler için ücretsiz trading botları." },
-      { label: "En düşük komisyon", slug: "mexc", why: "Spot piyasada ve çoğu vadeli kontratta %0 maker komisyonu." },
+      { label: "Perpetual, ters kontrat ve opsiyon", slug: "bybit", why: "Üç kontrat türü ve Spot, tek bir birleşik işlem hesabında." },
+      { label: "Kopya işlem", slug: "bitget", why: "Deneyimli vadeli işlem trader'larını otomatik olarak kopyala – AB'de yaşayanlara açık değil." },
+      { label: "Geniş altcoin yelpazesi", slug: "gate", why: "Gate'in kendi verisine göre 5.500+ listelenen varlık, ayrıca altcoin vadeli işlemleri." },
+      { label: "Trading botları", slug: "kucoin", why: "Spot ve vadeli işlemler için ücretsiz trading botları – AB'de kullanılamıyor." },
+      { label: "En düşük standart komisyon", slug: "mexc", why: "Spot piyasada ve çoğu vadeli kontratta %0 maker – yedi borsanın en düşük oranları." },
     ],
 
     howEyebrow: "Nasıl çalışır?",
@@ -300,7 +300,7 @@ export const tr: Dictionary = {
       },
       {
         q: "Referans kodu kullanmanın avantajları nelerdir?",
-        a: "Referansla kaydolan yeni kullanıcılar borsanın hoş geldin kampanyasından yararlanır – örneğin Bybit'te 250 USDT'ye kadar referans ödülü ya da MEXC'de 10.000 USDT'ye kadar yeni kullanıcı ödülü. Davet eden komisyonunu paylaşıyorsa işlem ücretlerinin bir kısmı da geri gelir; Gate'te bir yıl boyunca %10 gibi. Bunun için ekstra hiçbir ücret ödemezsin.",
+        a: "Referansla kaydolan yeni kullanıcılar borsanın hoş geldin kampanyasından yararlanır – örneğin Bybit'te 250 USDT'ye kadar referans ödülü ya da MEXC'de 10.000 USDT'ye kadar yeni kullanıcı ödülü. Davet eden komisyonunu paylaşıyorsa işlem ücretlerinin bir kısmı da geri gelir; Gate'te bir yıl boyunca olduğu gibi. Bunun için ekstra hiçbir ücret ödemezsin.",
       },
       {
         q: "Tek referans kodu hem Spot hem vadeli işlemlerde geçerli mi?",
@@ -316,15 +316,15 @@ export const tr: Dictionary = {
       },
       {
         q: "Hangi kripto borsasının vadeli işlem komisyonu en düşük?",
-        a: `Son incelememizde (${reviewed}) en düşük standart vadeli işlem komisyonları MEXC'deydi: BTCUSDT'de %0 maker ve %0,02 taker. Binance, OKX ve Gate standart seviyede %0,02 maker / %0,05 taker, Bybit %0,02 / %0,055, Bitget ve KuCoin ise %0,02 / %0,06 komisyon alıyor.`,
+        a: `Son incelememizde (${reviewed}) en düşük standart vadeli işlem komisyonları MEXC'deydi: ETHUSDT'de %0 maker ve %0,02 taker; BTCUSDT'de oran bölgeye göre değişiyor. Binance, OKX ve Gate standart seviyede %0,02 maker / %0,05 taker, Bybit %0,02 / %0,055, Bitget ve KuCoin ise %0,02 / %0,06 komisyon alıyor.`,
       },
       {
         q: "Kripto türev işlemleri için en iyi borsa hangisi?",
-        a: "Ne tür işlem yaptığına bağlı. Binance açık pozisyona göre en büyük türev piyasasına sahiptir, OKX düşük vadeli işlem komisyonlarını opsiyonlarla birleştirir, Bybit hızlı sürekli vadeli (perpetual) işlemler için tasarlanmıştır; Bitget kopya işlemde, Gate altcoin vadeli işlemlerinde, KuCoin botlarda, MEXC ise en düşük komisyonlarda öne çıkar.",
+        a: "Ne tür işlem yaptığına bağlı. Binance açık pozisyona göre en büyük türev piyasasına sahiptir, OKX düşük vadeli işlem komisyonlarını opsiyonlarla birleştirir, Bybit sürekli vadeli (perpetual) kontratları, ters (inverse) kontratları ve opsiyonları tek bir birleşik hesapta toplar. Bitget kopya işlem üzerine kuruludur, Gate birçok altcoinde vadeli işlem sunar, KuCoin'in ücretsiz trading botları vardır, MEXC ise yedi borsa arasında en düşük standart komisyonları alır.",
       },
       {
         q: "Bu borsalar ABD'de kullanılabilir mi?",
-        a: "Çoğunlukla hayır. Binance, Bybit, Bitget, Gate, KuCoin ve MEXC, ABD'yi kısıtlı veya yasaklı ülkeler arasında sayıyor; OKX ise ABD'deki bazı yargı bölgelerini kısıtlıyor. Birleşik Krallık, Kanada ve AB'de de erişim borsadan borsaya değişiyor – her borsa sayfasında, borsanın kendi kullanım koşullarına göre kısıtlı ülkeler listelenir.",
+        a: "Çoğunlukla hayır. Binance, Bybit, Bitget, Gate, KuCoin ve MEXC, ABD'yi kısıtlı veya yasaklı ülkeler arasında sayıyor; OKX ise ABD'deki bazı yargı bölgelerini kısıtlıyor. Birleşik Krallık ve Kanada'da da erişim borsadan borsaya değişiyor. AB'de ise Bitget orada yaşayanları kabul etmiyor; KuCoin ile işlem yapılmasını da AB hukuku 18 Aralık 2026'dan bu yana yasaklıyor. Her borsa sayfasında, borsanın kendi kullanım koşullarına göre kısıtlı ülkeler listelenir.",
       },
       {
         q: "Bu bilgiler ne sıklıkla güncelleniyor?",

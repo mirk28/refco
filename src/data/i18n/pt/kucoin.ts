@@ -16,7 +16,7 @@ export const kucoin: ExchangeText = {
     guide: [
       "O programa de indicação da KuCoin paga a quem indica uma comissão sobre as taxas de negociação dos convidados e permite que o indicador devolva parte dela ao usuário convidado em forma de cashback. A KuCoin não fixa um percentual de cashback – vale a taxa que o indicador configurou, limitada à taxa de comissão dele próprio.",
       "A indicação abrange as operações Spot (que, na KuCoin, incluem o mercado à vista, a margem e os robôs de trading), ETFs e operações de Futuros. Ordens enviadas pela API não contam. O vínculo dura 365 dias após o cadastro e termina antes se você atingir o VIP 3. As comissões são liquidadas diariamente na moeda em que a taxa foi paga.",
-      "A KuCoin informa que o programa de indicação não está disponível para residentes da Bélgica, da França, da Holanda e de outros países ou regiões onde seus serviços são restritos.",
+      "A KuCoin informa que o programa de indicação não está disponível para residentes da Bélgica, da França, da Holanda e de outros países ou regiões onde seus serviços são restritos. Além disso, desde 18 de dezembro de 2026 a legislação da UE proíbe qualquer transação com a KuCoin Global.",
     ],
   },
   signup: {
@@ -32,7 +32,7 @@ export const kucoin: ExchangeText = {
       },
       {
         title: "Aceite os Termos de Uso",
-        text: "Marque a caixa dos Termos de Uso e da Política de Privacidade e selecione “Create Account and Claim Reward”.",
+        text: "Marque a caixa dos Termos de Uso e da Política de Privacidade e selecione “Unlock Your Bonus Now”.",
       },
       {
         title: "Digite o código de verificação",
@@ -71,7 +71,11 @@ export const kucoin: ExchangeText = {
     "KuCoin: Termos de Uso (locais restritos, idade mínima)",
     "KuCoin: Sobre nós",
     "KuCoin: Prova de reservas",
+    "EUR-Lex: Regulamento (UE) 2026/2846 do Conselho (proibição de transações)",
+    "KuCoin: Comunicado sobre a proibição de transações da UE",
     "KuCoin EU: Licença MiCAR da KuCoin EU Exchange GmbH",
+    "KuCoin EU: Comunicado sobre os serviços suspensos",
+    "FMA: Decisão que proíbe as atividades da KuCoin EU Exchange GmbH",
     "KuCoin: Comunicado sobre o acordo com o Departamento de Justiça dos EUA",
     "KuCoin: Carta do CEO sobre o incidente de segurança de 2020",
   ],
@@ -87,34 +91,35 @@ export const kucoin: ExchangeText = {
   benefitNote:
     "Os 10.650 USDT são o número de destaque da própria KuCoin e um valor máximo: o Rewards Hub distribui esse total em pacotes de cupons, fundos de teste, vouchers de taxa e pequenas recompensas em dinheiro pelo cadastro, pela verificação de identidade, pelo primeiro depósito, pela primeira operação e por tarefas por tempo limitado. As tarefas por tempo limitado precisam ser concluídas em até 7 dias após o cadastro, e as recompensas valem por 30 dias. Pares de stablecoins e operações com taxa zero não contam, e market makers e usuários institucionais ficam de fora. O FAQ do Rewards Hub da KuCoin ainda menciona um teto antigo de 3.200 USDT.",
   headquarters: "Não informada pela KuCoin (Termos de Uso regidos pelas leis das Ilhas Turcas e Caicos)",
-  regulation: "Licença MiCAR por meio da KuCoin EU Exchange GmbH, Viena (EEE, exceto Malta); registro na AUSTRAC na Austrália",
+  regulation: "Registro na AUSTRAC na Austrália; a KuCoin EU Exchange GmbH, em Viena, tem licença MiCAR, mas a FMA proibiu as atividades dela",
   users: "45M+ usuários (segundo a KuCoin)",
-  assets: "1.000+ tokens listados, 1.300+ pares de negociação",
-  maxLeverage: "Até 125x (na menor faixa de posição)",
+  assets: "1.000+ tokens listados, 1.300+ pares de negociação (segundo a KuCoin)",
+  maxLeverage: "Até 125x (perpétuo BTCUSDT, na menor faixa de posição)",
   feeNote:
     "A KuCoin divide os tokens em classes: a taxa Spot acima vale para tokens Classe A, enquanto os tokens Classe B e Classe C custam mais. A classe depende da moeda base do par.",
   products: ["Futuros com margem em USDT e em cripto", "Spot", "Margem", "Robôs de trading", "Copy trading", "Earn", "KuCoin Web3 Wallet"],
-  tagline: "Altcoins e robôs de trading para todo mundo",
+  tagline: "Altcoins e robôs de trading gratuitos",
   quickAnswer:
-    "O código de indicação da KuCoin é QBSS4BT7. Ele vai no campo “Referral Code (Optional)”, na primeira etapa do cadastro; o botão desta página abre a KuCoin com o código já preenchido e bloqueado. A indicação vale para Spot, margem, Futuros e robôs de trading por 365 dias, e a KuCoin anuncia um bônus de até 10.650 USDT para novos usuários. Se você esquecer o código, a Central de Ajuda da KuCoin tem a solicitação “Link Referrer”, mas as condições dela não são públicas.",
+    "O código de indicação da KuCoin é QBSS4BT7. Ele vai no campo “Referral Code (Optional)”, na primeira etapa do cadastro; o botão desta página abre a KuCoin com o código já preenchido e bloqueado. A indicação vale para Spot, margem, Futuros e robôs de trading por 365 dias, e a KuCoin anuncia um bônus de até 10.650 USDT para novos usuários. Se você esquecer o código, a Central de Ajuda da KuCoin tem a solicitação “Link Referrer”, mas as condições dela não são públicas. Quem mora na UE não pode usar a KuCoin: desde 18 de dezembro de 2026, a legislação da UE proíbe transações com a corretora.",
   about: [
-    "A KuCoin foi lançada no terceiro trimestre de 2017 e afirma atender hoje mais de 45 milhões de usuários em mais de 200 países e regiões, com mais de 1.000 tokens listados. A corretora conquistou seu público listando altcoins cedo e facilitando o trading automatizado: os robôs de trading não custam nada além das próprias taxas de negociação.",
-    "Entre os derivativos da KuCoin estão Futuros com margem em USDT e em cripto, com alavancagem máxima de 125x na menor faixa de posição – o limite cai para 100x na faixa seguinte e continua caindo à medida que a posição cresce. A exchange também oferece negociação com margem, copy trading, produtos Earn e uma carteira Web3, e o token KCS garante 20% de desconto nas taxas de Spot e de margem.",
-    "Em 27 de janeiro de 2025, a KuCoin anunciou um acordo com o Departamento de Justiça dos EUA; ela já havia encerrado as contas de usuários dos EUA a partir de 23 de janeiro de 2025. No EEE, o grupo atua por meio da KuCoin EU Exchange GmbH, em Viena, prestadora de serviços de criptoativos licenciada sob a MiCAR e supervisionada pela FMA da Áustria. Depois de um ataque hacker em 2020 que atingiu cerca de US$ 285 milhões, a KuCoin afirma que ela e seu fundo de seguro cobriram os cerca de US$ 45,55 milhões que não puderam ser recuperados e que nenhum usuário teve prejuízo.",
+    "A KuCoin foi lançada no terceiro trimestre de 2017 e afirma atender hoje mais de 45 milhões de usuários em mais de 200 países e regiões, com mais de 1.000 tokens listados. A própria KuCoin destaca que lista altcoins cedo. Os robôs de trading não custam nada além das próprias taxas de negociação.",
+    "Entre os derivativos da KuCoin estão Futuros com margem em USDT e em cripto, com alavancagem máxima de 125x no perpétuo BTCUSDT, na menor faixa de posição – o limite cai para 100x na faixa seguinte e continua caindo à medida que a posição cresce, e outros contratos começam mais baixo. A exchange também oferece negociação com margem, copy trading, produtos Earn e uma carteira Web3, e o token KCS garante 20% de desconto nas taxas de Spot e de margem.",
+    "Desde 18 de dezembro de 2026, a legislação da UE proíbe qualquer transação com a KuCoin Global (Peken Global Limited): o Conselho da UE incluiu a empresa em uma lista, no âmbito das sanções contra a Rússia. A KuCoin rejeita a acusação e diz que nada muda para usuários de fora da UE. A KuCoin EU Exchange GmbH, em Viena, uma empresa separada sob a mesma marca, tem licença MiCAR, mas não oferece negociação desde 4 de fevereiro de 2026, e a FMA da Áustria a proibiu de continuar as atividades. Nos Estados Unidos, a KuCoin encerrou todas as contas a partir de 23 de janeiro de 2025 e anunciou um acordo com o Departamento de Justiça em 27 de janeiro de 2025. Depois de um ataque hacker em 2020 que atingiu cerca de US$ 285 milhões, a KuCoin afirma que ela e seu fundo de seguro cobriram os cerca de US$ 45,55 milhões que não puderam ser recuperados e que nenhum usuário teve prejuízo.",
   ],
   highlights: [
     { title: "Robôs de trading gratuitos", text: "Os robôs em si não custam nada – só a taxa de negociação do robô." },
     { title: "Código travado", text: "O link de cadastro preenche o QBSS4BT7 e bloqueia o campo." },
-    { title: "Reservas acima de 100%", text: "BTC 112%, ETH 115%, USDT 110% em 31 de outubro de 2026." },
+    { title: "Reservas acima de 100%", text: "BTC 118%, ETH 117%, USDT 108% em 30 de novembro de 2026." },
   ],
   pros: [
-    "Trading automatizado fácil para iniciantes, com robôs gratuitos",
-    "Ampla seleção de altcoins, com mais de 1.000 tokens listados",
+    "Robôs de trading gratuitos – você só paga a taxa de negociação do robô",
+    "Mais de 1.000 tokens listados, pela contagem da própria KuCoin",
     "Taxas padrão baixas em Futuros: 0,02% maker / 0,06% taker",
     "Prova de reservas acima de 100% para BTC, ETH, USDT e USDC",
   ],
   cons: [
-    "Indisponível nos EUA, na França, na Holanda, em Singapura e em partes do Canadá",
+    "Não pode ser usada na UE: desde 18 de dezembro de 2026, a legislação da UE proíbe transações com a KuCoin Global",
+    "Também indisponível nos EUA, em Singapura, em Hong Kong e em partes do Canadá",
     "As taxas Spot sobem para 0,2% e 0,3% nos tokens Classe B e Classe C",
     "As condições para adicionar um indicador depois do cadastro não são publicadas",
     "Volume de Futuros menor que o das cinco maiores corretoras",
@@ -123,9 +128,9 @@ export const kucoin: ExchangeText = {
   signupTip:
     "Conclua a verificação de identidade logo após o cadastro – sem ela, novos usuários não conseguem usar a KuCoin – e comece as tarefas por tempo limitado do Rewards Hub em até 7 dias após se cadastrar.",
   safety:
-    "A KuCoin publica relatórios de prova de reservas com regularidade. Os dados de 31 de outubro de 2026 mostravam índices de reserva de 112% para BTC, 115% para ETH, 110% para USDT e 127% para USDC, com relatório de auditoria datado de 9 de novembro de 2026. Sobre o ataque hacker de 2020, a KuCoin afirma que nenhum usuário teve prejuízo. Robôs automatizam a execução, não a gestão de risco – defina sempre uma condição de parada e mantenha na corretora apenas o capital destinado ao trading.",
+    "A KuCoin publica relatórios de prova de reservas com regularidade. Os dados de 30 de novembro de 2026 mostravam índices de reserva de 118% para BTC, 117% para ETH, 108% para USDT e 136% para USDC, com relatório de auditoria datado de 9 de dezembro de 2026. Sobre o ataque hacker de 2020, a KuCoin afirma que nenhum usuário teve prejuízo. Robôs automatizam a execução, não a gestão de risco – defina sempre uma condição de parada e mantenha na corretora apenas o capital destinado ao trading.",
   restricted:
-    "Os Termos de Uso da KuCoin (atualizados em 29 de outubro de 2026) listam como locais restritos: os Estados Unidos, incluindo seus territórios, Singapura, a China continental e Hong Kong, a Malásia, o Cazaquistão, o Uzbequistão, a Rússia, Belarus, as províncias canadenses de Ontário e Colúmbia Britânica, a França, a Holanda e as regiões da Crimeia, Donetsk, Luhansk, Zaporizhzhia e Kherson. É proibido usar VPN para contornar a restrição.",
+    "Desde 18 de dezembro de 2026, a legislação da UE proíbe transações com a KuCoin Global, incluindo depósitos e saques. Os Termos de Uso da KuCoin (atualizados em 29 de outubro de 2026) listam como locais restritos: os Estados Unidos, incluindo seus territórios, Singapura, a China continental e Hong Kong, a Malásia, o Cazaquistão, o Uzbequistão, a Rússia, Belarus, as províncias canadenses de Ontário e Colúmbia Britânica, a França, a Holanda e as regiões da Crimeia, Donetsk, Luhansk, Zaporizhzhia e Kherson. É proibido usar VPN para contornar a restrição.",
   faqs: [
     {
       topic: "referral",
@@ -150,7 +155,7 @@ export const kucoin: ExchangeText = {
     {
       topic: "referral",
       q: "Em quais países o programa de indicação da KuCoin não está disponível?",
-      a: "A KuCoin informa que o programa não está disponível para residentes da Bélgica, da França, da Holanda e de outros países ou regiões onde seus serviços são restritos.",
+      a: "A KuCoin informa que o programa não está disponível para residentes da Bélgica, da França, da Holanda e de outros países ou regiões onde seus serviços são restritos. Além disso, desde 18 de dezembro de 2026 a legislação da UE proíbe qualquer transação com a KuCoin Global.",
     },
     {
       topic: "signup",
@@ -200,7 +205,7 @@ export const kucoin: ExchangeText = {
     {
       topic: "fees",
       q: "Qual é a alavancagem máxima na KuCoin?",
-      a: "125x para contas verificadas na menor faixa de posição. Na KuCoin, a alavancagem de Futuros é escalonada pelo tamanho da posição – a faixa seguinte é limitada a 100x.",
+      a: "125x, mas só para contas verificadas no perpétuo BTCUSDT, na menor faixa de posição; a faixa seguinte é limitada a 100x. O ETHUSDT começa em 100x, e todos os outros contratos, em 75x ou menos.",
     },
     {
       topic: "safety",
@@ -210,12 +215,17 @@ export const kucoin: ExchangeText = {
     {
       topic: "safety",
       q: "A KuCoin é regulamentada na Europa?",
-      a: "A KuCoin EU Exchange GmbH, em Viena, é uma prestadora de serviços de criptoativos licenciada sob a MiCAR e supervisionada pela Autoridade dos Mercados Financeiros da Áustria. Ela atende o EEE, exceto Malta.",
+      a: "Não de uma forma que você possa usar. A KuCoin EU Exchange GmbH, em Viena, tem licença nos termos do MiCAR, mas desde 4 de fevereiro de 2026 não oferece negociação nem aceita depósitos. Em 7 de dezembro de 2026, a Autoridade do Mercado Financeiro da Áustria anunciou que proibiu a empresa de continuar as atividades; a KuCoin EU recorreu da decisão. A KuCoin Global não tem licença da UE.",
     },
     {
       topic: "safety",
       q: "A KuCoin já foi hackeada?",
       a: "Sim, em 2020. Cerca de US$ 285 milhões foram afetados. A KuCoin afirma que ela e seu fundo de seguro cobriram os cerca de US$ 45,55 milhões (16%) que não puderam ser recuperados e que nenhum usuário teve prejuízo.",
+    },
+    {
+      topic: "safety",
+      q: "Ainda posso usar a KuCoin na UE?",
+      a: "Não. O Regulamento (UE) 2026/2846 do Conselho incluiu a KuCoin (Peken Global Limited) na lista da UE a partir de 18 de dezembro de 2026. A própria KuCoin informa que a legislação da UE agora proíbe os usuários da UE de fazer transações com a KuCoin Global, incluindo depósitos e saques. O regulamento ainda permite, até 7 de janeiro de 2027, as transações necessárias para encerrar a relação. A KuCoin diz que os ativos dos clientes não estão congelados e que vai contestar a decisão.",
     },
   ],
 };

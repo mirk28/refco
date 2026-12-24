@@ -49,7 +49,7 @@ export const es: Dictionary = {
     homeLabel: `${site.name} – ${site.domain}, inicio`,
     language: "Idioma",
     footerAbout:
-      "Códigos de referido verificados para los mayores exchanges de criptomonedas – bonos de bienvenida y reembolsos de comisiones para spot y futuros. Datos claros de fuentes oficiales.",
+      "Códigos de referido verificados para Binance, OKX, Bybit, Bitget, Gate, KuCoin y MEXC – bonos de bienvenida y reembolsos de comisiones para spot y futuros. Datos claros de fuentes oficiales.",
     referralCodes: "Códigos de referido",
     referralCodeOf: (name) => `Código de referido de ${name}`,
     alternatives: "Alternativas",
@@ -154,8 +154,8 @@ export const es: Dictionary = {
     ),
     lead: (
       <>
-        Desbloquea bonos de bienvenida y reembolsos de comisiones en los mayores exchanges de criptomonedas del mundo – un solo referido para spot{" "}
-        <em>y</em> futuros. Además, los datos que necesitas para elegir: comisiones, apalancamiento, licencias y ventajas e inconvenientes sin adornos.
+        Desbloquea bonos de bienvenida y reembolsos de comisiones en Binance, OKX, Bybit, Bitget, Gate, KuCoin y MEXC – un solo referido para spot <em>y</em> futuros.
+        Además, los datos que necesitas para elegir: comisiones, apalancamiento, licencias y ventajas e inconvenientes sin adornos.
       </>
     ),
     browse: "Ver códigos de referido",
@@ -164,7 +164,7 @@ export const es: Dictionary = {
     featured: "Exchanges destacados",
     ticketName: (name) => `Código de referido de ${name}`,
     ticketTag: "SPOT + FUTUROS",
-    stats: ["Principales exchanges de spot y futuros", "Interés abierto conjunto", "Mercados de derivados cubiertos", "Comisión maker más baja (MEXC)"],
+    stats: ["Exchanges de spot y futuros", "Interés abierto conjunto", "Mercados de derivados cubiertos", "Comisión maker más baja (MEXC)"],
     marketData: (date) => `Datos de mercado: ranking de derivados de CoinMarketCap, instantánea del ${date}.`,
 
     benefitsEyebrow: "Tus ventajas",
@@ -233,11 +233,11 @@ export const es: Dictionary = {
     picks: [
       { label: "Mayor mercado de derivados", slug: "binance", why: "N.º 1 por interés abierto en el ranking de derivados de CoinMarketCap." },
       { label: "Comisiones de futuros bajas y opciones", slug: "okx", why: "0.02% / 0.05% en futuros, 0.03% en opciones y prueba de reservas mensual." },
-      { label: "Futuros activos desde el móvil", slug: "bybit", why: "Motor rápido y una de las mejores apps de trading." },
-      { label: "Copy trading", slug: "bitget", why: "Replica automáticamente a traders de futuros con experiencia." },
-      { label: "Más altcoins", slug: "gate", why: "5,400+ activos y futuros sobre tokens de nicho." },
-      { label: "Bots de trading", slug: "kucoin", why: "Bots de trading gratuitos para spot y futuros." },
-      { label: "Comisiones más bajas", slug: "mexc", why: "0% de comisión maker en spot y en la mayoría de los contratos de futuros." },
+      { label: "Perpetuos, inversos y opciones", slug: "bybit", why: "Los tres tipos de contrato, además de spot, en una sola cuenta de trading unificada." },
+      { label: "Copy trading", slug: "bitget", why: "Replica automáticamente a traders de futuros con experiencia – no admite a residentes de la UE." },
+      { label: "Amplia selección de altcoins", slug: "gate", why: "5,500+ activos listados según el recuento de Gate, además de futuros de altcoins." },
+      { label: "Bots de trading", slug: "kucoin", why: "Bots de trading gratuitos para spot y futuros – no se puede usar en la UE." },
+      { label: "Comisiones estándar más bajas", slug: "mexc", why: "0% maker en spot y en la mayoría de los contratos de futuros – las tasas más bajas de los siete." },
     ],
 
     howEyebrow: "Cómo funciona",
@@ -286,7 +286,7 @@ export const es: Dictionary = {
       },
       {
         q: "¿Qué ventajas tiene usar un código de referido?",
-        a: "Los nuevos usuarios que se registran con un referido acceden a la oferta de bienvenida del exchange – por ejemplo, hasta 250 USDT en recompensas de referido en Bybit o hasta 10,000 USDT en recompensas para nuevos usuarios en MEXC – y, cuando quien refiere comparte su comisión, recuperan parte de sus comisiones de trading, como el 10% durante un año en Gate. No cuesta nada extra.",
+        a: "Los nuevos usuarios que se registran con un referido acceden a la oferta de bienvenida del exchange – por ejemplo, hasta 250 USDT en recompensas de referido en Bybit o hasta 10,000 USDT en recompensas para nuevos usuarios en MEXC – y, cuando quien refiere comparte su comisión, recuperan parte de sus comisiones de trading, como en Gate durante un año. No cuesta nada extra.",
       },
       {
         q: "¿Un mismo código de referido sirve para spot y para futuros?",
@@ -302,15 +302,15 @@ export const es: Dictionary = {
       },
       {
         q: "¿Qué exchange de criptomonedas tiene las comisiones de futuros más bajas?",
-        a: `En nuestra última revisión (${reviewed}), MEXC tenía las comisiones estándar de futuros más bajas, con 0% maker y 0.02% taker en BTCUSDT. Binance, OKX y Gate cobran 0.02% maker / 0.05% taker en el nivel estándar, Bybit 0.02% / 0.055%, y Bitget y KuCoin 0.02% / 0.06%.`,
+        a: `En nuestra última revisión (${reviewed}), MEXC tenía las comisiones estándar de futuros más bajas, con 0% maker y 0.02% taker en ETHUSDT; en BTCUSDT su comisión depende de la región. Binance, OKX y Gate cobran 0.02% maker / 0.05% taker en el nivel estándar, Bybit 0.02% / 0.055%, y Bitget y KuCoin 0.02% / 0.06%.`,
       },
       {
         q: "¿Qué exchange es mejor para derivados de criptomonedas?",
-        a: "Depende de lo que operes. Binance tiene el mayor mercado de derivados por interés abierto, OKX combina comisiones de futuros bajas con opciones, Bybit está pensado para operar perpetuos con rapidez, Bitget para el copy trading, Gate para futuros de altcoins, KuCoin para bots y MEXC para las comisiones más bajas.",
+        a: "Depende de lo que operes. Binance tiene el mayor mercado de derivados por interés abierto, OKX combina comisiones de futuros bajas con opciones, Bybit reúne perpetuos, contratos inversos y opciones en una cuenta unificada, Bitget gira en torno al copy trading, Gate ofrece futuros sobre muchas altcoins, KuCoin tiene bots de trading gratuitos y MEXC cobra las comisiones estándar más bajas de los siete.",
       },
       {
         q: "¿Están disponibles estos exchanges en Estados Unidos?",
-        a: "En su mayoría, no. Binance, Bybit, Bitget, Gate, KuCoin y MEXC incluyen a Estados Unidos como país restringido o prohibido, y OKX restringe determinadas jurisdicciones estadounidenses. La disponibilidad también varía en el Reino Unido, Canadá y la UE – la página de cada exchange enumera los países restringidos según sus propios términos.",
+        a: "En su mayoría, no. Binance, Bybit, Bitget, Gate, KuCoin y MEXC incluyen a Estados Unidos como país restringido o prohibido, y OKX restringe determinadas jurisdicciones estadounidenses. La disponibilidad también varía en el Reino Unido y Canadá. En la UE, Bitget no admite a residentes, y el derecho de la UE prohíbe las transacciones con KuCoin desde el 18 de diciembre de 2026. La página de cada exchange enumera los países restringidos según sus propios términos.",
       },
       {
         q: "¿Con qué frecuencia se actualiza esta información?",
@@ -321,10 +321,10 @@ export const es: Dictionary = {
       country: "es",
       // The answer below states these statuses in words. The home page compares them with the researched
       // data (src/data/alternatives/) and stops the build if one has changed, so the text gets rewritten.
-      expected: { binance: "open", okx: "regional", bybit: "regional", bitget: "restricted", gate: "regional", kucoin: "regional", mexc: "partial" },
+      expected: { binance: "open", okx: "regional", bybit: "regional", bitget: "restricted", gate: "regional", kucoin: "restricted", mexc: "partial" },
       faq: (reviewed) => ({
         q: "¿Están disponibles estos exchanges en España?",
-        a: `Según las páginas de cada exchange, comprobadas el ${reviewed}: Binance no incluye a España entre sus países restringidos. OKX, Bybit, Gate y KuCoin atienden a los residentes en España a través de sus plataformas europeas (OKX Europe, Bybit EU, Gate EU y KuCoin EU), con una oferta de productos más limitada que la del sitio global. Bitget nombra a España como país no admitido en su página de verificación. MEXC no tiene a España en su lista de países prohibidos, pero no cuenta con autorización MiCA e indica que no presta servicio en la UE ni en el EEE. Para otros países, la página de cada exchange enumera las restricciones según sus propios términos.`,
+        a: `Según las páginas de cada exchange, comprobadas el ${reviewed}: Binance no incluye a España entre sus países restringidos. OKX, Bybit y Gate atienden a los residentes en España a través de sus plataformas europeas (OKX Europe, Bybit EU y Gate EU), con una oferta de productos más limitada que la del sitio global. Bitget incluye a España, como a toda la UE, en su lista de jurisdicciones prohibidas. KuCoin no se puede usar: desde el 18 de diciembre de 2026 el derecho de la UE prohíbe las transacciones con KuCoin Global. MEXC no tiene a España en su lista de países prohibidos, pero no cuenta con autorización MiCA y dice en dos artículos propios que no presta servicio en el EEE. Para otros países, la página de cada exchange enumera las restricciones según sus propios términos.`,
       }),
     },
 

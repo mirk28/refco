@@ -255,7 +255,7 @@ function buildVersusFaqs(a: Exchange, b: Exchange, s: ScoreSummary, differing: C
 
 /* ------------------------------ comparison hub ------------------------------ */
 
-const hubAnswer = ({ lowF, hi: top, oi, mica }: HubFacts) =>
+const hubAnswer = ({ lowF, hi: top, oi, micaUsable: mica }: HubFacts) =>
   `ዝቅተኛው መደበኛ የፊውቸርስ ክፍያ የሚገኘው ${names(lowF)} ላይ ነው (${feePair(lowF[0].futuresFees)} ሜከር / ቴከር)፤ ከፍተኛው ሌቨሬጅ ${names(top)} ላይ (${leverageOf(top[0])}x)፣ ትልቁ የዴሪቬቲቭስ ኦፕን ኢንተረስት ደግሞ ${names(oi)} ላይ ነው (${formatBn(oi[0].market.openInterestBn)})። ${names(mica)} ለአውሮፓ ኢኮኖሚያዊ ቀጣና (EEA) ነዋሪዎች በMiCA ፈቃድ ያገኘ መድረክ ${verb(mica, "ይጠቅሳል", "ይጠቅሳሉ")}። የትኛው መድረክ እንደሚሻልዎት የሚወሰነው በየትኞቹ ሁለት መድረኮች መካከል እንደሚመርጡ ነው – ጥንዱን ከታች ይምረጡ።`;
 
 function hubFaqs({ all, ranked, lowF, lowS, hi: top, mica, date, marketDate }: HubFacts): Faq[] {

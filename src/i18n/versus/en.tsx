@@ -217,13 +217,16 @@ export type HubFacts = {
   lowS: Exchange[];
   hi: Exchange[];
   oi: Exchange[];
+  /** Exchanges that name a MiCA-authorised entity (`mica` says so if it cannot be used at the moment). */
   mica: Exchange[];
+  /** Those whose MiCA-authorised entity EEA residents can use today. */
+  micaUsable: Exchange[];
   /** Review date and date of the market data, already formatted. */
   date: string;
   marketDate: string;
 };
 
-const hubAnswer = ({ lowF, hi, oi, mica }: HubFacts) =>
+const hubAnswer = ({ lowF, hi, oi, micaUsable: mica }: HubFacts) =>
   `${names(lowF)} ${verb(lowF, "has", "have")} the lowest standard futures fees (${feePair(lowF[0].futuresFees)} maker / taker), ${names(hi)} the highest leverage (${leverageOf(hi[0])}x) and ${names(oi)} the largest derivatives open interest (${formatBn(oi[0].market.openInterestBn)}). ${names(mica)} ${verb(mica, "names", "name")} a MiCA-authorised platform for EEA residents. Which exchange is better for you depends on the pair you are deciding between – pick it below.`;
 
 function hubFaqs({ all, ranked, lowF, lowS, hi, mica, date, marketDate }: HubFacts): Faq[] {

@@ -1,16 +1,16 @@
 import type { AlternativesInfo } from "../types";
 
 /**
- * Products, countries and regional platforms checked against bybit.com on 2026-11-16 (global site, logged out).
+ * Products, countries and regional platforms checked against bybit.com on 2026-12-24 (global site, logged out).
  * Everything else restates facts from `../exchanges/bybit.ts`.
  */
 export const bybit: AlternativesInfo = {
-  role: "Fast perpetual trading",
-  pick: "Bybit is built for active perpetual trading, with up to 150x leverage and referral rewards of up to 250 USDT",
+  role: "Perpetuals, inverse & options",
+  pick: "Bybit combines perpetuals, inverse contracts and options in one account, with up to 150x leverage and referral rewards of up to 250 USDT",
   pitch:
-    "Bybit started as a derivatives exchange in 2018 and still feels built for active traders: USDT and USDC perpetuals, inverse contracts and options, up to 150x on the BTCUSDT perpetual and standard futures fees of 0.02% maker / 0.055% taker. Invited users can earn up to 250 USDT in three trading stages.",
+    "Bybit started as a derivatives exchange in 2018 and derivatives are still at its centre: USDT and USDC perpetuals, inverse contracts and options, up to 150x on the BTCUSDT perpetual and standard futures fees of 0.02% maker / 0.055% taker. Invited users can earn up to 250 USDT in three trading stages.",
   chooseIf: [
-    "You mainly trade perpetuals and want a fast engine and a strong mobile app",
+    "You mainly trade perpetuals and want spot, derivatives and options in one unified trading account",
     "You want referral rewards with clear amounts: 50, 100 and 100 USDT in three trading stages",
     "You want to practise first – Bybit's demo trading covers spot and derivatives",
   ],
@@ -20,7 +20,7 @@ export const bybit: AlternativesInfo = {
     "You are an EEA resident – you are served by Bybit EU, a separate platform with its own fees, products and referral offer",
   ],
   intro:
-    "Bybit is one of the three largest exchanges on CoinMarketCap's derivatives ranking and a favourite of active futures traders. People look for a Bybit alternative mainly after the hack of February 2025, because Bybit no longer serves the United Kingdom, or because its futures taker fee of 0.055% is not the lowest on the market. This page compares the six closest alternatives with Bybit, using figures from the exchanges' own sites.",
+    "Bybit is one of the top three exchanges on CoinMarketCap's derivatives ranking and started out as a derivatives exchange in 2018. People look for a Bybit alternative mainly after the hack of February 2025, because Bybit no longer serves the United Kingdom, or because its futures taker fee of 0.055% is not the lowest on the market. This page compares the six closest alternatives with Bybit, using figures from the exchanges' own sites.",
   reasons: [
     {
       title: "The security incident of February 2025",
@@ -48,7 +48,7 @@ export const bybit: AlternativesInfo = {
     },
   ],
   stayIf: [
-    "You trade perpetuals actively and value Bybit's engine, its unified trading account and the mobile app",
+    "You trade perpetuals actively and value one unified trading account for spot, derivatives and options",
     "You want the whole product range under one login: options, copy trading, bots, demo trading, P2P and a card",
     "You are still inside the referral reward window – the up to 250 USDT depend on your trading in the first 14 and 30 days",
   ],
@@ -66,7 +66,7 @@ export const bybit: AlternativesInfo = {
       a: "No. EEA residents are served by Bybit EU GmbH in Vienna (bybit.eu), which is licensed under MiCAR and supervised by the Austrian Financial Market Authority. It covers the EEA except Malta and is a separate platform with its own fees, product range and referral offer. According to Bybit, new EEA users can no longer register on the global platform.",
     },
   ],
-  reserves: "1:1 backing according to Bybit (snapshot of 27 October 2026, with a Merkle-tree self-check)",
+  reserves: "1:1 backing according to Bybit (snapshot of 16 December 2026, with a Merkle-tree self-check)",
   fund: "Insurance Fund for derivatives only – it covers losses from liquidations",
   features: {
     copyTrading: { has: true, note: "Copy Trading Classic and Copy Trading TradFi" },
@@ -74,7 +74,7 @@ export const bybit: AlternativesInfo = {
     options: { has: true, note: "Options at 0.02% maker / 0.03% taker" },
     demoTrading: { has: true, note: "Demo account for spot and derivatives, plus a separate testnet" },
     margin: { has: true, note: "Up to 10x in the Unified Trading Account" },
-    p2p: { has: true, note: "P2P marketplace with escrow" },
+    p2p: { has: true, note: "P2P marketplace" },
     fiat: { has: true, note: "Bank transfer, SEPA, FPS, Visa and Mastercard" },
     earn: { has: true, note: "Easy Earn, On-Chain Earn and Advanced Earn" },
     launchpad: { has: true, note: "Launchpad and Launchpool" },

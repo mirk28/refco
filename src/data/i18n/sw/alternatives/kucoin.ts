@@ -2,22 +2,26 @@ import type { AlternativesText } from "../../../types";
 
 export const kucoin: AlternativesText = {
   role: "Roboti za biashara za bure",
-  pick: "KuCoin inatoa roboti za biashara bila malipo na tokeni zaidi ya 1,000 zilizoorodheshwa",
+  pick: "KuCoin inatoa roboti za biashara bila malipo, lakini sheria ya Umoja wa Ulaya (EU) inapiga marufuku miamala nayo",
   pitch:
-    "KuCoin inaorodhesha tokeni zaidi ya 1,000 na inarahisisha biashara ya kiotomatiki: roboti zake za biashara hazina gharama yoyote zaidi ya ada ya biashara. Futures zinagharimu 0.02% maker / 0.06% taker kwa leverage ya hadi 125x, na rufaa inadumu kwa siku 365.",
+    "KuCoin inaorodhesha tokeni zaidi ya 1,000 na inarahisisha biashara ya kiotomatiki: roboti zake za biashara hazina gharama yoyote zaidi ya ada ya biashara. Futures zinagharimu 0.02% maker / 0.06% taker kwa leverage ya hadi 125x kwenye mkataba wa perpetual wa BTCUSDT, na rufaa inadumu kwa siku 365. Wakazi wa Umoja wa Ulaya (EU) hawawezi kuitumia: tangu 18 Desemba 2026 sheria ya EU inapiga marufuku miamala na KuCoin Global.",
   chooseIf: [
     "Unataka kuendesha biashara yako kiotomatiki – roboti za KuCoin ni bure kutumia",
     "Unatafuta altcoin: tokeni zaidi ya 1,000 zilizoorodheshwa na jozi 1,300+ za biashara",
     "Unahisi huenda hukuweka msimbo wa rufaa – Kituo cha Msaada cha KuCoin kina ombi la “Link Referrer”",
   ],
   thinkTwiceIf: [
-    "Unaishi Marekani, Singapore, Hong Kong, Ufaransa, Uholanzi au katika majimbo ya Kanada ya Ontario na British Columbia",
+    "Unaishi katika Umoja wa Ulaya (EU), ambako miamala na KuCoin Global imepigwa marufuku tangu 18 Desemba 2026, au Marekani, Singapore, Hong Kong au katika majimbo ya Kanada ya Ontario na British Columbia",
     "Unafanya biashara ya tokeni ndogo – ada za spot hupanda hadi 0.20% na 0.30% kwa tokeni za daraja B na daraja C",
     "Unataka options – KuCoin ilisitisha biashara yake ya options mnamo 15 Januari 2026",
   ],
   intro:
-    "KuCoin inajulikana kwa kuorodhesha altcoin mapema na kwa roboti zake za biashara za bure. Watu hutafuta mbadala wa KuCoin hasa kwa sababu ilifunga akaunti za watumiaji wa Marekani mnamo Januari 2025, kwa sababu Ufaransa, Uholanzi, Singapore na sehemu za Kanada zimezuiwa au kwa sababu wanataka soko la futures lililo kubwa kuliko la KuCoin. Ukurasa huu unalinganisha majukwaa mbadala sita yaliyo karibu zaidi na KuCoin, kwa takwimu kutoka tovuti za majukwaa yenyewe.",
+    "KuCoin inajulikana kwa roboti zake za biashara za bure na orodha ndefu ya altcoin. Watu hutafuta mbadala wa KuCoin hasa kwa sababu sheria ya Umoja wa Ulaya (EU) inapiga marufuku miamala na KuCoin Global tangu 18 Desemba 2026, kwa sababu ilifunga akaunti za watumiaji wa Marekani mnamo Januari 2025, kwa sababu Singapore, Hong Kong na sehemu za Kanada zimezuiwa au kwa sababu wanataka soko la futures lililo kubwa kuliko la KuCoin. Ukurasa huu unalinganisha majukwaa mbadala sita yaliyo karibu zaidi na KuCoin, kwa takwimu kutoka tovuti za majukwaa yenyewe.",
   reasons: [
+    {
+      title: "EU imepiga marufuku miamala na KuCoin",
+      text: "Kanuni ya Baraza (EU) 2026/2846 iliiweka KuCoin (Peken Global Limited) kwenye orodha ya Umoja wa Ulaya (EU) chini ya vikwazo dhidi ya Urusi kuanzia 18 Desemba 2026. Kwa mujibu wa KuCoin, watumiaji wa EU hawaruhusiwi tena kufanya miamala na KuCoin Global, ikiwemo kuweka na kutoa pesa; miamala inayohitajika ili kumaliza uhusiano huo inaruhusiwa hadi 7 Januari 2027. KuCoin inakataa tuhuma hiyo na itapinga uamuzi huo.",
+    },
     {
       title: "KuCoin iliondoka Marekani",
       text: "KuCoin ilitangaza mnamo 27 Januari 2025 kwamba imefikia makubaliano na Wizara ya Sheria ya Marekani; ilikuwa tayari imefunga akaunti za watumiaji wa Marekani kuanzia 23 Januari 2025. Masharti ya Matumizi ya KuCoin yanaitaja Marekani, ikiwemo maeneo yake, kuwa eneo lililozuiwa.",
@@ -46,7 +50,7 @@ export const kucoin: AlternativesText = {
   stayIf: [
     "Unatumia roboti za biashara za bure za KuCoin na zinakidhi mahitaji yako",
     "Unamiliki KCS – ukilipa ada kwa KCS unapata punguzo la 20% kwenye ada za spot na margin",
-    "Uko katika EEA na unaridhika na KuCoin EU, ambayo ina leseni ya MiCAR nchini Austria",
+    "Unaishi nje ya EU katika nchi ambayo KuCoin haijaizuia – kwa mujibu wa KuCoin, hakuna kinachobadilika kwako",
   ],
   faqs: [
     {
@@ -59,10 +63,14 @@ export const kucoin: AlternativesText = {
     },
     {
       q: "Je, KuCoin EU ni sawa na KuCoin?",
-      a: "Hapana. KuCoin EU Exchange GmbH iliyoko Vienna inahudumia wakazi wa EEA isipokuwa Malta chini ya leseni ya MiCAR, na inasimamiwa na Mamlaka ya Masoko ya Fedha ya Austria (FMA). Kituo chake cha msaada kina sehemu za spot, convert, margin, Simple Earn, KuCard na kuweka pesa kwa SEPA, lakini hakina sehemu yoyote ya futures.",
+      a: "Hapana. KuCoin EU Exchange GmbH iliyoko Vienna ni kampuni tofauti yenye leseni ya MiCAR na tovuti yake yenyewe, kucoin.eu. Haijatoa huduma ya biashara wala kupokea wateja wapya tangu 4 Februari 2026, na Mamlaka ya Masoko ya Fedha ya Austria (FMA) imeipiga marufuku kuendelea na shughuli zake. Mali bado zinaweza kutolewa. Marufuku ya miamala ya EU inailenga KuCoin Global, si KuCoin EU.",
+    },
+    {
+      q: "Marufuku ya EU dhidi ya KuCoin inahusu nchi zipi?",
+      a: "Nchi zote wanachama wa Umoja wa Ulaya (EU). Marufuku hiyo inatumika tangu 18 Desemba 2026 na inahusu pia raia wa EU na kampuni za EU nje ya Umoja huo. Kwa mujibu wa KuCoin, hakuna kinachobadilika kwa watumiaji walio nje ya EU, lakini Singapore, Hong Kong, Marekani na baadhi ya nchi nyingine zinaendelea kuzuiwa chini ya Masharti yake ya Matumizi.",
     },
   ],
-  reserves: "BTC 112%, ETH 115%, USDT 110%, USDC 127% (takwimu za 31 Oktoba 2026)",
+  reserves: "BTC 118%, ETH 117%, USDT 108%, USDC 136% (takwimu za 30 Novemba 2026)",
   fund: "",
   featureNotes: {
     copyTrading: "Copy trading ya futures kwenye mikataba ya perpetual ya USDT",
@@ -75,20 +83,21 @@ export const kucoin: AlternativesText = {
     earn: "KuCoin Earn, ikiwemo akiba isiyo na muda maalum (flexible savings) na dual investment",
     launchpad: "Mauzo ya tokeni kupitia Spotlight na GemPool",
     web3Wallet: "KuCoin Web3 Wallet, ya multi-chain na unayoidhibiti mwenyewe (self-custody)",
-    card: "KuCard: Visa kwa wakazi wa EEA isipokuwa Malta, Mastercard nchini Australia",
+    card: "KuCard: Mastercard nchini Australia; kadi ya Visa kwa EEA ni ya KuCoin EU, ambayo biashara yake imesitishwa",
   },
   countryNotes: {
     ca: "Ontario na British Columbia zimezuiwa",
-    de: "KuCoin EU",
-    fr: "zuio kwenye tovuti ya kimataifa; KuCoin EU inahudumia EEA isipokuwa Malta bila kuitaja Ufaransa",
-    nl: "zuio kwenye tovuti ya kimataifa; KuCoin EU inahudumia EEA isipokuwa Malta bila kuitaja Uholanzi",
-    es: "KuCoin EU",
-    it: "KuCoin EU",
+    de: "marufuku ya miamala ya EU tangu 18 Desemba 2026",
+    fr: "marufuku ya miamala ya EU tangu 18 Desemba 2026",
+    nl: "marufuku ya miamala ya EU tangu 18 Desemba 2026",
+    es: "marufuku ya miamala ya EU tangu 18 Desemba 2026",
+    it: "marufuku ya miamala ya EU tangu 18 Desemba 2026",
     au: "KuCoin AU",
+    ae: "msimamizi wa Dubai aliitoza KuCoin faini mnamo Juni 2026 kwa kufanya kazi bila leseni",
   },
   regional:
-    "KuCoin EU Exchange GmbH iliyoko Vienna (kucoin.com/en-eu) inahudumia wakazi wa EEA isipokuwa Malta chini ya leseni ya MiCAR, ikisimamiwa na FMA ya Austria. KuCoin AU (Axis One Markets Pty Ltd, iliyosajiliwa na AUSTRAC) inahudumia Australia, KuCoin Thailand inaendeshwa kwenye kucoin.th, na wakazi wa Brazili wako chini ya masharti tofauti ya KuCoin Brasil.",
-  mica: "KuCoin EU Exchange GmbH, Vienna, inayosimamiwa na FMA ya Austria",
+    "KuCoin EU Exchange GmbH iliyoko Vienna (kucoin.eu) ina leseni ya MiCAR, lakini haijatoa huduma ya biashara tangu 4 Februari 2026, na FMA ya Austria imeipiga marufuku kuendelea na shughuli zake. KuCoin AU (Axis One Markets Pty Ltd, iliyosajiliwa na AUSTRAC) inahudumia Australia, KuCoin Thailand inaendeshwa kwenye kucoin.th, na wakazi wa Brazili wako chini ya masharti tofauti ya KuCoin Brasil.",
+  mica: "KuCoin EU Exchange GmbH, Vienna – ina leseni, lakini FMA ya Austria imepiga marufuku shughuli zake (Desemba 2026)",
   sourceLabels: [
     "KuCoin: Copy trading ya futures",
     "KuCoin: Roboti za biashara (strategy trading)",
@@ -101,6 +110,7 @@ export const kucoin: AlternativesText = {
     "KuCoin: Web3 Wallet",
     "KuCoin: KuCard",
     "KuCoin EU: Masharti ya jumla",
+    "VARA: Notisi ya faini dhidi ya Peken Global Limited (KuCoin)",
     "KuCoin AU",
   ],
 };

@@ -16,7 +16,7 @@ export const okx: AlternativesText = {
     "OKX는 가입 후에 레퍼럴 코드를 추가해 주지 않는데 코드를 깜빡할 수 있는 경우",
   ],
   intro:
-    "OKX(오케이엑스)는 현물과 파생상품 분야에서 손꼽히는 대형 거래소로, 선물 기본 수수료가 낮고 준비금 증명을 매월 공개합니다. OKX 대안 거래소를 찾는 이유는 주로 거래할 수 있는 상품이 거주 지역에 따라 크게 달라지거나(OKX Europe에서는 무기한 스왑이 10배로 제한됩니다), 글로벌 사이트의 레버리지가 100배에서 멈추거나, 캐나다·인도·일본·홍콩에서는 OKX를 이용할 수 없기 때문입니다. 이 페이지에서는 OKX와 가장 가까운 대안 거래소 여섯 곳을 각 거래소 공식 사이트의 수치를 바탕으로 OKX와 비교합니다.",
+    "OKX(오케이엑스)는 CoinMarketCap 파생상품 순위에서 세 손가락 안에 드는 거래소로, 선물 기본 수수료가 낮고 준비금 증명을 매월 공개합니다. OKX 대안 거래소를 찾는 이유는 주로 거래할 수 있는 상품이 거주 지역에 따라 크게 달라지거나(OKX Europe에서는 무기한 스왑이 10배로 제한됩니다), 글로벌 사이트의 레버리지가 100배에서 멈추거나, 캐나다·인도·일본·홍콩에서는 OKX를 이용할 수 없기 때문입니다. 이 페이지에서는 OKX와 가장 가까운 대안 거래소 여섯 곳을 각 거래소 공식 사이트의 수치를 바탕으로 OKX와 비교합니다.",
   reasons: [
     {
       title: "레버리지 제한 – 특히 유럽에서",
@@ -32,7 +32,7 @@ export const okx: AlternativesText = {
     },
     {
       title: "웰컴 보너스 잠금",
-      text: "OKX Europe에서는 암호화폐 보상이 최대 45일간 잠기며, 거래는 가능하지만 출금은 할 수 없습니다. 글로벌 사이트에서는 보상을 30일 이내에 열어야 하고, 완료하지 못한 미션은 가입 180일 후에 만료됩니다.",
+      text: "OKX Europe에서는 암호화폐 보상이 최대 45일간 잠기며, 거래는 가능하지만 출금은 할 수 없습니다. 글로벌 사이트에서는 보상을 30일 이내에 열어야 하고, 가입 후 180일이 지나면 미션과 보상을 더 이상 조회할 수 없습니다.",
     },
     {
       title: "놓친 레퍼럴 코드는 추가 불가",
@@ -62,7 +62,7 @@ export const okx: AlternativesText = {
       a: "일부만 가능합니다. OKX는 영국에서 파생상품 관련 서비스, CeFi 관련 서비스, P2P 서비스를 제한합니다. 영국 거주자는 글로벌 플랫폼의 영국용 페이지(okx.com/en-gb)를 이용하며, 전체 상품을 이용할 수는 없습니다.",
     },
   ],
-  reserves: "BTC 108%, ETH 101%, USDT 106%, USDC 100% (월간 보고서, 2026년 11월 1일 검증)",
+  reserves: "BTC 108%, ETH 100%, USDT 106%, USDC 103% (월간 보고서, 2026년 12월 3일 검증)",
   fund: "마진·파생상품 거래 전용 보안 기금 – 청산 시 발생하는 부족분 보전",
   featureNotes: {
     copyTrading: "글로벌 사이트에서 현물·선물 카피 트레이딩 지원",
@@ -90,7 +90,7 @@ export const okx: AlternativesText = {
     ae: "두바이의 OKX Middle East",
   },
   regional:
-    "OKX는 여러 지역에서 별도의 플랫폼을 운영합니다. EEA(유럽경제지역) 거주자를 위한 몰타의 OKX Europe Limited(okx.com/en-eu, MiCA에 따라 MFSA 인가), 승인된 미국 내 지역을 위한 OKX US(OKX INC., FinCEN에 등록된 자금 서비스 사업자), OKX Australia, OKX Singapore(OKX SG Pte. Ltd.), VARA 라이선스를 받은 두바이의 OKX Middle East Fintech FZE, 그리고 OKX Brazil입니다. 그 밖의 사용자에게는 세이셸의 Aux Cayes FinTech Co. Ltd.가 서비스를 제공합니다. 지역 플랫폼은 상품 구성이 따로 정해져 있어, 예를 들어 OKX Europe은 무기한 스왑을 10배로 제한합니다.",
+    "OKX는 여러 지역에서 별도의 플랫폼을 운영합니다. EEA(유럽경제지역) 거주자를 위한 몰타의 OKX Europe Limited(okx.com/en-eu, MiCA에 따라 MFSA 인가), 승인된 미국 내 지역을 위한 OKX US(OKX INC., FinCEN에 등록된 자금 서비스 사업자), OKX Australia, OKX Singapore(OKX SG Pte. Ltd.), VARA 라이선스를 받은 두바이의 OKX Middle East Fintech FZE, OKX Brazil, 그리고 중남미의 많은 지역을 담당하는 엘살바도르의 OKX Fintech, S.A. de C.V.(2026년 2월 19일 이후 개설된 계정)입니다. 그 밖의 사용자 대부분에게는 세이셸의 Aux Cayes FinTech Co. Ltd.가 서비스를 제공합니다. 지역 플랫폼은 상품 구성이 따로 정해져 있어, 예를 들어 OKX Europe은 무기한 스왑을 10배로 제한합니다.",
   mica: "OKX Europe Limited, 몰타, MFSA 인가",
   sourceLabels: [
     "OKX: 현물 카피 트레이딩",

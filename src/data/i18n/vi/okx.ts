@@ -12,11 +12,11 @@ export const okx: ExchangeText = {
     afterSignup:
       "Không. OKX cho biết mã giới thiệu chỉ có hiệu lực trong lúc đăng ký và không thể bổ sung về sau; trang FAQ về chương trình giới thiệu cũng nêu rằng thông thường không thể thêm hay đổi mã sau khi đã đăng ký. Xóa tài khoản rồi đăng ký lại không giúp bạn đủ điều kiện trở lại và có thể bị coi là vi phạm. Liên kết dạng okx.com/join/… không thể gắn vào tài khoản đã có.",
     inviteeReward:
-      "Là người được giới thiệu, bạn nhận phần thưởng chào mừng của OKX (Welcome Rewards), còn gọi là New User Bonus. Phần thưởng này tách biệt với phần thưởng của người giới thiệu và phụ thuộc vào quốc gia của bạn, chiến dịch đang chạy và liên kết bạn dùng; ưu đãi được chốt ngay lúc bạn đăng ký. Khi chúng tôi kiểm tra, trang mời của mã này hiển thị thưởng chào mừng lên đến 400 EUR trên OKX Europe, còn trang mời toàn cầu của OKX hứa hẹn lên đến 100 USDT cho việc đăng ký và hoàn thành nhiệm vụ.",
+      "Là người được giới thiệu, bạn nhận phần thưởng chào mừng của OKX (Welcome Rewards), còn gọi là New User Bonus. Phần thưởng này tách biệt với phần thưởng của người giới thiệu và phụ thuộc vào quốc gia của bạn, chiến dịch đang chạy và liên kết bạn dùng; ưu đãi được chốt ngay lúc bạn đăng ký. Ngày 16 tháng 11 năm 2026, trang mời của mã này hiển thị thưởng chào mừng lên đến 400 EUR trên OKX Europe, còn trang mời toàn cầu của OKX hứa hẹn lên đến 100 USDT cho việc đăng ký và hoàn thành nhiệm vụ. Điều khoản của OKX không nêu số tiền cụ thể và cho biết phần thưởng có thể khác nhau giữa từng người dùng.",
     guide: [
       "Mã giới thiệu OKX liên kết tài khoản mới của bạn với người đã mời bạn. Về mặt thực tế, mã giúp bạn tiếp cận phần thưởng chào mừng (Welcome Rewards): một loạt nhiệm vụ nạp tiền và giao dịch mà OKX đặt mức thưởng theo từng quốc gia, chiến dịch và nhóm người dùng. OKX xác định ưu đãi của bạn ngay khi bạn đăng ký, vì vậy mã phải có mặt đúng vào thời điểm đó.",
       "Bạn được đưa đến phiên bản OKX nào phụ thuộc vào nơi bạn sống. Người truy cập từ Khu vực Kinh tế châu Âu (EEA) – và từ một số nước châu Âu khác – được chuyển đến OKX Europe (okx.com/en-eu), do OKX Europe Limited tại Malta vận hành theo MiCA. Tại đây, phần thưởng được trả bằng tiền mã hóa, voucher X-Perps hoặc VIP Pass; phần thưởng bằng tiền mã hóa bị khóa tối đa 45 ngày (giao dịch được nhưng không rút được), và khối lượng giao dịch X-Perps không được tính vào nhiệm vụ giao dịch.",
-      "Trên trang toàn cầu, phần thưởng về tài khoản dưới dạng tiền mã hóa hoặc thẻ hoàn phí và bạn phải mở chúng trong vòng 30 ngày; mỗi nhiệm vụ giao dịch phải hoàn thành bằng một giao dịch duy nhất, còn nhiệm vụ chưa hoàn thành sẽ biến mất sau 180 ngày kể từ khi đăng ký.",
+      "Trên trang toàn cầu, phần thưởng về tài khoản dưới dạng tiền mã hóa hoặc thẻ hoàn phí và bạn phải mở chúng trong vòng 30 ngày; mỗi nhiệm vụ giao dịch phải hoàn thành bằng một giao dịch duy nhất, còn sau 180 ngày kể từ khi đăng ký, bạn không xem được nhiệm vụ và phần thưởng nữa.",
     ],
   },
   signup: {
@@ -90,31 +90,31 @@ export const okx: ExchangeText = {
     "Bằng chứng dự trữ (Proof of Reserves) hằng tháng mà bạn có thể tự đối chiếu với số dư tài khoản",
   ],
   benefitNote:
-    "Để nhận phần thưởng chào mừng, bạn phải đăng ký qua liên kết được chỉ định và hoàn tất xác minh danh tính, sau đó làm nhiệm vụ nạp tiền và giao dịch. Trên OKX Europe, chuyển khoản nội bộ không được tính là nạp tiền, cặp giao dịch miễn phí và khối lượng X-Perps không được tính là giao dịch, phần thưởng bằng tiền mã hóa bị khóa tối đa 45 ngày và việc cộng thưởng có thể mất tối đa 48 giờ. Trên trang toàn cầu, phần thưởng phải được mở trong vòng 30 ngày và nhiệm vụ hết hạn sau 180 ngày kể từ khi đăng ký. Mức thưởng và nhiệm vụ khác nhau tùy quốc gia và chiến dịch.",
+    "Để nhận phần thưởng chào mừng, bạn phải đăng ký qua liên kết được chỉ định và hoàn tất xác minh danh tính, sau đó làm nhiệm vụ nạp tiền và giao dịch. Trên OKX Europe, chuyển khoản nội bộ không được tính là nạp tiền, cặp giao dịch miễn phí và khối lượng X-Perps không được tính là giao dịch, phần thưởng bằng tiền mã hóa bị khóa tối đa 45 ngày và việc cộng thưởng có thể mất tối đa 48 giờ. Trên trang toàn cầu, phần thưởng phải được mở trong vòng 30 ngày, còn sau 180 ngày kể từ khi đăng ký, bạn không xem được nhiệm vụ và phần thưởng nữa. Mức thưởng và nhiệm vụ khác nhau tùy quốc gia và chiến dịch.",
   headquarters: "Aux Cayes FinTech Co. Ltd. (Seychelles) cho trang toàn cầu; OKX Europe Limited (Malta); OKX Middle East Fintech FZE (Dubai)",
   regulation: "Cấp phép MiCA qua OKX Europe Limited (Malta, MFSA); giấy phép VARA tại Dubai",
   users: "Hơn 120 triệu người dùng (theo OKX Europe)",
   assets: "270+ coin (theo OKX Europe)",
   maxLeverage: "Tối đa 100x (trang toàn cầu; tối đa 10x trên OKX Europe)",
   feeNote:
-    "Trên OKX Europe, phí Spot tùy theo loại tài khoản: 0,08% maker / 0,10% taker với “Spot & derivatives account” (tài khoản đã bật phái sinh), và 0,10% / 0,20% với “Spot-only account” (tài khoản chỉ giao dịch Spot, tức không có phái sinh) từ ngày 25 tháng 9 năm 2026; với cặp stablecoin, tài khoản chỉ giao dịch Spot trả 0% / 0,05%, còn cặp giao dịch miễn phí thì không mất phí. Đây là mức phí cho người dùng cấp Regular; cấp tiếp theo bắt đầu khi tài sản đạt 100.000 hoặc khối lượng giao dịch Spot 30 ngày đạt 1.000.000 (5.000.000 với Futures), tính bằng EUR trên OKX Europe và bằng USD trên trang toàn cầu. Futures có kỳ hạn chịu phí tất toán (settlement fee) 0,01%.",
+    "Trên OKX Europe, phí Spot tùy theo loại tài khoản: 0,08% maker / 0,10% taker với “Spot & derivatives account” (tài khoản đã bật phái sinh), và 0,10% / 0,20% với “Spot-only account” (tài khoản chỉ giao dịch Spot, tức không có phái sinh) từ ngày 25 tháng 9 năm 2026; với cặp stablecoin, tài khoản chỉ giao dịch Spot trả 0% / 0,05%, còn cặp giao dịch miễn phí thì không mất phí. Đây là mức phí cho người dùng cấp Regular; cấp tiếp theo bắt đầu khi tài sản đạt 100.000 hoặc khối lượng giao dịch Spot 30 ngày đạt 1.000.000 (5.000.000 với Futures), tính bằng EUR trên OKX Europe và bằng USD trên trang toàn cầu. Với tài khoản chỉ giao dịch Spot, cấp này đã bắt đầu từ khối lượng giao dịch 30 ngày đạt 100.000 EUR. Futures có kỳ hạn chịu phí tất toán (settlement fee) 0,01%.",
   products: ["Spot", "Hợp đồng vĩnh cửu", "Futures có kỳ hạn", "Quyền chọn", "Bot giao dịch"],
   tagline: "Spot và phái sinh, có bằng chứng dự trữ hằng tháng",
   quickAnswer:
     "Mã giới thiệu OKX là T7IRGAR3. Trên website, bạn nhập mã vào ô “Referral code (optional)” (mã giới thiệu, không bắt buộc) ở bước nhập email khi đăng ký; nút trên trang này mang sẵn mã cho bạn. Mã chỉ có hiệu lực khi đăng ký – OKX không bổ sung mã giới thiệu về sau. Người dùng mới nhận phần thưởng chào mừng của OKX: lên đến 400 EUR trên OKX Europe hoặc lên đến 100 USDT trên trang toàn cầu, sau khi xác minh danh tính và hoàn thành nhiệm vụ nạp tiền và giao dịch.",
   about: [
-    "OKX được thành lập năm 2017 và là một trong những sàn giao dịch tiền mã hóa lớn nhất cho cả giao dịch giao ngay (Spot) lẫn phái sinh. Trang web OKX Europe nêu con số hơn 120 triệu người dùng và niêm yết hơn 270 coin. Người dùng cấp Regular trả phí maker 0,02% và taker 0,05% cho hợp đồng tương lai (Futures) và hợp đồng tương lai vĩnh cửu, 0,03% cho quyền chọn (Options); với Spot, OKX Europe thu 0,08% / 0,10% khi tài khoản đã bật phái sinh và 0,10% / 0,20% trên tài khoản chỉ giao dịch Spot.",
+    "OKX được thành lập năm 2017 và đứng thứ hai trên bảng xếp hạng phái sinh của CoinMarketCap tại ngày chốt dữ liệu thị trường của chúng tôi. Trang web OKX Europe nêu con số hơn 120 triệu người dùng và niêm yết hơn 270 coin. Người dùng cấp Regular trả phí maker 0,02% và taker 0,05% cho hợp đồng tương lai (Futures) và hợp đồng tương lai vĩnh cửu, 0,03% cho quyền chọn (Options); với giao dịch giao ngay (Spot), OKX Europe thu 0,08% / 0,10% khi tài khoản đã bật phái sinh và 0,10% / 0,20% trên tài khoản chỉ giao dịch Spot.",
     "Danh mục sản phẩm gồm Spot, hợp đồng vĩnh cửu, Futures có kỳ hạn, quyền chọn và bot giao dịch, nhưng bạn dùng được những gì còn tùy nơi bạn sống. Trên trang toàn cầu, đòn bẩy cao nhất là 100x, áp dụng cho hợp đồng vĩnh cửu như BTC-USDT, ETH-USDT, SOL-USDT và XRP-USDT. Trên OKX Europe, sản phẩm hợp đồng vĩnh cửu mang tên X-Perps và bị giới hạn ở 10x, thấp hơn với vị thế lớn.",
-    "OKX công bố bằng chứng dự trữ mỗi tháng. Báo cáo thứ 49 bao quát 33,87 tỷ USD trên 21 tài sản; đợt kiểm chứng ngày 1 tháng 11 năm 2026 cho thấy tỷ lệ dự trữ 108% với BTC, 101% với ETH, 106% với USDT và 100% với USDC. Báo cáo dựa trên zk-STARK và cây Merkle, nhờ đó người dùng đã đăng nhập có thể kiểm tra số dư của chính họ có nằm trong báo cáo hay không. OKX Europe Limited được Malta Financial Services Authority cấp phép là nhà cung cấp dịch vụ tài sản mã hóa theo MiCA, còn OKX Middle East Fintech FZE có giấy phép của VARA tại Dubai.",
+    "OKX công bố bằng chứng dự trữ mỗi tháng. Báo cáo thứ 50 bao quát 29,92 tỷ USD trên 21 tài sản; đợt kiểm chứng ngày 3 tháng 12 năm 2026 cho thấy tỷ lệ dự trữ 108% với BTC, 100% với ETH, 106% với USDT và 103% với USDC. Báo cáo dựa trên zk-STARK và cây Merkle, nhờ đó người dùng đã đăng nhập có thể kiểm tra số dư của chính họ có nằm trong báo cáo hay không. OKX Europe Limited được Malta Financial Services Authority cấp phép là nhà cung cấp dịch vụ tài sản mã hóa theo MiCA, còn OKX Middle East Fintech FZE có giấy phép của VARA tại Dubai.",
   ],
   highlights: [
     { title: "Mức phí tiêu chuẩn", text: "0,02% / 0,05% cho Futures và hợp đồng vĩnh cửu; với Spot là 0,08% / 0,10% hoặc 0,10% / 0,20%, tùy theo loại tài khoản." },
-    { title: "Bằng chứng dự trữ hằng tháng", text: "Đã có 49 báo cáo, có thể kiểm chứng bằng zk-STARK và cây Merkle." },
+    { title: "Bằng chứng dự trữ hằng tháng", text: "Đã có 50 báo cáo, có thể kiểm chứng bằng zk-STARK và cây Merkle." },
     { title: "Được cấp phép MiCA tại EEA", text: "OKX Europe Limited được MFSA, cơ quan quản lý tài chính Malta, cấp phép." },
   ],
   pros: [
     "Phí tiêu chuẩn thấp cho Futures, hợp đồng vĩnh cửu và quyền chọn",
-    "Bằng chứng dự trữ hằng tháng, tự kiểm chứng được, tỷ lệ trên 100%",
+    "Bằng chứng dự trữ hằng tháng, tự kiểm chứng được, tỷ lệ từ 100% trở lên",
     "Pháp nhân được cấp phép MiCA cho người dùng tại EEA và giấy phép VARA tại Dubai",
     "Có quyền chọn và Futures có kỳ hạn bên cạnh hợp đồng vĩnh cửu",
   ],
@@ -128,9 +128,9 @@ export const okx: ExchangeText = {
   signupTip:
     "Trên điện thoại, hãy nhập email trên trang mời trước rồi cài ứng dụng qua chính liên kết đó – nếu bạn tải ứng dụng riêng và đăng ký trong ứng dụng, mã giới thiệu có thể không được ghi nhận.",
   safety:
-    "OKX công bố bằng chứng dự trữ hằng tháng – tỷ lệ 108% với BTC, 101% với ETH, 106% với USDT và 100% với USDC ở đợt kiểm chứng ngày 1 tháng 11 năm 2026 – và cho phép người dùng đã đăng nhập tự kiểm tra số dư qua “View my report” (Xem báo cáo của tôi), với công cụ mã nguồn mở và địa chỉ ví được công bố. Mỗi tài khoản phải liên kết cả địa chỉ email lẫn số điện thoại. Như với mọi sàn giao dịch, hãy chỉ giữ trên sàn số vốn dùng để giao dịch.",
+    "OKX công bố bằng chứng dự trữ hằng tháng – tỷ lệ 108% với BTC, 100% với ETH, 106% với USDT và 103% với USDC ở đợt kiểm chứng ngày 3 tháng 12 năm 2026 – và cho phép người dùng đã đăng nhập kiểm tra qua “View my report” (Xem báo cáo của tôi) xem số dư của chính họ có nằm trong báo cáo hay không. Công cụ kiểm chứng của OKX không còn kiểm tra số dư của các địa chỉ ví. Mỗi tài khoản phải liên kết cả địa chỉ email lẫn số điện thoại. Như với mọi sàn giao dịch, hãy chỉ giữ trên sàn số vốn dùng để giao dịch.",
   restricted:
-    "OKX liệt kê các khu vực bị hạn chế sau: Afghanistan, Canada, Cuba, Hồng Kông, Iran, Ấn Độ, Nhật Bản, Malaysia, Nepal, Triều Tiên, Syria, Uzbekistan, các vùng Crimea, Donetsk và Luhansk, cùng một số khu vực pháp lý của Mỹ, bao gồm toàn bộ vùng lãnh thổ của Mỹ. Hạn chế một phần áp dụng tại Úc, Brazil, Hàn Quốc và Vương quốc Anh (không có phái sinh) cũng như với thanh toán fiat tại Nga. Danh sách được cập nhật lần cuối ngày 14 tháng 11 năm 2026.",
+    "OKX liệt kê các khu vực bị hạn chế sau: Afghanistan, Canada, Cuba, Hồng Kông, Iran, Ấn Độ, Nhật Bản, Malaysia, Nepal, Triều Tiên, Syria, Uzbekistan, các vùng Crimea, Donetsk và Luhansk, cùng một số khu vực pháp lý của Mỹ, bao gồm toàn bộ vùng lãnh thổ của Mỹ. OKX còn nêu hạn chế với từng dịch vụ riêng lẻ: phái sinh tại Úc, Brazil, Hàn Quốc và Vương quốc Anh, sản phẩm dành cho khách hàng cá nhân tại Bahamas, giao dịch P2P tại Eritrea và thanh toán fiat tại Nga. Danh sách được cập nhật lần cuối ngày 14 tháng 11 năm 2026.",
   faqs: [
     {
       topic: "referral",
@@ -175,7 +175,7 @@ export const okx: ExchangeText = {
     {
       topic: "bonus",
       q: "Thưởng chào mừng OKX là gì?",
-      a: "Người dùng mới đăng ký qua liên kết giới thiệu nhận phần thưởng chào mừng của OKX (Welcome Rewards, còn gọi là New User Bonus). Khi chúng tôi kiểm tra, trang mời hiển thị mức thưởng lên đến 400 EUR trên OKX Europe, còn trang mời toàn cầu hiển thị lên đến 100 USDT. Phần thưởng được mở khóa khi bạn hoàn tất xác minh danh tính, nhiệm vụ nạp tiền và nhiệm vụ giao dịch, và khác nhau tùy quốc gia và chiến dịch.",
+      a: "Người dùng mới đăng ký qua liên kết giới thiệu nhận phần thưởng chào mừng của OKX (Welcome Rewards, còn gọi là New User Bonus). Ngày 16 tháng 11 năm 2026, trang mời hiển thị mức thưởng lên đến 400 EUR trên OKX Europe, còn trang mời toàn cầu hiển thị lên đến 100 USDT. Phần thưởng được mở khóa khi bạn hoàn tất xác minh danh tính, nhiệm vụ nạp tiền và nhiệm vụ giao dịch, và khác nhau tùy quốc gia và chiến dịch.",
     },
     {
       topic: "bonus",
@@ -200,7 +200,7 @@ export const okx: ExchangeText = {
     {
       topic: "fees",
       q: "Làm thế nào để có mức phí thấp hơn trên OKX?",
-      a: "Cấp phí của OKX dựa trên số dư tài sản hoặc khối lượng giao dịch 30 ngày của bạn. Cấp Regular kết thúc ở mức 100.000 tài sản, hoặc 1.000.000 khối lượng 30 ngày với Spot và 5.000.000 với Futures; vượt mức đó, bạn được áp dụng mức phí VIP.",
+      a: "Cấp phí của OKX dựa trên số dư tài sản hoặc khối lượng giao dịch 30 ngày của bạn. Cấp Regular kết thúc ở mức 100.000 tài sản, hoặc 1.000.000 khối lượng 30 ngày với Spot và 5.000.000 với Futures; vượt mức đó, bạn được áp dụng mức phí VIP. Với tài khoản chỉ giao dịch Spot của OKX Europe, cấp Regular đã kết thúc ở mức 100.000 EUR khối lượng 30 ngày.",
     },
     {
       topic: "safety",
@@ -215,7 +215,7 @@ export const okx: ExchangeText = {
     {
       topic: "safety",
       q: "OKX có công bố bằng chứng dự trữ (Proof of Reserves) không?",
-      a: "Có, hằng tháng. Báo cáo thứ 49 bao quát 33,87 tỷ USD trên 21 tài sản, và đợt kiểm chứng ngày 1 tháng 11 năm 2026 cho thấy 108% với BTC, 101% với ETH, 106% với USDT và 100% với USDC.",
+      a: "Có, hằng tháng. Báo cáo thứ 50 bao quát 29,92 tỷ USD trên 21 tài sản, và đợt kiểm chứng ngày 3 tháng 12 năm 2026 cho thấy 108% với BTC, 100% với ETH, 106% với USDT và 103% với USDC.",
     },
   ],
 };

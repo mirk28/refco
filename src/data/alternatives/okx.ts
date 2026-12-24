@@ -1,7 +1,7 @@
 import type { AlternativesInfo } from "../types";
 
 /**
- * Products, countries and regional platforms checked against okx.com on 2026-11-16. English pages of okx.com redirect
+ * Products, countries and regional platforms checked against okx.com on 2026-12-24. English pages of okx.com redirect
  * European visitors to OKX Europe (/en-eu), so the global product range was read from OKX's global help articles,
  * other language versions of the global site and its public API. Everything else restates facts from `../exchanges/okx.ts`.
  */
@@ -21,7 +21,7 @@ export const okx: AlternativesInfo = {
     "You might forget the referral code – OKX does not add it after sign-up",
   ],
   intro:
-    "OKX is one of the largest exchanges for spot and derivatives, with low standard futures fees and a monthly proof of reserves. People look for an OKX alternative mainly because what you can trade depends heavily on where you live – perpetuals are limited to 10x on OKX Europe –, because the global site stops at 100x, or because OKX is closed to Canada, India, Japan and Hong Kong. This page compares the six closest alternatives with OKX, using figures from the exchanges' own sites.",
+    "OKX is one of the top three exchanges on CoinMarketCap's derivatives ranking, with low standard futures fees and a monthly proof of reserves. People look for an OKX alternative mainly because what you can trade depends heavily on where you live – perpetuals are limited to 10x on OKX Europe –, because the global site stops at 100x, or because OKX is closed to Canada, India, Japan and Hong Kong. This page compares the six closest alternatives with OKX, using figures from the exchanges' own sites.",
   reasons: [
     {
       title: "Leverage is capped – especially in Europe",
@@ -37,7 +37,7 @@ export const okx: AlternativesInfo = {
     },
     {
       title: "Welcome rewards are locked",
-      text: "On OKX Europe crypto rewards stay locked for up to 45 days – tradable but not withdrawable. On the global site rewards must be opened within 30 days and unfinished tasks expire 180 days after sign-up.",
+      text: "On OKX Europe crypto rewards stay locked for up to 45 days – tradable but not withdrawable. On the global site rewards must be opened within 30 days, and tasks and rewards can no longer be viewed 180 days after sign-up.",
     },
     {
       title: "A missed referral code cannot be added",
@@ -67,7 +67,7 @@ export const okx: AlternativesInfo = {
       a: "Only in part. OKX restricts derivatives-related, CeFi-related and P2P services in the United Kingdom. UK residents use the UK pages of the global platform (okx.com/en-gb), without the full product range.",
     },
   ],
-  reserves: "BTC 108%, ETH 101%, USDT 106%, USDC 100% (monthly report, verification of 1 November 2026)",
+  reserves: "BTC 108%, ETH 100%, USDT 106%, USDC 103% (monthly report, verification of 3 December 2026)",
   fund: "Security fund for margin and derivatives trading only – it covers liquidation shortfalls",
   features: {
     copyTrading: { has: true, note: "Spot and futures copy trading on the global site" },
@@ -99,7 +99,7 @@ export const okx: AlternativesInfo = {
     ae: { status: "regional", note: "OKX Middle East in Dubai" },
   },
   regional:
-    "OKX runs separate platforms for several regions: OKX Europe Limited in Malta (okx.com/en-eu), authorised by the MFSA under MiCA, for EEA residents; OKX US (OKX INC., a money services business registered with FinCEN) for approved US locations; OKX Australia; OKX Singapore (OKX SG Pte. Ltd.); OKX Middle East Fintech FZE in Dubai, licensed by VARA; and OKX Brazil. Everyone else is served by Aux Cayes FinTech Co. Ltd. in the Seychelles. A regional platform has its own product range – OKX Europe, for example, limits perpetuals to 10x.",
+    "OKX runs separate platforms for several regions: OKX Europe Limited in Malta (okx.com/en-eu), authorised by the MFSA under MiCA, for EEA residents; OKX US (OKX INC., a money services business registered with FinCEN) for approved US locations; OKX Australia; OKX Singapore (OKX SG Pte. Ltd.); OKX Middle East Fintech FZE in Dubai, licensed by VARA; OKX Brazil; and OKX Fintech, S.A. de C.V. in El Salvador for much of Latin America (accounts opened since 19 February 2026). Most other users are served by Aux Cayes FinTech Co. Ltd. in the Seychelles. A regional platform has its own product range – OKX Europe, for example, limits perpetuals to 10x.",
   mica: "OKX Europe Limited, Malta, authorised by the MFSA",
   sources: [
     { label: "OKX: Spot copy trading", url: "https://www.okx.com/en-eu/help/copy-traders-product-cheat-sheet-for-spot-copy-trading" },

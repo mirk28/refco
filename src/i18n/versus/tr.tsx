@@ -258,7 +258,7 @@ function buildVersusFaqs(a: Exchange, b: Exchange, s: ScoreSummary, differing: C
 
 /* ------------------------------ comparison hub ------------------------------ */
 
-const hubAnswer = ({ lowF, hi, oi, mica }: HubFacts) =>
+const hubAnswer = ({ lowF, hi, oi, micaUsable: mica }: HubFacts) =>
   `En düşük standart vadeli işlem komisyonu ${namesIn(lowF, "loc")} (${feePair(lowF[0].futuresFees)} maker / taker), en yüksek kaldıraç ${namesIn(hi, "loc")} (${leverageOf(hi[0])}x), en yüksek türev açık pozisyonu ise ${namesIn(oi, "loc")} (${formatBn(oi[0].market.openInterestBn)}). ${names(mica)}, AEA'da yaşayanlar için MiCA yetkisi almış bir platformu olduğunu belirtiyor. Hangi borsanın sana daha uygun olduğu, arasında karar vermeye çalıştığın ikiliye bağlı – aşağıdan seç.`;
 
 function hubFaqs({ all, ranked, lowF, lowS, hi, mica, date, marketDate }: HubFacts): Faq[] {

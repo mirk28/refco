@@ -58,7 +58,7 @@ export const en = {
     homeLabel: `${site.name} – ${site.domain} home`,
     language: "Language",
     footerAbout:
-      "Verified referral codes for the largest crypto exchanges – welcome bonuses and fee rebates for spot and futures. Clear facts from official sources.",
+      "Verified referral codes for Binance, OKX, Bybit, Bitget, Gate, KuCoin and MEXC – welcome bonuses and fee rebates for spot and futures. Clear facts from official sources.",
     referralCodes: "Referral codes",
     referralCodeOf: (name: string) => `${name} referral code`,
     alternatives: "Alternatives",
@@ -161,8 +161,8 @@ export const en = {
     ) as ReactNode,
     lead: (
       <>
-        Unlock welcome bonuses and fee rebates on the world&apos;s largest crypto exchanges – one referral for spot <em>and</em> futures. Plus the facts
-        you need to choose: fees, leverage, licences and honest pros &amp; cons.
+        Unlock welcome bonuses and fee rebates on Binance, OKX, Bybit, Bitget, Gate, KuCoin and MEXC – one referral for spot <em>and</em> futures. Plus
+        the facts you need to choose: fees, leverage, licences and honest pros &amp; cons.
       </>
     ) as ReactNode,
     browse: "Browse referral codes",
@@ -171,7 +171,7 @@ export const en = {
     featured: "Featured exchanges",
     ticketName: (name: string) => `${name} referral code`,
     ticketTag: "SPOT + FUTURES",
-    stats: ["Top spot & futures exchanges", "Combined open interest", "Derivatives markets covered", "Lowest maker fee (MEXC)"],
+    stats: ["Spot & futures exchanges", "Combined open interest", "Derivatives markets covered", "Lowest maker fee (MEXC)"],
     marketData: (date: string) => `Market data: CoinMarketCap derivatives ranking, snapshot ${date}.`,
 
     benefitsEyebrow: "Your benefits",
@@ -238,11 +238,11 @@ export const en = {
     picks: [
       { label: "Largest derivatives market", slug: "binance", why: "Rank 1 by open interest on CoinMarketCap's derivatives ranking." },
       { label: "Low futures fees & options", slug: "okx", why: "0.02% / 0.05% on futures, 0.03% on options and monthly proof of reserves." },
-      { label: "Active futures on mobile", slug: "bybit", why: "Fast engine and one of the best trading apps." },
-      { label: "Copy trading", slug: "bitget", why: "Mirror experienced futures traders automatically." },
-      { label: "Most altcoins", slug: "gate", why: "5,400+ assets and futures on niche tokens." },
-      { label: "Trading bots", slug: "kucoin", why: "Free trading bots for spot and futures." },
-      { label: "Lowest fees", slug: "mexc", why: "0% maker fees on spot and most futures contracts." },
+      { label: "Perpetuals, inverse & options", slug: "bybit", why: "All three contract types, plus spot, in one unified trading account." },
+      { label: "Copy trading", slug: "bitget", why: "Mirror experienced futures traders automatically – not open to EU residents." },
+      { label: "Broad altcoin selection", slug: "gate", why: "5,500+ listed assets by Gate's own count, plus altcoin futures." },
+      { label: "Trading bots", slug: "kucoin", why: "Free trading bots for spot and futures – not usable in the EU." },
+      { label: "Lowest standard fees", slug: "mexc", why: "0% maker on spot and most futures contracts – the lowest rates of the seven." },
     ],
 
     howEyebrow: "How it works",
@@ -279,7 +279,7 @@ export const en = {
       },
       {
         q: "What are the benefits of using a referral code?",
-        a: "New users who sign up with a referral get access to the exchange's welcome offer – for example up to 250 USDT in referral rewards on Bybit or up to 10,000 USDT in new-user rewards on MEXC – and, where the referrer shares commission, part of their trading fees back, such as 10% for one year on Gate. It costs nothing extra.",
+        a: "New users who sign up with a referral get access to the exchange's welcome offer – for example up to 250 USDT in referral rewards on Bybit or up to 10,000 USDT in new-user rewards on MEXC – and, where the referrer shares commission, part of their trading fees back, as on Gate for one year. It costs nothing extra.",
       },
       {
         q: "Does one referral code work for both spot and futures trading?",
@@ -295,15 +295,15 @@ export const en = {
       },
       {
         q: "Which crypto exchange has the lowest futures fees?",
-        a: `At our last review (${reviewed}) MEXC had the lowest standard futures fees with 0% maker and 0.02% taker on BTCUSDT. Binance, OKX and Gate charge 0.02% maker / 0.05% taker on the standard tier, Bybit 0.02% / 0.055%, and Bitget and KuCoin 0.02% / 0.06%.`,
+        a: `At our last review (${reviewed}) MEXC had the lowest standard futures fees with 0% maker and 0.02% taker on ETHUSDT; on BTCUSDT its rate depends on the region. Binance, OKX and Gate charge 0.02% maker / 0.05% taker on the standard tier, Bybit 0.02% / 0.055%, and Bitget and KuCoin 0.02% / 0.06%.`,
       },
       {
         q: "Which exchange is best for crypto derivatives?",
-        a: "It depends on what you trade. Binance has the largest derivatives market by open interest, OKX combines low futures fees with options, Bybit is built for fast perpetual trading, Bitget for copy trading, Gate for altcoin futures, KuCoin for bots and MEXC for the lowest fees.",
+        a: "It depends on what you trade. Binance has the largest derivatives market by open interest, OKX combines low futures fees with options, Bybit has perpetuals, inverse contracts and options in one unified account, Bitget is built around copy trading, Gate offers futures on many altcoins, KuCoin has free trading bots, and MEXC has the lowest standard fees of the seven.",
       },
       {
         q: "Are these exchanges available in the US?",
-        a: "Mostly not. Binance, Bybit, Bitget, Gate, KuCoin and MEXC list the United States as a restricted or prohibited country, and OKX restricts certain US jurisdictions. Availability also differs in the UK, Canada and the EU – every exchange page lists the restricted countries from the exchange's own terms.",
+        a: "Mostly not. Binance, Bybit, Bitget, Gate, KuCoin and MEXC list the United States as a restricted or prohibited country, and OKX restricts certain US jurisdictions. Availability also differs in the UK and Canada. In the EU, Bitget does not accept residents, and EU law has prohibited transactions with KuCoin since 18 December 2026. Every exchange page lists the restricted countries from the exchange's own terms.",
       },
       {
         q: "How often is this information updated?",

@@ -12,10 +12,10 @@ export const bybit: ExchangeText = {
     afterSignup:
       "Không. Hướng dẫn đăng ký của Bybit ghi rõ: sau khi đăng ký, bạn sẽ không thể thêm, sửa hoặc xóa mã giới thiệu hay mã tiếp thị liên kết. Ngoại lệ duy nhất mà Bybit nêu là mã tiếp thị liên kết: loại mã này có thể thêm trong vòng 14 ngày vào tài khoản chính chưa có mã nào. Bybit nói rõ cách này không áp dụng cho mã của chương trình giới thiệu (Referral Program) như VN3KGLE.",
     inviteeReward:
-      "Theo chương trình giới thiệu của Bybit, người được giới thiệu có thể nhận lên đến 250 USDT: 50 USDT cho giao dịch đầu tiên từ 50 USD trở lên trong vòng 14 ngày sau khi đăng ký, 100 USDT khi khối lượng giao dịch tích lũy đạt tối thiểu 500 USD trong 30 ngày sau giao dịch đầu tiên đó và thêm 100 USDT khi đạt tối thiểu 10.000 USD trong cùng 30 ngày. Trang mời của Bybit còn quảng bá phần thưởng cho người được giới thiệu khi đăng ký và hoàn tất xác minh danh tính, ngoài ra người dùng mới có Welcome Gifts trị giá 100 USDT trong Rewards Hub.",
+      "Theo chương trình giới thiệu của Bybit, người được giới thiệu có thể nhận lên đến 250 USDT: 50 USDT cho giao dịch đầu tiên từ 50 USD trở lên trong vòng 14 ngày sau khi đăng ký, 100 USDT khi khối lượng giao dịch tích lũy đạt tối thiểu 500 USD trong 30 ngày sau giao dịch đầu tiên đó và thêm 100 USDT khi đạt tối thiểu 10.000 USD trong cùng 30 ngày. Phần thưởng được trả dưới dạng Position Airdrop (airdrop vị thế) hoặc Spot Fee Saver, không phải USDT dùng tự do. Trang mời của Bybit còn quảng bá phần thưởng cho người được giới thiệu khi đăng ký và hoàn tất xác minh danh tính, ngoài ra người dùng mới có Welcome Gifts trị giá 100 USDT trong Rewards Hub.",
     guide: [
-      "Chương trình giới thiệu của Bybit thưởng cho cả hai bên cùng một mức, vì vậy Bybit quảng bá chương trình là “up to 500 USDT combined” (tổng cộng lên đến 500 USDT cho cả hai bên). Là người được giới thiệu, bạn mở khóa phần thưởng qua ba giai đoạn gắn với giao dịch của chính bạn: giao dịch đầu tiên từ 50 USD trở lên trong vòng 14 ngày sau khi đăng ký, sau đó là khối lượng tích lũy 500 USD và 10.000 USD trong 30 ngày tiếp theo. Khối lượng Spot, phái sinh và quyền chọn đều được tính, còn giao dịch ở cặp miễn phí giao dịch thì không.",
-      "Mỗi phần thưởng phải qua 3 ngày xét duyệt rủi ro, sau đó bạn cần nhận trong vòng 10 ngày, nếu không phần thưởng sẽ hết hạn. Bybit giới hạn chương trình bằng quỹ thưởng 500.000 USDT mỗi tháng, chi trả theo thứ tự ai đến trước nhận trước. Điều khoản này áp dụng cho tài khoản đăng ký trên trang toàn cầu từ ngày 10 tháng 10 năm 2026 trở đi.",
+      "Chương trình giới thiệu của Bybit thưởng cho cả hai bên cùng một mức, vì vậy Bybit quảng bá chương trình là “up to 500 USDT combined” (tổng cộng lên đến 500 USDT cho cả hai bên). Là người được giới thiệu, bạn mở khóa phần thưởng qua ba giai đoạn gắn với giao dịch của chính bạn: giao dịch đầu tiên từ 50 USD trở lên trong vòng 14 ngày sau khi đăng ký, sau đó là khối lượng tích lũy 500 USD và 10.000 USD trong 30 ngày tiếp theo. Khối lượng Spot, phái sinh và quyền chọn đều được tính, còn giao dịch ở cặp miễn phí giao dịch thì không. Với mỗi phần thưởng, bạn chọn giữa TradFi Derivatives Position Airdrop, Crypto Derivatives Position Airdrop và Spot Fee Saver; bạn được đề nghị loại nào trong số đó còn tùy khu vực.",
+      "Mỗi phần thưởng phải qua 3 ngày xét duyệt rủi ro, sau đó bạn cần nhận trong vòng 10 ngày, nếu không phần thưởng sẽ hết hạn. Bybit cho biết phần thưởng có giới hạn và chi trả theo thứ tự ai đến trước nhận trước, nhưng không nêu tổng số. Nhiệm vụ và phần thưởng cũng có thể khác nhau giữa từng người dùng – những gì hiển thị trong tài khoản của bạn sau khi đăng ký mới là điều áp dụng.",
       "Mã có tác dụng hay không phụ thuộc vào nơi bạn sống. Điều khoản giới thiệu của Bybit ghi rằng không có chương trình giới thiệu tại Đức, Vương quốc Anh, Pháp, Bỉ và Hồng Kông, và chương trình không mở cho người cư trú tại EEA nhận lời mời từ bên trong EEA. Người cư trú tại EEA dùng Bybit EU (bybit.eu) – nền tảng riêng do Bybit EU GmbH tại Vienna vận hành, với ưu đãi giới thiệu riêng và nhỏ hơn.",
     ],
   },
@@ -87,17 +87,17 @@ export const bybit: ExchangeText = {
   referralCovers: ["Spot", "Phái sinh", "Quyền chọn"],
   bonusHeadline: "Thưởng giới thiệu lên đến 250 USDT",
   benefits: [
-    "Lên đến 250 USDT cho người được giới thiệu: 50 USDT sau giao dịch đầu tiên từ 50 USD trong vòng 14 ngày, thêm 100 USDT cho mỗi mốc khối lượng 500 USD và 10.000 USD",
+    "Lên đến 250 USDT cho người được giới thiệu, trả dưới dạng Position Airdrop hoặc Spot Fee Saver: 50 USDT sau giao dịch đầu tiên từ 50 USD trong vòng 14 ngày, thêm 100 USDT cho mỗi mốc khối lượng 500 USD và 10.000 USD",
     "Welcome Gifts trị giá 100 USDT trong Rewards Hub khi xác minh danh tính, nạp 10 USD và giao dịch 10 USD",
     "Một mã giới thiệu cho cả tài khoản – khối lượng Spot, phái sinh và quyền chọn (Options) đều được tính",
     "Giảm 25% phí Spot và 10% phí Futures khi trả phí bằng MNT",
   ],
   benefitNote:
-    "Phần thưởng giới thiệu áp dụng cho tài khoản đăng ký trên trang toàn cầu của Bybit từ ngày 10 tháng 10 năm 2026 trở đi, phải qua 3 ngày xét duyệt rủi ro, phải được nhận trong vòng 10 ngày và chi từ quỹ thưởng 500.000 USDT mỗi tháng (ai đến trước nhận trước). Bybit không có chương trình giới thiệu tại Đức, Vương quốc Anh, Pháp, Bỉ và Hồng Kông, và không mở chương trình cho người cư trú tại Khu vực Kinh tế châu Âu (EEA) nhận lời mời từ bên trong EEA. Welcome Gifts yêu cầu xác minh danh tính Lv. 1, khác nhau tùy người dùng và khu vực, có thời hạn và không thể rút.",
+    "Phần thưởng giới thiệu áp dụng cho tài khoản trên trang toàn cầu của Bybit, được trả dưới dạng Position Airdrop hoặc Spot Fee Saver, phải qua 3 ngày xét duyệt rủi ro, phải được nhận trong vòng 10 ngày và có giới hạn (ai đến trước nhận trước). Nhiệm vụ và phần thưởng có thể khác nhau giữa từng người dùng. Bybit không có chương trình giới thiệu tại Đức, Vương quốc Anh, Pháp, Bỉ và Hồng Kông, và không mở chương trình cho người cư trú tại Khu vực Kinh tế châu Âu (EEA) nhận lời mời từ bên trong EEA. Welcome Gifts yêu cầu xác minh danh tính Lv. 1, khác nhau tùy người dùng và khu vực, có thời hạn và không thể rút.",
   headquarters: "Dubai, UAE",
   regulation: "Giấy phép MiCAR qua Bybit EU GmbH, Vienna (chịu sự giám sát của FMA Áo), áp dụng cho EEA trừ Malta",
   users: "Hơn 90 triệu người dùng (theo Bybit)",
-  assets: "390 coin, 509 cặp Spot (Bybit API)",
+  assets: "377 coin, 489 cặp Spot (Bybit API)",
   maxLeverage: "Tối đa 150x (hợp đồng vĩnh cửu BTCUSDT)",
   feeNote:
     "Mức phí giảm dần theo cấp VIP – Supreme VIP trả 0% phí maker cho phái sinh – và có thể khác nhau tùy khu vực; trang “My Fee Rate” (mức phí của tôi) trong tài khoản là căn cứ chính xác nhất.",
@@ -110,21 +110,21 @@ export const bybit: ExchangeText = {
     "Bot giao dịch",
     "Tài khoản giao dịch hợp nhất",
   ],
-  tagline: "Hệ thống giao dịch tốc độ cao, ưu tiên phái sinh",
+  tagline: "Phái sinh, Spot và quyền chọn trong một tài khoản hợp nhất",
   quickAnswer:
     "Mã giới thiệu Bybit là VN3KGLE. Nhập mã vào ô “Referral Code (Optional)” (mã giới thiệu, không bắt buộc) khi đăng ký – nút trên trang này sẽ tự điền mã cho bạn. Mã phải có sẵn ngay lúc đăng ký: Bybit không cho thêm hoặc đổi mã giới thiệu sau đó. Người được giới thiệu có thể nhận lên đến 250 USDT qua ba giai đoạn giao dịch, bắt đầu với 50 USDT cho giao dịch đầu tiên 50 USD trong vòng 14 ngày.",
   about: [
-    "Bybit ra mắt năm 2018 với tư cách sàn phái sinh và chuyển trụ sở đến Dubai năm 2023. Hiện sàn công bố hơn 90 triệu người dùng tại hơn 181 quốc gia và tự nhận là sàn giao dịch lớn thứ hai thế giới theo khối lượng giao dịch. Nền tảng vẫn mang đậm dấu ấn dành cho nhà giao dịch năng động: đặt lệnh nhanh, tài khoản giao dịch hợp nhất và ứng dụng di động được trau chuốt.",
+    "Bybit ra mắt năm 2018 với tư cách sàn phái sinh và chuyển trụ sở đến Dubai năm 2023. Hiện sàn công bố hơn 90 triệu người dùng tại hơn 181 quốc gia và tự nhận là sàn giao dịch lớn thứ hai thế giới theo khối lượng giao dịch. Bạn giao dịch Spot, phái sinh và quyền chọn từ cùng một tài khoản giao dịch hợp nhất, trên web và trong ứng dụng di động.",
     "Ngoài hợp đồng tương lai vĩnh cửu USDT và USDC, Bybit cung cấp hợp đồng nghịch đảo, quyền chọn, Spot, copy trading và bot giao dịch. Người dùng ở mức phí tiêu chuẩn trả 0,02% phí maker và 0,055% phí taker cho hợp đồng vĩnh cửu và Futures, 0,1% cho Spot. Đòn bẩy tối đa 150x với hợp đồng vĩnh cửu BTCUSDT ở bậc rủi ro thấp nhất và giảm dần khi vị thế lớn lên. Khách hàng châu Âu do Bybit EU GmbH tại Vienna phục vụ; công ty này chịu sự giám sát của FMA Áo theo MiCAR và hoạt động trên toàn EEA trừ Malta.",
     "Ngày 21 tháng 2 năm 2025, tin tặc đã lấy khoảng 1,46 tỷ USD từ một trong các ví lạnh Ethereum của Bybit – vụ hack lớn nhất trong lịch sử tiền mã hóa. Bybit vẫn mở rút tiền, bù lại lượng ETH bị mất bằng khoản vay bắc cầu, khoản nạp lớn và giao dịch mua OTC; kết quả kiểm toán bằng chứng dự trữ (Proof of Reserves) của Hacken ngày 24 tháng 2 cho thấy khoản thiếu hụt đã được bù đắp trong vòng 72 giờ. Theo Bybit, tài sản khách hàng luôn được bảo chứng 1:1 trong suốt thời gian đó.",
   ],
   highlights: [
-    { title: "Khởi đầu từ phái sinh", text: "Thiết kế cho nhà giao dịch Futures ngay từ ngày đầu, với hệ thống khớp lệnh nhanh." },
+    { title: "Khởi đầu từ phái sinh", text: "Ra mắt năm 2018 với tư cách sàn phái sinh, nay có hợp đồng vĩnh cửu, hợp đồng nghịch đảo và quyền chọn." },
     { title: "Lên đến 250 USDT", text: "Thưởng giới thiệu qua ba giai đoạn, gắn với khối lượng giao dịch của chính bạn." },
     { title: "Bù đắp thiếu hụt trong 72 giờ", text: "Sau vụ hack năm 2025, Bybit vẫn mở rút tiền và khôi phục dự trữ." },
   ],
   pros: [
-    "Hệ thống khớp lệnh nhanh, ổn định và ứng dụng di động hàng đầu",
+    "Một tài khoản giao dịch hợp nhất cho Spot, phái sinh và quyền chọn",
     "Nhiều loại hợp đồng vĩnh cửu, hợp đồng nghịch đảo và quyền chọn",
     "Thưởng giới thiệu rõ ràng, lên đến 250 USDT cho người được giới thiệu",
     "Bằng chứng dự trữ có công cụ tự kiểm tra bằng cây Merkle",
@@ -137,13 +137,13 @@ export const bybit: ExchangeText = {
   ],
   bestFor: [
     "Nhà giao dịch hợp đồng tương lai vĩnh cửu năng động",
-    "Nhà giao dịch chủ yếu dùng điện thoại",
+    "Nhà giao dịch muốn có Spot, Futures và quyền chọn trong một tài khoản",
     "Người dùng muốn copy trading với phái sinh",
   ],
   signupTip:
     "Hãy kiểm tra ô “Referral Code (Optional)” trước khi nhấn “Sign Up Now” – sau đó không thể sửa được nữa. Tiếp theo, hãy giao dịch lần đầu từ 50 USD trở lên trong vòng 14 ngày để mở khóa 50 USDT đầu tiên.",
   safety:
-    "Bybit lưu giữ tài sản khách hàng trong ví lạnh đa chữ ký và công bố bằng chứng dự trữ mà sàn cho biết thể hiện tỷ lệ bảo chứng 1:1; khi chúng tôi kiểm tra, bản snapshot mới nhất có ngày 27 tháng 10 năm 2026, và bạn có thể tự đối chiếu số dư của mình bằng cây Merkle cùng một công cụ mã nguồn mở. Để bảo vệ tài khoản, Bybit cung cấp Google Authenticator và mã chống lừa đảo (anti-phishing). Vụ hack tháng 2 năm 2025 cho thấy ngay cả sàn lớn cũng có thể bị xâm nhập – hãy chỉ để trên sàn số vốn dùng để giao dịch.",
+    "Bybit lưu giữ tài sản khách hàng trong ví lạnh đa chữ ký và công bố bằng chứng dự trữ mà sàn cho biết thể hiện tỷ lệ bảo chứng 1:1; khi chúng tôi kiểm tra, bản snapshot mới nhất có ngày 16 tháng 12 năm 2026, và bạn có thể tự đối chiếu số dư của mình bằng cây Merkle cùng một công cụ mã nguồn mở. Để bảo vệ tài khoản, Bybit cung cấp Google Authenticator và mã chống lừa đảo (anti-phishing). Vụ hack tháng 2 năm 2025 cho thấy ngay cả sàn lớn cũng có thể bị xâm nhập – hãy chỉ để trên sàn số vốn dùng để giao dịch.",
   restricted:
     "Bybit xếp vào nhóm bị hạn chế dịch vụ: Mỹ, Trung Quốc đại lục, Hồng Kông, Singapore, Canada, Triều Tiên, Cuba, Iran, Uzbekistan, Sudan, Syria, cùng Crimea, Sevastopol và các vùng không do chính phủ kiểm soát thuộc Donetsk, Luhansk, Kherson và Zaporizhzhia. Tại Vương quốc Anh, Bybit không nhận đăng ký mới, và từ ngày 21 tháng 10 năm 2026 tài khoản tại Vương quốc Anh chỉ còn được rút tiền.",
   faqs: [
@@ -180,12 +180,12 @@ export const bybit: ExchangeText = {
     {
       topic: "signup",
       q: "Bybit có những cấp KYC nào và hạn mức rút tiền bao nhiêu?",
-      a: "Xác minh Standard (giấy tờ tùy thân cùng bước đánh giá danh tính) cho phép rút tối đa 1 triệu USDT mỗi ngày. Xác minh Advanced, cần thêm giấy tờ chứng minh địa chỉ, nâng hạn mức lên 2 triệu USDT mỗi ngày. Với hạn mức cao hơn còn có cấp Pro, kèm quy trình thẩm định tăng cường (enhanced due diligence).",
+      a: "Xác minh Standard (giấy tờ tùy thân cùng bước đánh giá danh tính) cho phép rút tối đa 1 triệu USDT mỗi ngày. Xác minh Advanced, cần thêm giấy tờ chứng minh địa chỉ, nâng hạn mức lên 2 triệu USDT mỗi ngày. Ngoài ra còn có cấp Pro, kèm quy trình thẩm định tăng cường (enhanced due diligence); với người dùng thông thường, bảng của Bybit ghi cho cấp này cùng mức 2 triệu USDT.",
     },
     {
       topic: "bonus",
       q: "Thưởng giới thiệu Bybit cho người dùng mới là bao nhiêu?",
-      a: "Lên đến 250 USDT cho người được giới thiệu: 50 USDT cho giao dịch đầu tiên từ 50 USD trở lên trong vòng 14 ngày sau khi đăng ký, 100 USDT khi đạt khối lượng tích lũy 500 USD trong 30 ngày sau giao dịch đó và 100 USDT khi đạt 10.000 USD trong cùng khoảng thời gian. Người giới thiệu nhận số tiền tương tự, vì vậy Bybit quảng bá mức tổng cộng lên đến 500 USDT.",
+      a: "Lên đến 250 USDT cho người được giới thiệu: 50 USDT cho giao dịch đầu tiên từ 50 USD trở lên trong vòng 14 ngày sau khi đăng ký, 100 USDT khi đạt khối lượng tích lũy 500 USD trong 30 ngày sau giao dịch đó và 100 USDT khi đạt 10.000 USD trong cùng khoảng thời gian. Bybit trả các khoản này dưới dạng Position Airdrop hoặc Spot Fee Saver. Người giới thiệu nhận số tiền tương tự, vì vậy Bybit quảng bá mức tổng cộng lên đến 500 USDT.",
     },
     {
       topic: "bonus",
@@ -195,7 +195,7 @@ export const bybit: ExchangeText = {
     {
       topic: "bonus",
       q: "Có phải tự nhận thưởng giới thiệu Bybit không?",
-      a: "Có. Mỗi phần thưởng phải qua 3 ngày xét duyệt rủi ro, sau đó bạn cần nhận trong vòng 10 ngày, nếu không phần thưởng sẽ hết hạn. Phần thưởng được chi từ quỹ thưởng 500.000 USDT mỗi tháng theo thứ tự ai đến trước nhận trước.",
+      a: "Có. Mỗi phần thưởng phải qua 3 ngày xét duyệt rủi ro, sau đó bạn cần nhận trong vòng 10 ngày, nếu không phần thưởng sẽ hết hạn. Bybit cũng cho biết phần thưởng có giới hạn và chi trả theo thứ tự ai đến trước nhận trước.",
     },
     {
       topic: "bonus",

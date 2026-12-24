@@ -12,10 +12,10 @@ export const gate: ExchangeText = {
     afterSignup:
       "A Gate não divulga nenhuma forma de adicionar um código de indicação a uma conta já existente na corretora. As regras do programa de indicação dizem que cada usuário só pode se cadastrar por um único método de indicação, e o próprio guia da Gate alerta que o vínculo de indicação pode não ser registrado se um novo usuário se cadastrar sem o link ou o código de convite. Use o link antes de criar a conta.",
     inviteeReward:
-      "Ao se cadastrar por este link, você entra no programa Super Commission da Gate: a página de cadastro informa que você recebe uma recompensa de comissão de 10% sobre as suas taxas de negociação. Pelas regras do programa, o reembolso é calculado sobre as suas taxas de negociação durante 1 ano e não vale para transações em moeda fiduciária.",
+      "Ao se cadastrar por este link, você entra no programa Super Commission da Gate: parte das suas taxas de negociação volta para você durante 1 ano. Até 31 de dezembro de 2026, a Gate mostra uma parcela de 10% para o amigo convidado. A partir de 1º de janeiro de 2027, a Gate reduz para 20% o percentual total de quem indica e do amigo juntos; a parcela do amigo passa então a aparecer na sua conta da Gate, em Invite Friends – Super Rebate – Commission Rate. Transações em moeda fiduciária ficam de fora.",
     guide: [
-      "A Gate mantém vários programas de indicação ao mesmo tempo. O código VAAXAW9YVA faz parte do Super Commission, em que quem indica divide parte da comissão com as pessoas que convida: na divisão mostrada pela Gate, 30% vão para o indicador e 10% para o amigo convidado, calculados sobre as taxas de negociação do amigo durante um ano. Transações em fiat ficam de fora.",
-      "Um único cadastro vale para Spot, Margem, Futuros e Trenches (a seção que a Gate também chama de Gate Alpha). As outras campanhas de indicação da Gate funcionam com vouchers – “Earn Voucher” e “Token Crew” –, mas as regras do Super Commission determinam que contas convidadas dessa forma não podem receber recompensas de outros eventos, então não conte com a combinação das ofertas.",
+      "A Gate mantém vários programas de indicação ao mesmo tempo. O código VAAXAW9YVA faz parte do Super Commission, em que quem indica divide parte da comissão com as pessoas que convida: a página do programa da Gate mostra 30% para quem indica e 10% para o amigo convidado, calculados sobre as taxas de negociação do amigo durante um ano. Em 14 de dezembro de 2026, a Gate anunciou que o percentual total cai para 20% em 1º de janeiro de 2027 e que, em Futuros, o total já é de 20%. Transações em fiat ficam de fora.",
+      "Um único cadastro vale para Spot, Margem, Futuros e Trenches (a seção que a Gate também chama de Gate Alpha). As outras campanhas de indicação da Gate funcionam com vouchers e baús – “Earn Voucher” e “New User Challenge” –, mas as regras do Super Commission determinam que contas convidadas dessa forma não podem receber recompensas de outros eventos, então não conte com a combinação das ofertas.",
       "A Gate não aceita convites entre sites diferentes. Se você mora no EEE, quem atende você é uma entidade separada da Gate em Malta (gate.com/en-eu), onde a comissão só é paga sobre negociações no Spot (mercado à vista), e uma indicação feita no site global não é levada para lá. O Super Commission também não está disponível para usuários da Bélgica, do Reino Unido, da França, da Alemanha, da Holanda, da Turquia, da Áustria e da Coreia do Sul.",
     ],
   },
@@ -24,7 +24,7 @@ export const gate: ExchangeText = {
     steps: [
       {
         title: "Abra a página de cadastro da Gate",
-        text: "Use o botão de cadastro desta página. Acima do formulário, a Gate mostra um banner com quem indicou e a recompensa de 10% nas taxas – essa é a sua confirmação de que a indicação foi vinculada.",
+        text: "Use o botão de cadastro desta página. Acima do formulário, a Gate mostra um banner com quem indicou e a recompensa nas taxas – essa é a sua confirmação de que a indicação foi vinculada.",
       },
       {
         title: "Selecione seu país ou região de residência",
@@ -54,10 +54,9 @@ export const gate: ExchangeText = {
     minAge: "18 anos (Contrato do Usuário da Gate)",
   },
   welcomeTasks: [
-    { task: "Cadastro", reward: "Voucher no valor de 50 USDT" },
-    { task: "Concluir a verificação de identidade", reward: "Voucher no valor de 50 USDT" },
-    { task: "Primeiro depósito de pelo menos 10 USDT", reward: "Voucher no valor de 10 USDT" },
-    { task: "Primeira negociação de pelo menos 10 USDT", reward: "Voucher no valor de 5 USDT" },
+    { task: "Concluir a verificação de identidade e facial", reward: "Voucher no valor de 15 USDT" },
+    { task: "Primeiro depósito de pelo menos 100 USDT", reward: "Voucher no valor de 10 USDT" },
+    { task: "Primeira negociação de Spot ou Futuros de pelo menos 50 USDT", reward: "Voucher no valor de 20 USDT" },
     { task: "Primeiro download do app", reward: "Voucher no valor de 10 USDT" },
     {
       task: "Tarefa avançada, primeira etapa: depósito líquido de pelo menos 50 USDT e volume de negociação de 500 USDT",
@@ -69,7 +68,8 @@ export const gate: ExchangeText = {
   sourceLabels: [
     "Gate: Programa de indicação Super Commission e regras",
     "Gate: Campanha de indicação Earn Voucher",
-    "Gate: Campanha de indicação Token Crew",
+    "Gate: Campanha de indicação New User Challenge",
+    "Gate: Percentuais do Super Commission a partir de 1º de janeiro de 2027 (comunicado)",
     "Gate Learn: Guia do programa de indicação da Gate",
     "Gate: Rewards Hub (tarefas para iniciantes)",
     "Gate: Regras das tarefas para iniciantes",
@@ -86,43 +86,43 @@ export const gate: ExchangeText = {
     "Gate: Prova de reservas",
     "Gate: Mudança para o domínio gate.com (comunicado)",
   ],
-  feeDiscount: "10% das suas taxas de negociação de volta por 1 ano",
+  feeDiscount: "Parte das suas taxas de negociação de volta por 1 ano",
   referralCovers: ["Spot", "Margem", "Futuros", "Trenches (Gate Alpha)"],
-  bonusHeadline: "10% de reembolso nas taxas e 125 USDT em tarefas para iniciantes",
+  bonusHeadline: "Reembolso de taxas por 1 ano e até 125 USDT em tarefas para iniciantes",
   benefits: [
-    "O Rewards Hub da Gate lista 125 USDT em vouchers para tarefas de iniciante (cadastro, verificação, primeiro depósito, primeira operação, download do app)",
+    "O Rewards Hub da Gate anuncia 125 USDT em vouchers para tarefas de iniciante (verificação, primeiro depósito, primeira operação, download do app)",
     "Uma única indicação vale para Spot, Margem, Futuros e Trenches durante um ano",
     "Taxas de Spot de 0,1%, ou 0,09% se você pagar em GT",
-    "Negocie mais de 5.400 ativos digitais com uma só conta",
+    "Negocie mais de 5.500 ativos digitais (segundo a Gate) com uma só conta",
   ],
   benefitNote:
-    "O reembolso de 10% é a recompensa que a Gate exibe na página de cadastro aberta por este link; ele não vale para transações em fiat e não está disponível para usuários da Bélgica, do Reino Unido, da França, da Alemanha, da Holanda, da Turquia, da Áustria e da Coreia do Sul. As tarefas para iniciantes precisam ser concluídas em até 15 dias após o cadastro, podem variar conforme a região e excluem contas institucionais, de API e de afiliados. Pelas regras da Gate, contas convidadas pelo compartilhamento de comissão não podem receber recompensas de outros eventos – o Rewards Hub da sua conta mostra o que você realmente pode resgatar.",
+    "O reembolso é de 10% das suas taxas de negociação até 31 de dezembro de 2026; a partir de 1º de janeiro de 2027, a Gate reduz para 20% o percentual total de quem indica e do amigo e mostra a sua parcela na sua conta. O reembolso não vale para transações em fiat e não está disponível para usuários da Bélgica, do Reino Unido, da França, da Alemanha, da Holanda, da Turquia, da Áustria e da Coreia do Sul. As tarefas para iniciantes precisam ser concluídas em até 15 dias após o cadastro, podem variar conforme a região e excluem contas institucionais, de API e de afiliados. Pelas regras da Gate, contas convidadas pelo compartilhamento de comissão não podem receber recompensas de outros eventos – o Rewards Hub da sua conta mostra o que você realmente pode resgatar.",
   headquarters: "Gate Group, com entidades licenciadas em várias regiões",
   regulation:
     "Licenças ou registros em Malta (MFSA, MiCA), Gibraltar, Bahamas, Hong Kong, Dubai (VARA, DMCC), Austrália (AUSTRAC), Japão e Chipre",
-  users: "63M+ usuários (segundo a Gate)",
-  assets: "5.400+ ativos digitais",
+  users: "64M+ usuários (segundo a Gate)",
+  assets: "5.500+ ativos digitais (segundo a Gate)",
   maxLeverage: "Até 200x (perpétuo BTCUSDT)",
   feeNote:
     "Quanto maior o nível VIP, menores as taxas. Se você ativar o Points Deduction em vez do GT, a Gate aplica taxas fixas de 0,2% no Spot e uma taxa taker de 0,075% nos Futuros.",
   products: ["Futuros perpétuos", "Futuros de entrega", "Opções", "Spot", "Margem", "Copy trading", "Launchpad", "Earn"],
-  tagline: "A maior variedade de altcoins, desde 2013",
+  tagline: "Mais de 5.500 ativos listados, desde 2013",
   quickAnswer:
-    "O código de indicação da Gate é VAAXAW9YVA. Abra o link de cadastro desta página e a Gate aplica o código automaticamente – o formulário de registro passa a mostrar um banner que promete uma recompensa de comissão de 10% sobre as suas taxas de negociação. O reembolso dura um ano e vale para Spot, Margem, Futuros e Trenches. A Gate não documenta nenhuma forma de adicionar o código depois, então use o link antes de criar a conta.",
+    "O código de indicação da Gate é VAAXAW9YVA. Abra o link de cadastro desta página e a Gate aplica o código automaticamente – o formulário de registro passa a mostrar um banner com quem indicou. Parte das suas taxas de negociação volta para você durante um ano: 10% até 31 de dezembro de 2026 e, depois disso, o percentual que aparecer na sua conta da Gate. O reembolso vale para Spot, Margem, Futuros e Trenches. A Gate não documenta nenhuma forma de adicionar o código depois, então use o link antes de criar a conta.",
   about: [
-    "A Gate foi fundada em 2013 – começou como Bter.com, virou Gate.io e passou a usar o domínio internacional gate.com em maio de 2025. Sua marca registrada é a variedade: a Gate diz listar mais de 5.400 ativos digitais e atender mais de 63 milhões de usuários, e tokens novos costumam aparecer por lá muito antes de outras grandes exchanges os listarem.",
-    "Em derivativos, a Gate tinha o segundo maior open interest (contratos em aberto) do ranking da CoinMarketCap na data dos nossos dados de mercado, oferecendo contratos perpétuos com margem em USDT para centenas de altcoins, além de futuros de entrega e opções. A alavancagem no perpétuo BTCUSDT chega a 200x no nível de risco mais baixo, enquanto contas novas de Futuros começam com limite de 20x nos três primeiros dias. Copy trading, um launchpad para novos tokens e os produtos Earn ficam ao lado das telas de negociação.",
-    "A Gate publica prova de reservas desde maio de 2020. O relatório de 18 de outubro de 2026 mostrou reservas totais de US$ 8,68 bilhões em 496 ativos e um índice de reservas de 118%. O grupo informa licenças e registros em Malta (MFSA, sob o MiCA), em Gibraltar, nas Bahamas, em Hong Kong, em Dubai, na Austrália, no Japão e no Chipre. O site global gate.com é fechado para residentes dos Estados Unidos e de uma longa lista de outros países; quem mora no EEE é atendido pela entidade maltesa da Gate.",
+    "A Gate foi fundada em 2013 – começou como Bter.com, virou Gate.io e passou a usar o domínio internacional gate.com em maio de 2025. O foco dela é a variedade da oferta: a Gate diz oferecer mais de 5.500 ativos digitais e atender mais de 64 milhões de usuários.",
+    "Em derivativos, a Gate tinha o segundo maior open interest (contratos em aberto) das sete corretoras deste site na data dos nossos dados de mercado (CoinMarketCap), oferecendo contratos perpétuos com margem em USDT para centenas de altcoins, além de futuros de entrega e opções. A alavancagem no perpétuo BTCUSDT chega a 200x no nível de risco mais baixo, enquanto contas novas de Futuros começam com limite de 20x nos três primeiros dias. Copy trading, um launchpad para novos tokens e os produtos Earn ficam ao lado das telas de negociação.",
+    "A Gate publica prova de reservas desde maio de 2020. O relatório de 22 de dezembro de 2026 mostrou reservas totais de US$ 6,2 bilhões em 493 ativos e um índice de reservas de 114%. O grupo informa licenças e registros em Malta (MFSA, sob o MiCA), em Gibraltar, nas Bahamas, em Hong Kong, em Dubai, na Austrália, no Japão e no Chipre. O site global gate.com é fechado para residentes dos Estados Unidos e de uma longa lista de outros países; quem mora no EEE é atendido pela entidade maltesa da Gate.",
   ],
   highlights: [
-    { title: "5.400+ ativos", text: "Um dos maiores catálogos de altcoins entre todas as corretoras." },
-    { title: "10% das taxas de volta", text: "Exibido pela Gate na página de cadastro aberta por este link." },
-    { title: "Reservas em 118%", text: "Prova de reservas desde 2020, último relatório em 18 de outubro de 2026." },
+    { title: "5.500+ ativos", text: "Total de ativos digitais listados, pela contagem da própria Gate." },
+    { title: "Parte das taxas de volta", text: "Por um ano: 10% até 31 de dezembro de 2026 e, depois disso, o percentual que aparecer na sua conta da Gate." },
+    { title: "Reservas em 114%", text: "Prova de reservas desde 2020, último relatório em 22 de dezembro de 2026." },
   ],
   pros: [
-    "Futuros de muitas altcoins que você não acha em outro lugar",
+    "Mais de 5.500 ativos listados, pela contagem da própria Gate, e Futuros de centenas de altcoins",
     "Taxa padrão de Spot de 0,1%, 0,09% com GT, e 0,02% / 0,05% nos perpétuos em USDT",
-    "Prova de reservas desde 2020, com índice de reservas de 118%",
+    "Prova de reservas desde 2020, com índice de reservas de 114%",
     "Longo histórico desde 2013 e uma lista crescente de licenças regionais",
   ],
   cons: [
@@ -135,9 +135,9 @@ export const gate: ExchangeText = {
   signupTip:
     "Conclua as tarefas para iniciantes em até 15 dias após o cadastro – depois disso os vouchers de iniciante expiram – e considere pagar as taxas de Spot em GT para reduzi-las a 0,09%.",
   safety:
-    "A Gate publica prova de reservas com índice acima de 100% – 118% no relatório de 18 de outubro de 2026 – e sua central de ajuda documenta autenticação de dois fatores, código antiphishing, whitelist de saques e senha de fundos. Ative tudo isso antes de depositar. Com altcoins de baixa capitalização, sempre confira a liquidez antes de abrir posições alavancadas.",
+    "A Gate publica prova de reservas com índice acima de 100% – 114% no relatório de 22 de dezembro de 2026 – e sua central de ajuda documenta autenticação de dois fatores, código antiphishing, whitelist de saques e senha de fundos. Ative tudo isso antes de depositar. Com altcoins de baixa capitalização, sempre confira a liquidez antes de abrir posições alavancadas.",
   restricted:
-    "O Contrato do Usuário da Gate (atualizado pela última vez em 22 de julho de 2026) lista os locais restritos do site global, entre eles Estados Unidos, China continental, Singapura, Canadá, França, Alemanha, Hong Kong, Malásia, Malta, Espanha, Holanda, Reino Unido, Áustria, Índia, Indonésia, Japão, Argentina, Emirados Árabes Unidos, Tailândia, Coreia do Sul, Filipinas, Paquistão, Vietnã, Rússia e Belarus, além de regiões sob sanções. Alguns desses países são atendidos por entidades separadas da Gate, com sites e regras próprios.",
+    "O Contrato do Usuário da Gate (atualizado pela última vez em 22 de julho de 2026) lista os locais restritos do site global, entre eles Estados Unidos, China continental, Singapura, Canadá, França, Alemanha, Hong Kong, Malásia, Malta, Espanha, Holanda, Reino Unido, Áustria, Índia, Indonésia, Camboja, Mianmar, Japão, Argentina, Emirados Árabes Unidos, Tailândia, Coreia do Sul, Filipinas, Paquistão, Vietnã, Rússia e Belarus, além de regiões sob sanções. Alguns desses países são atendidos por entidades separadas da Gate, com sites e regras próprios.",
   faqs: [
     {
       topic: "referral",
@@ -147,7 +147,7 @@ export const gate: ExchangeText = {
     {
       topic: "referral",
       q: "Quanto tempo dura o reembolso de indicação da Gate?",
-      a: "Um ano. Pelas regras do Super Commission da Gate, o reembolso se baseia nas suas taxas de negociação durante 1 ano e exclui transações em fiat.",
+      a: "Um ano. Pelas regras do Super Commission da Gate, o reembolso se baseia nas suas taxas de negociação durante 1 ano e exclui transações em fiat. O percentual muda nesse período: até 31 de dezembro de 2026, a parcela do amigo é de 10%; a partir de 1º de janeiro de 2027, o total de quem indica e do amigo é de 20%. A Gate anunciou que isso também vale para indicações já existentes; a sua parcela aparece na sua conta.",
     },
     {
       topic: "referral",
@@ -162,7 +162,7 @@ export const gate: ExchangeText = {
     {
       topic: "referral",
       q: "Posso acumular o reembolso de indicação da Gate com os vouchers de indicação?",
-      a: "Não conte com isso. As regras do Super Commission da Gate determinam que contas convidadas dessa forma não podem receber recompensas de outros eventos, o que inclui as campanhas de vouchers “Earn Voucher” e “Token Crew”.",
+      a: "Não conte com isso. As regras do Super Commission da Gate determinam que contas convidadas dessa forma não podem receber recompensas de outros eventos, o que inclui as campanhas “Earn Voucher” e “New User Challenge”.",
     },
     {
       topic: "signup",
@@ -182,12 +182,12 @@ export const gate: ExchangeText = {
     {
       topic: "bonus",
       q: "Qual é o bônus de boas-vindas da Gate para novos usuários?",
-      a: "O Rewards Hub da Gate lista tarefas para iniciantes que somam 125 USDT em vouchers: 50 pelo cadastro, 50 pela verificação de identidade, 10 pelo primeiro depósito de pelo menos 10 USDT, 5 pela primeira negociação de pelo menos 10 USDT e 10 pelo primeiro download do app. As tarefas avançadas chegam a 10.000 USDT. A própria página de cadastro anuncia até 135 USDT, então o que vale são os valores exibidos na sua conta.",
+      a: "O Rewards Hub da Gate anuncia tarefas para iniciantes que somam 125 USDT. Sem login, ele mostra quatro vouchers: 15 USDT pela verificação de identidade e facial, 10 pelo primeiro depósito de pelo menos 100 USDT, 20 pela primeira negociação de pelo menos 50 USDT e 10 pelo primeiro download do app. A Gate não explica a diferença, então o que vale são os valores exibidos na sua conta. As tarefas avançadas chegam a 10.000 USDT.",
     },
     {
       topic: "bonus",
       q: "Qual o prazo das tarefas para iniciantes da Gate?",
-      a: "As tarefas para iniciantes precisam ser concluídas em até 15 dias após o cadastro. Negociações com stablecoins não contam para as tarefas de trading, e contas institucionais, de API e de afiliados ficam de fora.",
+      a: "As tarefas para iniciantes precisam ser concluídas em até 15 dias após o cadastro; três delas mostram também uma contagem regressiva de 3 dias para resgatar o voucher. Negociações com stablecoins não contam para as tarefas de trading, e contas institucionais, de API e de afiliados ficam de fora.",
     },
     {
       topic: "fees",
@@ -212,7 +212,7 @@ export const gate: ExchangeText = {
     {
       topic: "safety",
       q: "A Gate publica prova de reservas?",
-      a: "Sim, desde maio de 2020. O relatório de 18 de outubro de 2026 mostrou reservas totais de US$ 8,68 bilhões em 496 ativos e um índice de reservas de 118%.",
+      a: "Sim, desde maio de 2020. O relatório de 22 de dezembro de 2026 mostrou reservas totais de US$ 6,2 bilhões em 493 ativos e um índice de reservas de 114%.",
     },
     {
       topic: "safety",

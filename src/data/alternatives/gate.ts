@@ -1,18 +1,18 @@
 import type { AlternativesInfo } from "../types";
 
 /**
- * Products, countries and regional platforms checked against gate.com on 2026-11-16 (global site, logged out).
+ * Products, countries and regional platforms checked against gate.com on 2026-12-24 (global site, logged out).
  * Everything else restates facts from `../exchanges/gate.ts`.
  */
 export const gate: AlternativesInfo = {
-  role: "Largest altcoin selection",
-  pick: "Gate lists the most assets (5,400+) and goes up to 200x on the BTCUSDT perpetual",
+  role: "Broad altcoin selection",
+  pick: "Gate lists more than 5,500 assets by its own count and goes up to 200x on the BTCUSDT perpetual",
   pitch:
-    "Gate lists more than 5,400 digital assets – one of the largest altcoin catalogues of any exchange – and offers up to 200x on the BTCUSDT perpetual at 0.02% maker / 0.05% taker. Through our link Gate shows a 10% commission reward on your trading fees for one year, and it has published proof of reserves since 2020.",
+    "Gate lists more than 5,500 digital assets by its own count and offers up to 200x on the BTCUSDT perpetual at 0.02% maker / 0.05% taker. Through our link part of your trading fees comes back to you for one year (10% until 31 December 2026, then the rate shown in your account), and Gate has published proof of reserves since 2020.",
   chooseIf: [
-    "You trade altcoins and want tokens and futures you will not find on other large exchanges",
-    "You want part of your fees back – Gate's sign-up page shows a 10% commission reward for one year",
-    "You value a long track record: founded in 2013, proof of reserves since 2020 and 118% at the latest batch",
+    "You trade altcoins and want a long list of tokens and altcoin futures in one place",
+    "You want part of your trading fees back – with our link for one year",
+    "You value a long track record: founded in 2013, proof of reserves since 2020 and 114% at the latest batch",
   ],
   thinkTwiceIf: [
     "You live in a country the global site excludes – the list includes the US, the UK, Canada, Germany, France, Spain and the Netherlands, and the regional Gate sites that serve some of them offer fewer products",
@@ -20,7 +20,7 @@ export const gate: AlternativesInfo = {
     "You mainly trade small tokens with leverage – they carry high volatility and liquidity risk",
   ],
   intro:
-    "Gate – known as Gate.io until 2025 – has one of the broadest altcoin catalogues of any exchange and has been running since 2013. People look for a Gate alternative mainly because the global site is closed to a long list of countries, because the regional Gate sites offer fewer products, or because they would rather have a simpler platform than the broadest one. This page compares the six closest alternatives with Gate, using figures from the exchanges' own sites.",
+    "Gate – known as Gate.io until 2025 – lists more than 5,500 digital assets by its own count and has been running since 2013. People look for a Gate alternative mainly because the global site is closed to a long list of countries, because the regional Gate sites offer fewer products, or because they would rather have a simpler platform with fewer markets. This page compares the six closest alternatives with Gate, using figures from the exchanges' own sites.",
   reasons: [
     {
       title: "The global site excludes many countries",
@@ -28,7 +28,7 @@ export const gate: AlternativesInfo = {
     },
     {
       title: "Regional sites offer less",
-      text: "Residents of the EEA, the US, the UK, Australia, Dubai and Japan are served by separate Gate platforms. At our check Gate EU showed spot, convert, OTC, staking and a card, and Gate UK showed spot, convert and OTC.",
+      text: "Residents of the EEA, the US, the UK, Australia and Dubai are served by separate Gate platforms. At our check Gate EU showed spot, convert, OTC, staking and a card, and Gate UK showed spot, convert and OTC.",
     },
     {
       title: "Referrals do not cross sites",
@@ -40,7 +40,7 @@ export const gate: AlternativesInfo = {
     },
     {
       title: "Small tokens are risky",
-      text: "With more than 5,400 assets, many markets are small. Gate's smaller tokens carry high volatility and liquidity risk, especially when traded with leverage.",
+      text: "With more than 5,500 assets, many markets are small. Gate's smaller tokens carry high volatility and liquidity risk, especially when traded with leverage.",
     },
     {
       title: "Short deadlines for new accounts",
@@ -48,8 +48,8 @@ export const gate: AlternativesInfo = {
     },
   ],
   stayIf: [
-    "You trade tokens that only Gate lists",
-    "You are inside your first year – the 10% fee rebate from Super Commission runs for one year",
+    "You trade tokens that the alternatives do not list",
+    "You are inside your first year – the fee rebate from Super Commission runs for one year",
     "You pay spot fees in GT, which lowers the standard rate from 0.10% to 0.09%",
   ],
   faqs: [
@@ -66,12 +66,12 @@ export const gate: AlternativesInfo = {
       a: "Yes, for its European platform. Gate Technology Ltd in Malta is authorised by the Malta Financial Services Authority as a crypto-asset service provider under MiCA and serves EEA residents through gate.com/en-eu. It is separate from the global site, and referral commission is paid on spot trading only there.",
     },
   ],
-  reserves: "118% across 496 assets (batch of 18 October 2026)",
+  reserves: "114% across 493 assets (batch of 22 December 2026)",
   fund: "Gate SAFU fund of $500 million (as of 8 August 2025)",
   features: {
     copyTrading: { has: true, note: "Futures copy trading, plus CFD and stock tabs" },
     tradingBots: { has: true, note: "Spot and futures grid, DCA, margin grid, rebalance and arbitrage bots" },
-    options: { has: true, note: "Crypto options on 12 underlyings such as BTC, ETH and SOL" },
+    options: { has: true, note: "Options on 12 underlyings such as BTC, ETH and SOL" },
     demoTrading: { has: true, note: "Demo trading with virtual funds on testnet.gate.com" },
     margin: { has: true, note: "Isolated and cross margin" },
     p2p: { has: true, note: "P2P Express for USDT, USDC, BTC and DOGE" },
@@ -91,14 +91,14 @@ export const gate: AlternativesInfo = {
     es: { status: "regional", note: "Gate EU" },
     it: { status: "regional", note: "Gate EU" },
     au: { status: "regional", note: "Gate Australia" },
-    jp: { status: "regional", note: "Gate Japan, a separate company" },
+    jp: { status: "restricted", note: "Gate Japan is a separate company; its site shows no trading service" },
     sg: { status: "restricted" },
     hk: { status: "restricted" },
     in: { status: "restricted" },
     ae: { status: "regional", note: "Gate Dubai" },
   },
   regional:
-    "Gate serves several regions through separate platforms: Gate EU (Gate Technology Ltd, Malta, authorised by the MFSA under MiCA and passported across the EEA), Gate US (Gate US, Inc., state money-transmitter licences; not in New York, Texas, Washington, North Carolina, Louisiana, Alaska and the US Virgin Islands), Gate UK (spot, convert and OTC), Gate Australia (registered with AUSTRAC), Gate Dubai (Gate Technology FZE, licensed by VARA) and Gate Japan. The regional sites show fewer products than the global one, and referrals are not carried across sites.",
+    "Gate serves several regions through separate platforms: Gate EU (Gate Technology Ltd, Malta, authorised by the MFSA under MiCA and passported across the EEA), Gate US (Gate US, Inc., state money-transmitter licences; not in New York, Texas, Washington, North Carolina, Louisiana, Alaska and the US Virgin Islands), Gate UK (spot, convert and OTC), Gate Australia (registered with AUSTRAC) and Gate Dubai (Gate Technology FZE, licensed by VARA). Gate Japan is a separate company whose site showed no trading service at our check. The regional sites show fewer products than the global one, and referrals are not carried across sites.",
   mica: "Gate Technology Ltd, Malta, authorised by the MFSA",
   formerName: "Gate.io",
   sources: [

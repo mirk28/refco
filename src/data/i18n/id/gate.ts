@@ -12,10 +12,10 @@ export const gate: ExchangeText = {
     afterSignup:
       "Gate tidak memublikasikan cara menambahkan kode referral ke akun exchange yang sudah ada. Menurut aturan referral Gate, setiap pengguna hanya bisa mendaftar lewat satu metode referral, dan panduan Gate sendiri memperingatkan bahwa hubungan referral mungkin tidak tercatat jika pengguna baru mendaftar tanpa tautan atau kode undangan. Gunakan tautan ini sebelum membuat akun.",
     inviteeReward:
-      "Dengan mendaftar lewat tautan ini, Anda masuk ke program Super Commission Gate: halaman pendaftaran Gate menyebutkan bahwa Anda menerima hadiah komisi 10% dari biaya trading. Menurut aturan program, rebate ini dihitung dari biaya trading Anda selama 1 tahun dan tidak mencakup transaksi fiat.",
+      "Dengan mendaftar lewat tautan ini, Anda masuk ke program Super Commission Gate: sebagian biaya trading Anda kembali selama 1 tahun. Hingga 31 Desember 2026, Gate menampilkan bagian 10% untuk teman yang diundang. Mulai 1 Januari 2027, Gate menurunkan tarif total untuk pengundang dan teman menjadi 20%; bagian teman kemudian ditampilkan di akun Gate di bawah Invite Friends – Super Rebate – Commission Rate. Transaksi fiat tidak termasuk.",
     guide: [
-      "Gate menjalankan beberapa program referral sekaligus. Kode VAAXAW9YVA termasuk program Super Commission: di program ini, pengundang membagi sebagian komisinya dengan orang yang diundangnya. Pembagian yang ditampilkan Gate adalah 30% untuk pengundang dan 10% untuk teman yang diundang, dihitung dari biaya trading teman tersebut selama satu tahun. Transaksi fiat tidak termasuk.",
-      "Satu kali pendaftaran mencakup spot, margin, futures, dan Trenches (bagian yang juga disebut Gate sebagai Gate Alpha). Kampanye referral Gate yang lain, yaitu “Earn Voucher” dan “Token Crew”, memakai voucher sebagai gantinya. Namun, aturan Super Commission menyatakan bahwa akun yang diundang dengan cara ini tidak berhak atas hadiah dari event lain, jadi jangan berharap keduanya bisa digabungkan.",
+      "Gate menjalankan beberapa program referral sekaligus. Kode VAAXAW9YVA termasuk program Super Commission: di program ini, pengundang membagi sebagian komisinya dengan orang yang diundangnya. Halaman program Gate menampilkan 30% untuk pengundang dan 10% untuk teman yang diundang, dihitung dari biaya trading teman tersebut selama satu tahun. Pada 14 Desember 2026, Gate mengumumkan bahwa tarif total turun menjadi 20% pada 1 Januari 2027, dan bahwa total untuk futures sudah 20%. Transaksi fiat tidak termasuk.",
+      "Satu kali pendaftaran mencakup spot, margin, futures, dan Trenches (bagian yang juga disebut Gate sebagai Gate Alpha). Kampanye referral Gate yang lain, yaitu “Earn Voucher” dan “New User Challenge”, memakai voucher dan peti hadiah sebagai gantinya. Namun, aturan Super Commission menyatakan bahwa akun yang diundang dengan cara ini tidak berhak atas hadiah dari event lain, jadi jangan berharap keduanya bisa digabungkan.",
       "Gate tidak mendukung undangan lintas situs. Jika Anda tinggal di Wilayah Ekonomi Eropa (EEA), Anda dilayani oleh entitas Gate terpisah di Malta (gate.com/en-eu). Di sana komisi hanya dibayarkan untuk trading spot, dan referral yang dibuat di situs global tidak ikut terbawa. Super Commission juga tidak tersedia bagi pengguna dari Belgia, Inggris, Prancis, Jerman, Belanda, Turki, Austria, dan Korea Selatan.",
     ],
   },
@@ -24,7 +24,7 @@ export const gate: ExchangeText = {
     steps: [
       {
         title: "Buka halaman pendaftaran Gate",
-        text: "Gunakan tombol pendaftaran di halaman ini. Gate menampilkan banner berisi pengundang dan hadiah 10% dari biaya di atas formulir – itulah konfirmasi bahwa referral Anda sudah terpasang.",
+        text: "Gunakan tombol pendaftaran di halaman ini. Gate menampilkan banner berisi pengundang dan hadiah rebate biaya di atas formulir – itulah konfirmasi bahwa referral Anda sudah terpasang.",
       },
       {
         title: "Pilih negara atau wilayah tempat tinggal Anda",
@@ -54,10 +54,9 @@ export const gate: ExchangeText = {
     minAge: "18 tahun (Perjanjian Pengguna Gate)",
   },
   welcomeTasks: [
-    { task: "Mendaftar", reward: "Voucher senilai 50 USDT" },
-    { task: "Menyelesaikan verifikasi identitas", reward: "Voucher senilai 50 USDT" },
-    { task: "Deposit pertama minimal 10 USDT", reward: "Voucher senilai 10 USDT" },
-    { task: "Transaksi pertama minimal 10 USDT", reward: "Voucher senilai 5 USDT" },
+    { task: "Menyelesaikan verifikasi identitas dan wajah", reward: "Voucher senilai 15 USDT" },
+    { task: "Deposit pertama minimal 100 USDT", reward: "Voucher senilai 10 USDT" },
+    { task: "Transaksi spot atau futures pertama minimal 50 USDT", reward: "Voucher senilai 20 USDT" },
     { task: "Unduhan aplikasi pertama", reward: "Voucher senilai 10 USDT" },
     {
       task: "Tugas lanjutan, tahap pertama: deposit bersih minimal 50 USDT dan volume trading 500 USDT",
@@ -69,7 +68,8 @@ export const gate: ExchangeText = {
   sourceLabels: [
     "Gate: Program referral Super Commission dan aturannya",
     "Gate: Kampanye referral Earn Voucher",
-    "Gate: Kampanye referral Token Crew",
+    "Gate: Kampanye referral New User Challenge",
+    "Gate: Tarif Super Commission mulai 1 Januari 2027 (pengumuman)",
     "Gate Learn: Panduan program referral Gate",
     "Gate: Rewards Hub (tugas pemula)",
     "Gate: Aturan tugas pemula",
@@ -86,43 +86,43 @@ export const gate: ExchangeText = {
     "Gate: Bukti cadangan (proof of reserves)",
     "Gate: Pindah ke domain gate.com (pengumuman)",
   ],
-  feeDiscount: "Rebate 10% dari biaya trading selama 1 tahun",
+  feeDiscount: "Rebate sebagian biaya trading selama 1 tahun",
   referralCovers: ["Spot", "Margin", "Futures", "Trenches (Gate Alpha)"],
-  bonusHeadline: "Rebate biaya 10% ditambah tugas pemula senilai 125 USDT",
+  bonusHeadline: "Rebate biaya selama 1 tahun ditambah tugas pemula senilai hingga 125 USDT",
   benefits: [
-    "Rewards Hub Gate mencantumkan tugas pemula senilai 125 USDT dalam bentuk voucher (pendaftaran, verifikasi, deposit pertama, transaksi pertama, unduhan aplikasi)",
+    "Rewards Hub Gate mengiklankan tugas pemula senilai 125 USDT dalam bentuk voucher (verifikasi, deposit pertama, transaksi pertama, unduhan aplikasi)",
     "Satu referral mencakup spot, margin, futures, dan Trenches selama satu tahun",
     "Biaya spot 0,1%, atau 0,09% jika dibayar dengan GT",
-    "Trading lebih dari 5.400 aset kripto dengan satu akun",
+    "Trading lebih dari 5.500 aset kripto (menurut Gate) dengan satu akun",
   ],
   benefitNote:
-    "Rebate 10% adalah hadiah yang ditampilkan Gate di halaman pendaftaran yang dibuka lewat tautan ini; rebate ini tidak mencakup transaksi fiat dan tidak tersedia bagi pengguna dari Belgia, Inggris, Prancis, Jerman, Belanda, Turki, Austria, dan Korea Selatan. Tugas pemula harus diselesaikan dalam 15 hari setelah pendaftaran, bisa berbeda menurut wilayah, dan tidak berlaku untuk akun institusi, API, maupun afiliasi. Menurut aturan Gate, akun yang diundang lewat pembagian komisi tidak berhak atas hadiah dari event lain – Rewards Hub di akun Anda menunjukkan hadiah yang benar-benar bisa Anda klaim.",
+    "Rebate sebesar 10% dari biaya trading Anda berlaku hingga 31 Desember 2026; mulai 1 Januari 2027, Gate menurunkan tarif total untuk pengundang dan teman menjadi 20% dan menampilkan bagian Anda di akun. Rebate ini tidak mencakup transaksi fiat dan tidak tersedia bagi pengguna dari Belgia, Inggris, Prancis, Jerman, Belanda, Turki, Austria, dan Korea Selatan. Tugas pemula harus diselesaikan dalam 15 hari setelah pendaftaran, bisa berbeda menurut wilayah, dan tidak berlaku untuk akun institusi, API, maupun afiliasi. Menurut aturan Gate, akun yang diundang lewat pembagian komisi tidak berhak atas hadiah dari event lain – Rewards Hub di akun Anda menunjukkan hadiah yang benar-benar bisa Anda klaim.",
   headquarters: "Gate Group, dengan entitas berlisensi di beberapa wilayah",
   regulation:
     "Lisensi atau pendaftaran di Malta (MFSA, MiCA), Gibraltar, Bahama, Hong Kong, Dubai (VARA, DMCC), Australia (AUSTRAC), Jepang, dan Siprus",
-  users: "63 juta+ pengguna (menurut Gate)",
-  assets: "5.400+ aset kripto",
+  users: "64 juta+ pengguna (menurut Gate)",
+  assets: "5.500+ aset kripto (menurut Gate)",
   maxLeverage: "Hingga 200x (kontrak perpetual BTCUSDT)",
   feeNote:
     "Level VIP yang lebih tinggi membayar lebih sedikit. Jika Anda mengaktifkan Points Deduction sebagai pengganti GT, Gate menerapkan tarif tetap 0,2% untuk spot dan biaya taker 0,075% untuk futures.",
   products: ["Futures perpetual", "Futures delivery", "Opsi", "Spot", "Margin", "Copy trading", "Launchpad", "Earn"],
-  tagline: "Pilihan altcoin terluas, sejak 2013",
+  tagline: "Lebih dari 5.500 aset terdaftar, sejak 2013",
   quickAnswer:
-    "Kode referral Gate adalah VAAXAW9YVA. Buka tautan pendaftaran di halaman ini, dan Gate memasang kode tersebut secara otomatis – formulir pendaftaran lalu menampilkan banner yang menjanjikan hadiah komisi 10% dari biaya trading Anda. Rebate ini berlaku selama satu tahun dan mencakup spot, margin, futures, dan Trenches. Gate tidak mendokumentasikan cara menambahkan kode setelahnya, jadi gunakan tautan ini sebelum membuat akun.",
+    "Kode referral Gate adalah VAAXAW9YVA. Buka tautan pendaftaran di halaman ini, dan Gate memasang kode tersebut secara otomatis – formulir pendaftaran lalu menampilkan banner berisi pengundang. Sebagian biaya trading Anda kembali selama satu tahun: 10% hingga 31 Desember 2026, setelah itu sesuai tarif yang tampil di akun Gate Anda. Rebate ini mencakup spot, margin, futures, dan Trenches. Gate tidak mendokumentasikan cara menambahkan kode setelahnya, jadi gunakan tautan ini sebelum membuat akun.",
   about: [
-    "Gate didirikan pada 2013. Awalnya bernama Bter.com, lalu berganti menjadi Gate.io, dan pada Mei 2025 beralih ke domain internasional gate.com. Ciri khas Gate adalah keluasan pilihannya: menurut Gate, exchange ini menyediakan lebih dari 5.400 aset kripto dan melayani lebih dari 63 juta pengguna, dan token baru sering muncul di sana jauh sebelum exchange besar lain ikut mencantumkannya.",
-    "Di sisi derivatif, Gate mencatat open interest terbesar kedua dalam peringkat CoinMarketCap pada tanggal data pasar kami, dengan kontrak perpetual margin USDT untuk ratusan altcoin, futures delivery, dan opsi. Leverage untuk kontrak perpetual BTCUSDT tersedia hingga 200x di tingkat risiko terendah, sedangkan akun futures baru dibatasi 20x selama tiga hari pertama. Copy trading, launchpad untuk token baru, dan produk Earn tersedia di samping layar trading.",
-    "Gate memublikasikan bukti cadangan (proof of reserves) sejak Mei 2020. Laporan 18 Oktober 2026 menunjukkan total cadangan US$8,68 miliar untuk 496 aset dengan rasio cadangan 118%. Grup ini mencantumkan lisensi dan pendaftaran di Malta (MFSA, berdasarkan MiCA), Gibraltar, Bahama, Hong Kong, Dubai, Australia, Jepang, dan Siprus. Situs global gate.com tertutup bagi penduduk Amerika Serikat dan banyak negara lain; penduduk Wilayah Ekonomi Eropa (EEA) dilayani oleh entitas Gate di Malta.",
+    "Gate didirikan pada 2013. Awalnya bernama Bter.com, lalu berganti menjadi Gate.io, dan pada Mei 2025 beralih ke domain internasional gate.com. Fokusnya adalah banyaknya pilihan: menurut Gate, exchange ini mendukung lebih dari 5.500 aset kripto dan melayani lebih dari 64 juta pengguna.",
+    "Di sisi derivatif, Gate mencatat open interest terbesar kedua dari ketujuh exchange di situs ini pada tanggal data pasar kami (CoinMarketCap), dengan kontrak perpetual margin USDT untuk ratusan altcoin, futures delivery, dan opsi. Leverage untuk kontrak perpetual BTCUSDT tersedia hingga 200x di tingkat risiko terendah, sedangkan akun futures baru dibatasi 20x selama tiga hari pertama. Copy trading, launchpad untuk token baru, dan produk Earn tersedia di samping layar trading.",
+    "Gate memublikasikan bukti cadangan (proof of reserves) sejak Mei 2020. Laporan 22 Desember 2026 menunjukkan total cadangan US$6,2 miliar untuk 493 aset dengan rasio cadangan 114%. Grup ini mencantumkan lisensi dan pendaftaran di Malta (MFSA, berdasarkan MiCA), Gibraltar, Bahama, Hong Kong, Dubai, Australia, Jepang, dan Siprus. Situs global gate.com tertutup bagi penduduk Amerika Serikat dan banyak negara lain; penduduk Wilayah Ekonomi Eropa (EEA) dilayani oleh entitas Gate di Malta.",
   ],
   highlights: [
-    { title: "5.400+ aset", text: "Salah satu katalog altcoin terbesar di antara semua exchange." },
-    { title: "Rebate biaya 10%", text: "Ditampilkan Gate di halaman pendaftaran yang dibuka lewat tautan ini." },
-    { title: "Cadangan 118%", text: "Bukti cadangan (proof of reserves) sejak 2020, laporan terbaru pada 18 Oktober 2026." },
+    { title: "5.500+ aset", text: "Jumlah aset kripto yang tersedia menurut hitungan Gate sendiri." },
+    { title: "Sebagian biaya kembali", text: "Selama satu tahun: 10% hingga 31 Desember 2026, lalu sesuai tarif yang tampil di akun Gate Anda." },
+    { title: "Cadangan 114%", text: "Bukti cadangan (proof of reserves) sejak 2020, laporan terbaru pada 22 Desember 2026." },
   ],
   pros: [
-    "Futures untuk banyak altcoin yang tidak tersedia di exchange lain",
+    "Lebih dari 5.500 aset terdaftar menurut hitungan Gate sendiri dan futures untuk ratusan altcoin",
     "Biaya spot standar 0,1%, 0,09% dengan GT, dan 0,02% / 0,05% untuk kontrak perpetual USDT",
-    "Bukti cadangan (proof of reserves) sejak 2020 dengan rasio cadangan 118%",
+    "Bukti cadangan (proof of reserves) sejak 2020 dengan rasio cadangan 114%",
     "Rekam jejak panjang sejak 2013 dan daftar lisensi regional yang terus bertambah",
   ],
   cons: [
@@ -135,9 +135,9 @@ export const gate: ExchangeText = {
   signupTip:
     "Selesaikan tugas pemula dalam 15 hari setelah mendaftar, karena setelah itu voucher pemula kedaluwarsa. Pertimbangkan juga membayar biaya spot dengan GT agar turun menjadi 0,09%.",
   safety:
-    "Gate memublikasikan bukti cadangan (proof of reserves) dengan rasio cadangan di atas 100% – 118% pada laporan 18 Oktober 2026 – dan pusat bantuannya menjelaskan autentikasi dua faktor, kode anti-phishing, whitelist penarikan, serta kata sandi dana. Aktifkan semuanya sebelum melakukan deposit. Untuk altcoin berkapitalisasi kecil, selalu periksa likuiditas sebelum membuka posisi dengan leverage.",
+    "Gate memublikasikan bukti cadangan (proof of reserves) dengan rasio cadangan di atas 100% – 114% pada laporan 22 Desember 2026 – dan pusat bantuannya menjelaskan autentikasi dua faktor, kode anti-phishing, whitelist penarikan, serta kata sandi dana. Aktifkan semuanya sebelum melakukan deposit. Untuk altcoin berkapitalisasi kecil, selalu periksa likuiditas sebelum membuka posisi dengan leverage.",
   restricted:
-    "Perjanjian Pengguna Gate (terakhir diperbarui 22 Juli 2026) mencantumkan lokasi yang dibatasi untuk situs global, antara lain Amerika Serikat, Tiongkok daratan, Singapura, Kanada, Prancis, Jerman, Hong Kong, Malaysia, Malta, Spanyol, Belanda, Inggris, Austria, India, Indonesia, Jepang, Argentina, UEA, Thailand, Korea Selatan, Filipina, Pakistan, Vietnam, Rusia, dan Belarus, ditambah wilayah yang terkena sanksi. Sebagian negara ini dilayani oleh entitas Gate terpisah dengan situs dan aturannya sendiri.",
+    "Perjanjian Pengguna Gate (terakhir diperbarui 22 Juli 2026) mencantumkan lokasi yang dibatasi untuk situs global, antara lain Amerika Serikat, Tiongkok daratan, Singapura, Kanada, Prancis, Jerman, Hong Kong, Malaysia, Malta, Spanyol, Belanda, Inggris, Austria, India, Indonesia, Kamboja, Myanmar, Jepang, Argentina, UEA, Thailand, Korea Selatan, Filipina, Pakistan, Vietnam, Rusia, dan Belarus, ditambah wilayah yang terkena sanksi. Sebagian negara ini dilayani oleh entitas Gate terpisah dengan situs dan aturannya sendiri.",
   faqs: [
     {
       topic: "referral",
@@ -147,7 +147,7 @@ export const gate: ExchangeText = {
     {
       topic: "referral",
       q: "Berapa lama rebate referral Gate berlaku?",
-      a: "Satu tahun. Menurut aturan Super Commission Gate, rebate biaya dihitung dari biaya trading Anda selama 1 tahun dan tidak mencakup transaksi fiat.",
+      a: "Satu tahun. Menurut aturan Super Commission Gate, rebate biaya dihitung dari biaya trading Anda selama 1 tahun dan tidak mencakup transaksi fiat. Tarifnya berubah dalam periode itu: hingga 31 Desember 2026 bagian teman adalah 10%, dan mulai 1 Januari 2027 total untuk pengundang dan teman adalah 20%. Gate mengumumkan bahwa perubahan ini juga berlaku untuk referral yang sudah ada; bagian Anda sendiri ditampilkan di akun Anda.",
     },
     {
       topic: "referral",
@@ -162,7 +162,7 @@ export const gate: ExchangeText = {
     {
       topic: "referral",
       q: "Bisakah saya menggabungkan rebate referral Gate dengan voucher referral Gate?",
-      a: "Jangan mengandalkannya. Aturan Super Commission Gate menyatakan bahwa akun yang diundang dengan cara ini tidak berhak atas hadiah dari event lain, termasuk kampanye voucher “Earn Voucher” dan “Token Crew”.",
+      a: "Jangan mengandalkannya. Aturan Super Commission Gate menyatakan bahwa akun yang diundang dengan cara ini tidak berhak atas hadiah dari event lain, termasuk kampanye “Earn Voucher” dan “New User Challenge”.",
     },
     {
       topic: "signup",
@@ -182,12 +182,12 @@ export const gate: ExchangeText = {
     {
       topic: "bonus",
       q: "Apa bonus selamat datang Gate untuk pengguna baru?",
-      a: "Rewards Hub Gate mencantumkan tugas pemula senilai 125 USDT dalam bentuk voucher: 50 untuk pendaftaran, 50 untuk verifikasi identitas, 10 untuk deposit pertama minimal 10 USDT, 5 untuk transaksi pertama minimal 10 USDT, dan 10 untuk unduhan aplikasi pertama. Tugas lanjutan bernilai hingga 10.000 USDT. Halaman pendaftaran sendiri mengiklankan hingga 135 USDT, jadi yang menentukan adalah jumlah yang tampil di akun Anda.",
+      a: "Rewards Hub Gate mengiklankan tugas pemula senilai 125 USDT. Tanpa login, halaman itu menampilkan empat voucher: 15 USDT untuk verifikasi identitas dan wajah, 10 untuk deposit pertama minimal 100 USDT, 20 untuk transaksi pertama minimal 50 USDT, dan 10 untuk unduhan aplikasi pertama. Gate tidak menjelaskan selisihnya, jadi yang menentukan adalah jumlah yang tampil di akun Anda. Tugas lanjutan bernilai hingga 10.000 USDT.",
     },
     {
       topic: "bonus",
       q: "Berapa lama waktu untuk menyelesaikan tugas pemula Gate?",
-      a: "Tugas pemula harus diselesaikan dalam 15 hari setelah mendaftar. Transaksi stablecoin tidak dihitung untuk tugas trading, dan akun institusi, API, serta afiliasi tidak termasuk.",
+      a: "Tugas pemula harus diselesaikan dalam 15 hari setelah mendaftar; tiga di antaranya juga menampilkan hitung mundur 3 hari untuk mengklaim voucher. Transaksi stablecoin tidak dihitung untuk tugas trading, dan akun institusi, API, serta afiliasi tidak termasuk.",
     },
     {
       topic: "fees",
@@ -212,7 +212,7 @@ export const gate: ExchangeText = {
     {
       topic: "safety",
       q: "Apakah Gate memublikasikan bukti cadangan (proof of reserves)?",
-      a: "Ya, sejak Mei 2020. Laporan 18 Oktober 2026 menunjukkan total cadangan US$8,68 miliar untuk 496 aset dengan rasio cadangan 118%.",
+      a: "Ya, sejak Mei 2020. Laporan 22 Desember 2026 menunjukkan total cadangan US$6,2 miliar untuk 493 aset dengan rasio cadangan 114%.",
     },
     {
       topic: "safety",

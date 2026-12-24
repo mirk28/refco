@@ -217,7 +217,7 @@ function buildVersusFaqs(a: Exchange, b: Exchange, s: ScoreSummary, differing: C
 
 /* ------------------------------ comparison hub ------------------------------ */
 
-const hubAnswer = ({ lowF, hi: top, oi, mica }: HubFacts) =>
+const hubAnswer = ({ lowF, hi: top, oi, micaUsable: mica }: HubFacts) =>
   `سب سے کم اسٹینڈرڈ Futures فیس ${names(lowF)} کی ہے (${feePair(lowF[0].futuresFees)} میکر / ٹیکر)، سب سے زیادہ لیوریج ${names(top)} پر ملتا ہے (${leverageOf(top[0])}x) اور ڈیریویٹوز میں سب سے زیادہ اوپن انٹرسٹ ${names(oi)} کا ہے (${formatBn(oi[0].market.openInterestBn)})۔ ${names(mica)} EEA (یورپی اکنامک ایریا) کے رہائشیوں کے لیے MiCA کے تحت منظور شدہ پلیٹ فارم کا نام ${verb(mica, "بتاتا ہے", "بتاتے ہیں")}۔ آپ کے لیے کون سا ایکسچینج بہتر ہے، یہ اس پر منحصر ہے کہ آپ کن دو کے درمیان فیصلہ کر رہے ہیں – نیچے وہ جوڑی منتخب کریں۔`;
 
 function hubFaqs({ all, ranked, lowF, lowS, hi: top, mica, date, marketDate }: HubFacts): Faq[] {

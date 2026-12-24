@@ -225,7 +225,7 @@ function buildVersusFaqs(a: Exchange, b: Exchange, s: ScoreSummary, differing: C
 /* ------------------------------ comparison hub ------------------------------ */
 
 /** The hub's quick answer. Each exchange carries its Hangul reading at its first mention in the paragraph. */
-const hubAnswer = ({ lowF, hi: top, oi, mica }: HubFacts) => {
+const hubAnswer = ({ lowF, hi: top, oi, micaUsable: mica }: HubFacts) => {
   const seen = new Set<string>();
   const named = (list: Exchange[]) => joinList(list.map((e) => (seen.has(e.slug) ? e.name : (seen.add(e.slug), withHangul(e)))));
   const fees = `${josa(named(lowF), "이/가")} 가장 낮고`;

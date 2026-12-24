@@ -12,10 +12,10 @@ export const gate: ExchangeText = {
     afterSignup:
       "Gate, mevcut bir borsa hesabına referans kodu eklemenin bir yolunu yayımlamıyor. Referans kurallarına göre her kullanıcı yalnızca tek bir referans yöntemiyle kayıt olabilir; Gate'in kendi rehberi de yeni bir kullanıcı davet bağlantısı ya da davet kodu olmadan kayıt olursa referans ilişkisinin kaydedilmeyebileceği konusunda uyarıyor. Hesabı oluşturmadan önce bağlantıyı kullan.",
     inviteeReward:
-      "Bu bağlantıyla kayıt olduğunda Gate'in Super Commission programına dahil olursun: Gate'in kayıt sayfasında belirtildiğine göre işlem ücretlerin üzerinden %10 komisyon ödülü alırsın. Program kurallarına göre iade, 1 yıl boyunca ödediğin işlem ücretleri üzerinden hesaplanır ve fiat işlemlerini kapsamaz.",
+      "Bu bağlantıyla kayıt olduğunda Gate'in Super Commission programına dahil olursun: 1 yıl boyunca işlem ücretlerinin bir kısmı sana geri döner. Gate, 31 Aralık 2026'ya kadar davet edilen arkadaş için %10 pay gösteriyor. 1 Ocak 2027'den itibaren ise davet eden ile arkadaşın toplam oranını %20'ye indiriyor; arkadaşın payı bundan sonra Gate hesabında Invite Friends – Super Rebate – Commission Rate altında görünüyor. Fiat işlemleri kapsam dışı.",
     guide: [
-      "Gate aynı anda birden fazla referans programı yürütüyor. VAAXAW9YVA kodu Super Commission programına ait; bu programda davet eden, kazandığı komisyonun bir kısmını davet ettiği kişilerle paylaşıyor. Gate'in gösterdiği paylaşım oranı davet eden için %30, davet edilen arkadaş için %10; hesaplama, arkadaşın bir yıl boyunca ödediği işlem ücretlerine dayanıyor. Fiat işlemleri kapsam dışı.",
-      "Tek bir kayıt; Spot, Marjin, Vadeli işlemler ve Trenches (Gate'in Gate Alpha olarak da adlandırdığı bölüm) için geçerlidir. Gate'in diğer referans kampanyaları ise kuponla çalışıyor – “Earn Voucher” ve “Token Crew” – ancak Super Commission kuralları, bu yolla davet edilen hesapların diğer etkinliklerin ödüllerinden yararlanamayacağını belirtiyor. Yani bunları birleştirebileceğine güvenme.",
+      "Gate aynı anda birden fazla referans programı yürütüyor. VAAXAW9YVA kodu Super Commission programına ait; bu programda davet eden, kazandığı komisyonun bir kısmını davet ettiği kişilerle paylaşıyor. Gate'in program sayfası davet eden için %30, davet edilen arkadaş için %10 gösteriyor; hesaplama, arkadaşın bir yıl boyunca ödediği işlem ücretlerine dayanıyor. Gate, 14 Aralık 2026'da toplam oranın 1 Ocak 2027'de %20'ye ineceğini ve vadeli işlemlerde toplamın şimdiden %20 olduğunu duyurdu. Fiat işlemleri kapsam dışı.",
+      "Tek bir kayıt; Spot, Marjin, Vadeli işlemler ve Trenches (Gate'in Gate Alpha olarak da adlandırdığı bölüm) için geçerlidir. Gate'in diğer referans kampanyaları ise kupon ve ödül sandıklarıyla çalışıyor – “Earn Voucher” ve “New User Challenge” – ancak Super Commission kuralları, bu yolla davet edilen hesapların diğer etkinliklerin ödüllerinden yararlanamayacağını belirtiyor. Yani bunları birleştirebileceğine güvenme.",
       "Gate siteler arası davetleri desteklemiyor. AEA'da (Avrupa Ekonomik Alanı) yaşıyorsan sana Gate'in Malta'daki ayrı bir şirketi hizmet verir (gate.com/en-eu); orada komisyon yalnızca Spot işlemler için ödenir ve global sitede yapılan bir referans oraya taşınmaz. Super Commission ayrıca Belçika, Birleşik Krallık, Fransa, Almanya, Hollanda, Türkiye, Avusturya ve Güney Kore'deki kullanıcılara açık değil.",
     ],
   },
@@ -24,7 +24,7 @@ export const gate: ExchangeText = {
     steps: [
       {
         title: "Gate kayıt sayfasını aç",
-        text: "Bu sayfadaki kayıt düğmesini kullan. Gate, formun üstünde davet edeni ve %10'luk işlem ücreti ödülünü gösteren bir banner çıkarır – referansın eklendiğinin teyidi budur.",
+        text: "Bu sayfadaki kayıt düğmesini kullan. Gate, formun üstünde davet edeni ve işlem ücreti ödülünü gösteren bir banner çıkarır – referansın eklendiğinin teyidi budur.",
       },
       {
         title: "İkamet ettiğin ülkeyi veya bölgeyi seç",
@@ -54,10 +54,9 @@ export const gate: ExchangeText = {
     minAge: "18 yaş (Gate Kullanıcı Sözleşmesi)",
   },
   welcomeTasks: [
-    { task: "Kayıt olma", reward: "50 USDT değerinde kupon" },
-    { task: "Kimlik doğrulamasını tamamlama", reward: "50 USDT değerinde kupon" },
-    { task: "En az 10 USDT tutarında ilk para yatırma", reward: "10 USDT değerinde kupon" },
-    { task: "En az 10 USDT tutarında ilk işlem", reward: "5 USDT değerinde kupon" },
+    { task: "Kimlik ve yüz doğrulamasını tamamlama", reward: "15 USDT değerinde kupon" },
+    { task: "En az 100 USDT tutarında ilk para yatırma", reward: "10 USDT değerinde kupon" },
+    { task: "En az 50 USDT tutarında ilk Spot veya vadeli işlem", reward: "20 USDT değerinde kupon" },
     { task: "Uygulamayı ilk kez indirme", reward: "10 USDT değerinde kupon" },
     {
       task: "İleri seviye görev, ilk aşama: en az 50 USDT net para yatırma ve 500 USDT işlem hacmi",
@@ -69,7 +68,8 @@ export const gate: ExchangeText = {
   sourceLabels: [
     "Gate: Super Commission referans programı ve kuralları",
     "Gate: Earn Voucher referans kampanyası",
-    "Gate: Token Crew referans kampanyası",
+    "Gate: New User Challenge referans kampanyası",
+    "Gate: 1 Ocak 2027'den itibaren geçerli Super Commission oranları (duyuru)",
     "Gate Learn: Gate referans programı rehberi",
     "Gate: Rewards Hub (yeni kullanıcı görevleri)",
     "Gate: Yeni kullanıcı görevlerinin kuralları",
@@ -86,42 +86,42 @@ export const gate: ExchangeText = {
     "Gate: Rezerv kanıtı (Proof of Reserves)",
     "Gate: gate.com alan adına geçiş (duyuru)",
   ],
-  feeDiscount: "İşlem ücretlerinde 1 yıl boyunca %10 iade",
+  feeDiscount: "İşlem ücretlerinde 1 yıl boyunca kısmi iade",
   referralCovers: ["Spot", "Marjin", "Vadeli işlemler", "Trenches (Gate Alpha)"],
-  bonusHeadline: "%10 işlem ücreti iadesi ve 125 USDT değerinde yeni kullanıcı görevleri",
+  bonusHeadline: "1 yıl boyunca işlem ücreti iadesi ve 125 USDT'ye kadar değerde yeni kullanıcı görevleri",
   benefits: [
-    "Gate'in Rewards Hub'ı 125 USDT değerinde kuponlu yeni kullanıcı görevleri listeliyor (kayıt, doğrulama, ilk para yatırma, ilk işlem, uygulama indirme)",
+    "Gate'in Rewards Hub'ı 125 USDT değerinde kuponlu yeni kullanıcı görevleri duyuruyor (doğrulama, ilk para yatırma, ilk işlem, uygulama indirme)",
     "Tek referans bir yıl boyunca Spot, Marjin, Vadeli işlemler ve Trenches için geçerli",
     "%0,1 Spot komisyonu; GT ile ödersen %0,09",
-    "Tek hesapla 5.400'den fazla dijital varlıkta işlem yap",
+    "Tek hesapla 5.500'den fazla dijital varlıkta (Gate'e göre) işlem yap",
   ],
   benefitNote:
-    "%10 iade, bu bağlantıyla açılan kayıt sayfasında Gate'in gösterdiği ödüldür; fiat işlemlerini kapsamaz ve Belçika, Birleşik Krallık, Fransa, Almanya, Hollanda, Türkiye, Avusturya ve Güney Kore'deki kullanıcılara açık değildir. Yeni kullanıcı görevleri kayıttan sonraki 15 gün içinde tamamlanmalıdır, bölgeye göre değişebilir ve kurumsal, API ve satış ortaklığı (affiliate) hesaplarını kapsamaz. Gate'in kurallarına göre komisyon paylaşımıyla davet edilen hesaplar diğer etkinliklerin ödüllerinden yararlanamaz – gerçekte neleri talep edebileceğini hesabındaki Rewards Hub gösterir.",
+    "İade, 31 Aralık 2026'ya kadar işlem ücretlerinin %10'u kadardır; 1 Ocak 2027'den itibaren Gate davet eden ile arkadaşın toplam oranını %20'ye indiriyor ve sana düşen payı hesabında gösteriyor. İade fiat işlemlerini kapsamaz ve Belçika, Birleşik Krallık, Fransa, Almanya, Hollanda, Türkiye, Avusturya ve Güney Kore'deki kullanıcılara açık değildir. Yeni kullanıcı görevleri kayıttan sonraki 15 gün içinde tamamlanmalıdır, bölgeye göre değişebilir ve kurumsal, API ve satış ortaklığı (affiliate) hesaplarını kapsamaz. Gate'in kurallarına göre komisyon paylaşımıyla davet edilen hesaplar diğer etkinliklerin ödüllerinden yararlanamaz – gerçekte neleri talep edebileceğini hesabındaki Rewards Hub gösterir.",
   headquarters: "Gate Group, birçok bölgede lisanslı kuruluşlarıyla",
   regulation: "Malta (MFSA, MiCA), Cebelitarık, Bahamalar, Hong Kong, Dubai (VARA, DMCC), Avustralya (AUSTRAC), Japonya ve Kıbrıs'ta lisans veya kayıt",
-  users: "63 milyondan fazla kullanıcı (Gate'e göre)",
-  assets: "5.400+ dijital varlık",
+  users: "64 milyondan fazla kullanıcı (Gate'e göre)",
+  assets: "5.500+ dijital varlık (Gate'e göre)",
   maxLeverage: "200x'e kadar (BTCUSDT sürekli vadeli kontrat)",
   feeNote:
     "Üst VIP seviyeleri daha az komisyon öder. GT yerine Points Deduction özelliğini açarsan Gate, Spot işlemlerde sabit %0,2, vadeli işlemlerde ise sabit %0,075 taker komisyonu uygular.",
   products: ["Sürekli vadeli kontratlar", "Teslimatlı vadeli kontratlar", "Opsiyonlar", "Spot", "Marjin", "Kopya işlem", "Launchpad", "Earn"],
-  tagline: "2013'ten beri en geniş altcoin yelpazesi",
+  tagline: "2013'ten beri, 5.500'den fazla listelenen varlıkla",
   quickAnswer:
-    "Gate referans kodu: VAAXAW9YVA. Bu sayfadaki kayıt bağlantısını açtığında Gate kodu otomatik olarak ekler – ardından kayıt formunda, işlem ücretlerin üzerinden %10 komisyon ödülü vaat eden bir banner görünür. İade bir yıl sürer; Spot, Marjin, Vadeli işlemler ve Trenches için geçerlidir. Gate kodu sonradan eklemenin bir yolunu belgelemediği için hesabı oluşturmadan önce bağlantıyı kullan.",
+    "Gate referans kodu: VAAXAW9YVA. Bu sayfadaki kayıt bağlantısını açtığında Gate kodu otomatik olarak ekler – ardından kayıt formunda davet edeni gösteren bir banner görünür. İşlem ücretlerinin bir kısmı bir yıl boyunca sana geri döner: 31 Aralık 2026'ya kadar %10, sonrasında Gate hesabında gösterilen oran. İade Spot, Marjin, Vadeli işlemler ve Trenches için geçerlidir. Gate kodu sonradan eklemenin bir yolunu belgelemediği için hesabı oluşturmadan önce bağlantıyı kullan.",
   about: [
-    "Gate 2013'te kuruldu – Bter.com olarak başladı, ardından Gate.io adını aldı ve Mayıs 2025'te uluslararası gate.com alan adına geçti. Ayırt edici özelliği çeşitlilik: Gate, 5.400'den fazla dijital varlık listelediğini ve 63 milyonun üzerinde kullanıcıya hizmet verdiğini söylüyor; yeni tokenlar da çoğu zaman diğer büyük borsalardan çok önce burada ortaya çıkıyor.",
-    "Türev tarafında Gate, piyasa verilerimizin tarihinde CoinMarketCap sıralamasında en yüksek ikinci açık pozisyona (open interest) sahipti; yüzlerce altcoin üzerinde USDT marjinli sürekli vadeli kontratlar, teslimatlı vadeli kontratlar ve opsiyonlar sunuyor. BTCUSDT sürekli vadeli kontratında kaldıraç, en düşük risk kademesinde 200x'e kadar çıkıyor; yeni vadeli işlem hesapları ise ilk üç gün 20x sınırıyla başlıyor. İşlem ekranlarının yanında kopya işlem, yeni tokenlar için bir launchpad ve Earn ürünleri bulunuyor.",
-    "Gate, Mayıs 2020'den beri rezerv kanıtı (Proof of Reserves) yayımlıyor. 18 Ekim 2026 tarihli rapor, 496 varlıkta toplam 8,68 milyar ABD doları rezerv ve %118 rezerv oranı gösterdi. Grup; Malta (MFSA, MiCA kapsamında), Cebelitarık, Bahamalar, Hong Kong, Dubai, Avustralya, Japonya ve Kıbrıs'taki lisans ve kayıtlarını listeliyor. Global site gate.com, ABD'de ve uzun bir listedeki diğer ülkelerde yaşayanlara kapalı; AEA'da yaşayanlara ise Gate'in Malta'daki şirketi hizmet veriyor.",
+    "Gate 2013'te kuruldu – Bter.com olarak başladı, ardından Gate.io adını aldı ve Mayıs 2025'te uluslararası gate.com alan adına geçti. Odağında çeşitlilik var: Gate, 5.500'den fazla dijital varlığı desteklediğini ve 64 milyonun üzerinde kullanıcıya hizmet verdiğini söylüyor.",
+    "Türev tarafında Gate, piyasa verilerimizin tarihinde (CoinMarketCap) bu sitedeki yedi borsa arasında en yüksek ikinci açık pozisyona (open interest) sahipti; yüzlerce altcoin üzerinde USDT marjinli sürekli vadeli kontratlar, teslimatlı vadeli kontratlar ve opsiyonlar sunuyor. BTCUSDT sürekli vadeli kontratında kaldıraç, en düşük risk kademesinde 200x'e kadar çıkıyor; yeni vadeli işlem hesapları ise ilk üç gün 20x sınırıyla başlıyor. İşlem ekranlarının yanında kopya işlem, yeni tokenlar için bir launchpad ve Earn ürünleri bulunuyor.",
+    "Gate, Mayıs 2020'den beri rezerv kanıtı (Proof of Reserves) yayımlıyor. 22 Aralık 2026 tarihli rapor, 493 varlıkta toplam 6,2 milyar ABD doları rezerv ve %114 rezerv oranı gösterdi. Grup; Malta (MFSA, MiCA kapsamında), Cebelitarık, Bahamalar, Hong Kong, Dubai, Avustralya, Japonya ve Kıbrıs'taki lisans ve kayıtlarını listeliyor. Global site gate.com, ABD'de ve uzun bir listedeki diğer ülkelerde yaşayanlara kapalı; AEA'da yaşayanlara ise Gate'in Malta'daki şirketi hizmet veriyor.",
   ],
   highlights: [
-    { title: "5.400+ varlık", text: "Borsalar arasındaki en büyük altcoin kataloglarından biri." },
-    { title: "İşlem ücretlerinin %10'u geri", text: "Gate bunu, bu bağlantıyla açılan kayıt sayfasında gösteriyor." },
-    { title: "%118 rezerv oranı", text: "2020'den beri rezerv kanıtı; son rapor 18 Ekim 2026 tarihli." },
+    { title: "5.500+ varlık", text: "Listelediği dijital varlıklar için Gate'in kendi verdiği sayı." },
+    { title: "İşlem ücretlerinin bir kısmı geri", text: "Bir yıl boyunca: 31 Aralık 2026'ya kadar %10, sonrasında Gate hesabında gösterilen oran." },
+    { title: "%114 rezerv oranı", text: "2020'den beri rezerv kanıtı; son rapor 22 Aralık 2026 tarihli." },
   ],
   pros: [
-    "Başka yerde bulamayacağın birçok altcoin için vadeli işlem",
+    "Gate'in kendi verisine göre 5.500'den fazla listelenen varlık ve yüzlerce altcoinde vadeli işlem",
     "Standart Spot komisyonu %0,1, GT ile %0,09; USDT sürekli vadeli kontratlarda %0,02 / %0,05",
-    "2020'den beri rezerv kanıtı ve %118 rezerv oranı",
+    "2020'den beri rezerv kanıtı ve %114 rezerv oranı",
     "2013'ten bu yana uzun bir geçmiş ve giderek uzayan bir bölgesel lisans listesi",
   ],
   cons: [
@@ -134,9 +134,9 @@ export const gate: ExchangeText = {
   signupTip:
     "Yeni kullanıcı görevlerini kayıttan sonraki 15 gün içinde tamamla – sonrasında başlangıç kuponlarının süresi doluyor – ve Spot komisyonlarını GT ile ödeyerek %0,09'a indirmeyi düşün.",
   safety:
-    "Gate, rezerv oranı %100'ün üzerinde olan bir rezerv kanıtı yayımlıyor – 18 Ekim 2026 tarihli raporda %118 – ve yardım merkezi iki faktörlü kimlik doğrulamayı, anti-phishing kodunu, para çekme beyaz listesini ve fon şifresini anlatıyor. Para yatırmadan önce bunları etkinleştir. Düşük piyasa değerli altcoinlerde kaldıraçlı pozisyon açmadan önce mutlaka likiditeyi kontrol et.",
+    "Gate, rezerv oranı %100'ün üzerinde olan bir rezerv kanıtı yayımlıyor – 22 Aralık 2026 tarihli raporda %114 – ve yardım merkezi iki faktörlü kimlik doğrulamayı, anti-phishing kodunu, para çekme beyaz listesini ve fon şifresini anlatıyor. Para yatırmadan önce bunları etkinleştir. Düşük piyasa değerli altcoinlerde kaldıraçlı pozisyon açmadan önce mutlaka likiditeyi kontrol et.",
   restricted:
-    "Gate'in Kullanıcı Sözleşmesi (son güncelleme: 22 Temmuz 2026) global site için kısıtlı bölgeleri listeliyor. Bunlar arasında ABD, Çin anakarası, Singapur, Kanada, Fransa, Almanya, Hong Kong, Malezya, Malta, İspanya, Hollanda, Birleşik Krallık, Avusturya, Hindistan, Endonezya, Japonya, Arjantin, BAE, Tayland, Güney Kore, Filipinler, Pakistan, Vietnam, Rusya ve Belarus'un yanı sıra yaptırım uygulanan bölgeler de var. Bu ülkelerin bazılarına, kendi siteleri ve kuralları olan ayrı Gate şirketleri hizmet veriyor.",
+    "Gate'in Kullanıcı Sözleşmesi (son güncelleme: 22 Temmuz 2026) global site için kısıtlı bölgeleri listeliyor. Bunlar arasında ABD, Çin anakarası, Singapur, Kanada, Fransa, Almanya, Hong Kong, Malezya, Malta, İspanya, Hollanda, Birleşik Krallık, Avusturya, Hindistan, Endonezya, Kamboçya, Myanmar, Japonya, Arjantin, BAE, Tayland, Güney Kore, Filipinler, Pakistan, Vietnam, Rusya ve Belarus'un yanı sıra yaptırım uygulanan bölgeler de var. Bu ülkelerin bazılarına, kendi siteleri ve kuralları olan ayrı Gate şirketleri hizmet veriyor.",
   faqs: [
     {
       topic: "referral",
@@ -146,7 +146,7 @@ export const gate: ExchangeText = {
     {
       topic: "referral",
       q: "Gate referans iadesi ne kadar sürüyor?",
-      a: "Bir yıl. Gate'in Super Commission kurallarına göre ücret iadesi, 1 yıl boyunca ödediğin işlem ücretleri üzerinden hesaplanır ve fiat işlemlerini kapsamaz.",
+      a: "Bir yıl. Gate'in Super Commission kurallarına göre ücret iadesi, 1 yıl boyunca ödediğin işlem ücretleri üzerinden hesaplanır ve fiat işlemlerini kapsamaz. Oran bu süre içinde değişiyor: 31 Aralık 2026'ya kadar arkadaşın payı %10, 1 Ocak 2027'den itibaren ise davet eden ile arkadaşın toplamı %20. Gate bunun mevcut referanslar için de geçerli olduğunu duyurdu; kendi payını hesabında görürsün.",
     },
     {
       topic: "referral",
@@ -161,7 +161,7 @@ export const gate: ExchangeText = {
     {
       topic: "referral",
       q: "Gate referans iadesini Gate'in referans kuponlarıyla birleştirebilir miyim?",
-      a: "Buna güvenme. Gate'in Super Commission kurallarına göre bu yolla davet edilen hesaplar diğer etkinliklerin ödüllerinden yararlanamaz; buna “Earn Voucher” ve “Token Crew” kupon kampanyaları da dahil.",
+      a: "Buna güvenme. Gate'in Super Commission kurallarına göre bu yolla davet edilen hesaplar diğer etkinliklerin ödüllerinden yararlanamaz; buna “Earn Voucher” ve “New User Challenge” kampanyaları da dahil.",
     },
     {
       topic: "signup",
@@ -181,12 +181,12 @@ export const gate: ExchangeText = {
     {
       topic: "bonus",
       q: "Gate'te yeni kullanıcılar için hoş geldin bonusu nedir?",
-      a: "Gate'in Rewards Hub sayfası, 125 USDT değerinde kupon kazandıran yeni kullanıcı görevleri listeliyor: kayıt için 50, kimlik doğrulama için 50, en az 10 USDT tutarındaki ilk para yatırma için 10, en az 10 USDT tutarındaki ilk işlem için 5 ve uygulamayı ilk kez indirmek için 10. İleri seviye görevlerde ödül 10.000 USDT'ye kadar çıkıyor. Kayıt sayfasının kendisi 135 USDT'ye kadar ödül duyuruyor; bu yüzden geçerli olan, hesabında gösterilen tutarlardır.",
+      a: "Gate'in Rewards Hub sayfası 125 USDT değerinde yeni kullanıcı görevleri duyuruyor. Giriş yapmadan ise dört kupon görünüyor: kimlik ve yüz doğrulaması için 15 USDT, en az 100 USDT tutarındaki ilk para yatırma için 10, en az 50 USDT tutarındaki ilk işlem için 20 ve uygulamayı ilk kez indirmek için 10. Gate aradaki farkı açıklamıyor; bu yüzden geçerli olan, hesabında gösterilen tutarlardır. İleri seviye görevlerde ödül 10.000 USDT'ye kadar çıkıyor.",
     },
     {
       topic: "bonus",
       q: "Gate yeni kullanıcı görevlerini tamamlamak için ne kadar sürem var?",
-      a: "Başlangıç görevleri kayıttan sonraki 15 gün içinde tamamlanmalı. Stablecoin işlemleri, işlem görevlerine sayılmaz; kurumsal, API ve satış ortaklığı (affiliate) hesapları ise kapsam dışıdır.",
+      a: "Başlangıç görevleri kayıttan sonraki 15 gün içinde tamamlanmalı; bunların üçünde ayrıca kuponu talep etmek için 3 günlük bir geri sayım görünüyor. Stablecoin işlemleri, işlem görevlerine sayılmaz; kurumsal, API ve satış ortaklığı (affiliate) hesapları ise kapsam dışıdır.",
     },
     {
       topic: "fees",
@@ -211,7 +211,7 @@ export const gate: ExchangeText = {
     {
       topic: "safety",
       q: "Gate rezerv kanıtı yayımlıyor mu?",
-      a: "Evet, Mayıs 2020'den beri. 18 Ekim 2026 tarihli rapor, 496 varlıkta toplam 8,68 milyar ABD doları rezerv ve %118 rezerv oranı gösterdi.",
+      a: "Evet, Mayıs 2020'den beri. 22 Aralık 2026 tarihli rapor, 493 varlıkta toplam 6,2 milyar ABD doları rezerv ve %114 rezerv oranı gösterdi.",
     },
     {
       topic: "safety",

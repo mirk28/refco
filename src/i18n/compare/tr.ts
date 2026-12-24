@@ -36,6 +36,7 @@ import {
   spotRivals,
   verb,
   withFeature,
+  hasUsableMica,
   withMica,
 } from "@/lib/compare";
 import { formatBn as formatBnIn, prettyDate as prettyDateIn } from "@/lib/seo";
@@ -251,7 +252,7 @@ function advantages(a: Exchange, x: Exchange): string[] {
   if (notOffered.length) out.push(`${ucFirst(joinList(notOffered.map((f) => f.noun)))} sunuyor, ${x.name} ise sunmuyor`);
   if (notFound.length) out.push(`${ucFirst(joinList(notFound.map((f) => f.noun)))} sunuyor – ${gen(x)} kendi sitesinde böyle bir ürün bulamadık`);
 
-  if (altInfo(a).mica && !altInfo(x).mica) out.push(`MiCA kapsamında yetkilendirilmiş bir AEA platformu (${altInfo(a).mica})`);
+  if (hasUsableMica(a) && !hasUsableMica(x)) out.push(`MiCA kapsamında yetkilendirilmiş bir AEA platformu (${altInfo(a).mica})`);
 
   const ca = altInfo(a).countries;
   const cx = altInfo(x).countries;

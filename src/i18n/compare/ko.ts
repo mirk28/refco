@@ -40,6 +40,7 @@ import {
   spotPair,
   spotRivals,
   withFeature,
+  hasUsableMica,
   withMica,
 } from "@/lib/compare";
 import { formatBn as formatBnIn, prettyDate as prettyDateIn } from "@/lib/seo";
@@ -222,7 +223,7 @@ function advantages(a: Exchange, x: Exchange): string[] {
   if (notOffered.length) out.push(`${joinList(notOffered.map((f) => f.noun))} 제공 – ${josa(x.name, "은/는")} 제공하지 않음`);
   if (notFound.length) out.push(`${joinList(notFound.map((f) => f.noun))} 제공 – ${x.name} 공식 사이트에서는 이런 상품을 찾지 못함`);
 
-  if (altInfo(a).mica && !altInfo(x).mica) out.push(`MiCA 인가를 받은 EEA(유럽경제지역) 플랫폼 (${altInfo(a).mica})`);
+  if (hasUsableMica(a) && !hasUsableMica(x)) out.push(`MiCA 인가를 받은 EEA(유럽경제지역) 플랫폼 (${altInfo(a).mica})`);
 
   const ca = altInfo(a).countries;
   const cx = altInfo(x).countries;

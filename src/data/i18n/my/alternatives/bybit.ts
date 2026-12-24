@@ -1,12 +1,12 @@
 import type { AlternativesText } from "../../../types";
 
 export const bybit: AlternativesText = {
-  role: "မြန်ဆန်သော Perpetual အရောင်းအဝယ်",
-  pick: "Bybit သည် Perpetual ကို တက်ကြွစွာ အရောင်းအဝယ်လုပ်သူများအတွက် တည်ဆောက်ထားပြီး Leverage 150x အထိနှင့် Referral ဆုလက်ဆောင် 250 USDT အထိ ပေးထားပါသည်",
+  role: "Perpetual၊ Inverse နှင့် Options",
+  pick: "Bybit သည် Perpetual၊ Inverse Contract နှင့် Options ကို အကောင့်တစ်ခုတည်းတွင် ပေါင်းစည်းထားပြီး Leverage 150x အထိနှင့် Referral ဆုလက်ဆောင် 250 USDT အထိ ပေးထားပါသည်",
   pitch:
-    "Bybit သည် 2018 ခုနှစ်တွင် Derivatives Exchange အဖြစ် စတင်ခဲ့ပြီး တက်ကြွသော Trader များအတွက် တည်ဆောက်ထားသည်ဟု ယနေ့ထိ ခံစားရဆဲ ဖြစ်ပါသည်။ USDT နှင့် USDC Perpetual၊ Inverse Contract နှင့် Options၊ BTCUSDT Perpetual တွင် Leverage 150x အထိ နှင့် Maker 0.02% / Taker 0.055% ဖြစ်သော ပုံမှန် Futures အခကြေးငွေ ရှိပါသည်။ ဖိတ်ခေါ်ခံရသူများသည် အရောင်းအဝယ် အဆင့် သုံးဆင့်ဖြင့် 250 USDT အထိ ရနိုင်ပါသည်။",
+    "Bybit သည် 2018 ခုနှစ်တွင် Derivatives Exchange အဖြစ် စတင်ခဲ့ပြီး ယနေ့ထိ Derivatives ကို အဓိကထားဆဲ ဖြစ်ပါသည်။ USDT နှင့် USDC Perpetual၊ Inverse Contract နှင့် Options၊ BTCUSDT Perpetual တွင် Leverage 150x အထိ နှင့် Maker 0.02% / Taker 0.055% ဖြစ်သော ပုံမှန် Futures အခကြေးငွေ ရှိပါသည်။ ဖိတ်ခေါ်ခံရသူများသည် အရောင်းအဝယ် အဆင့် သုံးဆင့်ဖြင့် 250 USDT အထိ ရနိုင်ပါသည်။",
   chooseIf: [
-    "Perpetual ကို အဓိက အရောင်းအဝယ်လုပ်ပြီး မြန်ဆန်သော Engine နှင့် အားကောင်းသော မိုဘိုင်း အက်ပ်ကို လိုလားသည်",
+    "Perpetual ကို အဓိက အရောင်းအဝယ်လုပ်ပြီး Spot၊ Derivatives နှင့် Options ကို Unified Trading Account တစ်ခုတည်းတွင် သုံးလိုသည်",
     "အရောင်းအဝယ် အဆင့် သုံးဆင့်တွင် 50၊ 100 နှင့် 100 USDT ဟူ၍ ပမာဏ ရှင်းလင်းသော Referral ဆုလက်ဆောင်ကို လိုလားသည်",
     "အရင်ဆုံး လေ့ကျင့်ကြည့်လိုသည် – Bybit ၏ စမ်းသပ် အရောင်းအဝယ် (Demo Trading) ကို Spot နှင့် Derivatives တွင် အသုံးပြုနိုင်သည်",
   ],
@@ -16,7 +16,7 @@ export const bybit: AlternativesText = {
     "ဥရောပ စီးပွားရေးဒေသ (EEA) တွင် နေထိုင်သည် – ကိုယ်ပိုင် အခကြေးငွေ၊ ထုတ်ကုန်နှင့် Referral ကမ်းလှမ်းချက် ရှိသော သီးခြား ပလက်ဖောင်း Bybit EU က ဝန်ဆောင်မှု ပေးသည်",
   ],
   intro:
-    "Bybit သည် CoinMarketCap ၏ Derivatives အဆင့်သတ်မှတ်ချက်တွင် အကြီးဆုံး Exchange သုံးခုအနက် တစ်ခု ဖြစ်ပြီး တက်ကြွသော Futures Trader များ နှစ်သက်သော Exchange ဖြစ်ပါသည်။ လူအများစုသည် 2025 ဖေဖော်ဝါရီ ဟက်ခံရမှုနောက်ပိုင်း၊ Bybit က ယူနိုက်တက်ကင်းဒမ်းကို ဝန်ဆောင်မှု မပေးတော့သောကြောင့် သို့မဟုတ် 0.055% ဖြစ်သော Futures Taker အခကြေးငွေသည် ဈေးကွက်တွင် အနိမ့်ဆုံး မဟုတ်သောကြောင့် Bybit အစားထိုး Exchange ကို ရှာကြပါသည်။ ဤစာမျက်နှာတွင် Exchange များ၏ ကိုယ်ပိုင် ဝက်ဘ်ဆိုက်မှ ကိန်းဂဏန်းများကို အသုံးပြု၍ Bybit နှင့် အနီးစပ်ဆုံး အစားထိုး Exchange ခြောက်ခုကို နှိုင်းယှဉ်ထားပါသည်။",
+    "Bybit သည် CoinMarketCap ၏ Derivatives အဆင့်သတ်မှတ်ချက်တွင် ထိပ်ဆုံး Exchange သုံးခုအနက် တစ်ခု ဖြစ်ပြီး 2018 ခုနှစ်တွင် Derivatives Exchange အဖြစ် စတင်ခဲ့ပါသည်။ လူအများစုသည် 2025 ဖေဖော်ဝါရီ ဟက်ခံရမှုနောက်ပိုင်း၊ Bybit က ယူနိုက်တက်ကင်းဒမ်းကို ဝန်ဆောင်မှု မပေးတော့သောကြောင့် သို့မဟုတ် 0.055% ဖြစ်သော Futures Taker အခကြေးငွေသည် ဈေးကွက်တွင် အနိမ့်ဆုံး မဟုတ်သောကြောင့် Bybit အစားထိုး Exchange ကို ရှာကြပါသည်။ ဤစာမျက်နှာတွင် Exchange များ၏ ကိုယ်ပိုင် ဝက်ဘ်ဆိုက်မှ ကိန်းဂဏန်းများကို အသုံးပြု၍ Bybit နှင့် အနီးစပ်ဆုံး အစားထိုး Exchange ခြောက်ခုကို နှိုင်းယှဉ်ထားပါသည်။",
   reasons: [
     {
       title: "2025 ဖေဖော်ဝါရီ လုံခြုံရေး ဖြစ်စဉ်",
@@ -44,7 +44,7 @@ export const bybit: AlternativesText = {
     },
   ],
   stayIf: [
-    "Perpetual ကို တက်ကြွစွာ အရောင်းအဝယ်လုပ်ပြီး Bybit ၏ Engine၊ Unified Trading Account နှင့် မိုဘိုင်း အက်ပ်ကို နှစ်သက်သည်",
+    "Perpetual ကို တက်ကြွစွာ အရောင်းအဝယ်လုပ်ပြီး Spot၊ Derivatives နှင့် Options အတွက် Unified Trading Account တစ်ခုတည်း ရှိခြင်းကို တန်ဖိုးထားသည်",
     "Options၊ Copy Trading၊ ဘော့တ်၊ စမ်းသပ် အရောင်းအဝယ်၊ P2P နှင့် ကတ် စသည့် ထုတ်ကုန်အားလုံးကို အကောင့်တစ်ခုတည်းဖြင့် သုံးလိုသည်",
     "Referral ဆုလက်ဆောင် ရယူနိုင်သည့် ကာလအတွင်း ရှိနေသေးသည် – 250 USDT အထိ ဆုလက်ဆောင်သည် ပထမ ရက် 14 နှင့် ရက် 30 အတွင်း ကိုယ်တိုင် လုပ်သော အရောင်းအဝယ်ပေါ် မူတည်သည်",
   ],
@@ -59,10 +59,10 @@ export const bybit: AlternativesText = {
     },
     {
       q: "Bybit EU နဲ့ Bybit အတူတူပဲလား?",
-      a: "မဟုတ်ပါ။ ဥရောပ စီးပွားရေးဒေသ (EEA) တွင် နေထိုင်သူများကို ဗီယင်နာရှိ Bybit EU GmbH (bybit.eu) က ဝန်ဆောင်မှု ပေးပါသည်။ ထိုကုမ္ပဏီသည် MiCAR အရ လိုင်စင်ရထားပြီး ဩစတြီးယား ဘဏ္ဍာရေးဈေးကွက် ကြီးကြပ်ရေး အာဏာပိုင်အဖွဲ့ (FMA) ၏ ကြီးကြပ်မှုအောက်တွင် ရှိပါသည်။ Bybit EU သည် မော်လ်တာမှလွဲ၍ EEA တစ်ခုလုံးကို ဝန်ဆောင်မှု ပေးပြီး ကိုယ်ပိုင် အခကြေးငွေ၊ ထုတ်ကုန်များနှင့် Referral ကမ်းလှမ်းချက် ရှိသော သီးခြား ပလက်ဖောင်း ဖြစ်ပါသည်။ Bybit ၏ အဆိုအရ EEA မှ အသုံးပြုသူအသစ်များသည် Global ပလက်ဖောင်းတွင် အကောင့်ဖွင့်၍ မရတော့ပါ။",
+      a: "မဟုတ်ပါ။ ဥရောပ စီးပွားရေးဒေသ (EEA) တွင် နေထိုင်သူများကို ဗီယင်နာရှိ Bybit EU GmbH (bybit.eu) က ဝန်ဆောင်မှု ပေးပါသည်။ ထိုကုမ္ပဏီသည် MiCAR အရ လိုင်စင်ရထားပြီး ဩစတြီးယား ဘဏ္ဍာရေးဈေးကွက် ကြီးကြပ်ရေး အာဏာပိုင် (FMA) ၏ ကြီးကြပ်မှုအောက်တွင် ရှိပါသည်။ Bybit EU သည် မော်လ်တာမှလွဲ၍ EEA တစ်ခုလုံးကို ဝန်ဆောင်မှု ပေးပြီး ကိုယ်ပိုင် အခကြေးငွေ၊ ထုတ်ကုန်များနှင့် Referral ကမ်းလှမ်းချက် ရှိသော သီးခြား ပလက်ဖောင်း ဖြစ်ပါသည်။ Bybit ၏ အဆိုအရ EEA မှ အသုံးပြုသူအသစ်များသည် Global ပလက်ဖောင်းတွင် အကောင့်ဖွင့်၍ မရတော့ပါ။",
     },
   ],
-  reserves: "Bybit ၏ အဆိုအရ 1:1 အပြည့် ကျောထောက်နောက်ခံ (2026 အောက်တိုဘာ 27 Snapshot၊ Merkle Tree ဖြင့် ကိုယ်တိုင် စစ်ဆေးနိုင်)",
+  reserves: "Bybit ၏ အဆိုအရ 1:1 အပြည့် ကျောထောက်နောက်ခံ (2026 ဒီဇင်ဘာ 16 ရက် Snapshot၊ Merkle Tree ဖြင့် ကိုယ်တိုင် စစ်ဆေးနိုင်)",
   fund: "Derivatives အတွက်သာ ရှိသော Insurance Fund၊ Liquidation (Position အတင်းပိတ်ခံရခြင်း) ကြောင့် ဖြစ်သော ဆုံးရှုံးမှုကို ကာမိ",
   featureNotes: {
     copyTrading: "Copy Trading Classic နှင့် Copy Trading TradFi",
@@ -70,7 +70,7 @@ export const bybit: AlternativesText = {
     options: "Maker 0.02% / Taker 0.03% ဖြင့် Options",
     demoTrading: "Spot နှင့် Derivatives အတွက် Demo အကောင့်၊ သီးခြား Testnet လည်း ရှိ",
     margin: "Unified Trading Account တွင် 10x အထိ",
-    p2p: "ကြားခံ ငွေထိန်းစနစ် (Escrow) ပါသော P2P ဈေးကွက်",
+    p2p: "P2P ဈေးကွက်",
     fiat: "ဘဏ်လွှဲ၊ SEPA၊ FPS၊ Visa နှင့် Mastercard",
     earn: "Easy Earn၊ On-Chain Earn နှင့် Advanced Earn",
     launchpad: "Launchpad နှင့် Launchpool",

@@ -1,12 +1,23 @@
 import type { Exchange } from "../types";
 
-/** Facts checked against kucoin.com on 2026-11-16 (KuCoin Global, English; KuCoin EU is a separate entity). */
+/**
+ * Facts checked against kucoin.com on 2026-12-24 (KuCoin Global, English; KuCoin EU is a separate entity on kucoin.eu).
+ * The EU transaction ban was read in the Official Journal, the order against KuCoin EU on the FMA's site.
+ * Not read again: the sign-up page behind our own link (last opened on 2026-11-16).
+ */
 export const kucoin: Exchange = {
   slug: "kucoin",
   name: "KuCoin",
   homepage: "https://www.kucoin.com/",
   affiliateUrl: "https://www.kucoin.com/r/rf/QBSS4BT7",
   referralCode: "QBSS4BT7",
+  factsChecked: "2026-12-24",
+  needsReview: [
+    { field: "bonusHeadline", status: "needs_review", confirmed: "2026-12-24", reason: "Visitors see 10,650 USDT on the homepage and the sign-up page; the raw code of the homepage says 11,000." },
+    { field: "assets", status: "needs_review", confirmed: "2026-12-24", reason: "KuCoin says 1,000+ tokens and 1,300+ pairs; its public API lists 818 base tokens and 969 spot pairs plus 736 futures contracts." },
+    { field: "referral.whereToEnter", status: "needs_review", confirmed: "2026-12-24", reason: "KuCoin's guide tells users to type the last 6 digits of the code by hand; our code has 8 characters." },
+    { field: "alternatives.features.card", status: "needs_review", confirmed: "2026-11-16", reason: "No statement found on whether KuCard still works for residents of the EEA." },
+  ],
   referral: {
     codeName: "Referral Code",
     whereShort: "“Referral Code (Optional)” field on the first step of sign-up",
@@ -22,7 +33,7 @@ export const kucoin: Exchange = {
     guide: [
       "KuCoin's referral programme pays the referrer a commission on the trading fees of the people they invite, and lets the referrer hand part of it back to the invited user as cashback. KuCoin sets no fixed cashback percentage – it is whatever rate the referrer has configured, capped at the referrer's own commission rate.",
       "The referral covers spot trades (which for KuCoin includes spot, margin and trading bots), ETFs and futures trades. Trades placed through the API are not eligible. The relationship lasts for 365 days after you register and ends earlier if you reach VIP 3. Commissions are settled daily in the currency the fee was paid in.",
-      "KuCoin states that the referral programme is not available to residents of Belgium, France, the Netherlands and other countries or regions where its services are restricted.",
+      "KuCoin states that the referral programme is not available to residents of Belgium, France, the Netherlands and other countries or regions where its services are restricted. Since 18 December 2026 EU law also prohibits any transaction with KuCoin Global.",
     ],
   },
   signup: {
@@ -38,7 +49,7 @@ export const kucoin: Exchange = {
       },
       {
         title: "Accept the Terms of Use",
-        text: "Tick the box for the Terms of Use and Privacy Policy and select “Create Account and Claim Reward”.",
+        text: "Tick the box for the Terms of Use and Privacy Policy and select “Unlock Your Bonus Now”.",
       },
       {
         title: "Enter the verification code",
@@ -79,7 +90,11 @@ export const kucoin: Exchange = {
     { label: "KuCoin: Terms of Use (restricted locations, minimum age)", url: "https://www.kucoin.com/support/47185419968079" },
     { label: "KuCoin: About us", url: "https://www.kucoin.com/about-us" },
     { label: "KuCoin: Proof of reserves", url: "https://www.kucoin.com/proof-of-reserves" },
-    { label: "KuCoin EU: MiCAR licence of KuCoin EU Exchange GmbH", url: "https://www.kucoin.com/en-eu/support/48142946141541" },
+    { label: "EUR-Lex: Council Regulation (EU) 2026/2846 (transaction ban)", url: "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602846" },
+    { label: "KuCoin: Statement on the EU transaction ban", url: "https://www.kucoin.com/announcement/en-kucoin-global-statement-on-the-eu-transaction-ban-we-disagree-with-the-decision" },
+    { label: "KuCoin EU: MiCAR licence of KuCoin EU Exchange GmbH", url: "https://www.kucoin.eu/support/48142946141541" },
+    { label: "KuCoin EU: Statement on the suspended services", url: "https://www.kucoin.eu/announcement/en-reinforcing-our-independence-and-commitment-to-europe-eu" },
+    { label: "FMA: Order prohibiting the business of KuCoin EU Exchange GmbH", url: "https://www.fma.gv.at/en/announcement-fma-prohibits-kucoin-eu-exchange-gmbh-from-conducting-business-due-to-organisational-measures-to-be-implemented-regarding-the-observance-of-eu-sanctions-measures/" },
     { label: "KuCoin: Statement on the resolution with the US Department of Justice", url: "https://www.kucoin.com/blog/kucoin-reaches-settlement-with-doj-official-statement" },
     { label: "KuCoin: CEO letter on the 2020 security incident", url: "https://www.kucoin.com/announcement/en-a-letter-from-kucoin-ceo-2020-2021-and-beyond" },
   ],
@@ -100,37 +115,38 @@ export const kucoin: Exchange = {
   logo: "/logos/kucoin.svg",
   founded: "2017",
   headquarters: "Not stated by KuCoin (Terms of Use governed by the law of the Turks and Caicos Islands)",
-  regulation: "MiCAR licence via KuCoin EU Exchange GmbH, Vienna (EEA except Malta); AUSTRAC registration in Australia",
+  regulation: "AUSTRAC registration in Australia; KuCoin EU Exchange GmbH in Vienna has a MiCAR licence, but the FMA has prohibited its business",
   users: "45M+ users (per KuCoin)",
-  assets: "1,000+ listed tokens, 1,300+ trading pairs",
-  maxLeverage: "Up to 125x (smallest position tier)",
+  assets: "1,000+ listed tokens, 1,300+ trading pairs (per KuCoin)",
+  maxLeverage: "Up to 125x (BTCUSDT perpetual, smallest position tier)",
   spotFees: { maker: "0.10%", taker: "0.10%", entity: "kucoin.com" },
   futuresFees: { maker: "0.02%", taker: "0.06%", entity: "kucoin.com" },
   feeNote:
     "KuCoin sorts tokens into classes: the spot rate above is for Class A tokens, while Class B and Class C tokens cost more. The class depends on the base currency of the pair.",
   products: ["USDT & coin-margined futures", "Spot", "Margin", "Trading bots", "Copy trading", "Earn", "KuCoin Web3 Wallet"],
-  market: { rank: 8, openInterestBn: 3.13, volume24hBn: 1.59, markets: 671 },
-  tagline: "Altcoins and trading bots for everyone",
+  market: { rank: 6, openInterestBn: 1.7, volume24hBn: 1.88, markets: 719 },
+  tagline: "Altcoins and free trading bots",
   quickAnswer:
-    "The KuCoin referral code is QBSS4BT7. It goes into the “Referral Code (Optional)” field on the first step of sign-up; the button on this page opens KuCoin with the code already filled in and locked. The referral covers spot, margin, futures and trading bots for 365 days, and KuCoin advertises a bonus of up to 10,650 USDT for new users. If you forget the code, KuCoin's Help Centre has a “Link Referrer” request, but its conditions are not public.",
+    "The KuCoin referral code is QBSS4BT7. It goes into the “Referral Code (Optional)” field on the first step of sign-up; the button on this page opens KuCoin with the code already filled in and locked. The referral covers spot, margin, futures and trading bots for 365 days, and KuCoin advertises a bonus of up to 10,650 USDT for new users. If you forget the code, KuCoin's Help Centre has a “Link Referrer” request, but its conditions are not public. Residents of the EU cannot use KuCoin: since 18 December 2026 EU law prohibits transactions with it.",
   about: [
-    "KuCoin launched in the third quarter of 2017 and says it now serves over 45 million users in more than 200 countries and regions, with more than 1,000 listed tokens. It built its following by listing altcoins early and by making automated trading easy: its trading bots cost nothing to use beyond their trading fees.",
-    "Derivatives on KuCoin include USDT- and coin-margined futures with a maximum leverage of 125x in the smallest position tier – the limit falls to 100x in the next tier and further as the position grows. The exchange also offers margin trading, copy trading, Earn products and a Web3 wallet, and the KCS token brings a 20% discount on spot and margin fees.",
-    "On 27 January 2025 KuCoin announced a resolution with the US Department of Justice; it had already closed the accounts of US users with effect from 23 January 2025. In the EEA the group operates through KuCoin EU Exchange GmbH in Vienna, a crypto-asset service provider licensed under MiCAR and supervised by the Austrian FMA. After a hack in 2020 that affected about $285 million, KuCoin states that it and its insurance fund covered the roughly $45.55 million that could not be recovered and that no user sustained a loss.",
+    "KuCoin launched in the third quarter of 2017 and says it now serves over 45 million users in more than 200 countries and regions, with more than 1,000 listed tokens. KuCoin itself points to its early altcoin listings. Its trading bots cost nothing to use beyond their trading fees.",
+    "Derivatives on KuCoin include USDT- and coin-margined futures with a maximum leverage of 125x on the BTCUSDT perpetual in the smallest position tier – the limit falls to 100x in the next tier and further as the position grows, and other contracts start lower. The exchange also offers margin trading, copy trading, Earn products and a Web3 wallet, and the KCS token brings a 20% discount on spot and margin fees.",
+    "Since 18 December 2026 EU law has prohibited any transaction with KuCoin Global (Peken Global Limited): the Council of the EU put it on a list under its sanctions against Russia. KuCoin rejects the allegation and says nothing changes for users outside the EU. KuCoin EU Exchange GmbH in Vienna, a separate company under the same brand, holds a MiCAR licence, but has offered no trading since 4 February 2026, and the Austrian FMA has prohibited it from continuing its business. In the United States KuCoin closed all accounts with effect from 23 January 2025 and announced a resolution with the Department of Justice on 27 January 2025. After a hack in 2020 that affected about $285 million, KuCoin states that it and its insurance fund covered the roughly $45.55 million that could not be recovered and that no user sustained a loss.",
   ],
   highlights: [
     { title: "Free trading bots", text: "No charge for the bots themselves – only the bot trading fee." },
     { title: "Code locked in", text: "The sign-up link fills in QBSS4BT7 and locks the field." },
-    { title: "Reserves above 100%", text: "BTC 112%, ETH 115%, USDT 110% at 31 October 2026." },
+    { title: "Reserves above 100%", text: "BTC 118%, ETH 117%, USDT 108% at 30 November 2026." },
   ],
   pros: [
-    "Beginner-friendly automated trading with free bots",
-    "Broad altcoin selection with more than 1,000 listed tokens",
+    "Free trading bots – you only pay the bot trading fee",
+    "More than 1,000 listed tokens by KuCoin's own count",
     "Low standard futures fees of 0.02% maker / 0.06% taker",
     "Proof of reserves above 100% for BTC, ETH, USDT and USDC",
   ],
   cons: [
-    "Not available in the US, France, the Netherlands, Singapore and parts of Canada",
+    "Not usable in the EU: since 18 December 2026 EU law prohibits transactions with KuCoin Global",
+    "Also not available in the US, Singapore, Hong Kong and parts of Canada",
     "Spot fees rise to 0.2% and 0.3% for Class B and Class C tokens",
     "The conditions for adding a referrer after sign-up are not published",
     "Lower futures volume than the top five exchanges",
@@ -139,9 +155,9 @@ export const kucoin: Exchange = {
   signupTip:
     "Complete Identity Verification right after sign-up – new users need it to use KuCoin at all – and start the limited-time tasks in the Rewards Hub within 7 days of registering.",
   safety:
-    "KuCoin regularly publishes proof-of-reserves reports. The data of 31 October 2026 showed reserve ratios of 112% for BTC, 115% for ETH, 110% for USDT and 127% for USDC, with an audit report dated 9 November 2026. After the 2020 hack KuCoin states that no user sustained a loss. Bots automate execution, not risk management – always set a stop condition, and keep only trading capital on the exchange.",
+    "KuCoin regularly publishes proof-of-reserves reports. The data of 30 November 2026 showed reserve ratios of 118% for BTC, 117% for ETH, 108% for USDT and 136% for USDC, with an audit report dated 9 December 2026. After the 2020 hack KuCoin states that no user sustained a loss. Bots automate execution, not risk management – always set a stop condition, and keep only trading capital on the exchange.",
   restricted:
-    "KuCoin's Terms of Use (updated 29 October 2026) list as restricted locations: the United States including its territories, Singapore, mainland China and Hong Kong, Malaysia, Kazakhstan, Uzbekistan, Russia, Belarus, the Canadian provinces of Ontario and British Columbia, France, the Netherlands, and the Crimea, Donetsk, Luhansk, Zaporizhzhia and Kherson regions. Using a VPN to get around the restriction is prohibited.",
+    "EU law has prohibited transactions with KuCoin Global, including deposits and withdrawals, since 18 December 2026. KuCoin's Terms of Use (updated 29 October 2026) list as restricted locations: the United States including its territories, Singapore, mainland China and Hong Kong, Malaysia, Kazakhstan, Uzbekistan, Russia, Belarus, the Canadian provinces of Ontario and British Columbia, France, the Netherlands, and the Crimea, Donetsk, Luhansk, Zaporizhzhia and Kherson regions. Using a VPN to get around the restriction is prohibited.",
   faqs: [
     {
       topic: "referral",
@@ -166,7 +182,7 @@ export const kucoin: Exchange = {
     {
       topic: "referral",
       q: "In which countries does the KuCoin referral programme not apply?",
-      a: "KuCoin states that the programme is not available to residents of Belgium, France, the Netherlands and other countries or regions where its services are restricted.",
+      a: "KuCoin states that the programme is not available to residents of Belgium, France, the Netherlands and other countries or regions where its services are restricted. Since 18 December 2026 EU law also prohibits any transaction with KuCoin Global.",
     },
     {
       topic: "signup",
@@ -216,7 +232,7 @@ export const kucoin: Exchange = {
     {
       topic: "fees",
       q: "What is the maximum leverage on KuCoin?",
-      a: "125x for verified accounts in the smallest position tier. KuCoin's futures leverage is tiered by position size – the next tier is limited to 100x.",
+      a: "125x, but only for verified accounts on the BTCUSDT perpetual in the smallest position tier; the next tier is limited to 100x. ETHUSDT starts at 100x and all other contracts at 75x or less.",
     },
     {
       topic: "safety",
@@ -226,12 +242,17 @@ export const kucoin: Exchange = {
     {
       topic: "safety",
       q: "Is KuCoin regulated in Europe?",
-      a: "KuCoin EU Exchange GmbH in Vienna is a crypto-asset service provider licensed under MiCAR and supervised by the Austrian Financial Market Authority. It serves the EEA except Malta.",
+      a: "Not in a way you could use. KuCoin EU Exchange GmbH in Vienna holds a licence under MiCAR, but it has offered no trading and accepted no deposits since 4 February 2026. On 7 December 2026 the Austrian Financial Market Authority announced that it has prohibited the company from continuing its business; KuCoin EU has challenged the order. KuCoin Global has no EU licence.",
     },
     {
       topic: "safety",
       q: "Was KuCoin hacked?",
       a: "Yes, in 2020. About $285 million was affected. KuCoin states that it and its insurance fund covered the roughly $45.55 million (16%) that could not be recovered and that no user sustained a loss.",
+    },
+    {
+      topic: "safety",
+      q: "Can I still use KuCoin in the EU?",
+      a: "No. Council Regulation (EU) 2026/2846 put KuCoin (Peken Global Limited) on the EU's list as of 18 December 2026. KuCoin itself says that EU law now prohibits EU users from transacting with KuCoin Global, including deposits and withdrawals. The regulation still allows transactions that are needed to end the relationship until 7 January 2027. KuCoin says customer assets are not frozen and that it will contest the decision.",
     },
   ],
 };

@@ -16,7 +16,7 @@ export const kucoin: ExchangeText = {
     guide: [
       "Le programme de parrainage de KuCoin verse au parrain une commission sur les frais de trading de ses filleuls et lui permet d'en reverser une partie au filleul sous forme de cashback. KuCoin ne fixe aucun pourcentage de cashback : c'est le taux configuré par le parrain qui s'applique, plafonné à son propre taux de commission.",
       "Le parrainage couvre les trades spot (qui, sur KuCoin, regroupent le spot, la marge et les bots de trading), les ETF et les trades sur futures. Les trades passés via l'API n'y donnent pas droit. La relation dure 365 jours à compter de votre inscription et prend fin plus tôt si vous atteignez le niveau VIP 3. Les commissions sont réglées chaque jour, dans la devise utilisée pour payer les frais.",
-      "KuCoin précise que le programme de parrainage n'est pas ouvert aux résidents de Belgique, de France, des Pays-Bas et d'autres pays ou régions où ses services sont restreints.",
+      "KuCoin précise que le programme de parrainage n'est pas ouvert aux résidents de Belgique, de France, des Pays-Bas et d'autres pays ou régions où ses services sont restreints. Depuis le 18 décembre 2026, le droit de l'UE interdit en outre toute transaction avec KuCoin Global.",
     ],
   },
   signup: {
@@ -32,7 +32,7 @@ export const kucoin: ExchangeText = {
       },
       {
         title: "Acceptez les conditions d'utilisation",
-        text: "Cochez la case des conditions d'utilisation et de la politique de confidentialité, puis sélectionnez “Create Account and Claim Reward”.",
+        text: "Cochez la case des conditions d'utilisation et de la politique de confidentialité, puis sélectionnez “Unlock Your Bonus Now”.",
       },
       {
         title: "Saisissez le code de vérification",
@@ -71,7 +71,11 @@ export const kucoin: ExchangeText = {
     "KuCoin : conditions d'utilisation (zones restreintes, âge minimum)",
     "KuCoin : à propos",
     "KuCoin : preuve de réserves",
+    "EUR-Lex : règlement (UE) 2026/2846 du Conseil (interdiction des transactions)",
+    "KuCoin : déclaration sur l'interdiction des transactions dans l'UE",
     "KuCoin EU : licence MiCAR de KuCoin EU Exchange GmbH",
+    "KuCoin EU : déclaration sur la suspension des services",
+    "FMA : décision interdisant l'activité de KuCoin EU Exchange GmbH",
     "KuCoin : déclaration sur l'accord avec le ministère américain de la Justice",
     "KuCoin : lettre du PDG sur l'incident de sécurité de 2020",
   ],
@@ -87,34 +91,35 @@ export const kucoin: ExchangeText = {
   benefitNote:
     "Les 10 650 USDT sont le chiffre d'appel de KuCoin et un montant maximal : le Rewards Hub les verse sous forme de packs de coupons, de fonds d'essai, de bons de frais et de petites récompenses en cash, pour l'inscription, la vérification d'identité, un premier dépôt, un premier trade et des tâches à durée limitée. Les tâches à durée limitée doivent être accomplies dans les 7 jours suivant l'inscription, et les récompenses sont valables 30 jours. Les paires de stablecoins et les trades sans frais ne comptent pas, et les market makers comme les utilisateurs institutionnels sont exclus. La FAQ du Rewards Hub de KuCoin mentionne encore un ancien plafond de 3 200 USDT.",
   headquarters: "Non communiqué par KuCoin (conditions d'utilisation régies par le droit des îles Turques-et-Caïques)",
-  regulation: "Licence MiCAR via KuCoin EU Exchange GmbH, Vienne (EEE sauf Malte) ; enregistrement auprès de l'AUSTRAC en Australie",
+  regulation: "Enregistrement auprès de l'AUSTRAC en Australie ; KuCoin EU Exchange GmbH, à Vienne, détient une licence MiCAR, mais la FMA lui a interdit d'exercer son activité",
   users: "Plus de 45 millions d'utilisateurs (selon KuCoin)",
-  assets: "1 000+ tokens listés, 1 300+ paires de trading",
-  maxLeverage: "Jusqu'à 125x (palier des plus petites positions)",
+  assets: "1 000+ tokens listés, 1 300+ paires de trading (selon KuCoin)",
+  maxLeverage: "Jusqu'à 125x (contrat perpétuel BTCUSDT, palier des plus petites positions)",
   feeNote:
     "KuCoin répartit les tokens en classes : le taux spot ci-dessus vaut pour les tokens de classe A, tandis que les tokens de classe B et de classe C coûtent plus cher. La classe dépend de la devise de base de la paire.",
   products: ["Futures à marge USDT et à marge en crypto", "Spot", "Marge", "Bots de trading", "Copy trading", "Earn", "KuCoin Web3 Wallet"],
-  tagline: "Altcoins et bots de trading pour tous",
+  tagline: "Altcoins et bots de trading gratuits",
   quickAnswer:
-    "Le code de parrainage KuCoin est QBSS4BT7. Il se saisit dans le champ “Referral Code (Optional)”, dès la première étape de l'inscription ; le bouton de cette page ouvre KuCoin avec le code déjà renseigné et verrouillé. Le parrainage couvre le spot, la marge, les futures et les bots de trading pendant 365 jours, et KuCoin annonce un bonus allant jusqu'à 10 650 USDT pour les nouveaux utilisateurs. Si vous oubliez le code, le centre d'aide de KuCoin propose une demande “Link Referrer”, mais ses conditions ne sont pas publiques.",
+    "Le code de parrainage KuCoin est QBSS4BT7. Il se saisit dans le champ “Referral Code (Optional)”, dès la première étape de l'inscription ; le bouton de cette page ouvre KuCoin avec le code déjà renseigné et verrouillé. Le parrainage couvre le spot, la marge, les futures et les bots de trading pendant 365 jours, et KuCoin annonce un bonus allant jusqu'à 10 650 USDT pour les nouveaux utilisateurs. Si vous oubliez le code, le centre d'aide de KuCoin propose une demande “Link Referrer”, mais ses conditions ne sont pas publiques. Les résidents de l'UE ne peuvent pas utiliser KuCoin : depuis le 18 décembre 2026, le droit de l'UE interdit les transactions avec la plateforme.",
   about: [
-    "KuCoin a vu le jour au troisième trimestre 2017 et affirme servir aujourd'hui plus de 45 millions d'utilisateurs dans plus de 200 pays et régions, avec plus de 1 000 tokens listés. Elle a bâti sa communauté en listant tôt des altcoins et en rendant le trading automatisé accessible : ses bots de trading ne coûtent rien au-delà des frais de trading.",
-    "Côté produits dérivés, KuCoin propose des futures (contrats à terme) à marge USDT et à marge en crypto, avec un effet de levier maximal de 125x dans le plus petit palier de position ; la limite descend à 100x au palier suivant, puis continue de baisser à mesure que la position grandit. La plateforme propose aussi le trading sur marge, le copy trading, des produits Earn et un portefeuille Web3, et le token KCS donne droit à 20 % de réduction sur les frais spot et sur marge.",
-    "Le 27 janvier 2025, KuCoin a annoncé avoir conclu un accord avec le ministère américain de la Justice ; elle avait déjà fermé les comptes des utilisateurs américains avec effet au 23 janvier 2025. Dans l'Espace économique européen (EEE), le groupe opère via KuCoin EU Exchange GmbH, à Vienne, un prestataire de services sur crypto-actifs agréé au titre de MiCAR et supervisé par la FMA autrichienne. Après un piratage survenu en 2020 qui a touché environ 285 millions de dollars, KuCoin affirme qu'avec son fonds d'assurance, elle a couvert les quelque 45,55 millions de dollars qui n'ont pas pu être récupérés, et qu'aucun utilisateur n'a subi de perte.",
+    "KuCoin a vu le jour au troisième trimestre 2017 et affirme servir aujourd'hui plus de 45 millions d'utilisateurs dans plus de 200 pays et régions, avec plus de 1 000 tokens listés. KuCoin met elle-même en avant ses listings précoces d'altcoins. Ses bots de trading ne coûtent rien au-delà des frais de trading.",
+    "Côté produits dérivés, KuCoin propose des futures (contrats à terme) à marge USDT et à marge en crypto, avec un effet de levier maximal de 125x sur le contrat perpétuel BTCUSDT, dans le plus petit palier de position ; la limite descend à 100x au palier suivant, puis continue de baisser à mesure que la position grandit, et les autres contrats partent de plus bas. La plateforme propose aussi le trading sur marge, le copy trading, des produits Earn et un portefeuille Web3, et le token KCS donne droit à 20 % de réduction sur les frais spot et sur marge.",
+    "Depuis le 18 décembre 2026, le droit de l'UE interdit toute transaction avec KuCoin Global (Peken Global Limited) : le Conseil de l'UE l'a inscrite sur une liste établie dans le cadre de ses sanctions contre la Russie. KuCoin rejette l'accusation et affirme que rien ne change pour les utilisateurs hors de l'UE. KuCoin EU Exchange GmbH, à Vienne, société distincte sous la même marque, détient une licence MiCAR, mais ne propose plus de trading depuis le 4 février 2026, et la FMA autrichienne lui a interdit de poursuivre son activité. Aux États-Unis, KuCoin a fermé tous les comptes avec effet au 23 janvier 2025 et annoncé le 27 janvier 2025 un accord avec le ministère de la Justice. Après un piratage survenu en 2020 qui a touché environ 285 millions de dollars, KuCoin affirme qu'avec son fonds d'assurance, elle a couvert les quelque 45,55 millions de dollars qui n'ont pas pu être récupérés, et qu'aucun utilisateur n'a subi de perte.",
   ],
   highlights: [
     { title: "Bots de trading gratuits", text: "Les bots eux-mêmes sont gratuits : seuls les frais de trading des bots s'appliquent." },
     { title: "Code verrouillé", text: "Le lien d'inscription saisit QBSS4BT7 et verrouille le champ." },
-    { title: "Réserves supérieures à 100 %", text: "BTC 112 %, ETH 115 %, USDT 110 % au 31 octobre 2026." },
+    { title: "Réserves supérieures à 100 %", text: "BTC 118 %, ETH 117 %, USDT 108 % au 30 novembre 2026." },
   ],
   pros: [
-    "Trading automatisé accessible aux débutants, avec des bots gratuits",
-    "Large choix d'altcoins, avec plus de 1 000 tokens listés",
+    "Bots de trading gratuits : vous ne payez que les frais de trading des bots",
+    "Plus de 1 000 tokens listés, selon le décompte de KuCoin",
     "Frais standard bas sur les futures : 0,02 % maker / 0,06 % taker",
     "Preuve de réserves supérieure à 100 % pour BTC, ETH, USDT et USDC",
   ],
   cons: [
-    "Indisponible aux États-Unis, en France, aux Pays-Bas, à Singapour et dans une partie du Canada",
+    "Inutilisable dans l'UE : depuis le 18 décembre 2026, le droit de l'UE interdit les transactions avec KuCoin Global",
+    "Également indisponible aux États-Unis, à Singapour, à Hong Kong et dans une partie du Canada",
     "Les frais spot montent à 0,2 % et 0,3 % pour les tokens de classe B et de classe C",
     "Les conditions pour ajouter un parrain après l'inscription ne sont pas publiées",
     "Volume sur les futures inférieur à celui des cinq premières plateformes",
@@ -123,9 +128,9 @@ export const kucoin: ExchangeText = {
   signupTip:
     "Terminez la vérification d'identité dès l'inscription : sans elle, un nouvel utilisateur ne peut pas utiliser KuCoin du tout. Lancez ensuite les tâches à durée limitée du Rewards Hub dans les 7 jours qui suivent votre inscription.",
   safety:
-    "KuCoin publie régulièrement des rapports de preuve de réserves. Les données du 31 octobre 2026 affichaient des taux de réserve de 112 % pour BTC, 115 % pour ETH, 110 % pour USDT et 127 % pour USDC, avec un rapport d'audit daté du 9 novembre 2026. Après le piratage de 2020, KuCoin affirme qu'aucun utilisateur n'a subi de perte. Les bots automatisent l'exécution, pas la gestion du risque : fixez toujours une condition d'arrêt et ne laissez sur la plateforme que votre capital de trading.",
+    "KuCoin publie régulièrement des rapports de preuve de réserves. Les données du 30 novembre 2026 affichaient des taux de réserve de 118 % pour BTC, 117 % pour ETH, 108 % pour USDT et 136 % pour USDC, avec un rapport d'audit daté du 9 décembre 2026. Après le piratage de 2020, KuCoin affirme qu'aucun utilisateur n'a subi de perte. Les bots automatisent l'exécution, pas la gestion du risque : fixez toujours une condition d'arrêt et ne laissez sur la plateforme que votre capital de trading.",
   restricted:
-    "Les conditions d'utilisation de KuCoin (mises à jour le 29 octobre 2026) classent comme zones restreintes : les États-Unis (territoires compris), Singapour, la Chine continentale et Hong Kong, la Malaisie, le Kazakhstan, l'Ouzbékistan, la Russie, la Biélorussie, les provinces canadiennes de l'Ontario et de la Colombie-Britannique, la France, les Pays-Bas, ainsi que les régions de Crimée, de Donetsk, de Louhansk, de Zaporijjia et de Kherson. Il est interdit d'utiliser un VPN pour contourner cette restriction.",
+    "Depuis le 18 décembre 2026, le droit de l'UE interdit les transactions avec KuCoin Global, dépôts et retraits compris. Les conditions d'utilisation de KuCoin (mises à jour le 29 octobre 2026) classent comme zones restreintes : les États-Unis (territoires compris), Singapour, la Chine continentale et Hong Kong, la Malaisie, le Kazakhstan, l'Ouzbékistan, la Russie, la Biélorussie, les provinces canadiennes de l'Ontario et de la Colombie-Britannique, la France, les Pays-Bas, ainsi que les régions de Crimée, de Donetsk, de Louhansk, de Zaporijjia et de Kherson. Il est interdit d'utiliser un VPN pour contourner cette restriction.",
   faqs: [
     {
       topic: "referral",
@@ -150,7 +155,7 @@ export const kucoin: ExchangeText = {
     {
       topic: "referral",
       q: "Dans quels pays le programme de parrainage KuCoin ne s'applique-t-il pas ?",
-      a: "Selon KuCoin, le programme n'est pas ouvert aux résidents de Belgique, de France, des Pays-Bas et d'autres pays ou régions où ses services sont restreints.",
+      a: "Selon KuCoin, le programme n'est pas ouvert aux résidents de Belgique, de France, des Pays-Bas et d'autres pays ou régions où ses services sont restreints. Depuis le 18 décembre 2026, le droit de l'UE interdit en outre toute transaction avec KuCoin Global.",
     },
     {
       topic: "signup",
@@ -200,7 +205,7 @@ export const kucoin: ExchangeText = {
     {
       topic: "fees",
       q: "Quel est le levier maximal sur KuCoin ?",
-      a: "125x pour les comptes vérifiés, dans le plus petit palier de position. Sur KuCoin, le levier des futures dépend de la taille de la position, par paliers : le palier suivant est limité à 100x.",
+      a: "125x, mais uniquement pour les comptes vérifiés, sur le contrat perpétuel BTCUSDT et dans le plus petit palier de position ; le palier suivant est limité à 100x. ETHUSDT commence à 100x, et tous les autres contrats à 75x ou moins.",
     },
     {
       topic: "safety",
@@ -210,12 +215,17 @@ export const kucoin: ExchangeText = {
     {
       topic: "safety",
       q: "KuCoin est-elle régulée en Europe ?",
-      a: "KuCoin EU Exchange GmbH, à Vienne, est un prestataire de services sur crypto-actifs agréé au titre de MiCAR et supervisé par l'autorité autrichienne des marchés financiers. Ce prestataire couvre l'EEE, Malte exceptée.",
+      a: "Pas d'une façon qui vous permette de l'utiliser. KuCoin EU Exchange GmbH, à Vienne, détient une licence au titre de MiCAR, mais ne propose plus de trading et n'accepte plus de dépôts depuis le 4 février 2026. Le 7 décembre 2026, l'autorité autrichienne des marchés financiers a annoncé avoir interdit à la société de poursuivre son activité ; KuCoin EU a contesté cette décision. KuCoin Global n'a pas de licence dans l'UE.",
     },
     {
       topic: "safety",
       q: "KuCoin a-t-elle subi un piratage ?",
       a: "Oui, en 2020. Environ 285 millions de dollars ont été touchés. KuCoin affirme qu'avec son fonds d'assurance, elle a couvert les quelque 45,55 millions de dollars (16 %) qui n'ont pas pu être récupérés, et qu'aucun utilisateur n'a subi de perte.",
+    },
+    {
+      topic: "safety",
+      q: "Peut-on encore utiliser KuCoin dans l'UE ?",
+      a: "Non. Le règlement (UE) 2026/2846 du Conseil a inscrit KuCoin (Peken Global Limited) sur la liste de l'UE avec effet au 18 décembre 2026. KuCoin indique elle-même que le droit de l'UE interdit désormais aux utilisateurs de l'UE toute transaction avec KuCoin Global, dépôts et retraits compris. Le règlement autorise encore, jusqu'au 7 janvier 2027, les transactions nécessaires pour mettre fin à la relation. KuCoin affirme que les actifs des clients ne sont pas gelés et qu'elle contestera la décision.",
     },
   ],
 };

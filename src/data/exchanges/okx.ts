@@ -1,13 +1,15 @@
 import type { Exchange } from "../types";
 
 /**
- * Facts checked against okx.com on 2026-11-16. Visitors from Europe are served OKX Europe (okx.com/en-eu, my.okx.com);
- * values for the global site come from OKX's global help articles, its global join page and its public API.
+ * Facts checked against okx.com on 2026-12-24. Visitors from Europe are served OKX Europe (okx.com/en-eu, my.okx.com);
+ * values for the global site come from OKX's global help articles, its public API and the other language versions of the
+ * global site. Not read again: the welcome amounts and the invite page for our code (see `needsReview`).
  *
  * Fees re-read on 2026-12-24 on OKX Europe's price sheet (okx.com/en-eu/fees). It has two account tabs: "Spot &
  * derivatives account" and "Spot-only account" (clients who have not opened a derivatives account; rates in force
- * since 25 September 2026, 10:00 UTC+2). okx.com/fees redirects European visitors to that sheet, so the global
- * price sheet could not be read again; nothing here states a global spot rate.
+ * since 25 September 2026, 10:00 UTC+2). okx.com/fees redirects European visitors to that sheet; the global price
+ * sheet can be read at okx.com/fr/fees (Regular users on 2026-12-24: spot 0.08% / 0.10% on the main pair group, 0.10% /
+ * 0.15% on "special fee pairs", futures 0.02% / 0.05%). The rates below are those of OKX Europe.
  */
 export const okx: Exchange = {
   slug: "okx",
@@ -15,6 +17,14 @@ export const okx: Exchange = {
   homepage: "https://www.okx.com/",
   affiliateUrl: "https://okx.com/join/T7IRGAR3",
   referralCode: "T7IRGAR3",
+  factsChecked: "2026-12-24",
+  tasksChecked: "2026-11-16",
+  needsReview: [
+    { field: "bonusHeadline", status: "needs_review", confirmed: "2026-11-16", reason: "€400 and 100 USDT stand only on the invite pages for a code; OKX's terms name no amount, and its page naming €400 belongs to a campaign that ended on 31 July 2026." },
+    { field: "users", status: "needs_review", confirmed: "2026-12-24", reason: "The About page of OKX Europe says 120 million; OKX articles of November 2026 say over 130 million (June 2026)." },
+    { field: "signup.steps[4]", status: "needs_review", confirmed: "2026-12-24", reason: "OKX's sign-up article says that a phone number must be bound and also that it depends on the registration options shown." },
+    { field: "restricted", status: "needs_review", confirmed: "2026-12-24", reason: "The risk disclosure restricts all US territories and derivatives in Australia; OKX US lists a licence for Puerto Rico and OKX Australia issues derivatives under a licence." },
+  ],
   referral: {
     codeName: "referral code",
     whereShort: "“Referral code (optional)” field on the email step of sign-up",
@@ -26,11 +36,11 @@ export const okx: Exchange = {
     afterSignup:
       "No. OKX states that invite codes only take effect during sign-up and cannot be added retroactively; its referral FAQ says a code usually cannot be added or changed afterwards. Deleting your account and registering again does not restore eligibility and may count as a violation. A link of the form okx.com/join/… cannot be attached to an existing account.",
     inviteeReward:
-      "As an invited user you get OKX's Welcome Rewards, also called the New User Bonus. They are separate from the inviter's reward and depend on your country, the campaign and the link you used; the offer is fixed at the moment you sign up. At our check the invite page for this code showed a welcome reward of up to €400 on OKX Europe, and OKX's global invite page promised up to 100 USDT for registering and completing tasks.",
+      "As an invited user you get OKX's Welcome Rewards, also called the New User Bonus. They are separate from the inviter's reward and depend on your country, the campaign and the link you used; the offer is fixed at the moment you sign up. On 16 November 2026 the invite page for this code showed a welcome reward of up to €400 on OKX Europe, and OKX's global invite page promised up to 100 USDT for registering and completing tasks. OKX's terms name no amount and say that it can differ from user to user.",
     guide: [
       "An OKX referral code links your new account to the person who invited you. For you the practical effect is access to the Welcome Rewards: a set of deposit and trading tasks whose amounts OKX sets per country, campaign and user group. Which offer you get is decided when you sign up, which is why the code has to be in place at that moment.",
       "Which OKX you land on depends on where you live. Visitors from the EEA – and from several other European countries – are routed to OKX Europe (okx.com/en-eu), operated by OKX Europe Limited in Malta under MiCA. There the rewards are paid as crypto, X-Perps vouchers or a VIP Pass, crypto rewards stay locked for up to 45 days (tradable but not withdrawable), and X-Perps volume does not count towards the trading tasks.",
-      "On the global site the rewards arrive as crypto or rebate cards that have to be opened within 30 days, a trading task must be met with a single trade, and unfinished tasks disappear 180 days after sign-up.",
+      "On the global site the rewards arrive as crypto or rebate cards that have to be opened within 30 days, a trading task must be met with a single trade, and tasks and rewards can no longer be viewed 180 days after sign-up.",
     ],
   },
   signup: {
@@ -104,7 +114,7 @@ export const okx: Exchange = {
     "Monthly proof of reserves you can check against your own balance",
   ],
   benefitNote:
-    "Welcome Rewards require sign-up through a designated link and completed identity verification, followed by deposit and trading tasks. On OKX Europe internal transfers do not count as deposits, zero-fee pairs and X-Perps volume do not count as trades, crypto rewards stay locked for up to 45 days and crediting can take up to 48 hours. On the global site rewards must be opened within 30 days and tasks expire 180 days after sign-up. Amounts and tasks differ by country and campaign.",
+    "Welcome Rewards require sign-up through a designated link and completed identity verification, followed by deposit and trading tasks. On OKX Europe internal transfers do not count as deposits, zero-fee pairs and X-Perps volume do not count as trades, crypto rewards stay locked for up to 45 days and crediting can take up to 48 hours. On the global site rewards must be opened within 30 days, and tasks and rewards can no longer be viewed 180 days after sign-up. Amounts and tasks differ by country and campaign.",
   feesUrl: "https://www.okx.com/fees",
   brandColor: "#000000",
   brandInk: "#FFFFFF",
@@ -139,25 +149,25 @@ export const okx: Exchange = {
   ],
   futuresFees: { maker: "0.02%", taker: "0.05%", entity: "OKX Europe", tier: "regular", verifiedAt: "2026-12-24", sourceUrl: "https://www.okx.com/en-eu/fees" },
   feeNote:
-    "On OKX Europe the spot rate depends on the account type: 0.08% maker / 0.10% taker on a “Spot & derivatives account”, and 0.10% / 0.20% on a “Spot-only account” – an account without derivatives – since 25 September 2026; stablecoin pairs cost a spot-only account 0% / 0.05%, zero-fee pairs nothing. These are the Regular-user rates; the tier above starts at 100,000 in assets or at 1,000,000 of 30-day spot volume (5,000,000 for futures), counted in EUR on OKX Europe and in USD on the global site. Expiry futures carry a 0.01% settlement fee.",
+    "On OKX Europe the spot rate depends on the account type: 0.08% maker / 0.10% taker on a “Spot & derivatives account”, and 0.10% / 0.20% on a “Spot-only account” – an account without derivatives – since 25 September 2026; stablecoin pairs cost a spot-only account 0% / 0.05%, zero-fee pairs nothing. These are the Regular-user rates; the tier above starts at 100,000 in assets or at 1,000,000 of 30-day spot volume (5,000,000 for futures), counted in EUR on OKX Europe and in USD on the global site. On a spot-only account it already starts at 100,000 EUR of 30-day volume. Expiry futures carry a 0.01% settlement fee.",
   products: ["Spot", "Perpetual swaps", "Expiry futures", "Options", "Trading bots"],
-  market: { rank: 2, openInterestBn: 7.86, volume24hBn: 10.93, markets: 553 },
+  market: { rank: 2, openInterestBn: 5.82, volume24hBn: 18.41, markets: 711 },
   tagline: "Spot and derivatives with monthly proof of reserves",
   quickAnswer:
     "The OKX referral code is T7IRGAR3. On the website it goes into the “Referral code (optional)” field on the email step of sign-up; the button on this page carries it for you. It only works during sign-up – OKX does not add invite codes retroactively. New users get OKX's Welcome Rewards: up to €400 on OKX Europe or up to 100 USDT on the global site, after identity verification and deposit and trading tasks.",
   about: [
-    "OKX was founded in 2017 and is one of the largest crypto exchanges for both spot and derivatives. OKX Europe's pages speak of more than 120 million users and list over 270 coins. Regular users pay 0.02% maker and 0.05% taker on futures and perpetual swaps and 0.03% on options; on spot OKX Europe charges 0.08% / 0.10% when the account has derivatives enabled and 0.10% / 0.20% on a spot-only account.",
+    "OKX was founded in 2017 and was in second place on CoinMarketCap's derivatives ranking at our market-data date. OKX Europe's pages speak of more than 120 million users and list over 270 coins. Regular users pay 0.02% maker and 0.05% taker on futures and perpetual swaps and 0.03% on options; on spot OKX Europe charges 0.08% / 0.10% when the account has derivatives enabled and 0.10% / 0.20% on a spot-only account.",
     "The product range covers spot, perpetual swaps, expiry futures, options and trading bots, but what you can use depends on where you live. On the global site the highest leverage is 100x, available on perpetuals such as BTC-USDT, ETH-USDT, SOL-USDT and XRP-USDT. On OKX Europe the perpetual product is called X-Perps and is limited to 10x, less for larger positions.",
-    "OKX publishes a proof of reserves every month. The 49th report covered $33.87 billion across 21 assets; the verification of 1 November 2026 showed reserve ratios of 108% for BTC, 101% for ETH, 106% for USDT and 100% for USDC. It is built on zk-STARK and a Merkle tree, so logged-in users can check that their own balance is included. OKX Europe Limited is authorised by the Malta Financial Services Authority as a crypto-asset service provider under MiCA, and OKX Middle East Fintech FZE holds a licence from Dubai's VARA.",
+    "OKX publishes a proof of reserves every month. The 50th report covered $29.92 billion across 21 assets; the verification of 3 December 2026 showed reserve ratios of 108% for BTC, 100% for ETH, 106% for USDT and 103% for USDC. It is built on zk-STARK and a Merkle tree, so logged-in users can check that their own balance is included. OKX Europe Limited is authorised by the Malta Financial Services Authority as a crypto-asset service provider under MiCA, and OKX Middle East Fintech FZE holds a licence from Dubai's VARA.",
   ],
   highlights: [
     { title: "Standard fees", text: "0.02% / 0.05% on futures and perpetuals; on spot 0.08% / 0.10% or 0.10% / 0.20%, depending on the account type." },
-    { title: "Monthly proof of reserves", text: "49 reports so far, verifiable with zk-STARK and a Merkle tree." },
+    { title: "Monthly proof of reserves", text: "50 reports so far, verifiable with zk-STARK and a Merkle tree." },
     { title: "MiCA-authorised in the EEA", text: "OKX Europe Limited is authorised by the Maltese regulator MFSA." },
   ],
   pros: [
     "Low standard fees on futures, perpetuals and options",
-    "Monthly, self-verifiable proof of reserves with ratios above 100%",
+    "Monthly, self-verifiable proof of reserves with ratios of at least 100%",
     "MiCA-authorised entity for EEA users and a VARA licence in Dubai",
     "Options and expiry futures alongside perpetual swaps",
   ],
@@ -171,9 +181,9 @@ export const okx: Exchange = {
   signupTip:
     "On a phone, enter your email on the invite page first and install the app through that link – if you download the app separately and sign up there, the referral code may not carry over.",
   safety:
-    "OKX publishes a monthly proof of reserves – ratios of 108% for BTC, 101% for ETH, 106% for USDT and 100% for USDC at the verification of 1 November 2026 – and lets logged-in users check their own balance through “View my report”, with open-source tools and published wallet addresses. Every account must have both an email address and a phone number bound. As with any exchange, only keep trading capital on the platform.",
+    "OKX publishes a monthly proof of reserves – ratios of 108% for BTC, 100% for ETH, 106% for USDT and 103% for USDC at the verification of 3 December 2026 – and lets logged-in users check through “View my report” that their own balance is included. OKX's verification tool no longer checks the balances of the wallet addresses. Every account must have both an email address and a phone number bound. As with any exchange, only keep trading capital on the platform.",
   restricted:
-    "OKX lists as restricted locations: Afghanistan, Canada, Cuba, Hong Kong, Iran, India, Japan, Malaysia, Nepal, North Korea, Syria, Uzbekistan, the Crimea, Donetsk and Luhansk regions and certain US jurisdictions including all US territories. Partial restrictions apply in Australia, Brazil, South Korea and the United Kingdom (no derivatives) and for fiat payments in Russia. The list was last updated on 14 November 2026.",
+    "OKX lists as restricted locations: Afghanistan, Canada, Cuba, Hong Kong, Iran, India, Japan, Malaysia, Nepal, North Korea, Syria, Uzbekistan, the Crimea, Donetsk and Luhansk regions and certain US jurisdictions including all US territories. OKX also names restrictions on single services: derivatives in Australia, Brazil, South Korea and the United Kingdom, retail products in the Bahamas, P2P trading in Eritrea and fiat payments in Russia. The list was last updated on 14 November 2026.",
   faqs: [
     {
       topic: "referral",
@@ -218,7 +228,7 @@ export const okx: Exchange = {
     {
       topic: "bonus",
       q: "What is the OKX welcome bonus?",
-      a: "New users who sign up through a referral link get OKX's Welcome Rewards (New User Bonus). At our check the invite page showed up to €400 on OKX Europe, and the global invite page showed up to 100 USDT. The rewards are unlocked by completing identity verification, deposit tasks and trading tasks, and they differ by country and campaign.",
+      a: "New users who sign up through a referral link get OKX's Welcome Rewards (New User Bonus). On 16 November 2026 the invite page showed up to €400 on OKX Europe, and the global invite page showed up to 100 USDT. The rewards are unlocked by completing identity verification, deposit tasks and trading tasks, and they differ by country and campaign.",
     },
     {
       topic: "bonus",
@@ -243,7 +253,7 @@ export const okx: Exchange = {
     {
       topic: "fees",
       q: "How do I get lower fees on OKX?",
-      a: "OKX's fee tiers depend on your asset balance or your 30-day trading volume. The Regular tier ends at 100,000 in assets, or at 1,000,000 of 30-day volume on spot and 5,000,000 on futures; above that, VIP rates apply.",
+      a: "OKX's fee tiers depend on your asset balance or your 30-day trading volume. The Regular tier ends at 100,000 in assets, or at 1,000,000 of 30-day volume on spot and 5,000,000 on futures; above that, VIP rates apply. On a spot-only account of OKX Europe it already ends at 100,000 EUR of 30-day volume.",
     },
     {
       topic: "safety",
@@ -258,7 +268,7 @@ export const okx: Exchange = {
     {
       topic: "safety",
       q: "Does OKX publish proof of reserves?",
-      a: "Yes, every month. The 49th report covered $33.87 billion across 21 assets, and the verification of 1 November 2026 showed 108% for BTC, 101% for ETH, 106% for USDT and 100% for USDC.",
+      a: "Yes, every month. The 50th report covered $29.92 billion across 21 assets, and the verification of 3 December 2026 showed 108% for BTC, 100% for ETH, 106% for USDT and 103% for USDC.",
     },
   ],
 };

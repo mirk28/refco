@@ -39,6 +39,7 @@ import {
   spotRivals,
   verb,
   withFeature,
+  hasUsableMica,
   withMica,
 } from "@/lib/compare";
 import { formatBn as formatBnIn, prettyDate as prettyDateIn } from "@/lib/seo";
@@ -212,7 +213,7 @@ function advantages(a: Exchange, x: Exchange): string[] {
   if (notFound.length)
     out.push(`${joinList(notFound.map((f) => f.noun))} پیش کرتا ہے – ${x.name} کی اپنی ویب سائٹ پر ہمیں ایسی کوئی پروڈکٹ نہیں ملی`);
 
-  if (altInfo(a).mica && !altInfo(x).mica) out.push(`MiCA کے تحت منظور شدہ EEA پلیٹ فارم (${altInfo(a).mica})`);
+  if (hasUsableMica(a) && !hasUsableMica(x)) out.push(`MiCA کے تحت منظور شدہ EEA پلیٹ فارم (${altInfo(a).mica})`);
 
   const ca = altInfo(a).countries;
   const cx = altInfo(x).countries;

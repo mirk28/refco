@@ -98,7 +98,11 @@ export const highestLeverage = (list: Exchange[]) => best(list, (e) => -leverage
 export const largestOpenInterest = (list: Exchange[]) => best(list, (e) => -e.market.openInterestBn);
 export const mostMarkets = (list: Exchange[]) => best(list, (e) => -e.market.markets);
 export const withFeature = (list: Exchange[], key: FeatureKey) => list.filter((e) => facts(e).features[key].has === true);
+/** Exchanges that name a MiCA-authorised entity, whether or not it can be used at the moment. */
 export const withMica = (list: Exchange[]) => list.filter((e) => facts(e).mica);
+/** Does the exchange name a MiCA-authorised entity that residents of the EEA can use today? */
+export const hasUsableMica = (e: Exchange) => Boolean(facts(e).mica) && facts(e).micaUsable !== false;
+export const withUsableMica = (list: Exchange[]) => list.filter(hasUsableMica);
 
 /** "yes" – the exchange documents a self-service way; "request" – only by support request; "no" – sign-up only or undocumented. */
 export const addLater = (e: Exchange): "yes" | "request" | "no" => {

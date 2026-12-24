@@ -67,7 +67,7 @@ export const mexc: ExchangeText = {
   ],
   tokenDiscount:
     "Komisyonları MX ile ödersen Spot ve vadeli işlem komisyonlarında %20 indirim alırsın; vadeli işlemlerde MX'in vadeli işlem (Futures) cüzdanında durması gerekir. 500 MX veya daha fazlasını tutanlara verilen eski %50 indirim 9 Şubat 2026'dan beri askıya alınmış durumda.",
-  extraFeeMarkets: ["Coin-M vadeli işlemler (BTCUSD, ETHUSD)"],
+  extraFeeMarkets: ["Coin-M vadeli işlemler (ETHUSD)"],
   sourceLabels: [
     "MEXC: Hesap açma adımları (web)",
     "MEXC: Hesap açma adımları (uygulama)",
@@ -86,6 +86,12 @@ export const mexc: ExchangeText = {
     "MEXC: Hakkında",
     "MEXC: Neden MEXC? (pariteler ve kontratlar)",
     "MEXC: Rezerv kanıtı (Proof of Reserves)",
+    "MEXC: Transparency Hub (Guardian Fund)",
+    "MEXC: Seçili bölgelerde BTCUSDT vadeli işlem komisyonları (23 Kasım 2026)",
+    "MEXC: Seçili ülkelerde vadeli işlem komisyonları (23 Ekim 2026)",
+    "MEXC: FinCEN kararına ilişkin açıklama",
+    "Federal Register: MEXC Global hakkındaki FinCEN kararı (10 Kasım 2026)",
+    "Federal Register: Kararın yeni yürürlük tarihi, 9 Ocak 2027",
   ],
   feeDiscount: "",
   referralCovers: ["Spot", "Vadeli işlemler"],
@@ -102,32 +108,34 @@ export const mexc: ExchangeText = {
   regulation:
     "MEXC'nin kendi sayfalarında herhangi bir lisans belirtilmiyor; MEXC birinci sınıf (tier-one) bir lisansı ve MiCA yetkisi olmadığını kendisi açıklıyor",
   users: "40 milyonu aşkın kullanıcı (MEXC'ye göre)",
-  assets: "1.384 Spot paritesi ve 1.152 vadeli kontrat (MEXC'ye göre)",
-  maxLeverage: "500x'e kadar (BTCUSDT ve ETHUSDT vadeli kontratları)",
+  assets: "1.224 Spot paritesi ve 1.157 vadeli kontrat (MEXC'ye göre)",
+  maxLeverage: "500x'e kadar (BTCUSDT ve ETHUSDT vadeli kontratları; altın ve gümüş 1000x)",
   feeNote:
-    "Gösterilen vadeli işlem oranı, MEXC'nin BTCUSDT ve ETHUSDT için uyguladığı oran; tüm kontratlar genelinde komisyon sayfası maker için %0 ile %0,04, taker için %0 ile %0,1 arasında bir aralık veriyor ve bazı pariteler sıfır komisyonla işlem görüyor. MEXC, maker oranlarının platform kampanyalarına veya bulunduğun bölgeye göre değişebileceğini belirtiyor.",
+    "Gösterilen vadeli işlem oranı, MEXC'nin ETHUSDT için uyguladığı oran. BTCUSDT'de oran bölgene bağlı: komisyon sayfası bize %0 maker ve %0,01 taker gösterdi, seçili ülkelerde ise MEXC 26 Ekim 2026'dan beri %0,01 / %0,04 alıyor. Tüm kontratlar genelinde komisyon sayfası maker için %0 ile %0,04, taker için %0 ile %0,1 arasında bir aralık veriyor. Spot oranı BTC/USDT ve ETH/USDT gibi paritelerde geçerli; diğer birçok paritede taker'lar %0,08 veya %0,20 ödüyor.",
   products: ["USDT-M ve Coin-M vadeli işlemler", "Spot", "Kopya işlem (copy trading)", "Launchpad", "Earn"],
-  tagline: "Sıfır maker komisyonu ve 500x'e kadar kaldıraç",
+  tagline: "Sıfır maker komisyonu, BTC ve ETH vadeli işlemlerinde 500x'e kadar kaldıraç",
   quickAnswer:
     "MEXC referans kodu: 4E3xM – büyük/küçük harfe duyarlı. Kaydolurken kodu “Referral Code (Optional)” alanına gir ya da bu sayfadaki butonu kullan; buton kodu alana yazar ve kilitler. Kodu girmeyi unuttuysan MEXC, kayıttan sonraki 30 gün içinde davet edeni kendin bağlamana izin veriyor. Yeni kullanıcılar 10.000 USDT'ye kadar ödülün kilidini açabilir; MEXC'nin davet sayfası ayrıca referansla kaydolanlara 140 USDT'ye kadar ek bonus gösteriyor.",
   about: [
-    "MEXC 2018'den beri faaliyette ve 170'ten fazla ülke ve bölgede 40 milyonu aşkın kullanıcıya hizmet verdiğini söylüyor. Fiyat ve ürün çeşitliliğiyle rekabet ediyor: standart kullanıcılar Spot'ta ve çoğu vadeli kontratta maker komisyonu ödemiyor, MEXC'de ise 1.384 Spot paritesi ve 1.152 vadeli kontrat listeleniyor.",
-    "Vadeli işlem platformu USDT marjinli ve coin marjinli kontratlar sunuyor; BTCUSDT ve ETHUSDT'de kaldıraç 500x'e kadar çıkıyor. Bu üst sınır her yerde geçerli değil – MEXC Avustralya, Avusturya, Belçika, Kanada, Fransa, Hong Kong, İtalya, Rusya, Birleşik Krallık ve Yemen'i bunun dışında tutuyor – ve kopya işlemde 250x ile 500x desteklenmiyor. Bunların yanında kopya işlem, bir launchpad ve Earn ürünleri de mevcut.",
-    "Sözleşme tarafı, Komorlar Birliği'nde kayıtlı MEXC (Comoros) Ltd. MEXC kendi sayfalarında herhangi bir lisans belirtmiyor ve birinci sınıf (tier-one) bir lisansı ya da MiCA yetkisi bulunmadığını kendisi açıklıyor; kendi rehberinde de ESMA'nın uyumsuz kuruluşlar için tuttuğu geçici sicilde (interim register) yer aldığını belirtiyor. Rezerv kanıtı yayımlıyor – 9 Kasım 2026 tarihli anlık görüntüde oranlar USDT için %122,42, USDC için %109,84, BTC için %317,61 ve ETH için %112,41 idi – ve 100 milyon ABD dolarlık bir Guardian Fund ile bir vadeli işlem sigorta fonu bulunduruyor.",
+    "MEXC 2018'den beri faaliyette ve 170'ten fazla ülke ve bölgede 40 milyonu aşkın kullanıcıya hizmet verdiğini söylüyor. Fiyat ve ürün çeşitliliğiyle rekabet ediyor: standart kullanıcılar Spot'ta ve çoğu vadeli kontratta maker komisyonu ödemiyor (bazı vadeli işlem oranları bölgeye göre değişiyor), MEXC'de ise 1.224 Spot paritesi ve 1.157 vadeli kontrat listeleniyor.",
+    "Vadeli işlem platformu USDT marjinli ve coin marjinli kontratlar sunuyor; kaldıraç BTCUSDT ve ETHUSDT'de 500x'e, altın ve gümüşte 1000x'e kadar çıkıyor. 500x her yerde sunulmuyor – MEXC Avustralya, Avusturya, Belçika, Kanada, Fransa, Hong Kong, İtalya, Rusya, Birleşik Krallık ve Yemen'i bunun dışında tutuyor – ve kopya işlemde 250x ile 500x desteklenmiyor. Bunların yanında kopya işlem, bir launchpad ve Earn ürünleri de mevcut.",
+    "Sözleşme tarafı, Komorlar Birliği'nde kayıtlı MEXC (Comoros) Ltd. MEXC kendi sayfalarında herhangi bir lisans belirtmiyor ve birinci sınıf (tier-one) bir lisansı ya da MiCA yetkisi bulunmadığını kendisi açıklıyor; kendi rehberinde de ESMA'nın uyumsuz kuruluşlar için tuttuğu geçici sicilde (interim register) yer aldığını belirtiyor. Rezerv kanıtı yayımlıyor – 9 Aralık 2026 tarihli anlık görüntüde oranlar USDT için %130, USDC için %134, BTC için %411 ve ETH için %111 idi – ve 100 milyon ABD doları artı 2.000 BTC'lik bir Guardian Fund ile bir vadeli işlem sigorta fonu bulunduruyor.",
+    "ABD Hazine Bakanlığı'nın mali suçlarla mücadele kurumu FinCEN, 6 Kasım 2026 tarihli kararında MEXC Global'i Rusya'yla ilişkili yasa dışı finans bağlamında birincil kara para aklama endişesi (primary money laundering concern) olarak nitelendirdi. 9 Ocak 2027'den itibaren ABD'li finans kuruluşları MEXC Global'e fon gönderemeyecek, MEXC Global'den de fon alamayacak. MEXC normal şekilde faaliyet gösterdiğini, kullanıcı varlıklarının güvende olduğunu ve kontrol mekanizmalarına yönelik bağımsız bir inceleme başlattığını söylüyor.",
   ],
   highlights: [
     { title: "%0 maker komisyonu", text: "Spot'ta ve çoğu vadeli kontratta sıfır maker komisyonu." },
     { title: "30 gün içinde bağla", text: "Kodu girmeyi mi unuttun? MEXC, kayıttan sonra 30 gün boyunca davet edeni bağlamana izin veriyor." },
-    { title: "%100'ün üzerinde rezerv", text: "9 Kasım 2026 tarihli anlık görüntüde USDT %122, BTC %318, ETH %112." },
+    { title: "%100'ün üzerinde rezerv", text: "9 Aralık 2026 tarihli anlık görüntüde USDT %130, BTC %411, ETH %111." },
   ],
   pros: [
-    "Sektörün en düşük işlem komisyonları arasında: BTCUSDT vadeli kontratlarında %0 maker, %0,02 taker",
+    "Bu sitedeki yedi borsanın en düşük standart komisyonları: ETHUSDT vadeli kontratlarında %0 maker, %0,02 taker",
     "Referans kodu kayıttan sonra 30 güne kadar bağlanabiliyor",
-    "1.384 Spot paritesi ve 1.152 vadeli kontrat",
-    "%100'ün üzerinde rezerv kanıtı ve 100 milyon ABD dolarlık Guardian Fund",
+    "1.224 Spot paritesi ve 1.157 vadeli kontrat",
+    "%100'ün üzerinde rezerv kanıtı ve 100 milyon ABD doları artı 2.000 BTC'lik Guardian Fund",
   ],
   cons: [
     "MEXC'nin kendi açıklamasına göre birinci sınıf lisans ve MiCA yetkisi yok",
+    "ABD kararı: 9 Ocak 2027'den itibaren ABD'li finans kuruluşları MEXC Global'den gelen veya MEXC Global'e giden transferleri işleyemeyecek",
     "ABD, Birleşik Krallık, Kanada, Fransa, Hollanda, Singapur ve Hong Kong'da kullanılamıyor",
     "Bonuslar çekilemiyor ve fonları erken çıkarırsan kaybediliyor",
     "500x kaldıraç son derece riskli",
@@ -138,11 +146,11 @@ export const mexc: ExchangeText = {
     "Offshore platformlarda kendini rahat hisseden deneyimli kullanıcılar",
   ],
   signupTip:
-    "Primary KYC'yi kayıttan sonraki 7 gün içinde tamamla – 200 dolarlık BTCUSDT pozisyon airdrop'unun kilidini bu açar – ve bir vadeli işlem bonusu hâlâ kullanımdayken vadeli işlem hesabından fon çıkarma; yoksa bonusu kaybedersin.",
+    "Primary KYC'yi kayıttan sonra gecikmeden tamamla, çünkü ödüller buna bağlı; bir vadeli işlem bonusu hâlâ kullanımdayken de vadeli işlem hesabından fon çıkarma, yoksa bonusu kaybedersin.",
   safety:
-    "MEXC rezerv kanıtı yayımlıyor – 9 Kasım 2026 tarihli anlık görüntüde USDT için %122,42, USDC için %109,84, BTC için %317,61 ve ETH için %112,41 – ve 100 milyon ABD dolarlık bir Guardian Fund ile bir vadeli işlem sigorta fonu bulunduruyor. MEXC birinci sınıf (tier-one) bir lisansı ve MiCA yetkisi olmadığını kendisi açıklıyor; bu yüzden hesabında güçlü güvenlik önlemleri kullan ve uzun vadeli birikimlerini orada tutma. Çok yeni tokenlarda, kaldıraçla işlem yapmadan önce likiditeyi ve kontrat özelliklerini kontrol et.",
+    "MEXC rezerv kanıtı yayımlıyor – 9 Aralık 2026 tarihli anlık görüntüde USDT için %130, USDC için %134, BTC için %411 ve ETH için %111 – ve 100 milyon ABD doları artı 2.000 BTC'lik bir Guardian Fund ile bir vadeli işlem sigorta fonu bulunduruyor. MEXC birinci sınıf (tier-one) bir lisansı ve MiCA yetkisi olmadığını kendisi açıklıyor; ayrıca bir ABD kararı, 9 Ocak 2027'den itibaren ABD'li finans kuruluşlarının MEXC Global'le ilgili transfer yapmasını yasaklıyor. Bu yüzden hesabında güçlü güvenlik önlemleri kullan ve uzun vadeli birikimlerini orada tutma. Çok yeni tokenlarda, kaldıraçla işlem yapmadan önce likiditeyi ve kontrat özelliklerini kontrol et.",
   restricted:
-    "MEXC'nin Kullanıcı Sözleşmesi (son güncelleme 13 Ekim 2026) şu ülke ve bölgelerden gelen kullanıcıları yasaklıyor: Kuzey Kore, Küba, Sudan, İran, Çin anakarası, Singapur, Malezya, ABD, Birleşik Krallık, Hong Kong, Kazakistan, Rusya, Ukrayna'nın Rusya kontrolündeki bölgeleri, Belarus, Kanada, Fransa ve Hollanda; bunlara ek olarak yaptırım uygulanan ve FATF kara listesindeki ülkeler.",
+    "MEXC'nin Kullanıcı Sözleşmesi (son güncelleme 9 Aralık 2026) şu ülke ve bölgelerden gelen kullanıcıları yasaklıyor: Kuzey Kore, Küba, Sudan, İran, Çin anakarası, Singapur, Malezya, ABD, Birleşik Krallık, Hong Kong, Kazakistan, Rusya, Ukrayna'nın Rusya kontrolündeki bölgeleri, Belarus, Kanada, Fransa ve Hollanda; bunlara ek olarak yaptırım uygulanan ve FATF kara listesindeki ülkeler.",
   faqs: [
     {
       topic: "referral",
@@ -187,7 +195,7 @@ export const mexc: ExchangeText = {
     {
       topic: "bonus",
       q: "MEXC hoş geldin bonusu nedir?",
-      a: "MEXC, 10.000 USDT'ye kadar yeni kullanıcı ödülü tanıtıyor. Rewards Hub'dan örnekler: kayıt için 10 USDT kupon, uygulamaya ilk giriş için 10 USDT kupon, Primary KYC'yi 7 gün içinde tamamlamak için 200 dolarlık BTCUSDT pozisyon airdrop'u ve kümülatif işlem hacmi için 7.620 USDT'ye kadar vadeli işlem bonusu – en üst kademe 1.000.000 USDT hacimde.",
+      a: "MEXC, 10.000 USDT'ye kadar yeni kullanıcı ödülü tanıtıyor. Rewards Hub'dan örnekler: kayıt için 10 USDT kupon, uygulamaya ilk giriş için 10 USDT kupon ve kümülatif işlem hacmi için 7.620 USDT'ye kadar vadeli işlem bonusu – en üst kademe 1.000.000 USDT hacimde.",
     },
     {
       topic: "bonus",
@@ -207,7 +215,7 @@ export const mexc: ExchangeText = {
     {
       topic: "fees",
       q: "MEXC vadeli işlem komisyonları ne kadar?",
-      a: "BTCUSDT ve ETHUSDT'de standart kullanıcılar %0 maker ve %0,02 taker komisyonu öder. Tüm kontratlar genelinde MEXC'nin komisyon sayfası maker için %0 ile %0,04, taker için %0 ile %0,1 arasında bir aralık veriyor; bazı pariteler ise tamamen komisyonsuz.",
+      a: "ETHUSDT'de standart kullanıcılar %0 maker ve %0,02 taker komisyonu öder. BTCUSDT'de oran bölgene bağlı: 24 Aralık 2026'da komisyon sayfası bize %0 maker ve %0,01 taker gösterdi, MEXC ise adlarını açıklamadığı seçili ülkelerde %0,01 / %0,04 alıyor. Tüm kontratlar genelinde komisyon sayfası maker için %0 ile %0,04, taker için %0 ile %0,1 arasında bir aralık veriyor; bazı pariteler ise tamamen komisyonsuz.",
     },
     {
       topic: "fees",
@@ -217,12 +225,17 @@ export const mexc: ExchangeText = {
     {
       topic: "fees",
       q: "MEXC gerçekten 500x kaldıraç sunuyor mu?",
-      a: "Evet, BTCUSDT ve ETHUSDT vadeli kontratlarında. Avustralya, Avusturya, Belçika, Kanada, Fransa, Hong Kong, İtalya, Rusya, Birleşik Krallık ve Yemen'de sunulmuyor; kopya işlem de bunu desteklemiyor. 500x kaldıraçta aleyhine %0,2'lik bir fiyat hareketi pozisyonunu tamamen silebilir.",
+      a: "Evet, BTCUSDT ve ETHUSDT vadeli kontratlarında. Avustralya, Avusturya, Belçika, Kanada, Fransa, Hong Kong, İtalya, Rusya, Birleşik Krallık ve Yemen'de sunulmuyor; kopya işlem de bunu desteklemiyor. Altın ve gümüş vadeli kontratlarında MEXC 1000x'e kadar çıkıyor. 500x kaldıraçta aleyhine %0,2'lik bir fiyat hareketi pozisyonunu tamamen silebilir.",
     },
     {
       topic: "safety",
       q: "MEXC lisanslı mı?",
       a: "MEXC kendi sayfalarında herhangi bir lisans belirtmiyor ve birinci sınıf (tier-one) bir lisansı ya da MiCA yetkisi olmadığını açıklıyor. Sözleşme tarafı, Komorlar Birliği'nde kayıtlı MEXC (Comoros) Ltd.",
+    },
+    {
+      topic: "safety",
+      q: "ABD kurumu FinCEN'in MEXC kararı ne anlama geliyor?",
+      a: "ABD Hazine Bakanlığı'nın mali suçlarla mücadele kurumu FinCEN, 6 Kasım 2026'da MEXC Global'i Rusya'yla ilişkili yasa dışı finans bağlamında birincil kara para aklama endişesi (primary money laundering concern) olarak nitelendirdi. Karara göre ABD'li finans kuruluşları MEXC Global'e fon gönderemez, MEXC Global'den de fon alamaz; buna kripto da dahil. Başlangıç tarihi 10 Aralık 2026'dan 9 Ocak 2027'ye alındı. Karar tek tek müşterilere değil, ABD kuruluşlarına yönelik; ancak bu tarihten itibaren MEXC ile ABD'de düzenlemeye tabi bankalar veya borsalar arasındaki transferler reddedilebilir. MEXC 7 Kasım 2026'da normal şekilde faaliyet gösterdiğini, kullanıcı varlıklarının güvende olduğunu ve kara para aklamayı önleme ile yaptırım kontrollerine yönelik bağımsız bir inceleme başlattığını açıkladı.",
     },
     {
       topic: "safety",
@@ -232,7 +245,7 @@ export const mexc: ExchangeText = {
     {
       topic: "safety",
       q: "MEXC rezerv kanıtı yayımlıyor mu?",
-      a: "Evet. 9 Kasım 2026 tarihli anlık görüntü USDT için %122,42, USDC için %109,84, BTC için %317,61 ve ETH için %112,41 rezerv oranı gösterdi. MEXC ayrıca 100 milyon ABD dolarlık bir Guardian Fund bulunduruyor.",
+      a: "Evet. 9 Aralık 2026 tarihli anlık görüntü USDT için %130, USDC için %134, BTC için %411 ve ETH için %111 rezerv oranı gösterdi. MEXC ayrıca 100 milyon ABD doları artı 2.000 BTC'lik bir Guardian Fund bulunduruyor.",
     },
   ],
 };

@@ -67,7 +67,7 @@ export const mexc: ExchangeText = {
   ],
   tokenDiscount:
     "Kulipa ada kwa MX kunakupa punguzo la 20% kwenye ada za spot na futures; kwa futures, MX lazima iwe kwenye pochi yako ya Futures. Punguzo la awali la 50% kwa wanaoshikilia 500 MX au zaidi limesimamishwa tangu 9 Februari 2026.",
-  extraFeeMarkets: ["Futures za Coin-M (BTCUSD, ETHUSD)"],
+  extraFeeMarkets: ["Futures za Coin-M (ETHUSD)"],
   sourceLabels: [
     "MEXC: Mchakato wa kujisajili (tovuti)",
     "MEXC: Mchakato wa kujisajili (app)",
@@ -86,6 +86,12 @@ export const mexc: ExchangeText = {
     "MEXC: Kuhusu",
     "MEXC: Kwa nini MEXC (jozi na mikataba)",
     "MEXC: Uthibitisho wa akiba",
+    "MEXC: Transparency Hub (mfuko wa Guardian Fund)",
+    "MEXC: Ada za futures za BTCUSDT katika maeneo yaliyochaguliwa (23 Novemba 2026)",
+    "MEXC: Ada za futures katika nchi zilizochaguliwa (23 Oktoba 2026)",
+    "MEXC: Taarifa kuhusu amri ya FinCEN",
+    "Federal Register: Amri ya FinCEN kuhusu MEXC Global (10 Novemba 2026)",
+    "Federal Register: Tarehe mpya ya amri kuanza kutumika, 9 Januari 2027",
   ],
   feeDiscount: "",
   referralCovers: ["Spot", "Futures"],
@@ -101,32 +107,34 @@ export const mexc: ExchangeText = {
   headquarters: "MEXC (Comoros) Ltd, iliyosajiliwa katika Muungano wa Comoro",
   regulation: "Hakuna leseni iliyotajwa kwenye kurasa za MEXC yenyewe; MEXC inasema haina leseni ya daraja la kwanza wala kibali cha MiCA",
   users: "Watumiaji milioni 40+ (kwa mujibu wa MEXC)",
-  assets: "Jozi 1,384 za spot na mikataba 1,152 ya futures (kwa mujibu wa MEXC)",
-  maxLeverage: "Hadi 500x (futures za BTCUSDT na ETHUSDT)",
+  assets: "Jozi 1,224 za spot na mikataba 1,157 ya futures (kwa mujibu wa MEXC)",
+  maxLeverage: "Hadi 500x (futures za BTCUSDT na ETHUSDT; dhahabu na fedha 1000x)",
   feeNote:
-    "Kiwango cha futures kinachoonyeshwa hapa ni kile ambacho MEXC inatoza kwenye BTCUSDT na ETHUSDT; kwa mikataba yote, ukurasa wake wa ada unatoa wigo wa 0% hadi 0.04% kwa maker na 0% hadi 0.1% kwa taker, na baadhi ya jozi hazina ada kabisa. MEXC inaeleza kuwa viwango vya maker vinaweza kubadilika kulingana na kampeni za jukwaa au eneo lako.",
+    "Kiwango cha futures kinachoonyeshwa hapa ni kile ambacho MEXC inatoza kwenye ETHUSDT. Kwenye BTCUSDT kinategemea eneo lako: ukurasa wa ada ulituonyesha 0% maker na 0.01% taker, ilhali katika nchi zilizochaguliwa MEXC inatoza 0.01% / 0.04% tangu 26 Oktoba 2026. Kwa mikataba yote, ukurasa wa ada unatoa wigo wa 0% hadi 0.04% kwa maker na 0% hadi 0.1% kwa taker. Kiwango cha spot kinahusu jozi kama BTC/USDT na ETH/USDT; kwenye jozi nyingine nyingi taker hulipa 0.08% au 0.20%.",
   products: ["Futures za USDT-M na Coin-M", "Spot", "Copy trading", "Launchpad", "Earn"],
-  tagline: "Ada sifuri kwa maker na leverage ya hadi 500x",
+  tagline: "Ada sifuri kwa maker na leverage ya hadi 500x kwenye futures za BTC na ETH",
   quickAnswer:
     "Msimbo wa rufaa wa MEXC ni 4E3xM – unatofautisha herufi kubwa na ndogo. Uweke kwenye sehemu ya “Referral Code (Optional)” unapojisajili, au tumia kitufe kilicho kwenye ukurasa huu, ambacho hujaza msimbo na kuufunga. Ukiusahau, MEXC inakuruhusu kuunganisha mwalikaji wewe mwenyewe ndani ya siku 30 baada ya kujisajili. Watumiaji wapya wanaweza kufungua zawadi za hadi 10,000 USDT, na ukurasa wa mwaliko wa MEXC unaonyesha wanaojisajili kwa rufaa bonasi ya ziada ya hadi 140 USDT.",
   about: [
-    "MEXC imekuwa ikifanya kazi tangu mwaka 2018 na inasema inahudumia watumiaji zaidi ya milioni 40 katika nchi na maeneo zaidi ya 170. Inashindana kwa bei na kwa wingi wa masoko: watumiaji wa kawaida hawalipi ada ya maker kwenye spot na kwenye mikataba mingi ya futures, na MEXC inaorodhesha jozi 1,384 za spot na mikataba 1,152 ya futures.",
-    "Jukwaa la futures lina mikataba yenye margin ya USDT na yenye margin ya sarafu (coin-margined), kwa leverage ya hadi 500x kwenye BTCUSDT na ETHUSDT. Kiwango hicho cha juu hakipatikani kila mahali – MEXC haikitoi katika Australia, Austria, Ubelgiji, Kanada, Ufaransa, Hong Kong, Italia, Urusi, Uingereza na Yemen – na copy trading haikubali 250x wala 500x. Pia kuna copy trading, launchpad na bidhaa za Earn.",
-    "Kampuni unayoingia nayo mkataba ni MEXC (Comoros) Ltd, iliyosajiliwa katika Muungano wa Comoro. MEXC haitaji leseni yoyote kwenye kurasa zake na yenyewe inasema haina leseni ya daraja la kwanza wala kibali cha MiCA; mwongozo wake unaeleza kuwa imo kwenye rejista ya muda ya ESMA ya taasisi zisizozingatia kanuni. Inachapisha uthibitisho wa akiba (proof of reserves) – snapshot ya 9 Novemba 2026 ilionyesha 122.42% kwa USDT, 109.84% kwa USDC, 317.61% kwa BTC na 112.41% kwa ETH – na ina mfuko wa ulinzi uitwao Guardian Fund wenye dola milioni 100, pamoja na mfuko wa bima wa futures.",
+    "MEXC imekuwa ikifanya kazi tangu mwaka 2018 na inasema inahudumia watumiaji zaidi ya milioni 40 katika nchi na maeneo zaidi ya 170. Inashindana kwa bei na kwa wingi wa masoko: watumiaji wa kawaida hawalipi ada ya maker kwenye spot na kwenye mikataba mingi ya futures (baadhi ya ada za futures hutegemea eneo), na MEXC inaorodhesha jozi 1,224 za spot na mikataba 1,157 ya futures.",
+    "Jukwaa la futures lina mikataba yenye margin ya USDT na yenye margin ya sarafu (coin-margined), kwa leverage ya hadi 500x kwenye BTCUSDT na ETHUSDT na hadi 1000x kwenye dhahabu na fedha. Leverage ya 500x haipatikani kila mahali – MEXC haiitoi katika Australia, Austria, Ubelgiji, Kanada, Ufaransa, Hong Kong, Italia, Urusi, Uingereza na Yemen – na copy trading haikubali 250x wala 500x. Pia kuna copy trading, launchpad na bidhaa za Earn.",
+    "Kampuni unayoingia nayo mkataba ni MEXC (Comoros) Ltd, iliyosajiliwa katika Muungano wa Comoro. MEXC haitaji leseni yoyote kwenye kurasa zake na yenyewe inasema haina leseni ya daraja la kwanza wala kibali cha MiCA; mwongozo wake unaeleza kuwa imo kwenye rejista ya muda ya ESMA ya taasisi zisizozingatia kanuni. Inachapisha uthibitisho wa akiba (proof of reserves) – snapshot ya 9 Desemba 2026 ilionyesha 130% kwa USDT, 134% kwa USDC, 411% kwa BTC na 111% kwa ETH – na ina mfuko wa ulinzi uitwao Guardian Fund wenye dola milioni 100 na 2,000 BTC, pamoja na mfuko wa bima wa futures.",
+    "Katika amri ya 6 Novemba 2026, FinCEN – mamlaka ya Wizara ya Fedha ya Marekani inayopambana na uhalifu wa kifedha – iliitaja MEXC Global kuwa chanzo kikuu cha wasiwasi wa utakatishaji fedha (primary money laundering concern) kuhusiana na fedha haramu za Urusi. Kuanzia 9 Januari 2027, taasisi za fedha za Marekani haziruhusiwi kutuma pesa kwa MEXC Global wala kupokea pesa kutoka kwayo. MEXC inasema inaendelea na shughuli zake kama kawaida, mali za watumiaji ziko salama, na imeanza mapitio huru ya mifumo yake ya udhibiti wa ndani.",
   ],
   highlights: [
     { title: "Ada ya maker ya 0%", text: "Hakuna ada ya maker kwenye spot na kwenye mikataba mingi ya futures." },
     { title: "Unganisha ndani ya siku 30", text: "Ulisahau msimbo? MEXC inakuruhusu kuunganisha mwalikaji kwa siku 30 baada ya kujisajili." },
-    { title: "Akiba zaidi ya 100%", text: "USDT 122%, BTC 318%, ETH 112% katika snapshot ya 9 Novemba 2026." },
+    { title: "Akiba zaidi ya 100%", text: "USDT 130%, BTC 411%, ETH 111% katika snapshot ya 9 Desemba 2026." },
   ],
   pros: [
-    "Ada za biashara zilizo miongoni mwa za chini zaidi katika sekta: 0% maker, 0.02% taker kwenye futures za BTCUSDT",
+    "Ada za kawaida za chini zaidi kati ya majukwaa saba ya tovuti hii: 0% maker, 0.02% taker kwenye futures za ETHUSDT",
     "Msimbo wa rufaa unaweza kuunganishwa hadi siku 30 baada ya kujisajili",
-    "Jozi 1,384 za spot na mikataba 1,152 ya futures",
-    "Uthibitisho wa akiba zaidi ya 100% na Guardian Fund wa dola milioni 100",
+    "Jozi 1,224 za spot na mikataba 1,157 ya futures",
+    "Uthibitisho wa akiba zaidi ya 100% na Guardian Fund wa dola milioni 100 pamoja na 2,000 BTC",
   ],
   cons: [
     "Hakuna leseni ya daraja la kwanza wala kibali cha MiCA, kwa kauli ya MEXC yenyewe",
+    "Amri ya Marekani: kuanzia 9 Januari 2027 taasisi za fedha za Marekani haziruhusiwi kushughulikia uhamisho wa pesa kutoka au kwenda MEXC Global",
     "Haipatikani Marekani, Uingereza, Kanada, Ufaransa, Uholanzi, Singapore na Hong Kong",
     "Bonasi haziwezi kutolewa na hupotea ukihamisha pesa mapema",
     "Leverage ya 500x ina hatari kubwa mno",
@@ -137,11 +145,11 @@ export const mexc: ExchangeText = {
     "Watumiaji wenye uzoefu wanaoridhika na majukwaa ya offshore",
   ],
   signupTip:
-    "Kamilisha Primary KYC ndani ya siku 7 baada ya kujisajili – inafungua airdrop ya nafasi ya BTCUSDT ya dola 200 – na usihamishe pesa kutoka akaunti yako ya Futures wakati bonasi ya futures bado inatumika, la sivyo unapoteza bonasi hiyo.",
+    "Kamilisha Primary KYC mapema baada ya kujisajili, kwa sababu zawadi zinaitegemea, na usihamishe pesa kutoka akaunti yako ya Futures wakati bonasi ya futures bado inatumika, la sivyo unapoteza bonasi hiyo.",
   safety:
-    "MEXC inachapisha uthibitisho wa akiba – 122.42% kwa USDT, 109.84% kwa USDC, 317.61% kwa BTC na 112.41% kwa ETH katika snapshot ya 9 Novemba 2026 – na ina Guardian Fund wa dola milioni 100 pamoja na mfuko wa bima wa futures. MEXC yenyewe inasema haina leseni ya daraja la kwanza wala kibali cha MiCA, kwa hiyo tumia ulinzi imara wa akaunti na usihifadhi akiba yako ya muda mrefu huko. Kwa tokeni mpya kabisa, kagua ukwasi (liquidity) na vigezo vya mkataba kabla ya kuzifanyia biashara kwa leverage.",
+    "MEXC inachapisha uthibitisho wa akiba – 130% kwa USDT, 134% kwa USDC, 411% kwa BTC na 111% kwa ETH katika snapshot ya 9 Desemba 2026 – na ina Guardian Fund wa dola milioni 100 na 2,000 BTC, pamoja na mfuko wa bima wa futures. MEXC yenyewe inasema haina leseni ya daraja la kwanza wala kibali cha MiCA, na kuanzia 9 Januari 2027 amri ya Marekani inazikataza taasisi za fedha za Marekani kufanya uhamisho wa pesa unaohusisha MEXC Global, kwa hiyo tumia ulinzi imara wa akaunti na usihifadhi akiba yako ya muda mrefu huko. Kwa tokeni mpya kabisa, kagua ukwasi (liquidity) na vigezo vya mkataba kabla ya kuzifanyia biashara kwa leverage.",
   restricted:
-    "Makubaliano ya Mtumiaji ya MEXC (yaliyosasishwa mara ya mwisho 13 Oktoba 2026) yanapiga marufuku watumiaji kutoka Korea Kaskazini, Kuba, Sudan, Iran, China bara, Singapore, Malaysia, Marekani, Uingereza, Hong Kong, Kazakhstan, Urusi, maeneo ya Ukraine yanayodhibitiwa na Urusi, Belarus, Kanada, Ufaransa na Uholanzi, pamoja na nchi zilizowekewa vikwazo na zilizo kwenye orodha nyeusi ya FATF.",
+    "Makubaliano ya Mtumiaji ya MEXC (yaliyosasishwa mara ya mwisho 9 Desemba 2026) yanapiga marufuku watumiaji kutoka Korea Kaskazini, Kuba, Sudan, Iran, China bara, Singapore, Malaysia, Marekani, Uingereza, Hong Kong, Kazakhstan, Urusi, maeneo ya Ukraine yanayodhibitiwa na Urusi, Belarus, Kanada, Ufaransa na Uholanzi, pamoja na nchi zilizowekewa vikwazo na zilizo kwenye orodha nyeusi ya FATF.",
   faqs: [
     {
       topic: "referral",
@@ -186,7 +194,7 @@ export const mexc: ExchangeText = {
     {
       topic: "bonus",
       q: "Bonasi ya ukaribisho ya MEXC ni ipi?",
-      a: "MEXC inatangaza zawadi za hadi 10,000 USDT kwa watumiaji wapya. Mifano kutoka Rewards Hub yake: vocha ya 10 USDT kwa kujisajili, vocha ya 10 USDT kwa kuingia kwenye app mara ya kwanza, airdrop ya nafasi ya BTCUSDT ya dola 200 kwa kukamilisha Primary KYC ndani ya siku 7, na bonasi ya futures ya hadi 7,620 USDT kwa kiasi cha jumla cha biashara, ngazi ya juu ikiwa ni 1,000,000 USDT.",
+      a: "MEXC inatangaza zawadi za hadi 10,000 USDT kwa watumiaji wapya. Mifano kutoka Rewards Hub yake: vocha ya 10 USDT kwa kujisajili, vocha ya 10 USDT kwa kuingia kwenye app mara ya kwanza, na bonasi ya futures ya hadi 7,620 USDT kwa kiasi cha jumla cha biashara, ngazi ya juu ikiwa ni 1,000,000 USDT.",
     },
     {
       topic: "bonus",
@@ -206,7 +214,7 @@ export const mexc: ExchangeText = {
     {
       topic: "fees",
       q: "Ada za futures za MEXC ni zipi?",
-      a: "Kwenye BTCUSDT na ETHUSDT, watumiaji wa kawaida hulipa 0% maker na 0.02% taker. Kwa mikataba yote, ukurasa wa ada wa MEXC unatoa wigo wa 0% hadi 0.04% kwa maker na 0% hadi 0.1% kwa taker, na baadhi ya jozi hazina ada.",
+      a: "Kwenye ETHUSDT, watumiaji wa kawaida hulipa 0% maker na 0.02% taker. Kwenye BTCUSDT kiwango kinategemea eneo lako: mnamo 24 Desemba 2026 ukurasa wa ada ulituonyesha 0% maker na 0.01% taker, ilhali MEXC inatoza 0.01% / 0.04% katika nchi zilizochaguliwa ambazo haizitaji. Kwa mikataba yote, ukurasa wa ada unatoa wigo wa 0% hadi 0.04% kwa maker na 0% hadi 0.1% kwa taker, na baadhi ya jozi hazina ada.",
     },
     {
       topic: "fees",
@@ -216,12 +224,17 @@ export const mexc: ExchangeText = {
     {
       topic: "fees",
       q: "Je, MEXC kweli inatoa leverage ya 500x?",
-      a: "Ndiyo, kwenye futures za BTCUSDT na ETHUSDT. Haitolewi katika Australia, Austria, Ubelgiji, Kanada, Ufaransa, Hong Kong, Italia, Urusi, Uingereza na Yemen, na copy trading haiikubali. Kwa 500x, bei ikienda kinyume nawe kwa 0.2% tu, nafasi yako yote inaweza kufutika.",
+      a: "Ndiyo, kwenye futures za BTCUSDT na ETHUSDT. Haitolewi katika Australia, Austria, Ubelgiji, Kanada, Ufaransa, Hong Kong, Italia, Urusi, Uingereza na Yemen, na copy trading haiikubali. Kwenye futures za dhahabu na fedha, leverage ya MEXC inafika hadi 1000x. Kwa 500x, bei ikienda kinyume nawe kwa 0.2% tu, nafasi yako yote inaweza kufutika.",
     },
     {
       topic: "safety",
       q: "Je, MEXC inasimamiwa na mamlaka ya udhibiti?",
       a: "MEXC haitaji leseni yoyote kwenye kurasa zake na inasema haina leseni ya daraja la kwanza wala kibali cha MiCA. Kampuni unayoingia nayo mkataba ni MEXC (Comoros) Ltd, iliyosajiliwa katika Muungano wa Comoro.",
+    },
+    {
+      topic: "safety",
+      q: "Amri ya FinCEN ya Marekani dhidi ya MEXC inamaanisha nini?",
+      a: "Mnamo 6 Novemba 2026, FinCEN – mamlaka ya Wizara ya Fedha ya Marekani inayopambana na uhalifu wa kifedha – iliamua kwamba MEXC Global ni chanzo kikuu cha wasiwasi wa utakatishaji fedha (primary money laundering concern) kuhusiana na fedha haramu za Urusi. Taasisi za fedha za Marekani haziruhusiwi kutuma pesa kwa MEXC Global wala kupokea pesa kutoka kwayo, ikiwemo crypto. Tarehe ya kuanza ilisogezwa kutoka 10 Desemba 2026 hadi 9 Januari 2027. Amri hii inazihusu taasisi za Marekani, si wateja binafsi, lakini kuanzia hapo uhamisho kati ya MEXC na benki au majukwaa yanayodhibitiwa Marekani unaweza kukataliwa. Mnamo 7 Novemba 2026 MEXC ilisema inaendelea na shughuli zake kama kawaida, mali za watumiaji ziko salama, na imeanza mapitio huru ya mifumo yake ya kuzuia utakatishaji fedha na ya kuzingatia vikwazo.",
     },
     {
       topic: "safety",
@@ -231,7 +244,7 @@ export const mexc: ExchangeText = {
     {
       topic: "safety",
       q: "Je, MEXC inachapisha uthibitisho wa akiba (proof of reserves)?",
-      a: "Ndiyo. Snapshot ya 9 Novemba 2026 ilionyesha uwiano wa akiba wa 122.42% kwa USDT, 109.84% kwa USDC, 317.61% kwa BTC na 112.41% kwa ETH. MEXC pia ina Guardian Fund wa dola milioni 100.",
+      a: "Ndiyo. Snapshot ya 9 Desemba 2026 ilionyesha uwiano wa akiba wa 130% kwa USDT, 134% kwa USDC, 411% kwa BTC na 111% kwa ETH. MEXC pia ina Guardian Fund wa dola milioni 100 pamoja na 2,000 BTC.",
     },
   ],
 };

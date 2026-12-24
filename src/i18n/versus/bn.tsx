@@ -252,7 +252,7 @@ function buildVersusFaqs(a: Exchange, b: Exchange, s: ScoreSummary, differing: C
 
 /* ------------------------------ comparison hub ------------------------------ */
 
-const hubAnswer = ({ lowF, hi: top, oi, mica }: HubFacts) =>
+const hubAnswer = ({ lowF, hi: top, oi, micaUsable: mica }: HubFacts) =>
   `সবচেয়ে কম স্ট্যান্ডার্ড ফিউচার্স ফি ${names(lowF)}-এর (${feePair(lowF[0].futuresFees)}, মেকার / টেকার), সবচেয়ে বেশি লিভারেজ ${at(names(top))} (${leverageOf(top[0])}x) আর ডেরিভেটিভসে সবচেয়ে বেশি ওপেন ইন্টারেস্ট ${names(oi)}-এর (${formatBn(oi[0].market.openInterestBn)})। ${names(mica)} ইউরোপীয় অর্থনৈতিক অঞ্চলের (EEA) বাসিন্দাদের জন্য MiCA অনুমোদিত প্ল্যাটফর্মের নাম জানায়। আপনার জন্য কোন এক্সচেঞ্জ ভালো, তা নির্ভর করে কোন দুটির মধ্যে বেছে নিচ্ছেন তার ওপর – নিচে সেই জোড়াটি বেছে নিন।`;
 
 function hubFaqs({ all, ranked, lowF, lowS, hi: top, mica, date, marketDate }: HubFacts): Faq[] {

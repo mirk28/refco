@@ -12,10 +12,10 @@ export const bybit: ExchangeText = {
     afterSignup:
       "Tidak. Panduan pendaftaran Bybit menyatakan bahwa setelah mendaftar, Anda tidak bisa lagi menambahkan, mengubah, atau menghapus kode referral maupun kode afiliasi. Satu-satunya pengecualian yang didokumentasikan Bybit menyangkut kode afiliasi: kode ini bisa ditambahkan dalam 14 hari pada akun utama yang belum memiliki kode. Bybit menegaskan bahwa kode program referral seperti VN3KGLE tidak didukung di sana.",
     inviteeReward:
-      "Dalam program referral Bybit, pengguna yang diundang bisa mendapatkan hingga 250 USDT: 50 USDT untuk transaksi pertama minimal US$50 dalam 14 hari setelah pendaftaran, 100 USDT untuk volume trading kumulatif minimal US$500 dalam 30 hari setelah transaksi pertama itu, dan 100 USDT lagi untuk minimal US$10.000 dalam 30 hari yang sama. Halaman undangan Bybit juga mengiklankan hadiah tambahan bagi pengguna yang diundang untuk pendaftaran dan penyelesaian verifikasi identitas, dan pengguna baru mendapatkan Welcome Gifts senilai 100 USDT di Rewards Hub.",
+      "Dalam program referral Bybit, pengguna yang diundang bisa mendapatkan hingga 250 USDT: 50 USDT untuk transaksi pertama minimal US$50 dalam 14 hari setelah pendaftaran, 100 USDT untuk volume trading kumulatif minimal US$500 dalam 30 hari setelah transaksi pertama itu, dan 100 USDT lagi untuk minimal US$10.000 dalam 30 hari yang sama. Hadiahnya diberikan dalam bentuk Position Airdrop atau Spot Fee Saver, bukan USDT gratis. Halaman undangan Bybit juga mengiklankan hadiah tambahan bagi pengguna yang diundang untuk pendaftaran dan penyelesaian verifikasi identitas, dan pengguna baru mendapatkan Welcome Gifts senilai 100 USDT di Rewards Hub.",
     guide: [
-      "Program referral Bybit memberi kedua pihak hadiah dengan jumlah yang sama, karena itu Bybit mengiklankannya sebagai “up to 500 USDT combined” – jumlah gabungan untuk pengundang dan pengguna yang diundang. Sebagai pengguna yang diundang, Anda membuka bagian Anda dalam tiga tahap yang terikat pada trading Anda sendiri: transaksi pertama minimal US$50 dalam 14 hari setelah pendaftaran, lalu volume kumulatif US$500 dan US$10.000 dalam 30 hari berikutnya. Volume dari spot, derivatif, dan opsi dihitung; transaksi di pasangan trading tanpa biaya tidak.",
-      "Setiap hadiah melewati peninjauan risiko 3 hari, lalu harus diklaim dalam 10 hari; jika tidak, hadiah itu hangus. Bybit membatasi program ini dengan dana hadiah bulanan sebesar 500.000 USDT yang dibagikan dengan prinsip siapa cepat dia dapat. Ketentuan ini berlaku untuk akun yang terdaftar di situs global pada atau setelah 10 Oktober 2026.",
+      "Program referral Bybit memberi kedua pihak hadiah dengan jumlah yang sama, karena itu Bybit mengiklankannya sebagai “up to 500 USDT combined” – jumlah gabungan untuk pengundang dan pengguna yang diundang. Sebagai pengguna yang diundang, Anda membuka bagian Anda dalam tiga tahap yang terikat pada trading Anda sendiri: transaksi pertama minimal US$50 dalam 14 hari setelah pendaftaran, lalu volume kumulatif US$500 dan US$10.000 dalam 30 hari berikutnya. Volume dari spot, derivatif, dan opsi dihitung; transaksi di pasangan trading tanpa biaya tidak. Untuk setiap hadiah, Anda memilih antara TradFi Derivatives Position Airdrop, Crypto Derivatives Position Airdrop, dan Spot Fee Saver; pilihan yang ditawarkan bergantung pada wilayah Anda.",
+      "Setiap hadiah melewati peninjauan risiko 3 hari, lalu harus diklaim dalam 10 hari; jika tidak, hadiah itu hangus. Bybit menyebut hadiahnya terbatas dan membagikannya dengan prinsip siapa cepat dia dapat, tanpa menyebut jumlah total. Tugas dan hadiah juga bisa berbeda untuk setiap pengguna – yang berlaku adalah yang ditampilkan di akun Anda sendiri setelah mendaftar.",
       "Negara tempat tinggal Anda menentukan apakah kode ini berpengaruh. Ketentuan referral Bybit menyatakan bahwa tidak ada program referral di Jerman, Inggris, Prancis, Belgia, dan Hong Kong, dan bahwa program ini tidak terbuka bagi penduduk Wilayah Ekonomi Eropa (EEA) yang diundang dari dalam EEA. Penduduk EEA memakai Bybit EU (bybit.eu), platform terpisah yang dioperasikan Bybit EU GmbH di Wina dengan penawaran referral sendiri yang lebih kecil.",
     ],
   },
@@ -87,17 +87,17 @@ export const bybit: ExchangeText = {
   referralCovers: ["Spot", "Derivatif", "Opsi"],
   bonusHeadline: "Hadiah referral hingga 250 USDT",
   benefits: [
-    "Hingga 250 USDT untuk pengguna yang diundang: 50 USDT setelah transaksi pertama US$50+ dalam 14 hari, ditambah masing-masing 100 USDT pada volume US$500 dan US$10.000",
+    "Hingga 250 USDT untuk pengguna yang diundang, dalam bentuk Position Airdrop atau Spot Fee Saver: 50 USDT setelah transaksi pertama US$50+ dalam 14 hari, ditambah masing-masing 100 USDT pada volume US$500 dan US$10.000",
     "Welcome Gifts senilai 100 USDT di Rewards Hub untuk verifikasi, deposit US$10, dan trading US$10",
     "Satu kode referral untuk seluruh akun – volume spot, derivatif, dan opsi semuanya dihitung",
     "Diskon 25% untuk biaya spot dan 10% untuk biaya futures jika Anda membayar biaya dengan MNT",
   ],
   benefitNote:
-    "Hadiah referral berlaku untuk akun yang terdaftar di situs global Bybit pada atau setelah 10 Oktober 2026, melewati peninjauan risiko 3 hari, harus diklaim dalam 10 hari, dan berasal dari dana hadiah bulanan 500.000 USDT (siapa cepat dia dapat). Bybit tidak menjalankan program referral di Jerman, Inggris, Prancis, Belgia, dan Hong Kong, dan tidak membukanya bagi penduduk Wilayah Ekonomi Eropa (EEA) yang diundang dari dalam EEA. Welcome Gifts mensyaratkan verifikasi identitas Lv. 1, berbeda menurut pengguna dan wilayah, bisa kedaluwarsa, dan tidak bisa ditarik.",
+    "Hadiah referral berlaku untuk akun di situs global Bybit, diberikan dalam bentuk Position Airdrop atau Spot Fee Saver, melewati peninjauan risiko 3 hari, harus diklaim dalam 10 hari, dan jumlahnya terbatas (siapa cepat dia dapat). Tugas dan hadiah bisa berbeda untuk setiap pengguna. Bybit tidak menjalankan program referral di Jerman, Inggris, Prancis, Belgia, dan Hong Kong, dan tidak membukanya bagi penduduk Wilayah Ekonomi Eropa (EEA) yang diundang dari dalam EEA. Welcome Gifts mensyaratkan verifikasi identitas Lv. 1, berbeda menurut pengguna dan wilayah, bisa kedaluwarsa, dan tidak bisa ditarik.",
   headquarters: "Dubai, UEA",
   regulation: "Izin MiCAR lewat Bybit EU GmbH, Wina (diawasi oleh FMA Austria), untuk Wilayah Ekonomi Eropa (EEA) kecuali Malta",
   users: "90 juta+ pengguna (menurut Bybit)",
-  assets: "390 koin, 509 pasangan spot (Bybit API)",
+  assets: "377 koin, 489 pasangan spot (Bybit API)",
   maxLeverage: "Hingga 150x (kontrak perpetual BTCUSDT)",
   feeNote:
     "Tarif turun seiring naiknya level VIP – Supreme VIP membayar maker 0% untuk derivatif – dan bisa berbeda menurut wilayah; acuan yang berlaku adalah halaman “My Fee Rate” di akun Anda.",
@@ -110,21 +110,21 @@ export const bybit: ExchangeText = {
     "Bot trading",
     "Akun trading terpadu",
   ],
-  tagline: "Mesin trading cepat yang mengutamakan derivatif",
+  tagline: "Derivatif, spot, dan opsi dalam satu akun terpadu",
   quickAnswer:
     "Kode referral Bybit adalah VN3KGLE. Masukkan kode ini di kolom “Referral Code (Optional)” saat mendaftar – tombol di halaman ini mengisinya otomatis untuk Anda. Kode harus sudah ada saat pendaftaran: Bybit tidak mengizinkan penambahan atau perubahan kode referral setelahnya. Pengguna yang diundang bisa mendapatkan hingga 250 USDT dalam tiga tahap trading, dimulai dengan 50 USDT untuk transaksi pertama senilai US$50 dalam 14 hari.",
   about: [
-    "Bybit diluncurkan pada 2018 sebagai exchange derivatif dan memindahkan kantor pusatnya ke Dubai pada 2023. Kini Bybit melaporkan lebih dari 90 juta pengguna di lebih dari 181 negara dan menyebut dirinya exchange terbesar kedua di dunia berdasarkan volume trading. Platform ini tetap terasa dirancang untuk trader aktif: input order yang cepat, akun trading terpadu, dan aplikasi seluler yang matang.",
+    "Bybit diluncurkan pada 2018 sebagai exchange derivatif dan memindahkan kantor pusatnya ke Dubai pada 2023. Kini Bybit melaporkan lebih dari 90 juta pengguna di lebih dari 181 negara dan menyebut dirinya exchange terbesar kedua di dunia berdasarkan volume trading. Trading spot, derivatif, dan opsi berjalan dari satu akun trading terpadu, baik di web maupun di aplikasi seluler.",
     "Selain kontrak perpetual USDT dan USDC, Bybit menawarkan kontrak inverse, opsi, spot, copy trading, dan bot trading. Pengguna standar membayar maker 0,02% dan taker 0,055% untuk kontrak perpetual dan futures, serta 0,1% untuk spot. Leverage tersedia hingga 150x pada kontrak perpetual BTCUSDT di tingkat risiko terendah dan turun seiring membesarnya posisi. Nasabah di Eropa dilayani Bybit EU GmbH di Wina, yang diawasi oleh FMA Austria berdasarkan MiCAR dan mencakup Wilayah Ekonomi Eropa (EEA) kecuali Malta.",
     "Pada 21 Februari 2025, penyerang mencuri sekitar US$1,46 miliar dari salah satu cold wallet Ethereum milik Bybit – peretasan terbesar dalam sejarah kripto. Bybit tetap membuka penarikan, mengganti ETH yang hilang lewat pinjaman talangan, deposit besar, dan pembelian OTC, dan audit bukti cadangan (proof of reserves) oleh Hacken pada 24 Februari menunjukkan bahwa kekurangan itu tertutup dalam 72 jam. Menurut Bybit, aset nasabah tetap didukung 1:1 sepanjang waktu.",
   ],
   highlights: [
-    { title: "DNA derivatif", text: "Dirancang untuk trader futures sejak hari pertama, dengan matching engine yang cepat." },
+    { title: "DNA derivatif", text: "Diluncurkan pada 2018 sebagai exchange derivatif, kini dengan kontrak perpetual, kontrak inverse, dan opsi." },
     { title: "Hingga 250 USDT", text: "Hadiah referral dalam tiga tahap, terikat pada volume trading Anda sendiri." },
     { title: "Kekurangan tertutup dalam 72 jam", text: "Setelah peretasan 2025, Bybit tetap membuka penarikan dan memulihkan cadangannya." },
   ],
   pros: [
-    "Mesin trading yang cepat dan stabil serta aplikasi seluler kelas atas",
+    "Satu akun trading terpadu untuk spot, derivatif, dan opsi",
     "Pilihan luas kontrak perpetual, inverse, dan opsi",
     "Hadiah referral yang jelas, hingga 250 USDT untuk pengguna yang diundang",
     "Bukti cadangan (proof of reserves) dengan pemeriksaan mandiri lewat Merkle tree",
@@ -137,13 +137,13 @@ export const bybit: ExchangeText = {
   ],
   bestFor: [
     "Trader futures perpetual yang aktif",
-    "Trader yang lebih banyak bertransaksi lewat ponsel",
+    "Trader yang menginginkan spot, futures, dan opsi dalam satu akun",
     "Pengguna yang ingin copy trading untuk derivatif",
   ],
   signupTip:
     "Periksa kolom “Referral Code (Optional)” sebelum Anda mengetuk “Sign Up Now” – kode tidak bisa diperbaiki setelahnya. Lalu lakukan transaksi pertama minimal US$50 dalam 14 hari untuk membuka 50 USDT pertama.",
   safety:
-    "Bybit menyimpan aset nasabah di cold wallet multi-signature dan memublikasikan bukti cadangan (proof of reserves) yang menurut Bybit menunjukkan dukungan 1:1; snapshot terbaru saat kami memeriksa bertanggal 27 Oktober 2026, dan Anda bisa memverifikasi saldo sendiri dengan pemeriksaan Merkle tree dan alat open source. Untuk akun Anda, Bybit menyediakan Google Authenticator dan kode anti-phishing. Peretasan Februari 2025 menunjukkan bahwa exchange besar pun bisa dibobol – simpan di platform ini hanya modal untuk trading.",
+    "Bybit menyimpan aset nasabah di cold wallet multi-signature dan memublikasikan bukti cadangan (proof of reserves) yang menurut Bybit menunjukkan dukungan 1:1; snapshot terbaru saat kami memeriksa bertanggal 16 Desember 2026, dan Anda bisa memverifikasi saldo sendiri dengan pemeriksaan Merkle tree dan alat open source. Untuk akun Anda, Bybit menyediakan Google Authenticator dan kode anti-phishing. Peretasan Februari 2025 menunjukkan bahwa exchange besar pun bisa dibobol – simpan di platform ini hanya modal untuk trading.",
   restricted:
     "Bybit mencantumkan wilayah berikut sebagai wilayah dengan layanan terbatas: Amerika Serikat, Tiongkok daratan, Hong Kong, Singapura, Kanada, Korea Utara, Kuba, Iran, Uzbekistan, Sudan, Suriah, serta Krimea, Sevastopol, dan bagian Donetsk, Luhansk, Kherson, dan Zaporizhzhia yang tidak dikuasai pemerintah. Di Inggris, Bybit tidak menerima pendaftaran baru, dan sejak 21 Oktober 2026 akun Inggris hanya bisa menarik dana.",
   faqs: [
@@ -180,12 +180,12 @@ export const bybit: ExchangeText = {
     {
       topic: "signup",
       q: "Apa saja level KYC Bybit dan batas penarikannya?",
-      a: "Verifikasi Standard (dokumen identitas ditambah penilaian identitas) memungkinkan penarikan hingga 1 juta USDT per hari. Verifikasi Advanced, yang menambahkan bukti alamat, menaikkan batasnya menjadi 2 juta USDT per hari. Untuk batas yang lebih tinggi, tersedia level Pro dengan uji tuntas yang diperketat (enhanced due diligence).",
+      a: "Verifikasi Standard (dokumen identitas ditambah penilaian identitas) memungkinkan penarikan hingga 1 juta USDT per hari. Verifikasi Advanced, yang menambahkan bukti alamat, menaikkan batasnya menjadi 2 juta USDT per hari. Ada juga level Pro dengan uji tuntas yang diperketat (enhanced due diligence); untuk pengguna reguler, tabel Bybit mencantumkan batas yang sama di level ini, yaitu 2 juta USDT.",
     },
     {
       topic: "bonus",
       q: "Berapa bonus referral Bybit untuk pengguna baru?",
-      a: "Hingga 250 USDT untuk pengguna yang diundang: 50 USDT untuk transaksi pertama minimal US$50 dalam 14 hari setelah pendaftaran, 100 USDT untuk volume kumulatif US$500 dalam 30 hari setelah transaksi itu, dan 100 USDT untuk US$10.000 dalam periode yang sama. Pengundang menerima jumlah yang sama, karena itu Bybit mengiklankan total gabungan hingga 500 USDT.",
+      a: "Hingga 250 USDT untuk pengguna yang diundang: 50 USDT untuk transaksi pertama minimal US$50 dalam 14 hari setelah pendaftaran, 100 USDT untuk volume kumulatif US$500 dalam 30 hari setelah transaksi itu, dan 100 USDT untuk US$10.000 dalam periode yang sama. Bybit memberikannya dalam bentuk Position Airdrop atau Spot Fee Saver. Pengundang menerima jumlah yang sama, karena itu Bybit mengiklankan total gabungan hingga 500 USDT.",
     },
     {
       topic: "bonus",
@@ -195,7 +195,7 @@ export const bybit: ExchangeText = {
     {
       topic: "bonus",
       q: "Apakah saya harus mengklaim hadiah referral Bybit?",
-      a: "Ya. Setiap hadiah lebih dulu melewati peninjauan risiko 3 hari, lalu harus diklaim dalam 10 hari; jika tidak, hadiah itu hangus. Hadiah berasal dari dana hadiah bulanan sebesar 500.000 USDT dan dibagikan dengan prinsip siapa cepat dia dapat.",
+      a: "Ya. Setiap hadiah lebih dulu melewati peninjauan risiko 3 hari, lalu harus diklaim dalam 10 hari; jika tidak, hadiah itu hangus. Bybit juga menyebut hadiahnya terbatas dan membagikannya dengan prinsip siapa cepat dia dapat.",
     },
     {
       topic: "bonus",

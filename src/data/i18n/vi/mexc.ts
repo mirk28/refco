@@ -63,7 +63,7 @@ export const mexc: ExchangeText = {
   ],
   tokenDiscount:
     "Trả phí bằng MX được giảm 20% phí Spot và Futures; với Futures, MX phải nằm trong ví Futures. Mức giảm 50% trước đây khi nắm giữ từ 500 MX trở lên đã bị tạm dừng từ ngày 9 tháng 2 năm 2026.",
-  extraFeeMarkets: ["Futures Coin-M (BTCUSD, ETHUSD)"],
+  extraFeeMarkets: ["Futures Coin-M (ETHUSD)"],
   sourceLabels: [
     "MEXC: Quy trình đăng ký tài khoản (web)",
     "MEXC: Quy trình đăng ký tài khoản (ứng dụng)",
@@ -82,6 +82,12 @@ export const mexc: ExchangeText = {
     "MEXC: Về MEXC",
     "MEXC: Tại sao chọn MEXC (cặp giao dịch và hợp đồng)",
     "MEXC: Bằng chứng dự trữ",
+    "MEXC: Transparency Hub (quỹ Guardian Fund)",
+    "MEXC: Phí Futures BTCUSDT tại một số khu vực (ngày 23 tháng 11 năm 2026)",
+    "MEXC: Phí Futures tại một số quốc gia (ngày 23 tháng 10 năm 2026)",
+    "MEXC: Tuyên bố về lệnh của FinCEN",
+    "Federal Register: Lệnh của FinCEN về MEXC Global (ngày 10 tháng 11 năm 2026)",
+    "Federal Register: Ngày hiệu lực mới của lệnh, 9 tháng 1 năm 2027",
   ],
   feeDiscount: "",
   referralCovers: ["Spot", "Futures"],
@@ -97,32 +103,34 @@ export const mexc: ExchangeText = {
   headquarters: "MEXC (Comoros) Ltd, đăng ký tại Liên bang Comoros",
   regulation: "Trang web của chính MEXC không nêu giấy phép nào; MEXC cho biết sàn không có giấy phép hạng nhất và không có giấy phép MiCA",
   users: "Hơn 40 triệu người dùng (theo MEXC)",
-  assets: "1.384 cặp Spot và 1.152 hợp đồng Futures (theo MEXC)",
-  maxLeverage: "Tối đa 500x (hợp đồng Futures BTCUSDT và ETHUSDT)",
+  assets: "1.224 cặp Spot và 1.157 hợp đồng Futures (theo MEXC)",
+  maxLeverage: "Tối đa 500x (hợp đồng Futures BTCUSDT và ETHUSDT; vàng và bạc 1000x)",
   feeNote:
-    "Mức phí Futures hiển thị là mức MEXC áp dụng cho BTCUSDT và ETHUSDT; trên toàn bộ hợp đồng, trang biểu phí của MEXC nêu khoảng 0% đến 0,04% cho maker và 0% đến 0,1% cho taker, và một số cặp giao dịch không mất phí. MEXC lưu ý mức phí maker có thể thay đổi theo sự kiện của sàn hoặc theo khu vực của bạn.",
+    "Mức phí Futures hiển thị là mức MEXC áp dụng cho ETHUSDT. Với BTCUSDT, mức phí tùy khu vực của bạn: trang biểu phí hiển thị cho chúng tôi maker 0% và taker 0,01%, trong khi tại một số quốc gia được chọn, MEXC thu 0,01% / 0,04% kể từ ngày 26 tháng 10 năm 2026. Trên toàn bộ hợp đồng, trang biểu phí nêu khoảng 0% đến 0,04% cho maker và 0% đến 0,1% cho taker. Mức phí Spot áp dụng cho các cặp như BTC/USDT và ETH/USDT; ở nhiều cặp khác, taker trả 0,08% hoặc 0,20%.",
   products: ["Futures USDT-M & Coin-M", "Spot", "Copy trading", "Launchpad", "Earn"],
-  tagline: "Miễn phí maker và đòn bẩy tối đa 500x",
+  tagline: "Miễn phí maker và đòn bẩy tối đa 500x cho Futures BTC và ETH",
   quickAnswer:
     "Mã giới thiệu MEXC là 4E3xM – mã phân biệt chữ hoa và chữ thường. Nhập mã vào ô “Referral Code (Optional)” (mã giới thiệu, không bắt buộc) khi đăng ký, hoặc dùng nút trên trang này để mã tự điền và khóa lại. Nếu quên nhập mã, MEXC cho phép bạn tự liên kết người giới thiệu trong vòng 30 ngày sau khi đăng ký. Người dùng mới có thể mở khóa phần thưởng lên đến 10.000 USDT, và trang mời của MEXC hiển thị thêm bonus lên đến 140 USDT cho người đăng ký qua mã giới thiệu.",
   about: [
-    "MEXC hoạt động từ năm 2018 và cho biết đang phục vụ hơn 40 triệu người dùng tại hơn 170 quốc gia và vùng lãnh thổ. Sàn cạnh tranh bằng giá và độ phủ thị trường: người dùng thông thường không trả phí maker với Spot và hầu hết hợp đồng Futures, và MEXC niêm yết 1.384 cặp Spot cùng 1.152 hợp đồng Futures.",
-    "Nền tảng Futures cung cấp hợp đồng ký quỹ bằng USDT và ký quỹ bằng coin, với đòn bẩy tối đa 500x trên BTCUSDT và ETHUSDT. Mức tối đa này không áp dụng ở mọi nơi – MEXC loại trừ Úc, Áo, Bỉ, Canada, Pháp, Hồng Kông, Ý, Nga, Vương quốc Anh và Yemen – và giao dịch sao chép (copy trading) không hỗ trợ 250x hay 500x. Sàn cũng có copy trading, Launchpad và sản phẩm Earn.",
-    "Pháp nhân ký hợp đồng với người dùng là MEXC (Comoros) Ltd, đăng ký tại Liên bang Comoros. MEXC không nêu giấy phép nào trên trang web của chính mình và tự xác nhận không có giấy phép hạng nhất cũng như giấy phép MiCA; hướng dẫn của chính MEXC ghi nhận sàn có tên trong danh sách tạm thời của ESMA về các pháp nhân không tuân thủ. MEXC công bố bằng chứng dự trữ (Proof of Reserves) – snapshot ngày 9 tháng 11 năm 2026 cho thấy 122,42% với USDT, 109,84% với USDC, 317,61% với BTC và 112,41% với ETH – đồng thời duy trì Guardian Fund trị giá 100 triệu USD và quỹ bảo hiểm Futures.",
+    "MEXC hoạt động từ năm 2018 và cho biết đang phục vụ hơn 40 triệu người dùng tại hơn 170 quốc gia và vùng lãnh thổ. Sàn cạnh tranh bằng giá và độ phủ thị trường: người dùng thông thường không trả phí maker với Spot và hầu hết hợp đồng Futures (một số mức phí Futures tùy khu vực), và MEXC niêm yết 1.224 cặp Spot cùng 1.157 hợp đồng Futures.",
+    "Nền tảng Futures cung cấp hợp đồng ký quỹ bằng USDT và ký quỹ bằng coin, với đòn bẩy tối đa 500x trên BTCUSDT và ETHUSDT, tối đa 1000x với vàng và bạc. Mức 500x không áp dụng ở mọi nơi – MEXC loại trừ Úc, Áo, Bỉ, Canada, Pháp, Hồng Kông, Ý, Nga, Vương quốc Anh và Yemen – và giao dịch sao chép (copy trading) không hỗ trợ 250x hay 500x. Sàn cũng có copy trading, Launchpad và sản phẩm Earn.",
+    "Pháp nhân ký hợp đồng với người dùng là MEXC (Comoros) Ltd, đăng ký tại Liên bang Comoros. MEXC không nêu giấy phép nào trên trang web của chính mình và tự xác nhận không có giấy phép hạng nhất cũng như giấy phép MiCA; hướng dẫn của chính MEXC ghi nhận sàn có tên trong danh sách tạm thời của ESMA về các pháp nhân không tuân thủ. MEXC công bố bằng chứng dự trữ (Proof of Reserves) – snapshot ngày 9 tháng 12 năm 2026 cho thấy 130% với USDT, 134% với USDC, 411% với BTC và 111% với ETH – đồng thời duy trì Guardian Fund gồm 100 triệu USD cộng 2.000 BTC và quỹ bảo hiểm Futures.",
+    "Trong lệnh ngày 6 tháng 11 năm 2026, FinCEN – cơ quan phòng chống tội phạm tài chính thuộc Bộ Tài chính Mỹ – xác định MEXC Global là đối tượng đáng quan ngại hàng đầu về rửa tiền (primary money laundering concern), liên quan đến tài chính phi pháp của Nga. Từ ngày 9 tháng 1 năm 2027, các tổ chức tài chính Mỹ không được chuyển tiền đến MEXC Global, cũng không được nhận tiền từ đó. MEXC cho biết sàn vẫn hoạt động bình thường, tài sản người dùng an toàn và đã bắt đầu một đợt rà soát độc lập đối với các biện pháp kiểm soát của mình.",
   ],
   highlights: [
     { title: "Phí maker 0%", text: "Không mất phí maker với Spot và hầu hết hợp đồng Futures." },
     { title: "Liên kết trong 30 ngày", text: "Quên nhập mã? MEXC cho phép bạn liên kết người giới thiệu trong 30 ngày sau khi đăng ký." },
-    { title: "Dự trữ trên 100%", text: "USDT 122%, BTC 318%, ETH 112% theo snapshot ngày 9 tháng 11 năm 2026." },
+    { title: "Dự trữ trên 100%", text: "USDT 130%, BTC 411%, ETH 111% theo snapshot ngày 9 tháng 12 năm 2026." },
   ],
   pros: [
-    "Phí giao dịch thuộc nhóm thấp nhất trong ngành: maker 0%, taker 0,02% trên Futures BTCUSDT",
+    "Phí tiêu chuẩn thấp nhất trong bảy sàn trên trang web này: maker 0%, taker 0,02% trên Futures ETHUSDT",
     "Có thể liên kết mã giới thiệu đến 30 ngày sau khi đăng ký",
-    "1.384 cặp Spot và 1.152 hợp đồng Futures",
-    "Bằng chứng dự trữ trên 100% và Guardian Fund trị giá 100 triệu USD",
+    "1.224 cặp Spot và 1.157 hợp đồng Futures",
+    "Bằng chứng dự trữ trên 100% và Guardian Fund gồm 100 triệu USD cộng 2.000 BTC",
   ],
   cons: [
     "Không có giấy phép hạng nhất và không có giấy phép MiCA – chính MEXC xác nhận",
+    "Lệnh của Mỹ: từ ngày 9 tháng 1 năm 2027, các tổ chức tài chính Mỹ không được xử lý giao dịch chuyển tiền từ hoặc đến MEXC Global",
     "Không phục vụ người dùng tại Mỹ, Vương quốc Anh, Canada, Pháp, Hà Lan, Singapore và Hồng Kông",
     "Bonus không rút được và bị hủy nếu bạn chuyển tiền ra sớm",
     "Đòn bẩy 500x cực kỳ rủi ro",
@@ -133,11 +141,11 @@ export const mexc: ExchangeText = {
     "Người dùng có kinh nghiệm, quen với sàn offshore",
   ],
   signupTip:
-    "Hãy hoàn tất Primary KYC trong vòng 7 ngày sau khi đăng ký – bước này mở khóa airdrop vị thế BTCUSDT trị giá 200 USD – và đừng chuyển tiền ra khỏi tài khoản Futures khi bonus Futures vẫn đang được dùng, nếu không bonus sẽ bị hủy.",
+    "Hãy hoàn tất Primary KYC sớm sau khi đăng ký, vì phần thưởng phụ thuộc vào bước này, và đừng chuyển tiền ra khỏi tài khoản Futures khi bonus Futures vẫn đang được dùng, nếu không bonus sẽ bị hủy.",
   safety:
-    "MEXC công bố bằng chứng dự trữ – 122,42% với USDT, 109,84% với USDC, 317,61% với BTC và 112,41% với ETH theo snapshot ngày 9 tháng 11 năm 2026 – và duy trì Guardian Fund trị giá 100 triệu USD cùng quỹ bảo hiểm Futures. Chính MEXC xác nhận sàn không có giấy phép hạng nhất và không có giấy phép MiCA, vì vậy hãy bảo mật tài khoản thật chặt và đừng cất giữ khoản tiết kiệm dài hạn trên sàn. Với token rất mới, hãy kiểm tra thanh khoản và thông số hợp đồng trước khi giao dịch bằng đòn bẩy.",
+    "MEXC công bố bằng chứng dự trữ – 130% với USDT, 134% với USDC, 411% với BTC và 111% với ETH theo snapshot ngày 9 tháng 12 năm 2026 – và duy trì Guardian Fund gồm 100 triệu USD cộng 2.000 BTC cùng quỹ bảo hiểm Futures. Chính MEXC xác nhận sàn không có giấy phép hạng nhất và không có giấy phép MiCA, và từ ngày 9 tháng 1 năm 2027, một lệnh của Mỹ không cho phép các tổ chức tài chính Mỹ chuyển hoặc nhận tiền liên quan đến MEXC Global, vì vậy hãy bảo mật tài khoản thật chặt và đừng cất giữ khoản tiết kiệm dài hạn trên sàn. Với token rất mới, hãy kiểm tra thanh khoản và thông số hợp đồng trước khi giao dịch bằng đòn bẩy.",
   restricted:
-    "Thỏa thuận người dùng của MEXC (cập nhật lần cuối ngày 13 tháng 10 năm 2026) cấm người dùng đến từ Triều Tiên, Cuba, Sudan, Iran, Trung Quốc đại lục, Singapore, Malaysia, Mỹ, Vương quốc Anh, Hồng Kông, Kazakhstan, Nga, các vùng của Ukraine do Nga kiểm soát, Belarus, Canada, Pháp và Hà Lan, cùng các quốc gia bị trừng phạt và quốc gia nằm trong danh sách đen của FATF.",
+    "Thỏa thuận người dùng của MEXC (cập nhật lần cuối ngày 9 tháng 12 năm 2026) cấm người dùng đến từ Triều Tiên, Cuba, Sudan, Iran, Trung Quốc đại lục, Singapore, Malaysia, Mỹ, Vương quốc Anh, Hồng Kông, Kazakhstan, Nga, các vùng của Ukraine do Nga kiểm soát, Belarus, Canada, Pháp và Hà Lan, cùng các quốc gia bị trừng phạt và quốc gia nằm trong danh sách đen của FATF.",
   faqs: [
     {
       topic: "referral",
@@ -182,7 +190,7 @@ export const mexc: ExchangeText = {
     {
       topic: "bonus",
       q: "Thưởng chào mừng MEXC là gì?",
-      a: "MEXC quảng cáo phần thưởng người dùng mới lên đến 10.000 USDT. Ví dụ trong Rewards Hub: voucher 10 USDT khi đăng ký, voucher 10 USDT cho lần đăng nhập ứng dụng đầu tiên, airdrop vị thế BTCUSDT trị giá 200 USD khi hoàn tất Primary KYC trong vòng 7 ngày và bonus Futures lên đến 7.620 USDT cho giao dịch tích lũy, với bậc cao nhất ở mức 1.000.000 USDT khối lượng giao dịch.",
+      a: "MEXC quảng cáo phần thưởng người dùng mới lên đến 10.000 USDT. Ví dụ trong Rewards Hub: voucher 10 USDT khi đăng ký, voucher 10 USDT cho lần đăng nhập ứng dụng đầu tiên và bonus Futures lên đến 7.620 USDT cho giao dịch tích lũy, với bậc cao nhất ở mức 1.000.000 USDT khối lượng giao dịch.",
     },
     {
       topic: "bonus",
@@ -202,7 +210,7 @@ export const mexc: ExchangeText = {
     {
       topic: "fees",
       q: "Phí Futures MEXC là bao nhiêu?",
-      a: "Trên BTCUSDT và ETHUSDT, người dùng thông thường trả phí maker 0% và taker 0,02%. Xét trên toàn bộ hợp đồng, trang biểu phí của MEXC nêu khoảng 0% đến 0,04% cho maker và 0% đến 0,1% cho taker, và một số cặp giao dịch được miễn phí.",
+      a: "Trên ETHUSDT, người dùng thông thường trả phí maker 0% và taker 0,02%. Với BTCUSDT, mức phí tùy khu vực của bạn: ngày 24 tháng 12 năm 2026, trang biểu phí hiển thị cho chúng tôi maker 0% và taker 0,01%, trong khi MEXC thu 0,01% / 0,04% tại một số quốc gia được chọn mà sàn không nêu tên. Xét trên toàn bộ hợp đồng, trang biểu phí nêu khoảng 0% đến 0,04% cho maker và 0% đến 0,1% cho taker, và một số cặp giao dịch được miễn phí.",
     },
     {
       topic: "fees",
@@ -212,12 +220,17 @@ export const mexc: ExchangeText = {
     {
       topic: "fees",
       q: "MEXC có thật sự cho đòn bẩy 500x không?",
-      a: "Có, trên Futures BTCUSDT và ETHUSDT. Mức này không áp dụng tại Úc, Áo, Bỉ, Canada, Pháp, Hồng Kông, Ý, Nga, Vương quốc Anh và Yemen, và copy trading không hỗ trợ mức này. Ở mức 500x, giá đi ngược 0,2% là có thể xóa sạch vị thế.",
+      a: "Có, trên Futures BTCUSDT và ETHUSDT. Mức này không áp dụng tại Úc, Áo, Bỉ, Canada, Pháp, Hồng Kông, Ý, Nga, Vương quốc Anh và Yemen, và copy trading không hỗ trợ mức này. Với Futures vàng và bạc, MEXC cho đòn bẩy tối đa 1000x. Ở mức 500x, giá đi ngược 0,2% là có thể xóa sạch vị thế.",
     },
     {
       topic: "safety",
       q: "MEXC có được cấp phép không?",
       a: "Trang web của chính MEXC không nêu giấy phép nào, và MEXC cho biết sàn không có giấy phép hạng nhất cũng như giấy phép MiCA. Pháp nhân ký hợp đồng với người dùng là MEXC (Comoros) Ltd, đăng ký tại Liên bang Comoros.",
+    },
+    {
+      topic: "safety",
+      q: "Lệnh của FinCEN (Mỹ) đối với MEXC có nghĩa là gì?",
+      a: "Ngày 6 tháng 11 năm 2026, FinCEN – cơ quan phòng chống tội phạm tài chính thuộc Bộ Tài chính Mỹ – kết luận MEXC Global là đối tượng đáng quan ngại hàng đầu về rửa tiền, liên quan đến tài chính phi pháp của Nga. Các tổ chức tài chính Mỹ không được chuyển tiền đến MEXC Global, cũng không được nhận tiền từ đó, kể cả tiền mã hóa. Thời điểm bắt đầu được dời từ ngày 10 tháng 12 năm 2026 sang ngày 9 tháng 1 năm 2027. Lệnh này nhắm đến các tổ chức của Mỹ, không nhắm đến từng khách hàng, nhưng từ thời điểm đó, giao dịch chuyển tiền giữa MEXC và các ngân hàng hoặc sàn chịu sự quản lý của Mỹ có thể bị từ chối. Ngày 7 tháng 11 năm 2026, MEXC cho biết sàn vẫn hoạt động bình thường, tài sản người dùng an toàn và đã bắt đầu một đợt rà soát độc lập đối với các biện pháp kiểm soát về rửa tiền và trừng phạt.",
     },
     {
       topic: "safety",
@@ -227,7 +240,7 @@ export const mexc: ExchangeText = {
     {
       topic: "safety",
       q: "MEXC có công bố bằng chứng dự trữ không?",
-      a: "Có. Snapshot ngày 9 tháng 11 năm 2026 cho thấy tỷ lệ dự trữ 122,42% với USDT, 109,84% với USDC, 317,61% với BTC và 112,41% với ETH. MEXC cũng duy trì Guardian Fund trị giá 100 triệu USD.",
+      a: "Có. Snapshot ngày 9 tháng 12 năm 2026 cho thấy tỷ lệ dự trữ 130% với USDT, 134% với USDC, 411% với BTC và 111% với ETH. MEXC cũng duy trì Guardian Fund gồm 100 triệu USD cộng 2.000 BTC.",
     },
   ],
 };

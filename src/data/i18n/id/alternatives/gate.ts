@@ -1,14 +1,14 @@
 import type { AlternativesText } from "../../../types";
 
 export const gate: AlternativesText = {
-  role: "Pilihan altcoin terbanyak",
-  pick: "Gate mencantumkan aset terbanyak (5.400+) dan menawarkan leverage hingga 200x untuk kontrak perpetual BTCUSDT",
+  role: "Pilihan altcoin yang luas",
+  pick: "Gate mencantumkan lebih dari 5.500 aset menurut hitungannya sendiri dan menawarkan leverage hingga 200x untuk kontrak perpetual BTCUSDT",
   pitch:
-    "Gate mencantumkan lebih dari 5.400 aset kripto – salah satu katalog altcoin terbesar di antara semua exchange – dan menawarkan leverage hingga 200x untuk kontrak perpetual BTCUSDT dengan biaya maker 0,02% / taker 0,05%. Lewat tautan kami, Gate menampilkan hadiah komisi 10% dari biaya trading Anda selama satu tahun, dan exchange ini memublikasikan bukti cadangan (proof of reserves) sejak 2020.",
+    "Gate mencantumkan lebih dari 5.500 aset kripto menurut hitungannya sendiri dan menawarkan leverage hingga 200x untuk kontrak perpetual BTCUSDT dengan biaya maker 0,02% / taker 0,05%. Lewat tautan kami, sebagian biaya trading Anda kembali selama satu tahun (10% hingga 31 Desember 2026, lalu sesuai tarif yang tampil di akun Anda), dan Gate memublikasikan bukti cadangan (proof of reserves) sejak 2020.",
   chooseIf: [
-    "Anda trading altcoin dan menginginkan token serta futures yang tidak tersedia di exchange besar lain",
-    "Anda ingin sebagian biaya kembali – halaman pendaftaran Gate menampilkan hadiah komisi 10% selama satu tahun",
-    "Anda menghargai rekam jejak yang panjang: didirikan pada 2013, bukti cadangan (proof of reserves) sejak 2020, dan rasio cadangan 118% pada laporan terbaru",
+    "Anda trading altcoin dan menginginkan daftar token yang panjang serta futures altcoin di satu tempat",
+    "Anda ingin sebagian biaya trading kembali – lewat tautan kami selama satu tahun",
+    "Anda menghargai rekam jejak yang panjang: didirikan pada 2013, bukti cadangan (proof of reserves) sejak 2020, dan rasio cadangan 114% pada laporan terbaru",
   ],
   thinkTwiceIf: [
     "Anda tinggal di negara yang dikecualikan dari situs global – daftarnya mencakup AS, Inggris, Kanada, Jerman, Prancis, Spanyol, dan Belanda, sementara situs regional Gate yang melayani sebagian negara tersebut menawarkan lebih sedikit produk",
@@ -16,7 +16,7 @@ export const gate: AlternativesText = {
     "Anda terutama trading token kecil dengan leverage – token seperti ini memiliki volatilitas dan risiko likuiditas yang tinggi",
   ],
   intro:
-    "Gate, yang hingga 2025 dikenal sebagai Gate.io, memiliki salah satu katalog altcoin terluas di antara semua exchange dan sudah beroperasi sejak 2013. Orang mencari alternatif Gate terutama karena situs globalnya tertutup bagi banyak negara, karena situs regional Gate menawarkan lebih sedikit produk, atau karena lebih menyukai platform yang sederhana ketimbang yang paling lengkap. Halaman ini membandingkan enam alternatif terdekat dengan Gate, memakai angka dari situs resmi masing-masing exchange.",
+    "Gate, yang hingga 2025 dikenal sebagai Gate.io, mencantumkan lebih dari 5.500 aset kripto menurut hitungannya sendiri dan sudah beroperasi sejak 2013. Orang mencari alternatif Gate terutama karena situs globalnya tertutup bagi banyak negara, karena situs regional Gate menawarkan lebih sedikit produk, atau karena lebih menyukai platform yang lebih sederhana dengan lebih sedikit pasar. Halaman ini membandingkan enam alternatif terdekat dengan Gate, memakai angka dari situs resmi masing-masing exchange.",
   reasons: [
     {
       title: "Situs global tidak melayani banyak negara",
@@ -24,7 +24,7 @@ export const gate: AlternativesText = {
     },
     {
       title: "Situs regional menawarkan lebih sedikit",
-      text: "Penduduk Wilayah Ekonomi Eropa (EEA), AS, Inggris, Australia, Dubai, dan Jepang dilayani oleh platform Gate terpisah. Saat kami memeriksa, Gate EU menampilkan spot, convert, OTC, staking, dan kartu, sedangkan Gate UK menampilkan spot, convert, dan OTC.",
+      text: "Penduduk Wilayah Ekonomi Eropa (EEA), AS, Inggris, Australia, dan Dubai dilayani oleh platform Gate terpisah. Saat kami memeriksa, Gate EU menampilkan spot, convert, OTC, staking, dan kartu, sedangkan Gate UK menampilkan spot, convert, dan OTC.",
     },
     {
       title: "Referral tidak berlaku lintas situs",
@@ -36,7 +36,7 @@ export const gate: AlternativesText = {
     },
     {
       title: "Token kecil berisiko",
-      text: "Dengan lebih dari 5.400 aset, banyak pasar di Gate berukuran kecil. Token yang lebih kecil di Gate memiliki volatilitas dan risiko likuiditas yang tinggi, terutama jika diperdagangkan dengan leverage.",
+      text: "Dengan lebih dari 5.500 aset, banyak pasar di Gate berukuran kecil. Token yang lebih kecil di Gate memiliki volatilitas dan risiko likuiditas yang tinggi, terutama jika diperdagangkan dengan leverage.",
     },
     {
       title: "Tenggat singkat untuk akun baru",
@@ -44,8 +44,8 @@ export const gate: AlternativesText = {
     },
   ],
   stayIf: [
-    "Anda trading token yang hanya tersedia di Gate",
-    "Anda masih berada di tahun pertama – rebate biaya 10% dari Super Commission berlaku selama satu tahun",
+    "Anda trading token yang tidak tersedia di exchange alternatif",
+    "Anda masih berada di tahun pertama – rebate biaya dari Super Commission berlaku selama satu tahun",
     "Anda membayar biaya spot dengan GT, yang menurunkan tarif standar dari 0,10% menjadi 0,09%",
   ],
   faqs: [
@@ -62,12 +62,12 @@ export const gate: AlternativesText = {
       a: "Ya, untuk platform Eropanya. Gate Technology Ltd di Malta mendapat izin dari Malta Financial Services Authority sebagai penyedia layanan aset kripto berdasarkan MiCA dan melayani penduduk Wilayah Ekonomi Eropa (EEA) lewat gate.com/en-eu. Platform ini terpisah dari situs global, dan di sana komisi referral hanya dibayarkan untuk trading spot.",
     },
   ],
-  reserves: "118% untuk 496 aset (laporan 18 Oktober 2026)",
+  reserves: "114% untuk 493 aset (laporan 22 Desember 2026)",
   fund: "Dana SAFU Gate sebesar US$500 juta (per 8 Agustus 2025)",
   featureNotes: {
     copyTrading: "Copy trading futures, ditambah tab CFD dan saham",
     tradingBots: "Bot grid spot dan futures, DCA, grid margin, rebalance, dan arbitrase",
-    options: "Opsi kripto untuk 12 aset dasar seperti BTC, ETH, dan SOL",
+    options: "Opsi untuk 12 aset dasar seperti BTC, ETH, dan SOL",
     demoTrading: "Trading demo dengan dana virtual di testnet.gate.com",
     margin: "Margin terisolasi dan margin silang",
     p2p: "P2P Express untuk USDT, USDC, BTC, dan DOGE",
@@ -86,11 +86,11 @@ export const gate: AlternativesText = {
     es: "Gate EU",
     it: "Gate EU",
     au: "Gate Australia",
-    jp: "Gate Japan, perusahaan terpisah",
+    jp: "Gate Japan adalah perusahaan terpisah; situsnya tidak menampilkan layanan trading",
     ae: "Gate Dubai",
   },
   regional:
-    "Gate melayani beberapa wilayah lewat platform terpisah: Gate EU (Gate Technology Ltd, Malta, mendapat izin dari MFSA berdasarkan MiCA dan berlaku di seluruh Wilayah Ekonomi Eropa lewat passporting), Gate US (Gate US, Inc., lisensi money transmitter dari tiap negara bagian; tidak di New York, Texas, Washington, Carolina Utara, Louisiana, Alaska, dan Kepulauan Virgin AS), Gate UK (spot, convert, dan OTC), Gate Australia (terdaftar di AUSTRAC), Gate Dubai (Gate Technology FZE, berlisensi VARA), dan Gate Japan. Situs regional menampilkan lebih sedikit produk daripada situs global, dan referral tidak terbawa antarsitus.",
+    "Gate melayani beberapa wilayah lewat platform terpisah: Gate EU (Gate Technology Ltd, Malta, mendapat izin dari MFSA berdasarkan MiCA dan berlaku di seluruh Wilayah Ekonomi Eropa lewat passporting), Gate US (Gate US, Inc., lisensi money transmitter dari tiap negara bagian; tidak di New York, Texas, Washington, Carolina Utara, Louisiana, Alaska, dan Kepulauan Virgin AS), Gate UK (spot, convert, dan OTC), Gate Australia (terdaftar di AUSTRAC), dan Gate Dubai (Gate Technology FZE, berlisensi VARA). Gate Japan adalah perusahaan terpisah; saat kami memeriksa, situsnya tidak menampilkan layanan trading. Situs regional menampilkan lebih sedikit produk daripada situs global, dan referral tidak terbawa antarsitus.",
   mica: "Gate Technology Ltd, Malta, mendapat izin dari MFSA",
   sourceLabels: [
     "Gate: Copy trading",

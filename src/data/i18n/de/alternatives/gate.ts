@@ -1,14 +1,14 @@
 import type { AlternativesText } from "../../../types";
 
 export const gate: AlternativesText = {
-  role: "Größte Altcoin-Auswahl",
-  pick: "Gate listet die meisten Assets (5.400+) und bietet bis zu 200x beim BTCUSDT-Perpetual",
+  role: "Breite Altcoin-Auswahl",
+  pick: "Gate listet nach eigener Zählung mehr als 5.500 Assets und bietet bis zu 200x beim BTCUSDT-Perpetual",
   pitch:
-    "Gate listet mehr als 5.400 digitale Assets – einer der größten Altcoin-Kataloge aller Börsen – und bietet bis zu 200x beim BTCUSDT-Perpetual zu 0,02 % Maker / 0,05 % Taker. Über unseren Link zeigt Gate eine Provisionsprämie von 10 % auf deine Handelsgebühren für ein Jahr an, und die Börse veröffentlicht seit 2020 einen Reservenachweis.",
+    "Gate listet nach eigener Zählung mehr als 5.500 digitale Assets und bietet bis zu 200x beim BTCUSDT-Perpetual zu 0,02 % Maker / 0,05 % Taker. Über unseren Link fließt ein Jahr lang ein Teil deiner Handelsgebühren an dich zurück (10 % bis zum 31. Dezember 2026, danach der Satz, der in deinem Konto steht), und Gate veröffentlicht seit 2020 einen Reservenachweis.",
   chooseIf: [
-    "du Altcoins handelst und Token und Futures willst, die du auf anderen großen Börsen nicht findest",
-    "du einen Teil deiner Gebühren zurückbekommen willst – die Registrierungsseite von Gate zeigt eine Provisionsprämie von 10 % für ein Jahr",
-    "du Wert auf eine lange Geschichte legst: gegründet 2013, Reservenachweis seit 2020 und 118 % beim letzten Stand",
+    "du Altcoins handelst und eine lange Liste von Token und dazu Altcoin-Futures an einem Ort willst",
+    "du einen Teil deiner Handelsgebühren zurückbekommen willst – mit unserem Link ein Jahr lang",
+    "du Wert auf eine lange Geschichte legst: gegründet 2013, Reservenachweis seit 2020 und 114 % beim letzten Stand",
   ],
   thinkTwiceIf: [
     "du in einem Land lebst, das die globale Website ausschließt – auf der Liste stehen unter anderem die USA, das Vereinigte Königreich, Kanada, Deutschland, Frankreich, Spanien und die Niederlande, und die regionalen Gate-Websites, die einige davon bedienen, bieten weniger Produkte",
@@ -16,7 +16,7 @@ export const gate: AlternativesText = {
     "du vor allem kleine Token mit Hebel handelst – sie bergen hohe Volatilitäts- und Liquiditätsrisiken",
   ],
   intro:
-    "Gate – bis 2025 als Gate.io bekannt – hat einen der breitesten Altcoin-Kataloge aller Börsen und ist seit 2013 am Markt. Wer eine Alternative zu Gate sucht, tut das meist, weil die globale Website für eine lange Liste von Ländern gesperrt ist, weil die regionalen Gate-Websites weniger Produkte bieten oder weil man lieber eine einfachere Plattform hätte als die mit dem größten Angebot. Diese Seite vergleicht die sechs nächstliegenden Alternativen mit Gate – mit Zahlen von den Websites der Börsen selbst.",
+    "Gate – bis 2025 als Gate.io bekannt – listet nach eigener Zählung mehr als 5.500 digitale Assets und ist seit 2013 am Markt. Wer eine Alternative zu Gate sucht, tut das meist, weil die globale Website für eine lange Liste von Ländern gesperrt ist, weil die regionalen Gate-Websites weniger Produkte bieten oder weil man lieber eine einfachere Plattform mit weniger Märkten hätte. Diese Seite vergleicht die sechs nächstliegenden Alternativen mit Gate – mit Zahlen von den Websites der Börsen selbst.",
   reasons: [
     {
       title: "Die globale Website schließt viele Länder aus",
@@ -24,7 +24,7 @@ export const gate: AlternativesText = {
     },
     {
       title: "Regionale Websites bieten weniger",
-      text: "Wer im EWR, in den USA, im Vereinigten Königreich, in Australien, Dubai oder Japan wohnt, wird über eigene Gate-Plattformen betreut. Bei unserer Prüfung zeigte Gate EU Spot, Convert, OTC, Staking und eine Krypto-Karte, Gate UK zeigte Spot, Convert und OTC.",
+      text: "Wer im EWR, in den USA, im Vereinigten Königreich, in Australien oder Dubai wohnt, wird über eigene Gate-Plattformen betreut. Bei unserer Prüfung zeigte Gate EU Spot, Convert, OTC, Staking und eine Krypto-Karte, Gate UK zeigte Spot, Convert und OTC.",
     },
     {
       title: "Empfehlungen gelten nicht seitenübergreifend",
@@ -36,7 +36,7 @@ export const gate: AlternativesText = {
     },
     {
       title: "Kleine Token sind riskant",
-      text: "Bei mehr als 5.400 Assets sind viele Märkte klein. Die kleineren Token bei Gate bergen hohe Volatilitäts- und Liquiditätsrisiken, vor allem beim Handel mit Hebel.",
+      text: "Bei mehr als 5.500 Assets sind viele Märkte klein. Die kleineren Token bei Gate bergen hohe Volatilitäts- und Liquiditätsrisiken, vor allem beim Handel mit Hebel.",
     },
     {
       title: "Kurze Fristen für neue Konten",
@@ -44,8 +44,8 @@ export const gate: AlternativesText = {
     },
   ],
   stayIf: [
-    "du Token handelst, die nur Gate listet",
-    "du noch in deinem ersten Jahr bist – die Gebührenrückvergütung von 10 % aus Super Commission läuft ein Jahr",
+    "du Token handelst, die es bei den Alternativen nicht gibt",
+    "du noch in deinem ersten Jahr bist – die Gebührenrückvergütung aus Super Commission läuft ein Jahr",
     "du Spot-Gebühren in GT bezahlst, was den Standardsatz von 0,10 % auf 0,09 % senkt",
   ],
   faqs: [
@@ -62,12 +62,12 @@ export const gate: AlternativesText = {
       a: "Ja, für die europäische Plattform. Die Gate Technology Ltd in Malta ist von der Malta Financial Services Authority als Anbieter von Kryptowerte-Dienstleistungen nach MiCA zugelassen und betreut Einwohner des EWR über gate.com/en-eu. Sie ist von der globalen Website getrennt, und Empfehlungsprovision gibt es dort nur auf den Spot-Handel.",
     },
   ],
-  reserves: "118 % über 496 Assets (Stand: 18. Oktober 2026)",
+  reserves: "114 % über 493 Assets (Stand: 22. Dezember 2026)",
   fund: "SAFU-Fonds von Gate mit 500 Mio. US-Dollar (Stand: 8. August 2025)",
   featureNotes: {
     copyTrading: "Copy Trading für Futures, dazu Bereiche für CFDs und Aktien",
     tradingBots: "Spot- und Futures-Grid, DCA, Margin-Grid, Rebalancing- und Arbitrage-Bots",
-    options: "Krypto-Optionen auf 12 Basiswerte wie BTC, ETH und SOL",
+    options: "Optionen auf 12 Basiswerte wie BTC, ETH und SOL",
     demoTrading: "Demo-Trading mit virtuellem Guthaben auf testnet.gate.com",
     margin: "Isolierte Margin und Cross-Margin",
     p2p: "P2P Express für USDT, USDC, BTC und DOGE",
@@ -86,11 +86,11 @@ export const gate: AlternativesText = {
     es: "Gate EU",
     it: "Gate EU",
     au: "Gate Australia",
-    jp: "Gate Japan, eigenständiges Unternehmen",
+    jp: "Gate Japan ist ein eigenständiges Unternehmen, dessen Website kein Handelsangebot zeigt",
     ae: "Gate Dubai",
   },
   regional:
-    "Gate bedient mehrere Regionen über eigene Plattformen: Gate EU (Gate Technology Ltd, Malta, von der MFSA nach MiCA zugelassen und per Passporting im gesamten EWR tätig), Gate US (Gate US, Inc., bundesstaatliche Money-Transmitter-Lizenzen; nicht in New York, Texas, Washington, North Carolina, Louisiana, Alaska und auf den Amerikanischen Jungferninseln), Gate UK (Spot, Convert und OTC), Gate Australia (bei AUSTRAC registriert), Gate Dubai (Gate Technology FZE, von VARA lizenziert) und Gate Japan. Die regionalen Websites zeigen weniger Produkte als die globale, und Empfehlungen werden nicht zwischen den Websites übertragen.",
+    "Gate bedient mehrere Regionen über eigene Plattformen: Gate EU (Gate Technology Ltd, Malta, von der MFSA nach MiCA zugelassen und per Passporting im gesamten EWR tätig), Gate US (Gate US, Inc., bundesstaatliche Money-Transmitter-Lizenzen; nicht in New York, Texas, Washington, North Carolina, Louisiana, Alaska und auf den Amerikanischen Jungferninseln), Gate UK (Spot, Convert und OTC), Gate Australia (bei AUSTRAC registriert) und Gate Dubai (Gate Technology FZE, von VARA lizenziert). Gate Japan ist ein eigenständiges Unternehmen, dessen Website bei unserer Prüfung kein Handelsangebot zeigte. Die regionalen Websites zeigen weniger Produkte als die globale, und Empfehlungen werden nicht zwischen den Websites übertragen.",
   mica: "Gate Technology Ltd, Malta, von der MFSA zugelassen",
   sourceLabels: [
     "Gate: Copy Trading",

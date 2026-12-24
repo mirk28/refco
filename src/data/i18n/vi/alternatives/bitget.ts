@@ -4,31 +4,31 @@ export const bitget: AlternativesText = {
   role: "Copy trading",
   pick: "Bitget lấy copy trading làm trọng tâm, với số vốn sao chép từ 50 USDT",
   pitch:
-    "Bitget tự nhận là nền tảng giao dịch sao chép (copy trading) tiền mã hóa lớn nhất: bạn chọn một nhà giao dịch dẫn đầu (lead trader), đặt số vốn từ 50 USDT và Bitget sao chép vị thế vào tài khoản của bạn. Sàn niêm yết hơn 600 cặp Spot và hơn 200 cặp Futures, đòn bẩy tối đa 150x với BTC và ETH, công bố tỷ lệ dự trữ 124% và duy trì quỹ bảo vệ người dùng (Protection Fund) trị giá 274 triệu USD.",
+    "Bitget tự nhận là nền tảng giao dịch sao chép (copy trading) tiền mã hóa lớn nhất: bạn chọn một nhà giao dịch dẫn đầu (lead trader), đặt số vốn từ 50 USDT và Bitget sao chép vị thế vào tài khoản của bạn. Sàn niêm yết hơn 600 cặp Spot và hơn 200 cặp Futures, đòn bẩy tối đa 150x với BTC và ETH, công bố tỷ lệ dự trữ 128% và duy trì quỹ bảo vệ người dùng (Protection Fund) trị giá 348 triệu USD.",
   chooseIf: [
     "Bạn muốn sao chép lệnh của nhà giao dịch giàu kinh nghiệm thay vì tự quản lý từng vị thế",
-    "Bạn coi trọng lớp bảo vệ được công bố công khai: bằng chứng dự trữ hằng tháng ở mức 124% và Protection Fund 274 triệu USD",
+    "Bạn coi trọng lớp bảo vệ được công bố công khai: bằng chứng dự trữ hằng tháng ở mức 128% và Protection Fund 348 triệu USD",
     "Bạn muốn tiếp cận cả cổ phiếu – Bitget có cổ phiếu token hóa, hợp đồng vĩnh cửu cổ phiếu và CFD",
   ],
   thinkTwiceIf: [
-    "Bạn sống tại Mỹ, Canada, Đức, Pháp, Áo, Nhật Bản, Singapore, Hồng Kông hoặc Các Tiểu vương quốc Ả Rập Thống nhất (UAE) – tất cả đều là quốc gia bị cấm trong Điều khoản sử dụng của Bitget",
+    "Bạn sống tại EU hoặc Khu vực Kinh tế châu Âu (EEA), Mỹ, Canada, Nhật Bản, Singapore, Hồng Kông hoặc Các Tiểu vương quốc Ả Rập Thống nhất (UAE) – tất cả đều nằm trong danh sách quốc gia và khu vực bị cấm của Bitget",
     "Bạn rất để ý đến phí Futures – taker trả 0,06% ở mức phí tiêu chuẩn",
-    "Bạn muốn một nền tảng có giấy phép EU – hồ sơ MiCAR của Bitget tại Áo vẫn đang chờ xét duyệt tính đến thông báo ngày 2 tháng 7 năm 2026 của sàn",
+    "Bạn muốn một nền tảng có giấy phép EU và dùng được ngay – Bitget EU GmbH được cấp phép vào tháng 12 năm 2026, nhưng chưa mở dịch vụ",
   ],
   intro:
-    "Bitget nổi tiếng nhờ giao dịch sao chép (copy trading) và nay đã vào nhóm năm sàn lớn nhất trên bảng xếp hạng phái sinh của CoinMarketCap. Người dùng tìm sàn thay thế Bitget chủ yếu vì nơi họ sinh sống – Điều khoản sử dụng của Bitget loại trừ nhiều quốc gia, trong đó có Mỹ, Canada, Đức, Pháp, Áo, Nhật Bản và Singapore – hoặc vì phí taker Futures 0,06% của sàn không phải mức thấp nhất trên thị trường. Trang này so sánh sáu sàn thay thế gần nhất với Bitget, dựa trên số liệu từ trang web của chính các sàn.",
+    "Bitget nổi tiếng nhờ giao dịch sao chép (copy trading) và nay đã vào nhóm năm sàn lớn nhất trên bảng xếp hạng phái sinh của CoinMarketCap. Người dùng tìm sàn thay thế Bitget chủ yếu vì nơi họ sinh sống (danh sách quốc gia và khu vực bị cấm của Bitget bao gồm toàn bộ EU và Khu vực Kinh tế châu Âu (EEA), Mỹ, Canada, Nhật Bản, Singapore và nhiều nơi khác), vì vụ hack tháng 9 năm 2026 hoặc vì phí taker Futures 0,06% của sàn không phải mức thấp nhất trên thị trường. Trang này so sánh sáu sàn thay thế gần nhất với Bitget, dựa trên số liệu từ trang web của chính các sàn.",
   reasons: [
     {
       title: "Bitget đóng cửa tại nhiều quốc gia",
-      text: "Điều khoản sử dụng (cập nhật ngày 4 tháng 11 năm 2026) liệt kê nhiều quốc gia bị cấm, trong đó có Mỹ, Canada, Đức, Pháp, Áo, Nhật Bản, Singapore, Hồng Kông, Malaysia, Thái Lan, Nga và Các Tiểu vương quốc Ả Rập Thống nhất (UAE). Trang xác minh của Bitget còn nêu thêm Ấn Độ, Ý và Tây Ban Nha là quốc gia không được hỗ trợ.",
+      text: "Danh sách quốc gia và khu vực bị cấm (cập nhật ngày 18 tháng 12 năm 2026) bao gồm tất cả các nước thuộc EU và Khu vực Kinh tế châu Âu (EEA) cùng nhiều nơi khác, trong đó có Mỹ, Canada, Nhật Bản, Singapore, Hồng Kông, Malaysia, Thái Lan, Nga và Các Tiểu vương quốc Ả Rập Thống nhất (UAE). Trang xác minh của Bitget còn nêu thêm Ấn Độ là quốc gia không được hỗ trợ.",
     },
     {
-      title: "Bitget rút khỏi Canada và Pháp",
-      text: "Theo các phụ lục của Điều khoản sử dụng, Bitget ngừng cung cấp dịch vụ cho người dùng tại Canada – với thời hạn rút tiền từ ngày 18 tháng 9 đến ngày 17 tháng 11 năm 2026 – và cho người cư trú tại Pháp.",
+      title: "Bitget bị hack vào tháng 9 năm 2026",
+      text: "Ngày 24 tháng 9 năm 2026, kẻ tấn công đánh cắp khoảng 388 triệu USD từ ví nóng và ví ấm của Bitget. Chức năng rút tiền bị chặn rồi mở lại theo từng giai đoạn từ ngày 28 tháng 9 đến ngày 2 tháng 10. Theo Bitget, Protection Fund bù đắp khoản thiệt hại và số dư tài khoản không thay đổi.",
     },
     {
-      title: "Chưa có giấy phép EU",
-      text: "Bitget EU đã nộp đơn lên Cơ quan Giám sát Thị trường Tài chính Áo để xin cấp phép theo MiCAR. Theo thông báo ngày 2 tháng 7 năm 2026 của Bitget, công ty dự định cung cấp dịch vụ tại EU khi được cấp phép.",
+      title: "Đã có giấy phép EU nhưng chưa mở dịch vụ",
+      text: "Ngày 21 tháng 12 năm 2026, Bitget thông báo Bitget EU GmbH đã được Cơ quan Giám sát Thị trường Tài chính Áo cấp phép theo MiCAR. Công ty chưa mở dịch vụ, và toàn bộ EU cùng EEA vẫn nằm trong danh sách quốc gia và khu vực bị cấm của Bitget.",
     },
     {
       title: "Phí taker Futures là 0,06%",
@@ -46,24 +46,24 @@ export const bitget: AlternativesText = {
   stayIf: [
     "Bạn dùng Bitget chính vì copy trading – tại đây, copy trading áp dụng cho Futures, Spot, bot và CFD",
     "Bạn nắm giữ BGB và giao dịch Spot: trả phí bằng BGB được giảm 20%",
-    "Bạn coi trọng Protection Fund 274 triệu USD và tỷ lệ dự trữ 124% tại snapshot gần nhất",
+    "Bạn coi trọng Protection Fund 348 triệu USD và tỷ lệ dự trữ 128% tại snapshot gần nhất",
   ],
   faqs: [
     {
       q: "Bitget có dùng được ở Đức, Pháp hoặc Mỹ không?",
-      a: "Không. Cả ba đều là quốc gia bị cấm trong Điều khoản sử dụng của Bitget (cập nhật ngày 4 tháng 11 năm 2026), cũng như Áo, Canada, Nhật Bản, Singapore, Hồng Kông và UAE. Trang xác minh của Bitget còn nêu Ấn Độ, Ý và Tây Ban Nha là quốc gia không được hỗ trợ.",
+      a: "Không. Cả ba đều nằm trong danh sách quốc gia và khu vực bị cấm của Bitget (cập nhật ngày 18 tháng 12 năm 2026), cũng như mọi nước khác thuộc EU và Khu vực Kinh tế châu Âu (EEA), Canada, Nhật Bản, Singapore, Hồng Kông và UAE. Trang xác minh của Bitget còn nêu Ấn Độ là quốc gia không được hỗ trợ.",
     },
     {
-      q: "Bitget có ngừng hoạt động tại Canada không?",
-      a: "Có. Phụ lục Điều khoản sử dụng của Bitget dành cho người dùng tại Canada nêu rõ Bitget sẽ ngừng cung cấp dịch vụ cho họ, với thời hạn rút tiền từ ngày 18 tháng 9 đến ngày 17 tháng 11 năm 2026.",
+      q: "Bitget còn hoạt động tại Canada không?",
+      a: "Không còn. Theo phụ lục Điều khoản sử dụng của Bitget, người dùng tại Canada phải rút tài sản trong khoảng từ ngày 18 tháng 9 đến ngày 17 tháng 11 năm 2026. Tài khoản vẫn còn tài sản bị thu phí lưu ký 50 USDT mỗi quý.",
     },
     {
       q: "Bitget có giấy phép MiCA không?",
-      a: "Chưa có. Bitget EU đã nộp đơn lên Cơ quan Giám sát Thị trường Tài chính Áo để xin cấp phép làm nhà cung cấp dịch vụ tài sản mã hóa theo MiCAR. Theo thông báo ngày 2 tháng 7 năm 2026 của Bitget, công ty dự định cung cấp dịch vụ tại Liên minh châu Âu ngay khi được cấp phép.",
+      a: "Có, nhưng bạn chưa thể sử dụng. Ngày 21 tháng 12 năm 2026, Bitget thông báo Bitget EU GmbH đã được Cơ quan Giám sát Thị trường Tài chính Áo cấp phép theo MiCAR. Bitget cho biết dịch vụ chưa hoạt động, hiện mới chỉ có danh sách chờ. Trang toàn cầu bitget.com không nhận người cư trú tại EU và Khu vực Kinh tế châu Âu (EEA).",
     },
   ],
-  reserves: "Tổng cộng 124% – BTC 127%, USDT 114%, ETH 103% (snapshot ngày 12 tháng 11 năm 2026)",
-  fund: "Quỹ Protection Fund trị giá 274 triệu USD",
+  reserves: "Tổng cộng 128% – BTC 118%, USDT 107%, ETH 138% (snapshot ngày 14 tháng 12 năm 2026)",
+  fund: "Quỹ Protection Fund trị giá 348 triệu USD",
   featureNotes: {
     copyTrading: "Copy trading cho Futures, Spot, bot và CFD, từ 50 USDT",
     tradingBots: "Bot grid, martingale, đầu tư tự động và arbitrage funding rate",
@@ -79,15 +79,14 @@ export const bitget: AlternativesText = {
   },
   countryNotes: {
     uk: "phiên bản Vương quốc Anh tại bitget.com/en-GB",
-    ca: "đang ngừng cung cấp dịch vụ",
+    ca: "đã ngừng cung cấp dịch vụ, thời hạn rút tiền kết thúc ngày 17 tháng 11 năm 2026",
     fr: "đã ngừng cung cấp dịch vụ",
-    es: "không được hỗ trợ theo trang xác minh của Bitget",
-    it: "không được hỗ trợ theo trang xác minh của Bitget",
     in: "không được hỗ trợ theo trang xác minh của Bitget",
+    ae: "đã có giấy phép tại Dubai, chưa mở dịch vụ",
   },
   regional:
-    "Bitget vận hành phiên bản website dành cho Vương quốc Anh (bitget.com/en-GB), có nội dung quảng bá do Archax – công ty được FCA cấp phép – phê duyệt. Tại EU, Bitget EU đã nộp đơn xin cấp phép MiCAR lên FMA của Áo và, theo thông báo ngày 2 tháng 7 năm 2026 của Bitget, chỉ cung cấp dịch vụ sau khi được cấp phép.",
-  mica: "",
+    "Bitget vận hành phiên bản website dành cho Vương quốc Anh (bitget.com/en-GB), có nội dung quảng bá do Archax – công ty được FCA cấp phép – phê duyệt. Tại EU, Bitget EU GmbH được FMA của Áo cấp phép theo MiCAR vào tháng 12 năm 2026; công ty chưa mở dịch vụ và đến nay mới chỉ có danh sách chờ.",
+  mica: "Bitget EU GmbH, Áo, được FMA cấp phép – chưa mở dịch vụ (tháng 12 năm 2026)",
   sourceLabels: [
     "Bitget: Copy trading",
     "Bitget: Bot giao dịch",
@@ -102,6 +101,7 @@ export const bitget: AlternativesText = {
     "Bitget Wallet Card",
     "Bitget: Phụ lục Điều khoản sử dụng cho người dùng tại Canada",
     "Bitget: Phụ lục Điều khoản sử dụng cho người dùng tại Pháp",
-    "Bitget: Thông báo về hồ sơ MiCAR của Bitget EU",
+    "Bitget: Giấy phép MiCAR của Bitget EU GmbH",
+    "Bitget: Giấy phép VARA tại Dubai",
   ],
 };

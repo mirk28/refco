@@ -47,6 +47,7 @@ import {
   spotPair,
   spotRivals,
   withFeature,
+  hasUsableMica,
   withMica,
 } from "@/lib/compare";
 import { formatBn as formatBnIn, prettyDate as prettyDateIn } from "@/lib/seo";
@@ -223,7 +224,7 @@ function advantages(a: Exchange, x: Exchange): string[] {
   if (notFound.length)
     out.push(`${glue("មាន", joinList(notFound.map((f) => f.noun)))} – យើងរកមិនឃើញផលិតផលបែបនេះ លើគេហទំព័រផ្ទាល់របស់ ${x.name} ទេ`);
 
-  if (altInfo(a).mica && !altInfo(x).mica)
+  if (hasUsableMica(a) && !hasUsableMica(x))
     out.push(`វេទិកាសម្រាប់តំបន់សេដ្ឋកិច្ចអឺរ៉ុប (EEA) ដែលមានអាជ្ញាប័ណ្ណស្របតាម MiCA (${bare(altInfo(a).mica)})`);
 
   const ca = altInfo(a).countries;

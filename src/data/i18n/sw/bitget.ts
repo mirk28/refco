@@ -20,7 +20,7 @@ export const bitget: ExchangeText = {
     ],
   },
   signup: {
-    methods: ["anwani ya barua pepe", "namba ya simu ya mkononi", "Google", "Telegram", "pochi ya crypto"],
+    methods: ["anwani ya barua pepe", "namba ya simu ya mkononi", "Google", "Apple", "Telegram", "pochi ya crypto"],
     steps: [
       {
         title: "Fungua ukurasa wa usajili wa Bitget",
@@ -28,7 +28,7 @@ export const bitget: ExchangeText = {
       },
       {
         title: "Weka barua pepe au namba yako ya simu ya mkononi",
-        text: "Mwongozo wa usajili wa Bitget unataja pia kujisajili kwa Google, Telegram au pochi.",
+        text: "Kwenye ukurasa wa usajili unaweza pia kutumia Google, Apple, Telegram au pochi.",
       },
       {
         title: "Kagua msimbo wa rufaa na ukubali masharti",
@@ -74,11 +74,13 @@ export const bitget: ExchangeText = {
     "Bitget: Kutumia BGB kulipa ada za biashara",
     "Bitget: Uthibitishaji wa utambulisho (KYC)",
     "Bitget: Vikomo vya kutoa pesa",
-    "Bitget: Masharti ya Matumizi (nchi zilizopigwa marufuku)",
+    "Bitget: Masharti ya Matumizi",
+    "Bitget: Nchi na maeneo yaliyopigwa marufuku",
     "Bitget: Kuhusu sisi",
     "Bitget: Leseni za usimamizi",
     "Bitget: Uthibitisho wa akiba (proof of reserves)",
     "Bitget: Mfuko wa Ulinzi (Protection Fund)",
+    "Bitget: Tukio la usalama la 24 Septemba 2026",
     "Bitget: Copy trading kwa wafuasi",
   ],
   feeDiscount: "",
@@ -94,7 +96,7 @@ export const bitget: ExchangeText = {
     "Kiasi cha 6,200 USDT ni kiwango cha juu kabisa: 200 USDT zinatolewa kama vocha ya position boost ya futures, na kinachobaki kinatoka kwenye changamoto ya kuweka pesa na kufanya biashara ambapo unalipwa ngazi ya juu zaidi tu uliyofikia; kwa hiyo zawadi ya juu kabisa inahitaji amana halisi ya 100,000 USDT na biashara ya futures ya USDT milioni 80. Masharti lazima yatimizwe ndani ya siku saba; kwenye futures oda za taker pekee ndizo zinahesabiwa, na biashara za copy, API na roboti haziingii. Zawadi hazijiingizi zenyewe – unazidai mwenyewe – na bonasi za biashara haziwezi kutolewa kama pesa taslimu. Zawadi za rufaa zinategemea mwalikaji kuwa amejiunga na promosheni ya Bitget, na hazilipwi kwa akaunti za ushirika wala kupitia akaunti hizo.",
   headquarters: "Bitget haiyataji (mwendeshaji anayetajwa kwenye Masharti: BTG Technology Holdings Limited)",
   regulation:
-    "Usajili au leseni nchini Australia (AUSTRAC), El Salvador (BSP, DASP), Argentina (VASP), Afrika Kusini, Mexico, Mauritius na Georgia",
+    "Usajili au leseni nchini Australia (AUSTRAC), El Salvador (BSP, DASP), Argentina (VASP), Afrika Kusini, Mexico, Mauritius na Georgia; idhini iliyotolewa lakini huduma bado hazijafunguliwa: EU (MiCAR, FMA ya Austria) na Dubai (VARA)",
   users: "Watumiaji milioni 150 waliosajiliwa (kwa mujibu wa Bitget)",
   assets: "Jozi 600+ za biashara ya spot, jozi 200+ za futures",
   maxLeverage: "Hadi 150x (futures za BTC na ETH)",
@@ -109,28 +111,29 @@ export const bitget: ExchangeText = {
     "Earn",
     "Bitget Wallet",
   ],
-  tagline: "Kitovu cha copy trading ya crypto",
+  tagline: "Copy trading ya crypto kuanzia 50 USDT",
   quickAnswer:
     "Msimbo wa rufaa wa Bitget ni JZVEV1M3. Uweke kwenye sehemu ya “Referral code” unapojisajili – kitufe kilicho kwenye ukurasa huu kinaujaza na kuufunga. Lazima uuweke wakati wa usajili: Kituo cha Msaada cha Bitget kinasema misimbo haiwezi kuongezwa wala kubadilishwa baadaye, isipokuwa kupitia tiketi ya msaada. Watumiaji wapya wanaweza kudai kifurushi cha ukaribisho cha hadi 6,200 USDT, kinachoanza na vocha ya futures ya 200 USDT kwa check-in ya siku tatu.",
   about: [
     "Bitget ilianzishwa mwaka 2018 na inaripoti watumiaji milioni 150 waliosajiliwa pamoja na kiasi cha biashara cha kila siku kinachozidi USDT bilioni 20. Ilijipatia umaarufu kupitia copy trading na inajiita jukwaa kubwa zaidi la copy trading ya crypto: wafuasi huchagua mfanyabiashara kiongozi (lead trader), huweka kiasi kuanzia 50 USDT, na Bitget hunakili nafasi za mfanyabiashara huyo kiotomatiki, huku mfanyabiashara kiongozi akipata sehemu ya faida ya mfuasi.",
     "Jukwaa hili linaorodhesha zaidi ya jozi 600 za biashara ya spot na zaidi ya jozi 200 za futures, likiwa na leverage ya hadi 150x kwenye BTC na ETH na hadi 10x kwenye margin. Watumiaji wa kiwango cha kawaida hulipa 0.1% kwenye spot – 0.08% kwa BGB – na 0.02% maker / 0.06% taker kwenye futures za USDT-M, Coin-M na USDC-M. Roboti za biashara, bidhaa za Earn, hisa za tokeni, CFDs na Bitget Wallet – pochi ambayo unadhibiti funguo zake mwenyewe (self-custody) – zinakamilisha huduma zake.",
-    "Kila mwezi Bitget inachapisha uthibitisho wa akiba (proof of reserves) unaotumia Merkle tree; snapshot ya 12 Novemba 2026 ilionyesha uwiano wa jumla wa akiba wa 124%, pamoja na 127% kwa BTC, 114% kwa USDT na 103% kwa ETH. Mfuko wake wa Ulinzi (Protection Fund) una thamani ya dola milioni 274 na unakusudiwa kufidia hasara zinazotokana na matukio yanayoathiri jukwaa zima ambayo si kosa la mtumiaji. Bitget inaorodhesha usajili au leseni nchini Australia, El Salvador, Argentina, Afrika Kusini, Mexico, Mauritius na Georgia, na Masharti yake ya Matumizi yanataja orodha ndefu ya nchi zisizoruhusiwa, zikiwemo Marekani, Kanada, Ujerumani, Ufaransa na Austria.",
+    "Kila mwezi Bitget inachapisha uthibitisho wa akiba (proof of reserves) unaotumia Merkle tree; snapshot ya 14 Desemba 2026 ilionyesha uwiano wa jumla wa akiba wa 128%, pamoja na 118% kwa BTC, 107% kwa USDT na 138% kwa ETH. Mnamo 24 Septemba 2026 wadukuzi waliiba takriban dola milioni 388 kutoka kwenye pochi zake za hot na warm; Bitget inasema Mfuko wake wa Ulinzi (Protection Fund) ulifidia hasara hiyo, na utoaji wote wa pesa ulikuwa umefunguliwa tena kufikia 2 Oktoba. Mfuko huo sasa una thamani ya dola milioni 348. Bitget inaorodhesha usajili au leseni nchini Australia, El Salvador, Argentina, Afrika Kusini, Mexico, Mauritius na Georgia. Orodha yake ya nchi na maeneo yaliyopigwa marufuku inahusu Umoja wa Ulaya (EU) na Eneo la Kiuchumi la Ulaya (EEA) kwa ukamilifu, pamoja na Marekani, Kanada na Japani; Bitget EU GmbH ilipata idhini chini ya MiCAR mnamo Desemba 2026, lakini huduma zake bado hazijaanza.",
   ],
   highlights: [
-    { title: "Kinara wa copy trading", text: "Fuata wafanyabiashara viongozi kuanzia 50 USDT, na nafasi zao zinanakiliwa kiotomatiki." },
-    { title: "Mfuko wa Ulinzi wa dola milioni 274", text: "Mfuko maalum wa kufidia hasara zinazotokana na matukio yanayoathiri jukwaa zima." },
-    { title: "Akiba ya 124%", text: "Uthibitisho wa akiba wa kila mwezi kwa Merkle tree, snapshot ya hivi karibuni 12 Novemba 2026." },
+    { title: "Imejengwa juu ya copy trading", text: "Fuata wafanyabiashara viongozi kuanzia 50 USDT, na nafasi zao zinanakiliwa kiotomatiki." },
+    { title: "Mfuko wa Ulinzi wa dola milioni 348", text: "Kwa hasara zinazotokana na matukio yanayoathiri jukwaa zima – ulitumika baada ya udukuzi wa Septemba 2026." },
+    { title: "Akiba ya 128%", text: "Uthibitisho wa akiba wa kila mwezi kwa Merkle tree, snapshot ya hivi karibuni 14 Desemba 2026." },
   ],
   pros: [
     "Copy trading ya futures na spot kuanzia 50 USDT",
-    "Uthibitisho wa akiba wa kila mwezi wa 124% na Mfuko wa Ulinzi wa dola milioni 274",
+    "Uthibitisho wa akiba wa kila mwezi wa 128% na Mfuko wa Ulinzi wa dola milioni 348",
     "Ada za kawaida za futures za 0.02% maker / 0.06% taker na punguzo la 20% kwenye ada za spot kwa BGB",
     "Kiungo cha rufaa kinajaza msimbo na kuufunga, kwa hiyo hauwezi kuandikwa vibaya",
   ],
   cons: [
     "Msimbo wa rufaa hauwezi kuongezwa baada ya usajili, isipokuwa kupitia tiketi ya msaada",
-    "Haipatikani nchini Marekani, Kanada, Ujerumani, Ufaransa, Austria, Japani na Singapore",
+    "Haipatikani katika Umoja wa Ulaya (EU) na EEA, Marekani, Kanada, Japani, Singapore, Hong Kong na Falme za Kiarabu",
+    "Wadukuzi waliiba takriban dola milioni 388 kutoka kwenye pochi za Bitget mnamo Septemba 2026, na utoaji wa pesa ulizuiwa kwa siku kadhaa",
     "Zawadi ya juu kabisa ya ukaribisho inahitaji amana kubwa sana na kiasi kikubwa sana cha biashara",
     "Copy trading inaweza kukupa hisia ya uongo ya usalama – matokeo ya zamani hayahakikishi faida za baadaye",
   ],
@@ -142,9 +145,9 @@ export const bitget: ExchangeText = {
   signupTip:
     "Thibitisha utambulisho wako mara tu baada ya kujisajili – bila uthibitishaji huo Bitget haikuruhusu kuweka pesa, kufanya biashara wala kutoa pesa – kisha kamilisha check-in kwa siku tatu ili upate vocha ya position boost ya futures ya 200 USDT.",
   safety:
-    "Bitget inachapisha kila mwezi uthibitisho wa akiba unaotumia Merkle tree – 124% kwa jumla kwenye snapshot ya 12 Novemba 2026 – na inatunza Mfuko wa Ulinzi wenye thamani ya dola milioni 274; Bitget yenyewe ndiyo hutathmini madai dhidi ya mfuko huo. Weka uthibitishaji wa hatua mbili unapojisajili. Matokeo ya copy trading ni utendaji wa zamani na hayahakikishi faida za baadaye.",
+    "Bitget inachapisha kila mwezi uthibitisho wa akiba unaotumia Merkle tree – 128% kwa jumla kwenye snapshot ya 14 Desemba 2026 – na inatunza Mfuko wa Ulinzi wenye thamani ya dola milioni 348; Bitget yenyewe ndiyo hutathmini madai dhidi ya mfuko huo. Mnamo 24 Septemba 2026 wadukuzi waliiba takriban dola milioni 388 kutoka kwenye pochi za hot na warm. Kwa mujibu wa Bitget, funguo za siri (private keys) na pochi za cold hazikuathirika, mfuko unafidia hasara hiyo, na utoaji wa pesa ulifunguliwa tena kwa awamu kuanzia 28 Septemba hadi 2 Oktoba. Weka uthibitishaji wa hatua mbili unapojisajili. Matokeo ya copy trading ni utendaji wa zamani na hayahakikishi faida za baadaye.",
   restricted:
-    "Masharti ya Matumizi ya Bitget (yaliyosasishwa mara ya mwisho 4 Novemba 2026) yanaorodhesha kama nchi zilizopigwa marufuku, miongoni mwa nyingine: Austria, Belarus, Kanada, Cuba, Ufaransa, Ujerumani, Hong Kong, Iran, Japani, Kazakhstan, Malaysia, Korea Kaskazini, Urusi, Singapore, Sudan, Thailand, Falme za Kiarabu na Marekani pamoja na maeneo yake. Ukurasa wa uthibitishaji wa Bitget unataja pia India, Italia na Uhispania. Ni marufuku kutumia VPN ili kukwepa kizuizi hiki.",
+    "Orodha ya Bitget ya nchi na maeneo yaliyopigwa marufuku (iliyosasishwa mara ya mwisho 18 Desemba 2026) inataja kila nchi ya Umoja wa Ulaya (EU) na ya Eneo la Kiuchumi la Ulaya (EEA) na, miongoni mwa nyingine: Belarus, Kanada, Cuba, Hong Kong, Iran, Japani, Kazakhstan, Malaysia, Korea Kaskazini, Urusi, Singapore, Sudan, Thailand, Falme za Kiarabu na Marekani pamoja na maeneo yake. Ukurasa wa uthibitishaji wa Bitget unataja pia India. Ni marufuku kutumia VPN ili kukwepa kizuizi hiki.",
   faqs: [
     {
       topic: "referral",
@@ -179,7 +182,7 @@ export const bitget: ExchangeText = {
     {
       topic: "signup",
       q: "Je, naweza kujisajili Bitget kwa Google au Telegram?",
-      a: "Ndiyo. Mwongozo wa usajili wa Bitget unasema unaweza pia kujisajili moja kwa moja kwa Google, Telegram au pochi, mbali na anwani ya barua pepe au namba ya simu ya mkononi.",
+      a: "Ndiyo. Ukurasa wa usajili unatoa Google, Apple, Telegram na pochi, mbali na anwani ya barua pepe au namba ya simu ya mkononi.",
     },
     {
       topic: "signup",
@@ -224,17 +227,22 @@ export const bitget: ExchangeText = {
     {
       topic: "safety",
       q: "Mfuko wa Ulinzi (Protection Fund) wa Bitget ni nini?",
-      a: "Ni mfuko ambao Bitget inautunza ili kufidia hasara za watumiaji zinazotokana na matukio yanayoathiri jukwaa zima na ambayo hayasababishwi na matendo ya mtumiaji mwenyewe. Bitget inakadiria thamani ya mfuko huo kuwa dola milioni 274, zikiwa zimehifadhiwa kama 4,204.71 BTC, na inatathmini madai yenyewe.",
+      a: "Ni mfuko ambao Bitget inautunza ili kufidia hasara za watumiaji zinazotokana na matukio yanayoathiri jukwaa zima na ambayo hayasababishwi na matendo ya mtumiaji mwenyewe. Bitget inakadiria thamani ya mfuko huo kuwa dola milioni 348, zikiwa zimehifadhiwa kama 4,204.71 BTC na USDGO milioni 150, na inatathmini madai yenyewe. Kwa mujibu wa Bitget, mfuko huo unafidia hasara ya takriban dola milioni 388 kutokana na udukuzi wa 24 Septemba 2026, na umeongezewa fedha tangu wakati huo.",
     },
     {
       topic: "safety",
       q: "Je, Bitget inapatikana Marekani au Ujerumani?",
-      a: "Hapana. Marekani, Ujerumani, Ufaransa, Austria, Kanada, Japani na Singapore zote zimo kwenye orodha ya nchi zilizopigwa marufuku katika Masharti ya Matumizi ya Bitget.",
+      a: "Hapana. Marekani na Ujerumani zote mbili zimo kwenye orodha ya Bitget ya nchi na maeneo yaliyopigwa marufuku, sawa na kila nchi nyingine ya EU na EEA. Bitget EU GmbH ilipata idhini chini ya MiCAR mnamo Desemba 2026, lakini huduma zake bado hazijaanza.",
     },
     {
       topic: "safety",
       q: "Je, Bitget inachapisha uthibitisho wa akiba (proof of reserves)?",
-      a: "Ndiyo, kila mwezi, kwa njia ya uthibitisho wa Merkle tree. Snapshot ya 12 Novemba 2026 ilionyesha uwiano wa jumla wa akiba wa 124%: 127% kwa BTC, 114% kwa USDT na 103% kwa ETH.",
+      a: "Ndiyo, kila mwezi, kwa njia ya uthibitisho wa Merkle tree. Snapshot ya 14 Desemba 2026 ilionyesha uwiano wa jumla wa akiba wa 128%: 118% kwa BTC, 107% kwa USDT na 138% kwa ETH.",
+    },
+    {
+      topic: "safety",
+      q: "Je, Bitget iliwahi kudukuliwa?",
+      a: "Ndiyo. Mnamo 24 Septemba 2026 wadukuzi walitumia udhaifu kwenye bidhaa ya usalama ya kampuni nyingine kuhamisha takriban dola milioni 388 kutoka kwenye pochi za hot na warm za Bitget. Bitget ilizuia utoaji wa pesa siku hiyohiyo na kuufungua tena kwa awamu: BTC 28 Septemba, ETH 29 Septemba, USDT 30 Septemba na sarafu nyingine zote 2 Oktoba. Kwa mujibu wa Bitget, pochi za cold na funguo za siri (private keys) hazikuathirika na salio za akaunti hazikubadilika. Mandiant na SlowMist zimechapisha ripoti za uchunguzi.",
     },
   ],
 };

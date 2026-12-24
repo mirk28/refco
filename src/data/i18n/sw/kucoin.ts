@@ -16,7 +16,7 @@ export const kucoin: ExchangeText = {
     guide: [
       "Mpango wa rufaa wa KuCoin unamlipa mwalikaji kamisheni kutoka kwenye ada za biashara za watu aliowaalika, na unamruhusu kumrudishia mtumiaji aliyealikwa sehemu ya kamisheni hiyo kama cashback. KuCoin haiweki asilimia isiyobadilika ya cashback – ni kiwango chochote ambacho mwalikaji amekiweka, lakini kisichozidi kiwango chake mwenyewe cha kamisheni.",
       "Rufaa inahusu biashara ya spot (ambayo kwa KuCoin inajumuisha spot, margin na roboti za biashara), ETF na biashara ya futures. Biashara zinazofanywa kupitia API hazistahiki. Uhusiano huu unadumu kwa siku 365 baada ya kujisajili kwako na unakoma mapema zaidi ukifikia VIP 3. Kamisheni hulipwa kila siku kwa sarafu ileile ambayo ada ililipwa kwayo.",
-      "KuCoin inaeleza kwamba mpango wa rufaa haupatikani kwa wakazi wa Ubelgiji, Ufaransa, Uholanzi na nchi au maeneo mengine ambako huduma zake zimezuiwa.",
+      "KuCoin inaeleza kwamba mpango wa rufaa haupatikani kwa wakazi wa Ubelgiji, Ufaransa, Uholanzi na nchi au maeneo mengine ambako huduma zake zimezuiwa. Tangu 18 Desemba 2026, sheria ya Umoja wa Ulaya (EU) pia inapiga marufuku muamala wowote na KuCoin Global.",
     ],
   },
   signup: {
@@ -32,7 +32,7 @@ export const kucoin: ExchangeText = {
       },
       {
         title: "Kubali Masharti ya Matumizi",
-        text: "Weka tiki kwenye kisanduku cha Masharti ya Matumizi na Sera ya Faragha, kisha chagua “Create Account and Claim Reward”.",
+        text: "Weka tiki kwenye kisanduku cha Masharti ya Matumizi na Sera ya Faragha, kisha chagua “Unlock Your Bonus Now”.",
       },
       {
         title: "Weka msimbo wa uthibitishaji",
@@ -71,7 +71,11 @@ export const kucoin: ExchangeText = {
     "KuCoin: Masharti ya Matumizi (maeneo yaliyozuiwa, umri wa chini)",
     "KuCoin: Kuhusu sisi",
     "KuCoin: Uthibitisho wa akiba (proof of reserves)",
+    "EUR-Lex: Kanuni ya Baraza (EU) 2026/2846 (marufuku ya miamala)",
+    "KuCoin: Taarifa kuhusu marufuku ya miamala ya EU",
     "KuCoin EU: Leseni ya MiCAR ya KuCoin EU Exchange GmbH",
+    "KuCoin EU: Taarifa kuhusu huduma zilizositishwa",
+    "FMA: Agizo la kupiga marufuku shughuli za KuCoin EU Exchange GmbH",
     "KuCoin: Taarifa kuhusu makubaliano na Wizara ya Sheria ya Marekani",
     "KuCoin: Barua ya CEO kuhusu tukio la usalama la mwaka 2020",
   ],
@@ -87,34 +91,35 @@ export const kucoin: ExchangeText = {
   benefitNote:
     "Kiasi cha 10,650 USDT ni tangazo la KuCoin yenyewe na ni kiwango cha juu kabisa: Rewards Hub inakilipa kwa njia ya vifurushi vya kuponi, fedha za majaribio, vocha za ada na zawadi ndogo za pesa taslimu kwa kujisajili, kuthibitisha utambulisho wako, kuweka amana ya kwanza, kufanya biashara ya kwanza na kukamilisha kazi za muda maalum. Kazi za muda maalum lazima zikamilishwe ndani ya siku 7 baada ya usajili, na zawadi ni halali kwa siku 30. Jozi za stablecoin na biashara zisizo na ada hazihesabiwi, na market makers pamoja na watumiaji wa kitaasisi hawaruhusiwi kushiriki. Ukurasa wa maswali ya mara kwa mara wa Rewards Hub bado unataja kiwango cha juu cha zamani cha 3,200 USDT.",
   headquarters: "KuCoin haiyataji (Masharti ya Matumizi yanafuata sheria ya Visiwa vya Turks na Caicos)",
-  regulation: "Leseni ya MiCAR kupitia KuCoin EU Exchange GmbH, Vienna (EEA isipokuwa Malta); usajili wa AUSTRAC nchini Australia",
+  regulation: "Usajili wa AUSTRAC nchini Australia; KuCoin EU Exchange GmbH iliyoko Vienna ina leseni ya MiCAR, lakini FMA imepiga marufuku shughuli zake",
   users: "Watumiaji milioni 45+ (kwa mujibu wa KuCoin)",
-  assets: "Tokeni 1,000+ zilizoorodheshwa, jozi 1,300+ za biashara",
-  maxLeverage: "Hadi 125x (ngazi ya nafasi ndogo zaidi)",
+  assets: "Tokeni 1,000+ zilizoorodheshwa, jozi 1,300+ za biashara (kwa mujibu wa KuCoin)",
+  maxLeverage: "Hadi 125x (mkataba wa perpetual wa BTCUSDT, ngazi ya nafasi ndogo zaidi)",
   feeNote:
     "KuCoin hupanga tokeni katika madaraja: ada ya spot iliyo hapo juu ni ya tokeni za daraja A (Class A), wakati tokeni za daraja B na daraja C zinagharimu zaidi. Daraja hutegemea sarafu ya msingi (base currency) ya jozi husika.",
   products: ["Futures zenye margin ya USDT na ya sarafu", "Spot", "Margin", "Roboti za biashara", "Copy trading", "Earn", "KuCoin Web3 Wallet"],
-  tagline: "Altcoin na roboti za biashara kwa kila mtu",
+  tagline: "Altcoin na roboti za biashara za bure",
   quickAnswer:
-    "Msimbo wa rufaa wa KuCoin ni QBSS4BT7. Unauweka kwenye sehemu ya “Referral Code (Optional)” katika hatua ya kwanza ya usajili; kitufe kilicho kwenye ukurasa huu kinafungua KuCoin msimbo ukiwa tayari umejazwa na kufungwa. Rufaa inahusu spot, margin, futures na roboti za biashara (trading bots) kwa siku 365, na KuCoin inatangaza bonasi ya hadi 10,650 USDT kwa watumiaji wapya. Ukisahau msimbo, Kituo cha Msaada cha KuCoin kina ombi la “Link Referrer”, lakini masharti yake hayajawekwa hadharani.",
+    "Msimbo wa rufaa wa KuCoin ni QBSS4BT7. Unauweka kwenye sehemu ya “Referral Code (Optional)” katika hatua ya kwanza ya usajili; kitufe kilicho kwenye ukurasa huu kinafungua KuCoin msimbo ukiwa tayari umejazwa na kufungwa. Rufaa inahusu spot, margin, futures na roboti za biashara (trading bots) kwa siku 365, na KuCoin inatangaza bonasi ya hadi 10,650 USDT kwa watumiaji wapya. Ukisahau msimbo, Kituo cha Msaada cha KuCoin kina ombi la “Link Referrer”, lakini masharti yake hayajawekwa hadharani. Wakazi wa Umoja wa Ulaya (EU) hawawezi kutumia KuCoin: tangu 18 Desemba 2026 sheria ya EU inapiga marufuku miamala nayo.",
   about: [
-    "KuCoin ilizinduliwa katika robo ya tatu ya mwaka 2017 na inasema sasa inahudumia watumiaji zaidi ya milioni 45 katika nchi na maeneo zaidi ya 200, ikiwa na tokeni zaidi ya 1,000 zilizoorodheshwa. Ilijijengea wafuasi kwa kuorodhesha altcoin mapema na kwa kurahisisha biashara ya kiotomatiki: roboti zake za biashara hazina gharama yoyote zaidi ya ada zao za biashara.",
-    "Derivatives kwenye KuCoin ni pamoja na futures zenye margin ya USDT na ya sarafu, zenye leverage ya juu zaidi ya 125x kwenye ngazi ya nafasi ndogo zaidi – kikomo kinashuka hadi 100x kwenye ngazi inayofuata, na zaidi kadiri nafasi inavyokua. Jukwaa hili pia linatoa biashara ya margin, copy trading, bidhaa za Earn na pochi ya Web3, na tokeni ya KCS inaleta punguzo la 20% kwenye ada za spot na margin.",
-    "KuCoin ilitangaza mnamo 27 Januari 2025 kwamba imefikia makubaliano na Wizara ya Sheria ya Marekani; ilikuwa tayari imefunga akaunti za watumiaji wa Marekani kuanzia 23 Januari 2025. Katika Eneo la Kiuchumi la Ulaya (EEA), kundi la KuCoin linafanya kazi kupitia KuCoin EU Exchange GmbH iliyoko Vienna, mtoa huduma za mali za crypto mwenye leseni chini ya MiCAR anayesimamiwa na FMA ya Austria. Baada ya udukuzi wa mwaka 2020 ulioathiri takriban dola milioni 285, KuCoin inasema kwamba ilifidia, pamoja na mfuko wake wa bima, takriban dola milioni 45.55 ambazo hazikuweza kurejeshwa, na kwamba hakuna mtumiaji aliyepata hasara.",
+    "KuCoin ilizinduliwa katika robo ya tatu ya mwaka 2017 na inasema sasa inahudumia watumiaji zaidi ya milioni 45 katika nchi na maeneo zaidi ya 200, ikiwa na tokeni zaidi ya 1,000 zilizoorodheshwa. KuCoin yenyewe inataja uorodheshaji wake wa mapema wa altcoin. Roboti zake za biashara hazina gharama yoyote zaidi ya ada zao za biashara.",
+    "Derivatives kwenye KuCoin ni pamoja na futures zenye margin ya USDT na ya sarafu, zenye leverage ya juu zaidi ya 125x kwenye mkataba wa perpetual wa BTCUSDT katika ngazi ya nafasi ndogo zaidi – kikomo kinashuka hadi 100x kwenye ngazi inayofuata, na zaidi kadiri nafasi inavyokua, na mikataba mingine inaanzia chini zaidi. Jukwaa hili pia linatoa biashara ya margin, copy trading, bidhaa za Earn na pochi ya Web3, na tokeni ya KCS inaleta punguzo la 20% kwenye ada za spot na margin.",
+    "Tangu 18 Desemba 2026, sheria ya Umoja wa Ulaya (EU) inapiga marufuku muamala wowote na KuCoin Global (Peken Global Limited): Baraza la Umoja wa Ulaya liliiweka kwenye orodha chini ya vikwazo vyake dhidi ya Urusi. KuCoin inakataa tuhuma hiyo na inasema hakuna kinachobadilika kwa watumiaji walio nje ya EU. KuCoin EU Exchange GmbH iliyoko Vienna, kampuni tofauti yenye chapa hiyohiyo, ina leseni ya MiCAR, lakini haijatoa huduma ya biashara tangu 4 Februari 2026, na FMA ya Austria imeipiga marufuku kuendelea na shughuli zake. Nchini Marekani, KuCoin ilifunga akaunti zote kuanzia 23 Januari 2025 na mnamo 27 Januari 2025 ilitangaza kwamba imefikia makubaliano na Wizara ya Sheria. Baada ya udukuzi wa mwaka 2020 ulioathiri takriban dola milioni 285, KuCoin inasema kwamba ilifidia, pamoja na mfuko wake wa bima, takriban dola milioni 45.55 ambazo hazikuweza kurejeshwa, na kwamba hakuna mtumiaji aliyepata hasara.",
   ],
   highlights: [
     { title: "Roboti za biashara za bure", text: "Roboti zenyewe hazilipiwi – unalipa ada ya biashara ya roboti pekee." },
     { title: "Msimbo umefungwa", text: "Kiungo cha usajili kinajaza QBSS4BT7 na kufunga sehemu hiyo." },
-    { title: "Akiba zaidi ya 100%", text: "BTC 112%, ETH 115%, USDT 110% kufikia 31 Oktoba 2026." },
+    { title: "Akiba zaidi ya 100%", text: "BTC 118%, ETH 117%, USDT 108% kufikia 30 Novemba 2026." },
   ],
   pros: [
-    "Biashara ya kiotomatiki iliyo rahisi kwa wanaoanza, kwa roboti za bure",
-    "Uchaguzi mpana wa altcoin, wenye tokeni zaidi ya 1,000 zilizoorodheshwa",
+    "Roboti za biashara za bure – unalipa tu ada ya biashara ya roboti",
+    "Tokeni zaidi ya 1,000 zilizoorodheshwa kwa hesabu ya KuCoin yenyewe",
     "Ada za chini za kawaida kwenye futures: 0.02% maker / 0.06% taker",
     "Uthibitisho wa akiba zaidi ya 100% kwa BTC, ETH, USDT na USDC",
   ],
   cons: [
-    "Haipatikani nchini Marekani, Ufaransa, Uholanzi, Singapore na sehemu za Kanada",
+    "Haiwezi kutumika katika EU: tangu 18 Desemba 2026 sheria ya EU inapiga marufuku miamala na KuCoin Global",
+    "Pia haipatikani nchini Marekani, Singapore, Hong Kong na sehemu za Kanada",
     "Ada za spot hupanda hadi 0.2% na 0.3% kwa tokeni za daraja B na daraja C",
     "Masharti ya kuongeza mwalikaji baada ya kujisajili hayajachapishwa",
     "Kiasi cha biashara ya futures ni kidogo kuliko cha majukwaa matano makubwa zaidi",
@@ -123,9 +128,9 @@ export const kucoin: ExchangeText = {
   signupTip:
     "Kamilisha uthibitishaji wa utambulisho mara tu baada ya kujisajili – bila hatua hiyo watumiaji wapya hawawezi kutumia KuCoin kabisa – na anza kazi za muda maalum kwenye Rewards Hub ndani ya siku 7 baada ya usajili.",
   safety:
-    "KuCoin huchapisha mara kwa mara ripoti za uthibitisho wa akiba (proof of reserves). Takwimu za 31 Oktoba 2026 zilionyesha uwiano wa akiba wa 112% kwa BTC, 115% kwa ETH, 110% kwa USDT na 127% kwa USDC, pamoja na ripoti ya ukaguzi ya 9 Novemba 2026. Kuhusu udukuzi wa mwaka 2020, KuCoin inasema kwamba hakuna mtumiaji aliyepata hasara. Roboti hufanya utekelezaji wa oda kiotomatiki, si udhibiti wa hatari – weka sharti la kusimama kila wakati, na acha kwenye jukwaa pesa za kufanyia biashara pekee.",
+    "KuCoin huchapisha mara kwa mara ripoti za uthibitisho wa akiba (proof of reserves). Takwimu za 30 Novemba 2026 zilionyesha uwiano wa akiba wa 118% kwa BTC, 117% kwa ETH, 108% kwa USDT na 136% kwa USDC, pamoja na ripoti ya ukaguzi ya 9 Desemba 2026. Kuhusu udukuzi wa mwaka 2020, KuCoin inasema kwamba hakuna mtumiaji aliyepata hasara. Roboti hufanya utekelezaji wa oda kiotomatiki, si udhibiti wa hatari – weka sharti la kusimama kila wakati, na acha kwenye jukwaa pesa za kufanyia biashara pekee.",
   restricted:
-    "Masharti ya Matumizi ya KuCoin (yaliyosasishwa 29 Oktoba 2026) yanataja maeneo haya kuwa yamezuiwa: Marekani ikiwemo maeneo yake, Singapore, China bara na Hong Kong, Malaysia, Kazakhstan, Uzbekistan, Urusi, Belarus, majimbo ya Kanada ya Ontario na British Columbia, Ufaransa, Uholanzi pamoja na maeneo ya Crimea, Donetsk, Luhansk, Zaporizhzhia na Kherson. Kutumia VPN kukwepa kizuizi hiki ni marufuku.",
+    "Tangu 18 Desemba 2026, sheria ya Umoja wa Ulaya (EU) inapiga marufuku miamala na KuCoin Global, ikiwemo kuweka na kutoa pesa. Masharti ya Matumizi ya KuCoin (yaliyosasishwa 29 Oktoba 2026) yanataja maeneo haya kuwa yamezuiwa: Marekani ikiwemo maeneo yake, Singapore, China bara na Hong Kong, Malaysia, Kazakhstan, Uzbekistan, Urusi, Belarus, majimbo ya Kanada ya Ontario na British Columbia, Ufaransa, Uholanzi pamoja na maeneo ya Crimea, Donetsk, Luhansk, Zaporizhzhia na Kherson. Kutumia VPN kukwepa kizuizi hiki ni marufuku.",
   faqs: [
     {
       topic: "referral",
@@ -150,7 +155,7 @@ export const kucoin: ExchangeText = {
     {
       topic: "referral",
       q: "Mpango wa rufaa wa KuCoin haupatikani katika nchi zipi?",
-      a: "KuCoin inaeleza kwamba mpango huu haupatikani kwa wakazi wa Ubelgiji, Ufaransa, Uholanzi na nchi au maeneo mengine ambako huduma zake zimezuiwa.",
+      a: "KuCoin inaeleza kwamba mpango huu haupatikani kwa wakazi wa Ubelgiji, Ufaransa, Uholanzi na nchi au maeneo mengine ambako huduma zake zimezuiwa. Tangu 18 Desemba 2026, sheria ya Umoja wa Ulaya (EU) pia inapiga marufuku muamala wowote na KuCoin Global.",
     },
     {
       topic: "signup",
@@ -200,7 +205,7 @@ export const kucoin: ExchangeText = {
     {
       topic: "fees",
       q: "Leverage ya juu zaidi kwenye KuCoin ni ipi?",
-      a: "125x kwa akaunti zilizothibitishwa kwenye ngazi ya nafasi ndogo zaidi. Leverage ya futures kwenye KuCoin imepangwa kwa ngazi kulingana na ukubwa wa nafasi – ngazi inayofuata ina kikomo cha 100x.",
+      a: "125x, lakini kwa akaunti zilizothibitishwa pekee, kwenye mkataba wa perpetual wa BTCUSDT katika ngazi ya nafasi ndogo zaidi; ngazi inayofuata ina kikomo cha 100x. ETHUSDT inaanzia 100x na mikataba mingine yote 75x au chini ya hapo.",
     },
     {
       topic: "safety",
@@ -210,12 +215,17 @@ export const kucoin: ExchangeText = {
     {
       topic: "safety",
       q: "Je, KuCoin inasimamiwa barani Ulaya?",
-      a: "KuCoin EU Exchange GmbH iliyoko Vienna ni mtoa huduma za mali za crypto mwenye leseni chini ya MiCAR, na inasimamiwa na Mamlaka ya Masoko ya Fedha ya Austria (FMA). Inahudumia Eneo la Kiuchumi la Ulaya (EEA) isipokuwa Malta.",
+      a: "Si kwa namna ambayo unaweza kuitumia. KuCoin EU Exchange GmbH iliyoko Vienna ina leseni chini ya MiCAR, lakini haijatoa huduma ya biashara wala kupokea amana tangu 4 Februari 2026. Mnamo 7 Desemba 2026 Mamlaka ya Masoko ya Fedha ya Austria (FMA) ilitangaza kwamba imeipiga marufuku kampuni hiyo kuendelea na shughuli zake; KuCoin EU imepinga agizo hilo. KuCoin Global haina leseni ya EU.",
     },
     {
       topic: "safety",
       q: "Je, KuCoin iliwahi kudukuliwa?",
       a: "Ndiyo, mwaka 2020. Takriban dola milioni 285 ziliathirika. KuCoin inasema kwamba ilifidia, pamoja na mfuko wake wa bima, takriban dola milioni 45.55 (16%) ambazo hazikuweza kurejeshwa, na kwamba hakuna mtumiaji aliyepata hasara.",
+    },
+    {
+      topic: "safety",
+      q: "Je, bado naweza kutumia KuCoin katika EU?",
+      a: "Hapana. Kanuni ya Baraza (EU) 2026/2846 iliiweka KuCoin (Peken Global Limited) kwenye orodha ya Umoja wa Ulaya (EU) kuanzia 18 Desemba 2026. KuCoin yenyewe inasema kwamba sheria ya EU sasa inawakataza watumiaji wa EU kufanya miamala na KuCoin Global, ikiwemo kuweka na kutoa pesa. Kanuni hiyo bado inaruhusu miamala inayohitajika ili kumaliza uhusiano huo hadi 7 Januari 2027. KuCoin inasema mali za wateja hazijagandishwa na kwamba itapinga uamuzi huo.",
     },
   ],
 };

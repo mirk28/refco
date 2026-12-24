@@ -1,12 +1,12 @@
 import type { AlternativesText } from "../../../types";
 
 export const bybit: AlternativesText = {
-  role: "Negociação rápida de perpétuos",
-  pick: "A Bybit é feita para quem negocia perpétuos ativamente, com alavancagem de até 150x e recompensas de indicação de até 250 USDT",
+  role: "Perpétuos, inversos e opções",
+  pick: "A Bybit reúne perpétuos, contratos inversos e opções em uma só conta, com alavancagem de até 150x e recompensas de indicação de até 250 USDT",
   pitch:
-    "A Bybit começou em 2018 como corretora de derivativos e continua com cara de plataforma para traders ativos: perpétuos em USDT e USDC, contratos inversos e opções, até 150x no perpétuo BTCUSDT e taxas padrão de futuros de 0,02% maker / 0,055% taker. Quem é indicado pode ganhar até 250 USDT em três etapas de negociação.",
+    "A Bybit começou em 2018 como corretora de derivativos, e os derivativos continuam no centro da plataforma: perpétuos em USDT e USDC, contratos inversos e opções, até 150x no perpétuo BTCUSDT e taxas padrão de futuros de 0,02% maker / 0,055% taker. Quem é indicado pode ganhar até 250 USDT em três etapas de negociação.",
   chooseIf: [
-    "Você negocia principalmente perpétuos e quer um motor rápido e um app para celular forte",
+    "Você negocia principalmente perpétuos e quer Spot, derivativos e opções em uma única conta de trading unificada",
     "Você quer recompensas de indicação com valores claros: 50, 100 e 100 USDT em três etapas de negociação",
     "Você quer praticar antes – a conta demo da Bybit cobre Spot e derivativos",
   ],
@@ -16,7 +16,7 @@ export const bybit: AlternativesText = {
     "Você mora no EEE (Espaço Econômico Europeu) – quem atende você é a Bybit EU, plataforma separada com taxas, produtos e oferta de indicação próprios",
   ],
   intro:
-    "A Bybit está entre as três maiores corretoras do ranking de derivativos do CoinMarketCap e é uma das favoritas de quem negocia futuros ativamente. Quem procura uma alternativa à Bybit costuma fazer isso por causa do hack de fevereiro de 2025, porque a Bybit não atende mais o Reino Unido ou porque sua taxa taker de futuros, de 0,055%, não é a mais baixa do mercado. Esta página compara a Bybit com as seis alternativas mais próximas, com números tirados dos sites das próprias corretoras.",
+    "A Bybit está entre as três primeiras corretoras do ranking de derivativos do CoinMarketCap e começou em 2018 como corretora de derivativos. Quem procura uma alternativa à Bybit costuma fazer isso por causa do hack de fevereiro de 2025, porque a Bybit não atende mais o Reino Unido ou porque sua taxa taker de futuros, de 0,055%, não é a mais baixa do mercado. Esta página compara a Bybit com as seis alternativas mais próximas, com números tirados dos sites das próprias corretoras.",
   reasons: [
     {
       title: "O incidente de segurança de fevereiro de 2025",
@@ -44,7 +44,7 @@ export const bybit: AlternativesText = {
     },
   ],
   stayIf: [
-    "Você negocia perpétuos ativamente e valoriza o motor da Bybit, a conta de trading unificada e o app para celular",
+    "Você negocia perpétuos ativamente e valoriza ter uma única conta de trading unificada para Spot, derivativos e opções",
     "Você quer toda a linha de produtos num só login: opções, copy trading, robôs, conta demo, P2P e cartão",
     "Você ainda está dentro do prazo das recompensas de indicação – os até 250 USDT dependem das suas operações nos primeiros 14 e 30 dias",
   ],
@@ -62,7 +62,7 @@ export const bybit: AlternativesText = {
       a: "Não. Os residentes do EEE são atendidos pela Bybit EU GmbH, em Viena (bybit.eu), licenciada nos termos do MiCAR e supervisionada pela Autoridade do Mercado Financeiro da Áustria. Ela cobre o EEE, exceto Malta, e é uma plataforma separada, com taxas, linha de produtos e oferta de indicação próprias. Segundo a Bybit, novos usuários do EEE não conseguem mais se cadastrar na plataforma global.",
     },
   ],
-  reserves: "Lastro de 1:1 segundo a Bybit (snapshot de 27 de outubro de 2026, com autoverificação por árvore de Merkle)",
+  reserves: "Lastro de 1:1 segundo a Bybit (snapshot de 16 de dezembro de 2026, com autoverificação por árvore de Merkle)",
   fund: "Insurance Fund apenas para derivativos – cobre perdas decorrentes de liquidações",
   featureNotes: {
     copyTrading: "Copy Trading Classic e Copy Trading TradFi",
@@ -70,7 +70,7 @@ export const bybit: AlternativesText = {
     options: "Opções com 0,02% maker / 0,03% taker",
     demoTrading: "Conta demo para Spot e derivativos, além de uma testnet separada",
     margin: "Até 10x na conta de trading unificada (Unified Trading Account)",
-    p2p: "Marketplace P2P com escrow",
+    p2p: "Marketplace P2P",
     fiat: "Transferência bancária, SEPA, FPS, Visa e Mastercard",
     earn: "Easy Earn, On-Chain Earn e Advanced Earn",
     launchpad: "Launchpad e Launchpool",

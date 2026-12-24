@@ -12,11 +12,11 @@ export const okx: ExchangeText = {
     afterSignup:
       "Hapana. OKX inasema kwamba misimbo ya mwaliko inafanya kazi wakati wa usajili pekee na haiwezi kuongezwa kwa kurudi nyuma; FAQ yake ya mpango wa rufaa inaeleza kwamba kwa kawaida msimbo hauwezi kuongezwa wala kubadilishwa baada ya hapo. Ukifuta akaunti yako na kujisajili upya, hupati tena haki ya kushiriki, na hatua hiyo inaweza kuhesabiwa kama ukiukaji. Kiungo cha aina okx.com/join/… hakiwezi kuunganishwa na akaunti iliyopo.",
     inviteeReward:
-      "Ukiwa mwalikwa, unapata Welcome Rewards za OKX, zinazoitwa pia New User Bonus. Zawadi hizi ni tofauti na zawadi ya mwalikaji, na zinategemea nchi yako, kampeni na kiungo ulichotumia; ofa yako inaamuliwa wakati unapojisajili. Tulipokagua, ukurasa wa mwaliko wa msimbo huu ulionyesha zawadi ya ukaribisho ya hadi euro 400 kwenye OKX Europe, na ukurasa wa kimataifa wa mwaliko wa OKX uliahidi hadi 100 USDT kwa kujisajili na kukamilisha kazi.",
+      "Ukiwa mwalikwa, unapata Welcome Rewards za OKX, zinazoitwa pia New User Bonus. Zawadi hizi ni tofauti na zawadi ya mwalikaji, na zinategemea nchi yako, kampeni na kiungo ulichotumia; ofa yako inaamuliwa wakati unapojisajili. Mnamo 16 Novemba 2026, ukurasa wa mwaliko wa msimbo huu ulionyesha zawadi ya ukaribisho ya hadi euro 400 kwenye OKX Europe, na ukurasa wa kimataifa wa mwaliko wa OKX uliahidi hadi 100 USDT kwa kujisajili na kukamilisha kazi. Masharti ya OKX hayataji kiasi chochote, na yanasema kwamba kinaweza kutofautiana kati ya mtumiaji mmoja na mwingine.",
     guide: [
       "Msimbo wa rufaa wa OKX unaunganisha akaunti yako mpya na mtu aliyekualika. Kwako, faida halisi ni kupata Welcome Rewards: mfululizo wa kazi za kuweka pesa na za biashara, ambazo OKX hupanga kiasi chake kwa kila nchi, kampeni na kundi la watumiaji. Ofa utakayopata inaamuliwa unapojisajili, ndiyo maana msimbo lazima uwe umewekwa wakati huo.",
       "Toleo la OKX utakalofikia linategemea mahali unapoishi. Wanaotembelea tovuti kutoka Eneo la Kiuchumi la Ulaya (EEA) – na kutoka nchi nyingine kadhaa za Ulaya – wanapelekwa OKX Europe (okx.com/en-eu), inayoendeshwa na OKX Europe Limited nchini Malta chini ya MiCA. Huko zawadi hulipwa kama crypto, vocha za X-Perps au VIP Pass; zawadi za crypto hufungwa kwa hadi siku 45 (unaweza kuzitumia kufanya biashara lakini huwezi kuzitoa), na kiasi cha biashara cha X-Perps hakihesabiwi kwenye kazi za biashara.",
-      "Kwenye tovuti ya kimataifa, zawadi huja kama crypto au kadi za marejesho (rebate cards) ambazo lazima uzifungue ndani ya siku 30; kazi ya biashara lazima ikamilishwe kwa muamala mmoja, na kazi ambazo hazijakamilika hupotea siku 180 baada ya kujisajili.",
+      "Kwenye tovuti ya kimataifa, zawadi huja kama crypto au kadi za marejesho (rebate cards) ambazo lazima uzifungue ndani ya siku 30; kazi ya biashara lazima ikamilishwe kwa muamala mmoja, na baada ya siku 180 tangu kujisajili huwezi tena kuona kazi wala zawadi.",
     ],
   },
   signup: {
@@ -90,31 +90,31 @@ export const okx: ExchangeText = {
     "Uthibitisho wa akiba (proof of reserves) kila mwezi, unaoweza kuulinganisha na salio lako mwenyewe",
   ],
   benefitNote:
-    "Ili kupata Welcome Rewards, lazima ujisajili kupitia kiungo maalum na ukamilishe uthibitishaji wa utambulisho, kisha ufanye kazi za kuweka pesa na za biashara. Kwenye OKX Europe, uhamisho wa ndani hauhesabiwi kama kuweka pesa, jozi zisizo na ada na kiasi cha biashara cha X-Perps havihesabiwi kama biashara, zawadi za crypto hufungwa kwa hadi siku 45, na kuingizwa kwa zawadi kunaweza kuchukua hadi saa 48. Kwenye tovuti ya kimataifa, zawadi lazima zifunguliwe ndani ya siku 30, na kazi huisha muda wake siku 180 baada ya kujisajili. Kiasi na kazi hutofautiana kulingana na nchi na kampeni.",
+    "Ili kupata Welcome Rewards, lazima ujisajili kupitia kiungo maalum na ukamilishe uthibitishaji wa utambulisho, kisha ufanye kazi za kuweka pesa na za biashara. Kwenye OKX Europe, uhamisho wa ndani hauhesabiwi kama kuweka pesa, jozi zisizo na ada na kiasi cha biashara cha X-Perps havihesabiwi kama biashara, zawadi za crypto hufungwa kwa hadi siku 45, na kuingizwa kwa zawadi kunaweza kuchukua hadi saa 48. Kwenye tovuti ya kimataifa, zawadi lazima zifunguliwe ndani ya siku 30, na baada ya siku 180 tangu kujisajili huwezi tena kuona kazi wala zawadi. Kiasi na kazi hutofautiana kulingana na nchi na kampeni.",
   headquarters: "Aux Cayes FinTech Co. Ltd. (Ushelisheli) kwa tovuti ya kimataifa; OKX Europe Limited (Malta); OKX Middle East Fintech FZE (Dubai)",
   regulation: "Kibali cha MiCA kupitia OKX Europe Limited (Malta, MFSA); leseni ya VARA huko Dubai",
   users: "Watumiaji milioni 120+ (kwa mujibu wa OKX Europe)",
   assets: "Sarafu 270+ (kwa mujibu wa OKX Europe)",
   maxLeverage: "Hadi 100x (tovuti ya kimataifa; hadi 10x kwenye OKX Europe)",
   feeNote:
-    "Kwenye OKX Europe, ada za spot zinategemea aina ya akaunti: 0.08% maker / 0.10% taker kwa “Spot & derivatives account” (akaunti yenye derivatives zilizowashwa), na 0.10% / 0.20% kwa “Spot-only account” – akaunti ya spot pekee, isiyo na derivatives – tangu 25 Septemba 2026; kwa akaunti ya spot pekee, jozi za stablecoin zinagharimu 0% / 0.05%, na jozi zisizo na ada hazitozwi chochote. Hivi ni viwango vya watumiaji wa ngazi ya Regular; ngazi inayofuata inaanzia kwenye mali zenye thamani ya 100,000 au kiasi cha biashara ya spot cha 1,000,000 ndani ya siku 30 (5,000,000 kwa futures), kikihesabiwa kwa EUR kwenye OKX Europe na kwa USD kwenye tovuti ya kimataifa. Futures zenye tarehe ya kuisha hutozwa ada ya settlement ya 0.01%.",
+    "Kwenye OKX Europe, ada za spot zinategemea aina ya akaunti: 0.08% maker / 0.10% taker kwa “Spot & derivatives account” (akaunti yenye derivatives zilizowashwa), na 0.10% / 0.20% kwa “Spot-only account” – akaunti ya spot pekee, isiyo na derivatives – tangu 25 Septemba 2026; kwa akaunti ya spot pekee, jozi za stablecoin zinagharimu 0% / 0.05%, na jozi zisizo na ada hazitozwi chochote. Hivi ni viwango vya watumiaji wa ngazi ya Regular; ngazi inayofuata inaanzia kwenye mali zenye thamani ya 100,000 au kiasi cha biashara ya spot cha 1,000,000 ndani ya siku 30 (5,000,000 kwa futures), kikihesabiwa kwa EUR kwenye OKX Europe na kwa USD kwenye tovuti ya kimataifa. Kwa akaunti ya spot pekee, ngazi hiyo inaanzia tayari kwenye kiasi cha biashara cha 100,000 EUR ndani ya siku 30. Futures zenye tarehe ya kuisha hutozwa ada ya settlement ya 0.01%.",
   products: ["Spot", "Mikataba ya perpetual (perpetual swaps)", "Futures zenye tarehe ya kuisha", "Options", "Roboti za biashara (trading bots)"],
   tagline: "Spot na derivatives, pamoja na uthibitisho wa akiba kila mwezi",
   quickAnswer:
     "Msimbo wa rufaa wa OKX ni T7IRGAR3. Kwenye tovuti, unauweka kwenye sehemu ya “Referral code (optional)” katika hatua ya barua pepe wakati wa kujisajili; kitufe kilicho kwenye ukurasa huu kinakuwekea msimbo moja kwa moja. Msimbo unafanya kazi wakati wa usajili pekee – OKX haiongezi misimbo ya mwaliko baadaye. Watumiaji wapya hupata Welcome Rewards za OKX: hadi euro 400 kwenye OKX Europe au hadi 100 USDT kwenye tovuti ya kimataifa, baada ya uthibitishaji wa utambulisho na kukamilisha kazi za kuweka pesa na za biashara.",
   about: [
-    "OKX ilianzishwa mwaka 2017 na ni mojawapo ya majukwaa (exchange) makubwa zaidi ya crypto, kwa spot na kwa derivatives pia. Kurasa za OKX Europe zinataja watumiaji zaidi ya milioni 120 na zinaorodhesha sarafu zaidi ya 270. Watumiaji wa ngazi ya Regular hulipa 0.02% maker na 0.05% taker kwenye futures na mikataba ya perpetual, na 0.03% kwenye options; kwenye spot, OKX Europe inatoza 0.08% / 0.10% kwa akaunti yenye derivatives zilizowashwa na 0.10% / 0.20% kwa akaunti ya spot pekee.",
+    "OKX ni jukwaa (exchange) la crypto lililoanzishwa mwaka 2017, na lilishika nafasi ya pili kwenye orodha ya viwango vya derivatives ya CoinMarketCap katika tarehe ya takwimu zetu za soko. Kurasa za OKX Europe zinataja watumiaji zaidi ya milioni 120 na zinaorodhesha sarafu zaidi ya 270. Watumiaji wa ngazi ya Regular hulipa 0.02% maker na 0.05% taker kwenye futures na mikataba ya perpetual, na 0.03% kwenye options; kwenye spot, OKX Europe inatoza 0.08% / 0.10% kwa akaunti yenye derivatives zilizowashwa na 0.10% / 0.20% kwa akaunti ya spot pekee.",
     "Bidhaa zake ni spot, mikataba ya perpetual, futures zenye tarehe ya kuisha, options na roboti za biashara (trading bots), lakini unachoweza kutumia kinategemea mahali unapoishi. Kwenye tovuti ya kimataifa, leverage ya juu zaidi ni 100x, inayopatikana kwenye mikataba ya perpetual kama BTC-USDT, ETH-USDT, SOL-USDT na XRP-USDT. Kwenye OKX Europe, bidhaa ya perpetual inaitwa X-Perps na ina kikomo cha 10x, na chini ya hapo kwa nafasi kubwa zaidi.",
-    "OKX huchapisha uthibitisho wa akiba (proof of reserves) kila mwezi. Ripoti ya 49 ilihusu dola bilioni 33.87 za Marekani kwa aina 21 za mali; uthibitishaji wa 1 Novemba 2026 ulionyesha uwiano wa akiba wa 108% kwa BTC, 101% kwa ETH, 106% kwa USDT na 100% kwa USDC. Mfumo huu umejengwa juu ya zk-STARK na mti wa Merkle (Merkle tree), hivyo watumiaji walioingia kwenye akaunti zao wanaweza kuhakikisha kwamba salio lao wenyewe limejumuishwa. OKX Europe Limited imeidhinishwa na Malta Financial Services Authority kama mtoa huduma za mali za kidijitali (crypto-asset service provider) chini ya MiCA, na OKX Middle East Fintech FZE ina leseni kutoka VARA ya Dubai.",
+    "OKX huchapisha uthibitisho wa akiba (proof of reserves) kila mwezi. Ripoti ya 50 ilihusu dola bilioni 29.92 za Marekani kwa aina 21 za mali; uthibitishaji wa 3 Desemba 2026 ulionyesha uwiano wa akiba wa 108% kwa BTC, 100% kwa ETH, 106% kwa USDT na 103% kwa USDC. Mfumo huu umejengwa juu ya zk-STARK na mti wa Merkle (Merkle tree), hivyo watumiaji walioingia kwenye akaunti zao wanaweza kuhakikisha kwamba salio lao wenyewe limejumuishwa. OKX Europe Limited imeidhinishwa na Malta Financial Services Authority kama mtoa huduma za mali za kidijitali (crypto-asset service provider) chini ya MiCA, na OKX Middle East Fintech FZE ina leseni kutoka VARA ya Dubai.",
   ],
   highlights: [
     { title: "Ada za kawaida", text: "0.02% / 0.05% kwenye futures na mikataba ya perpetual; kwenye spot 0.08% / 0.10% au 0.10% / 0.20%, kulingana na aina ya akaunti." },
-    { title: "Uthibitisho wa akiba kila mwezi", text: "Ripoti 49 hadi sasa, zinazoweza kuthibitishwa kwa zk-STARK na mti wa Merkle." },
+    { title: "Uthibitisho wa akiba kila mwezi", text: "Ripoti 50 hadi sasa, zinazoweza kuthibitishwa kwa zk-STARK na mti wa Merkle." },
     { title: "Imeidhinishwa chini ya MiCA katika EEA", text: "OKX Europe Limited imeidhinishwa na MFSA, mdhibiti wa Malta." },
   ],
   pros: [
     "Ada za kawaida za chini kwenye futures, mikataba ya perpetual na options",
-    "Uthibitisho wa akiba kila mwezi, unaoweza kuukagua mwenyewe, wenye uwiano wa zaidi ya 100%",
+    "Uthibitisho wa akiba kila mwezi, unaoweza kuukagua mwenyewe, wenye uwiano wa angalau 100%",
     "Kampuni iliyoidhinishwa chini ya MiCA kwa watumiaji wa EEA na leseni ya VARA huko Dubai",
     "Options na futures zenye tarehe ya kuisha pamoja na mikataba ya perpetual",
   ],
@@ -132,9 +132,9 @@ export const okx: ExchangeText = {
   signupTip:
     "Kwenye simu, weka barua pepe yako kwenye ukurasa wa mwaliko kwanza, kisha sakinisha app kupitia kiungo hicho – ukipakua app kando na kujisajili humo, huenda msimbo wa rufaa usihamishwe.",
   safety:
-    "OKX huchapisha uthibitisho wa akiba kila mwezi – katika uthibitishaji wa 1 Novemba 2026 uwiano ulikuwa 108% kwa BTC, 101% kwa ETH, 106% kwa USDT na 100% kwa USDC – na inawaruhusu watumiaji walioingia kwenye akaunti zao kukagua salio lao wenyewe kupitia “View my report”, kwa zana za programu huria (open source) na anwani za pochi zilizochapishwa. Kila akaunti lazima iunganishwe na barua pepe pamoja na namba ya simu. Kama ilivyo kwa jukwaa lolote, acha kwenye jukwaa mtaji unaoutumia kufanya biashara pekee.",
+    "OKX huchapisha uthibitisho wa akiba kila mwezi – katika uthibitishaji wa 3 Desemba 2026 uwiano ulikuwa 108% kwa BTC, 100% kwa ETH, 106% kwa USDT na 103% kwa USDC – na inawaruhusu watumiaji walioingia kwenye akaunti zao kuhakikisha kupitia “View my report” kwamba salio lao wenyewe limejumuishwa. Zana ya uthibitishaji ya OKX haikagui tena salio la anwani za pochi. Kila akaunti lazima iunganishwe na barua pepe pamoja na namba ya simu. Kama ilivyo kwa jukwaa lolote, acha kwenye jukwaa mtaji unaoutumia kufanya biashara pekee.",
   restricted:
-    "OKX inaorodhesha maeneo haya kama yaliyozuiwa: Afghanistan, Kanada, Kuba, Hong Kong, Iran, India, Japani, Malaysia, Nepal, Korea Kaskazini, Syria, Uzbekistan, maeneo ya Crimea, Donetsk na Luhansk, pamoja na baadhi ya maeneo ya Marekani, yakiwemo maeneo yote ya ng'ambo ya Marekani. Vizuizi vya sehemu vinatumika nchini Australia, Brazili, Korea Kusini na Uingereza (hakuna derivatives) na kwa malipo ya fiat nchini Urusi. Orodha ilisasishwa mara ya mwisho 14 Novemba 2026.",
+    "OKX inaorodhesha maeneo haya kama yaliyozuiwa: Afghanistan, Kanada, Kuba, Hong Kong, Iran, India, Japani, Malaysia, Nepal, Korea Kaskazini, Syria, Uzbekistan, maeneo ya Crimea, Donetsk na Luhansk, pamoja na baadhi ya maeneo ya Marekani, yakiwemo maeneo yote ya ng'ambo ya Marekani. OKX inataja pia vizuizi kwa huduma mahususi: derivatives nchini Australia, Brazili, Korea Kusini na Uingereza, bidhaa za wateja wa rejareja nchini Bahamas, biashara ya P2P nchini Eritrea na malipo ya fiat nchini Urusi. Orodha ilisasishwa mara ya mwisho 14 Novemba 2026.",
   faqs: [
     {
       topic: "referral",
@@ -179,7 +179,7 @@ export const okx: ExchangeText = {
     {
       topic: "bonus",
       q: "Bonasi ya ukaribisho ya OKX kwa watumiaji wapya ni ipi?",
-      a: "Watumiaji wapya wanaojisajili kupitia kiungo cha rufaa hupata Welcome Rewards za OKX (New User Bonus). Tulipokagua, ukurasa wa mwaliko ulionyesha hadi euro 400 kwenye OKX Europe, na ukurasa wa kimataifa wa mwaliko ulionyesha hadi 100 USDT. Zawadi hufunguliwa kwa kukamilisha uthibitishaji wa utambulisho, kazi za kuweka pesa na kazi za biashara, na hutofautiana kulingana na nchi na kampeni.",
+      a: "Watumiaji wapya wanaojisajili kupitia kiungo cha rufaa hupata Welcome Rewards za OKX (New User Bonus). Mnamo 16 Novemba 2026, ukurasa wa mwaliko ulionyesha hadi euro 400 kwenye OKX Europe, na ukurasa wa kimataifa wa mwaliko ulionyesha hadi 100 USDT. Zawadi hufunguliwa kwa kukamilisha uthibitishaji wa utambulisho, kazi za kuweka pesa na kazi za biashara, na hutofautiana kulingana na nchi na kampeni.",
     },
     {
       topic: "bonus",
@@ -204,7 +204,7 @@ export const okx: ExchangeText = {
     {
       topic: "fees",
       q: "Jinsi ya kupunguza ada kwenye OKX?",
-      a: "Ngazi za ada za OKX zinategemea thamani ya mali zako au kiasi chako cha biashara cha siku 30. Ngazi ya Regular inaishia kwenye mali zenye thamani ya 100,000, au kiasi cha biashara cha 1,000,000 ndani ya siku 30 kwenye spot na 5,000,000 kwenye futures; zaidi ya hapo, viwango vya VIP vinatumika.",
+      a: "Ngazi za ada za OKX zinategemea thamani ya mali zako au kiasi chako cha biashara cha siku 30. Ngazi ya Regular inaishia kwenye mali zenye thamani ya 100,000, au kiasi cha biashara cha 1,000,000 ndani ya siku 30 kwenye spot na 5,000,000 kwenye futures; zaidi ya hapo, viwango vya VIP vinatumika. Kwa akaunti ya spot pekee ya OKX Europe, ngazi ya Regular inaishia mapema zaidi, kwenye kiasi cha biashara cha 100,000 EUR ndani ya siku 30.",
     },
     {
       topic: "safety",
@@ -219,7 +219,7 @@ export const okx: ExchangeText = {
     {
       topic: "safety",
       q: "Je, OKX huchapisha uthibitisho wa akiba (proof of reserves)?",
-      a: "Ndiyo, kila mwezi. Ripoti ya 49 ilihusu dola bilioni 33.87 za Marekani kwa aina 21 za mali, na uthibitishaji wa 1 Novemba 2026 ulionyesha 108% kwa BTC, 101% kwa ETH, 106% kwa USDT na 100% kwa USDC.",
+      a: "Ndiyo, kila mwezi. Ripoti ya 50 ilihusu dola bilioni 29.92 za Marekani kwa aina 21 za mali, na uthibitishaji wa 3 Desemba 2026 ulionyesha 108% kwa BTC, 100% kwa ETH, 106% kwa USDT na 103% kwa USDC.",
     },
   ],
 };

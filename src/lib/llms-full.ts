@@ -32,10 +32,10 @@ const table = (head: string[], rows: (string | number)[][]) => [
 const bullets = (items: readonly string[]) => items.map((i) => `- ${i}`);
 const offer = (e: Exchange) => e.feeDiscount || e.bonusHeadline;
 const mark = (has: boolean | null) => (has === true ? "yes" : has === false ? "no" : "not found");
-/** " (Binance: 19 December 2026, OKX fees: 24 December 2026)" for facts and fees that were checked after site.lastReviewed; "" if none. */
+/** " (OKX: 24 December 2026, Binance fees: 28 December 2026)" for facts and fees that were checked after site.lastReviewed; "" if none. */
 export const laterChecks = () => {
   const later = exchanges.flatMap((e) => [
-    ...(e.factsChecked ? [`${e.name}: ${prettyDate(e.factsChecked)}`] : []),
+    ...(factsDate(e) > site.lastReviewed ? [`${e.name}: ${prettyDate(factsDate(e))}`] : []),
     ...(feesDate(e) > factsDate(e) ? [`${e.name} fees: ${prettyDate(feesDate(e))}`] : []),
   ]);
   return later.length ? ` (${later.join(", ")})` : "";

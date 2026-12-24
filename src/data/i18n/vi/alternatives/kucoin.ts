@@ -2,22 +2,26 @@ import type { AlternativesText } from "../../../types";
 
 export const kucoin: AlternativesText = {
   role: "Bot giao dịch miễn phí",
-  pick: "KuCoin có bot giao dịch miễn phí và hơn 1.000 token niêm yết",
+  pick: "KuCoin có bot giao dịch miễn phí, nhưng luật EU cấm giao dịch với sàn này",
   pitch:
-    "KuCoin niêm yết hơn 1.000 token và giúp giao dịch tự động trở nên dễ dàng: bot giao dịch của sàn không tốn thêm gì ngoài phí giao dịch. Phí Futures là 0,02% maker / 0,06% taker với đòn bẩy tối đa 125x, và quan hệ giới thiệu kéo dài 365 ngày.",
+    "KuCoin niêm yết hơn 1.000 token và giúp giao dịch tự động trở nên dễ dàng: bot giao dịch của sàn không tốn thêm gì ngoài phí giao dịch. Phí Futures là 0,02% maker / 0,06% taker với đòn bẩy tối đa 125x trên hợp đồng vĩnh cửu BTCUSDT, và quan hệ giới thiệu kéo dài 365 ngày. Người cư trú tại EU không thể dùng sàn: từ ngày 18 tháng 12 năm 2026, luật EU cấm giao dịch với KuCoin Global.",
   chooseIf: [
     "Bạn muốn tự động hóa giao dịch – bot của KuCoin miễn phí sử dụng",
     "Bạn tìm altcoin: hơn 1.000 token niêm yết và hơn 1.300 cặp giao dịch",
     "Bạn có thể đã quên nhập mã giới thiệu – trung tâm trợ giúp của KuCoin có yêu cầu “Link Referrer” (liên kết người giới thiệu)",
   ],
   thinkTwiceIf: [
-    "Bạn sống tại Mỹ, Singapore, Hồng Kông, Pháp, Hà Lan hoặc các tỉnh Ontario và British Columbia của Canada",
+    "Bạn sống tại EU, nơi giao dịch với KuCoin Global bị cấm từ ngày 18 tháng 12 năm 2026, hoặc tại Mỹ, Singapore, Hồng Kông hay các tỉnh Ontario và British Columbia của Canada",
     "Bạn giao dịch token nhỏ – phí Spot tăng lên 0,20% và 0,30% với token loại B và loại C",
     "Bạn muốn giao dịch quyền chọn (Options) – KuCoin đã đóng mảng giao dịch quyền chọn ngày 15 tháng 1 năm 2026",
   ],
   intro:
-    "KuCoin nổi tiếng nhờ niêm yết altcoin sớm và bot giao dịch miễn phí. Người dùng tìm sàn thay thế KuCoin chủ yếu vì sàn đã đóng tài khoản của người dùng tại Mỹ vào tháng 1 năm 2025, vì Pháp, Hà Lan, Singapore và một phần Canada bị hạn chế, hoặc vì họ muốn thị trường hợp đồng tương lai (Futures) lớn hơn so với KuCoin. Trang này so sánh sáu sàn thay thế gần nhất với KuCoin, dựa trên số liệu từ trang web của chính các sàn.",
+    "Nhắc đến KuCoin là nhắc đến bot giao dịch miễn phí và một danh sách altcoin dài. Người dùng tìm sàn thay thế KuCoin chủ yếu vì luật EU cấm giao dịch với KuCoin Global từ ngày 18 tháng 12 năm 2026, vì sàn đã đóng tài khoản của người dùng tại Mỹ vào tháng 1 năm 2025, vì Singapore, Hồng Kông và một phần Canada bị hạn chế, hoặc vì họ muốn thị trường hợp đồng tương lai (Futures) lớn hơn so với KuCoin. Trang này so sánh sáu sàn thay thế gần nhất với KuCoin, dựa trên số liệu từ trang web của chính các sàn.",
   reasons: [
+    {
+      title: "EU cấm giao dịch với KuCoin",
+      text: "Quy định (EU) 2026/2846 của Hội đồng Liên minh châu Âu đưa KuCoin (Peken Global Limited) vào danh sách của EU thuộc các biện pháp trừng phạt Nga, kể từ ngày 18 tháng 12 năm 2026. Theo KuCoin, người dùng tại EU không còn được giao dịch với KuCoin Global, kể cả nạp và rút tiền; các giao dịch cần thiết để chấm dứt quan hệ được phép đến ngày 7 tháng 1 năm 2027. KuCoin bác bỏ cáo buộc và sẽ khiếu nại quyết định này.",
+    },
     {
       title: "KuCoin rút khỏi Mỹ",
       text: "Ngày 27 tháng 1 năm 2025, KuCoin công bố thỏa thuận dàn xếp với Bộ Tư pháp Mỹ; trước đó sàn đã đóng tài khoản của người dùng tại Mỹ, có hiệu lực từ ngày 23 tháng 1 năm 2025. Điều khoản sử dụng của KuCoin xếp Mỹ, kể cả các vùng lãnh thổ của Mỹ, vào danh sách khu vực bị hạn chế.",
@@ -46,7 +50,7 @@ export const kucoin: AlternativesText = {
   stayIf: [
     "Bạn dùng bot giao dịch miễn phí của KuCoin và bot đáp ứng đúng nhu cầu",
     "Bạn nắm giữ KCS – trả phí bằng KCS được giảm 20% phí Spot và Margin",
-    "Bạn ở Khu vực Kinh tế châu Âu (EEA) và hài lòng với KuCoin EU, pháp nhân có giấy phép MiCAR tại Áo",
+    "Bạn sống ngoài EU, tại một quốc gia mà KuCoin không hạn chế – theo KuCoin, không có gì thay đổi với bạn",
   ],
   faqs: [
     {
@@ -59,10 +63,14 @@ export const kucoin: AlternativesText = {
     },
     {
       q: "KuCoin EU có phải là KuCoin không?",
-      a: "Không. KuCoin EU Exchange GmbH tại Vienna phục vụ người cư trú tại Khu vực Kinh tế châu Âu (EEA), trừ Malta, theo giấy phép MiCAR và chịu sự giám sát của Cơ quan Giám sát Thị trường Tài chính Áo. Trung tâm trợ giúp của pháp nhân này có mục cho Spot, convert, Margin, Simple Earn, KuCard và nạp tiền qua SEPA, nhưng không có mục nào cho Futures.",
+      a: "Không. KuCoin EU Exchange GmbH tại Vienna là một công ty riêng, có giấy phép MiCAR và trang web riêng là kucoin.eu. Từ ngày 4 tháng 2 năm 2026, công ty không còn cung cấp dịch vụ giao dịch và không nhận khách hàng mới, và Cơ quan Giám sát Thị trường Tài chính Áo đã cấm công ty tiếp tục kinh doanh. Khách hàng vẫn có thể rút tài sản. Lệnh cấm giao dịch của EU nhắm vào KuCoin Global, không phải KuCoin EU.",
+    },
+    {
+      q: "Lệnh cấm KuCoin của EU áp dụng tại những quốc gia nào?",
+      a: "Tất cả các nước thành viên EU. Lệnh cấm có hiệu lực từ ngày 18 tháng 12 năm 2026 và áp dụng cả với công dân EU và công ty EU ở nơi khác. Theo KuCoin, không có gì thay đổi với người dùng ngoài EU, nhưng Singapore, Hồng Kông, Mỹ và một số quốc gia khác vẫn bị hạn chế theo Điều khoản sử dụng của sàn.",
     },
   ],
-  reserves: "BTC 112%, ETH 115%, USDT 110%, USDC 127% (dữ liệu ngày 31 tháng 10 năm 2026)",
+  reserves: "BTC 118%, ETH 117%, USDT 108%, USDC 136% (dữ liệu ngày 30 tháng 11 năm 2026)",
   fund: "",
   featureNotes: {
     copyTrading: "Copy trading Futures trên hợp đồng vĩnh cửu USDT",
@@ -75,20 +83,21 @@ export const kucoin: AlternativesText = {
     earn: "KuCoin Earn, gồm tiết kiệm linh hoạt và đầu tư kép",
     launchpad: "Đợt bán token Spotlight và GemPool",
     web3Wallet: "KuCoin Web3 Wallet, đa chuỗi và tự lưu ký",
-    card: "KuCard: Visa cho người cư trú tại EEA trừ Malta, Mastercard tại Úc",
+    card: "KuCard: Mastercard tại Úc; thẻ Visa cho EEA thuộc KuCoin EU, công ty đã tạm ngừng dịch vụ giao dịch",
   },
   countryNotes: {
     ca: "bị hạn chế tại Ontario và British Columbia",
-    de: "KuCoin EU",
-    fr: "bị hạn chế trên trang toàn cầu; KuCoin EU phục vụ EEA trừ Malta nhưng không nêu tên Pháp",
-    nl: "bị hạn chế trên trang toàn cầu; KuCoin EU phục vụ EEA trừ Malta nhưng không nêu tên Hà Lan",
-    es: "KuCoin EU",
-    it: "KuCoin EU",
+    de: "EU cấm giao dịch từ ngày 18 tháng 12 năm 2026",
+    fr: "EU cấm giao dịch từ ngày 18 tháng 12 năm 2026",
+    nl: "EU cấm giao dịch từ ngày 18 tháng 12 năm 2026",
+    es: "EU cấm giao dịch từ ngày 18 tháng 12 năm 2026",
+    it: "EU cấm giao dịch từ ngày 18 tháng 12 năm 2026",
     au: "KuCoin AU",
+    ae: "cơ quan quản lý của Dubai phạt KuCoin vào tháng 6 năm 2026 vì hoạt động không có giấy phép",
   },
   regional:
-    "KuCoin EU Exchange GmbH tại Vienna (kucoin.com/en-eu) phục vụ người cư trú tại Khu vực Kinh tế châu Âu (EEA), trừ Malta, theo giấy phép MiCAR và chịu sự giám sát của FMA Áo. KuCoin AU (Axis One Markets Pty Ltd, đăng ký với AUSTRAC) phục vụ Úc, KuCoin Thailand hoạt động trên kucoin.th, còn người cư trú tại Brazil chịu điều khoản riêng của KuCoin Brasil.",
-  mica: "KuCoin EU Exchange GmbH, Vienna, chịu sự giám sát của FMA Áo",
+    "KuCoin EU Exchange GmbH tại Vienna (kucoin.eu) có giấy phép MiCAR, nhưng không còn cung cấp dịch vụ giao dịch từ ngày 4 tháng 2 năm 2026, và FMA của Áo đã cấm công ty tiếp tục kinh doanh. KuCoin AU (Axis One Markets Pty Ltd, đăng ký với AUSTRAC) phục vụ Úc, KuCoin Thailand hoạt động trên kucoin.th, còn người cư trú tại Brazil chịu điều khoản riêng của KuCoin Brasil.",
+  mica: "KuCoin EU Exchange GmbH, Vienna – có giấy phép, nhưng FMA của Áo đã cấm công ty kinh doanh (tháng 12 năm 2026)",
   sourceLabels: [
     "KuCoin: Copy trading Futures",
     "KuCoin: Bot giao dịch (giao dịch chiến lược)",
@@ -101,6 +110,7 @@ export const kucoin: AlternativesText = {
     "KuCoin: Ví Web3",
     "KuCoin: KuCard",
     "KuCoin EU: Điều khoản chung",
+    "VARA: Thông báo xử phạt Peken Global Limited (KuCoin)",
     "KuCoin AU",
   ],
 };

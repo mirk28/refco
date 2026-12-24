@@ -11,8 +11,11 @@ export const site = {
     "Verified referral codes for Binance, OKX, Bybit, Bitget, Gate, KuCoin and MEXC – unlock new-user bonuses and fee rebates for spot and futures trading with one sign-up link. Fees, facts and honest pros and cons.",
   locale: "en_US",
   language: "en",
-  /** Date the facts on the site were last reviewed (ISO). Update whenever you re-check data. */
-  lastReviewed: "2026-11-16",
+  /**
+   * Oldest fact check of the seven exchanges (ISO): every exchange was read on this day or later. An exchange that was
+   * read later says so in `factsChecked` (src/data/exchanges/<slug>.ts). Move this date only when all seven were read again.
+   */
+  lastReviewed: "2026-12-19",
   /** Date the privacy policy text was last changed (ISO): "Last updated" on the privacy page only. 2026-12-22: click count described. Set it to the day the change goes live. */
   privacyUpdated: "2026-12-22",
   /**
@@ -30,7 +33,7 @@ export const site = {
   /** Day the translated pages went live (ISO, fixed): datePublished of every page that is not English. */
   translationsPublished: "2026-11-17",
   /** Snapshot date of the CoinMarketCap market data shown on the pages. */
-  marketDataDate: "2026-10-11",
+  marketDataDate: "2026-12-24",
   contactEmail: "hello@referral-code.org",
   /**
    * Google Analytics 4 measurement ID. Analytics is loaded only after the visitor has allowed it in the

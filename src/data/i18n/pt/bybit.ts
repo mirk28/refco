@@ -12,10 +12,10 @@ export const bybit: ExchangeText = {
     afterSignup:
       "Não. O guia de cadastro da Bybit informa que, depois de criar a conta, você não poderá adicionar, alterar nem excluir seu código de indicação ou de afiliado. A única exceção documentada pela Bybit vale para códigos de afiliado, que podem ser adicionados em até 14 dias numa conta principal que ainda não tenha código; a Bybit deixa claro que códigos do programa de indicação, como o VN3KGLE, não são aceitos nesse caso.",
     inviteeReward:
-      "No programa de indicação da Bybit, quem é indicado pode ganhar até 250 USDT: 50 USDT pela primeira operação de pelo menos US$ 50 em até 14 dias após o cadastro, 100 USDT por um volume de negociação acumulado de pelo menos US$ 500 nos 30 dias seguintes a essa primeira operação e mais 100 USDT por pelo menos US$ 10.000 nesses mesmos 30 dias. A página de convite da Bybit também anuncia recompensas para o indicado pelo cadastro e pela verificação de identidade, e novos usuários recebem os 100 USDT em Welcome Gifts no Rewards Hub.",
+      "No programa de indicação da Bybit, quem é indicado pode ganhar até 250 USDT: 50 USDT pela primeira operação de pelo menos US$ 50 em até 14 dias após o cadastro, 100 USDT por um volume de negociação acumulado de pelo menos US$ 500 nos 30 dias seguintes a essa primeira operação e mais 100 USDT por pelo menos US$ 10.000 nesses mesmos 30 dias. As recompensas são pagas como Position Airdrop ou Spot Fee Saver, não como USDT de uso livre. A página de convite da Bybit também anuncia recompensas para o indicado pelo cadastro e pela verificação de identidade, e novos usuários recebem os 100 USDT em Welcome Gifts no Rewards Hub.",
     guide: [
-      "O programa de indicação da Bybit paga os mesmos valores aos dois lados, e é por isso que a Bybit o anuncia como “up to 500 USDT combined” (até 500 USDT somados). Como indicado, você libera a sua parte em três etapas ligadas às suas próprias operações: uma primeira operação de pelo menos US$ 50 em até 14 dias após o cadastro e, depois, US$ 500 e US$ 10.000 de volume acumulado nos 30 dias seguintes. Conta o volume em Spot, derivativos e opções; operações em pares com taxa zero, não.",
-      "Cada recompensa passa por uma análise de risco de 3 dias e depois precisa ser resgatada em até 10 dias; caso contrário, expira. A Bybit limita o programa a um fundo mensal de 500.000 USDT, distribuído por ordem de chegada. Essas regras valem para contas cadastradas no site global a partir de 10 de outubro de 2026.",
+      "O programa de indicação da Bybit paga os mesmos valores aos dois lados, e é por isso que a Bybit o anuncia como “up to 500 USDT combined” (até 500 USDT somados). Como indicado, você libera a sua parte em três etapas ligadas às suas próprias operações: uma primeira operação de pelo menos US$ 50 em até 14 dias após o cadastro e, depois, US$ 500 e US$ 10.000 de volume acumulado nos 30 dias seguintes. Conta o volume em Spot, derivativos e opções; operações em pares com taxa zero, não. Para cada recompensa, você escolhe entre um “TradFi Derivatives Position Airdrop”, um “Crypto Derivatives Position Airdrop” e um “Spot Fee Saver”; quais deles aparecem para você depende da sua região.",
+      "Cada recompensa passa por uma análise de risco de 3 dias e depois precisa ser resgatada em até 10 dias; caso contrário, expira. A Bybit informa que as recompensas são limitadas e as paga por ordem de chegada, sem citar um valor total. As tarefas e as recompensas também podem variar de um usuário para outro – vale o que a sua própria conta mostrar depois do cadastro.",
       "O país onde você mora decide se o código tem algum efeito. Os termos do programa de indicação da Bybit dizem que não há programa de indicação na Alemanha, no Reino Unido, na França, na Bélgica e em Hong Kong, e que o programa não está aberto a residentes do EEE (Espaço Econômico Europeu) indicados dentro do EEE. Quem mora no EEE usa a Bybit EU (bybit.eu), uma plataforma separada operada pela Bybit EU GmbH, em Viena, com uma oferta de indicação própria e menor.",
     ],
   },
@@ -90,17 +90,17 @@ export const bybit: ExchangeText = {
   referralCovers: ["Spot", "Derivativos", "Opções"],
   bonusHeadline: "Até 250 USDT em recompensas de indicação",
   benefits: [
-    "Até 250 USDT para quem é indicado: 50 USDT após a primeira operação de US$ 50+ em até 14 dias, mais 100 USDT a cada marco de volume, de US$ 500 e de US$ 10.000",
+    "Até 250 USDT para quem é indicado, pagos como Position Airdrop ou Spot Fee Saver: 50 USDT após a primeira operação de US$ 50+ em até 14 dias, mais 100 USDT a cada marco de volume, de US$ 500 e de US$ 10.000",
     "100 USDT em Welcome Gifts no Rewards Hub por verificar a conta, depositar US$ 10 e negociar US$ 10",
     "Um único código de indicação para a conta inteira – vale o volume em Spot, derivativos e opções",
     "25% de desconto nas taxas de Spot e 10% nas de Futuros ao pagar as taxas em MNT",
   ],
   benefitNote:
-    "As recompensas de indicação valem para contas cadastradas no site global da Bybit a partir de 10 de outubro de 2026, passam por uma análise de risco de 3 dias, precisam ser resgatadas em até 10 dias e saem de um fundo mensal de 500.000 USDT (por ordem de chegada). A Bybit não tem programa de indicação na Alemanha, no Reino Unido, na França, na Bélgica e em Hong Kong e não o abre a residentes do EEE indicados dentro do EEE. Os Welcome Gifts exigem a verificação de identidade Lv. 1, variam conforme o usuário e a região, expiram e não podem ser sacados.",
+    "As recompensas de indicação valem para contas do site global da Bybit, são pagas como Position Airdrop ou Spot Fee Saver, passam por uma análise de risco de 3 dias, precisam ser resgatadas em até 10 dias e são limitadas (por ordem de chegada). As tarefas e as recompensas podem variar de um usuário para outro. A Bybit não tem programa de indicação na Alemanha, no Reino Unido, na França, na Bélgica e em Hong Kong e não o abre a residentes do EEE indicados dentro do EEE. Os Welcome Gifts exigem a verificação de identidade Lv. 1, variam conforme o usuário e a região, expiram e não podem ser sacados.",
   headquarters: "Dubai, EAU",
   regulation: "Autorização MiCAR por meio da Bybit EU GmbH, Viena (supervisionada pela FMA da Áustria), para o EEE, exceto Malta",
   users: "Mais de 90 milhões de usuários (segundo a Bybit)",
-  assets: "390 moedas, 509 pares Spot (API da Bybit)",
+  assets: "377 moedas, 489 pares Spot (API da Bybit)",
   maxLeverage: "Até 150x (perpétuo BTCUSDT)",
   feeNote:
     "As taxas caem conforme o nível VIP – o Supreme VIP paga 0% maker em derivativos – e podem variar por região; o que vale é a página “My Fee Rate” da sua conta.",
@@ -113,21 +113,21 @@ export const bybit: ExchangeText = {
     "Robôs de trading",
     "Conta de trading unificada",
   ],
-  tagline: "Motor de negociação rápido, com foco em derivativos",
+  tagline: "Derivativos, Spot e opções em uma única conta unificada",
   quickAnswer:
     "O código de indicação da Bybit é VN3KGLE. Digite-o no campo “Referral Code (Optional)” ao criar sua conta – o botão desta página já preenche o código para você. Ele precisa estar lá no momento do cadastro: a Bybit não permite adicionar nem trocar o código de indicação depois. Quem é indicado pode ganhar até 250 USDT em três etapas de negociação, começando com 50 USDT pela primeira operação de US$ 50 em até 14 dias.",
   about: [
-    "A Bybit surgiu em 2018 como corretora de derivativos e transferiu sua sede para Dubai em 2023. Hoje declara mais de 90 milhões de usuários em mais de 181 países e se apresenta como a segunda maior exchange do mundo em volume de negociação. A plataforma continua com cara de ferramenta para traders ativos: envio de ordens rápido, conta de trading unificada e um app para celular bem acabado.",
+    "A Bybit surgiu em 2018 como corretora de derivativos e transferiu sua sede para Dubai em 2023. Hoje declara mais de 90 milhões de usuários em mais de 181 países e se apresenta como a segunda maior exchange do mundo em volume de negociação. Spot, derivativos e opções são negociados em uma única conta de trading unificada, na web e no app para celular.",
     "Além dos perpétuos em USDT e USDC, a Bybit oferece contratos inversos, opções, Spot (mercado à vista), copy trading e robôs de trading. Usuários padrão pagam 0,02% maker e 0,055% taker em contratos perpétuos e futuros e 0,1% no Spot. A alavancagem chega a 150x no perpétuo BTCUSDT na faixa de risco mais baixa e diminui à medida que a posição cresce. Os clientes europeus são atendidos pela Bybit EU GmbH, em Viena, supervisionada pela FMA da Áustria nos termos do MiCAR e com cobertura do EEE, exceto Malta.",
     "Em 21 de fevereiro de 2025, invasores levaram cerca de US$ 1,46 bilhão de uma das carteiras frias (cold wallets) de Ethereum da Bybit – o maior hack da história das criptomoedas. A Bybit manteve os saques abertos, repôs o ETH que faltava com empréstimos-ponte, grandes depósitos e compras OTC, e uma auditoria de prova de reservas feita pela Hacken em 24 de fevereiro mostrou o déficit coberto em até 72 horas. Segundo a Bybit, os ativos dos clientes continuaram lastreados 1:1 o tempo todo.",
   ],
   highlights: [
-    { title: "DNA de derivativos", text: "Feita para traders de futuros desde o primeiro dia, com um motor de casamento de ordens rápido." },
+    { title: "DNA de derivativos", text: "Lançada em 2018 como corretora de derivativos, hoje com perpétuos, contratos inversos e opções." },
     { title: "Até 250 USDT", text: "Recompensas de indicação em três etapas, ligadas ao seu próprio volume de negociação." },
     { title: "Déficit coberto em 72 horas", text: "Após o hack de 2025, a Bybit manteve os saques abertos e recompôs as reservas." },
   ],
   pros: [
-    "Motor rápido e estável e app para celular de primeira linha",
+    "Uma única conta de trading unificada para Spot, derivativos e opções",
     "Ampla oferta de contratos perpétuos, inversos e de opções",
     "Recompensas de indicação claras, de até 250 USDT para quem é indicado",
     "Prova de reservas com autoverificação por árvore de Merkle",
@@ -140,13 +140,13 @@ export const bybit: ExchangeText = {
   ],
   bestFor: [
     "Traders ativos de futuros perpétuos",
-    "Traders que operam principalmente pelo celular",
+    "Traders que querem Spot, Futuros e opções em uma só conta",
     "Quem quer fazer copy trading com derivativos",
   ],
   signupTip:
     "Confira o campo “Referral Code (Optional)” antes de tocar em “Sign Up Now” – depois não dá para corrigir. Em seguida, faça sua primeira operação de pelo menos US$ 50 em até 14 dias para liberar os primeiros 50 USDT.",
   safety:
-    "A Bybit guarda os ativos dos clientes em carteiras frias multiassinatura e publica uma prova de reservas que, segundo ela, mostra lastro de 1:1; na nossa verificação, o snapshot mais recente era de 27 de outubro de 2026, e você pode conferir o seu próprio saldo com uma checagem por árvore de Merkle e uma ferramenta de código aberto. Para proteger a conta, a Bybit oferece Google Authenticator e código antiphishing. O hack de fevereiro de 2025 mostra que até grandes corretoras podem ser invadidas – mantenha na plataforma apenas o capital que você usa para negociar.",
+    "A Bybit guarda os ativos dos clientes em carteiras frias multiassinatura e publica uma prova de reservas que, segundo ela, mostra lastro de 1:1; na nossa verificação, o snapshot mais recente era de 16 de dezembro de 2026, e você pode conferir o seu próprio saldo com uma checagem por árvore de Merkle e uma ferramenta de código aberto. Para proteger a conta, a Bybit oferece Google Authenticator e código antiphishing. O hack de fevereiro de 2025 mostra que até grandes corretoras podem ser invadidas – mantenha na plataforma apenas o capital que você usa para negociar.",
   restricted:
     "A Bybit lista como áreas com serviço restrito: os Estados Unidos, a China continental, Hong Kong, Singapura, o Canadá, a Coreia do Norte, Cuba, o Irã, o Uzbequistão, o Sudão, a Síria, além da Crimeia, de Sebastopol e das partes de Donetsk, Luhansk, Kherson e Zaporizhzhia fora do controle do governo. No Reino Unido, a Bybit não aceita novos cadastros e, desde 21 de outubro de 2026, as contas britânicas ficam limitadas a saques.",
   faqs: [
@@ -183,12 +183,12 @@ export const bybit: ExchangeText = {
     {
       topic: "signup",
       q: "Quais são os níveis de KYC e os limites de saque da Bybit?",
-      a: "A verificação Standard (documento de identidade mais avaliação de identidade) permite saques de até 1 milhão de USDT por dia. A verificação Advanced, que acrescenta um comprovante de endereço, eleva o limite para 2 milhões de USDT por dia. Para limites maiores, existe um nível Pro com due diligence reforçada.",
+      a: "A verificação Standard (documento de identidade mais avaliação de identidade) permite saques de até 1 milhão de USDT por dia. A verificação Advanced, que acrescenta um comprovante de endereço, eleva o limite para 2 milhões de USDT por dia. Existe ainda um nível Pro com due diligence reforçada; para usuários comuns, a tabela da Bybit mostra nele os mesmos 2 milhões de USDT.",
     },
     {
       topic: "bonus",
       q: "De quanto é o bônus de indicação da Bybit para novos usuários?",
-      a: "Até 250 USDT para quem é indicado: 50 USDT pela primeira operação de pelo menos US$ 50 em até 14 dias após o cadastro, 100 USDT por US$ 500 de volume acumulado nos 30 dias seguintes a essa operação e 100 USDT por US$ 10.000 no mesmo período. Quem indica recebe os mesmos valores, e por isso a Bybit anuncia até 500 USDT somados.",
+      a: "Até 250 USDT para quem é indicado: 50 USDT pela primeira operação de pelo menos US$ 50 em até 14 dias após o cadastro, 100 USDT por US$ 500 de volume acumulado nos 30 dias seguintes a essa operação e 100 USDT por US$ 10.000 no mesmo período. A Bybit paga esses valores como Position Airdrop ou Spot Fee Saver. Quem indica recebe os mesmos valores, e por isso a Bybit anuncia até 500 USDT somados.",
     },
     {
       topic: "bonus",
@@ -198,7 +198,7 @@ export const bybit: ExchangeText = {
     {
       topic: "bonus",
       q: "Preciso resgatar as recompensas de indicação da Bybit?",
-      a: "Sim. Cada recompensa passa primeiro por uma análise de risco de 3 dias e depois precisa ser resgatada em até 10 dias; caso contrário, expira. As recompensas saem de um fundo mensal de 500.000 USDT e são pagas por ordem de chegada.",
+      a: "Sim. Cada recompensa passa primeiro por uma análise de risco de 3 dias e depois precisa ser resgatada em até 10 dias; caso contrário, expira. A Bybit também informa que as recompensas são limitadas e as paga por ordem de chegada.",
     },
     {
       topic: "bonus",

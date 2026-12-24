@@ -16,7 +16,7 @@ export const kucoin: ExchangeText = {
     guide: [
       "KuCoin'in referans programı, davet eden kişiye davet ettiği kullanıcıların işlem ücretleri üzerinden komisyon öder ve bu komisyonun bir kısmını davet edilen kullanıcıya iade (cashback) olarak geri vermesine imkân tanır. KuCoin sabit bir iade yüzdesi belirlemez – oran, davet edenin ayarladığı orandır ve davet edenin kendi komisyon oranıyla sınırlıdır.",
       "Referans; Spot işlemlerini (KuCoin'de bu kapsama Spot, marjin ve trading botları girer), ETF'leri ve vadeli işlemleri kapsar. API üzerinden verilen emirler sayılmaz. İlişki kaydından itibaren 365 gün sürer, VIP 3 seviyesine ulaşırsan daha erken biter. Komisyonlar her gün, işlem ücretinin ödendiği para biriminde hesaplanıp ödenir.",
-      "KuCoin'e göre referans programı Belçika, Fransa, Hollanda ve hizmetlerinin kısıtlı olduğu diğer ülke ve bölgelerde yaşayanlara açık değil.",
+      "KuCoin'e göre referans programı Belçika, Fransa, Hollanda ve hizmetlerinin kısıtlı olduğu diğer ülke ve bölgelerde yaşayanlara açık değil. AB hukuku da 18 Aralık 2026'dan bu yana KuCoin Global ile her türlü işlemi yasaklıyor.",
     ],
   },
   signup: {
@@ -32,7 +32,7 @@ export const kucoin: ExchangeText = {
       },
       {
         title: "Kullanım Koşulları'nı kabul et",
-        text: "Kullanım Koşulları ve Gizlilik Politikası kutucuğunu işaretle, ardından “Create Account and Claim Reward” düğmesine bas.",
+        text: "Kullanım Koşulları ve Gizlilik Politikası kutucuğunu işaretle, ardından “Unlock Your Bonus Now” düğmesine bas.",
       },
       {
         title: "Doğrulama kodunu gir",
@@ -70,7 +70,11 @@ export const kucoin: ExchangeText = {
     "KuCoin: Kullanım Koşulları (kısıtlı bölgeler, asgari yaş)",
     "KuCoin: Hakkımızda",
     "KuCoin: Rezerv kanıtı (Proof of Reserves)",
+    "EUR-Lex: (AB) 2026/2846 sayılı Konsey Tüzüğü (işlem yasağı)",
+    "KuCoin: AB'nin işlem yasağına ilişkin açıklama",
     "KuCoin EU: KuCoin EU Exchange GmbH'nin MiCAR lisansı",
+    "KuCoin EU: Askıya alınan hizmetlere ilişkin açıklama",
+    "FMA: KuCoin EU Exchange GmbH'nin faaliyetini yasaklayan karar",
     "KuCoin: ABD Adalet Bakanlığı ile varılan uzlaşmaya ilişkin açıklama",
     "KuCoin: CEO'nun 2020 güvenlik olayına ilişkin mektubu",
   ],
@@ -86,34 +90,35 @@ export const kucoin: ExchangeText = {
   benefitNote:
     "10.650 USDT, KuCoin'in kendi manşet rakamı ve bir üst sınır: Rewards Hub bu tutarı kupon paketleri, deneme fonları (trial funds), komisyon kuponları ve küçük nakit ödüller şeklinde; kayıt, kimlik doğrulama, ilk para yatırma, ilk işlem ve süreli görevler karşılığında öder. Süreli görevlerin kayıttan sonraki 7 gün içinde tamamlanması gerekir ve ödüller 30 gün geçerlidir. Stablecoin pariteleri ve komisyonsuz işlemler sayılmaz; piyasa yapıcılar (market maker) ve kurumsal kullanıcılar kapsam dışıdır. KuCoin'in Rewards Hub SSS sayfası hâlâ 3.200 USDT olan eski bir üst sınırdan söz ediyor.",
   headquarters: "KuCoin tarafından belirtilmemiş (Kullanım Koşulları Turks ve Caicos Adaları hukukuna tabi)",
-  regulation: "Viyana'daki KuCoin EU Exchange GmbH üzerinden MiCAR lisansı (Malta hariç AEA); Avustralya'da AUSTRAC kaydı",
+  regulation: "Avustralya'da AUSTRAC kaydı; Viyana'daki KuCoin EU Exchange GmbH'nin MiCAR lisansı var, ancak FMA faaliyetini yasakladı",
   users: "45 milyonu aşkın kullanıcı (KuCoin'e göre)",
-  assets: "1.000+ listelenmiş token, 1.300+ parite",
-  maxLeverage: "125x'e kadar (en küçük pozisyon kademesi)",
+  assets: "1.000+ listelenmiş token, 1.300+ parite (KuCoin'e göre)",
+  maxLeverage: "125x'e kadar (BTCUSDT sürekli vadeli kontrat, en küçük pozisyon kademesi)",
   feeNote:
     "KuCoin tokenları sınıflara ayırır: Yukarıdaki Spot oranı A sınıfı tokenlar için geçerli; B ve C sınıfı tokenlarda komisyon daha yüksek. Bir tokenın sınıfını, paritenin baz para birimi belirler.",
   products: ["USDT ve coin marjinli vadeli işlemler", "Spot", "Marjin", "Trading botları", "Kopya işlem (copy trading)", "Earn", "KuCoin Web3 Wallet"],
-  tagline: "Herkes için altcoin ve trading botları",
+  tagline: "Altcoinler ve ücretsiz trading botları",
   quickAnswer:
-    "KuCoin referans kodu: QBSS4BT7. Kod, kaydın ilk adımındaki “Referral Code (Optional)” alanına girilir; bu sayfadaki düğme KuCoin'i kod girilmiş ve alan kilitlenmiş hâlde açar. Referans 365 gün boyunca Spot, marjin, vadeli işlemler ve trading botlarını kapsar; KuCoin ayrıca yeni kullanıcılar için 10.650 USDT'ye kadar bonus duyuruyor. Kodu girmeyi unutursan KuCoin'in Yardım Merkezi'nde bir “Link Referrer” talebi var, ancak koşulları kamuya açık değil.",
+    "KuCoin referans kodu: QBSS4BT7. Kod, kaydın ilk adımındaki “Referral Code (Optional)” alanına girilir; bu sayfadaki düğme KuCoin'i kod girilmiş ve alan kilitlenmiş hâlde açar. Referans 365 gün boyunca Spot, marjin, vadeli işlemler ve trading botlarını kapsar; KuCoin ayrıca yeni kullanıcılar için 10.650 USDT'ye kadar bonus duyuruyor. Kodu girmeyi unutursan KuCoin'in Yardım Merkezi'nde bir “Link Referrer” talebi var, ancak koşulları kamuya açık değil. AB'de yaşayanlar KuCoin'i kullanamaz: 18 Aralık 2026'dan bu yana AB hukuku KuCoin ile işlem yapılmasını yasaklıyor.",
   about: [
-    "KuCoin 2017'nin üçüncü çeyreğinde yayına girdi ve bugün 200'den fazla ülke ve bölgede 45 milyonu aşkın kullanıcıya hizmet verdiğini, 1.000'den fazla token listelediğini söylüyor. Kitlesini altcoinleri erkenden listeleyerek ve otomatik işlemi kolaylaştırarak büyüttü: Trading botlarının işlem ücretleri dışında hiçbir maliyeti yok.",
-    "KuCoin'deki türev ürünler arasında USDT ve coin marjinli vadeli kontratlar bulunuyor; en yüksek kaldıraç en küçük pozisyon kademesinde 125x – bir sonraki kademede sınır 100x'e iniyor ve pozisyon büyüdükçe daha da düşüyor. Borsa ayrıca marjin işlemi, kopya işlem, Earn ürünleri ve bir Web3 cüzdanı sunuyor; KCS tokenı ise Spot ve marjin komisyonlarında %20 indirim sağlıyor.",
-    "KuCoin, 27 Ocak 2025'te ABD Adalet Bakanlığı ile bir uzlaşmaya vardığını duyurdu; ABD'li kullanıcıların hesaplarını ise 23 Ocak 2025 itibarıyla zaten kapatmıştı. AEA'da grup, Viyana'daki KuCoin EU Exchange GmbH aracılığıyla faaliyet gösteriyor; bu şirket MiCAR kapsamında lisanslı bir kripto varlık hizmet sağlayıcısı ve Avusturya FMA'nın denetiminde. 2020'de yaklaşık 285 milyon ABD dolarlık varlığı etkileyen hack saldırısının ardından KuCoin, geri alınamayan yaklaşık 45,55 milyon ABD dolarını kendisinin ve sigorta fonunun karşıladığını, hiçbir kullanıcının zarar görmediğini belirtiyor.",
+    "KuCoin 2017'nin üçüncü çeyreğinde yayına girdi ve bugün 200'den fazla ülke ve bölgede 45 milyonu aşkın kullanıcıya hizmet verdiğini, 1.000'den fazla token listelediğini söylüyor. KuCoin'in kendisi, altcoinleri erkenden listelemesini öne çıkarıyor. Trading botlarının işlem ücretleri dışında hiçbir maliyeti yok.",
+    "KuCoin'deki türev ürünler arasında USDT ve coin marjinli vadeli kontratlar bulunuyor; en yüksek kaldıraç, BTCUSDT sürekli vadeli kontratında en küçük pozisyon kademesinde 125x – bir sonraki kademede sınır 100x'e iniyor ve pozisyon büyüdükçe daha da düşüyor; diğer kontratlar daha düşük bir sınırla başlıyor. Borsa ayrıca marjin işlemi, kopya işlem, Earn ürünleri ve bir Web3 cüzdanı sunuyor; KCS tokenı ise Spot ve marjin komisyonlarında %20 indirim sağlıyor.",
+    "18 Aralık 2026'dan bu yana AB hukuku, KuCoin Global (Peken Global Limited) ile her türlü işlemi yasaklıyor: AB Konseyi şirketi, Rusya'ya yönelik yaptırımları kapsamındaki bir listeye aldı. KuCoin suçlamayı reddediyor ve AB dışındaki kullanıcılar için hiçbir şeyin değişmediğini söylüyor. Aynı markayı kullanan ayrı bir şirket olan Viyana'daki KuCoin EU Exchange GmbH'nin MiCAR lisansı var; ancak şirket 4 Şubat 2026'dan beri işlem hizmeti sunmuyor ve Avusturya FMA, faaliyetini sürdürmesini yasakladı. ABD'de KuCoin tüm hesapları 23 Ocak 2025 itibarıyla kapattı ve 27 Ocak 2025'te Adalet Bakanlığı ile bir uzlaşmaya vardığını duyurdu. 2020'de yaklaşık 285 milyon ABD dolarlık varlığı etkileyen hack saldırısının ardından KuCoin, geri alınamayan yaklaşık 45,55 milyon ABD dolarını kendisinin ve sigorta fonunun karşıladığını, hiçbir kullanıcının zarar görmediğini belirtiyor.",
   ],
   highlights: [
     { title: "Ücretsiz trading botları", text: "Botların kendisi için ücret yok – yalnızca bot işlem ücreti ödenir." },
     { title: "Kod kilitli gelir", text: "Kayıt bağlantısı QBSS4BT7 kodunu girer ve alanı kilitler." },
-    { title: "%100'ün üzerinde rezerv", text: "31 Ekim 2026 itibarıyla BTC %112, ETH %115, USDT %110." },
+    { title: "%100'ün üzerinde rezerv", text: "30 Kasım 2026 itibarıyla BTC %118, ETH %117, USDT %108." },
   ],
   pros: [
-    "Ücretsiz botlarla yeni başlayanlara uygun otomatik işlem",
-    "1.000'den fazla listelenmiş tokenla geniş altcoin seçeneği",
+    "Ücretsiz trading botları – yalnızca bot işlem ücretini ödersin",
+    "KuCoin'in kendi verisine göre 1.000'den fazla listelenmiş token",
     "%0,02 maker / %0,06 taker ile düşük standart vadeli işlem komisyonu",
     "BTC, ETH, USDT ve USDC için %100'ün üzerinde rezerv kanıtı",
   ],
   cons: [
-    "ABD, Fransa, Hollanda, Singapur ve Kanada'nın bazı bölgelerinde kullanılamıyor",
+    "AB'de kullanılamıyor: 18 Aralık 2026'dan bu yana AB hukuku KuCoin Global ile işlem yapılmasını yasaklıyor",
+    "ABD, Singapur, Hong Kong ve Kanada'nın bazı bölgelerinde de kullanılamıyor",
     "B ve C sınıfı tokenlarda Spot komisyonu %0,2 ve %0,3'e çıkıyor",
     "Kayıttan sonra davet eden eklemenin koşulları yayımlanmıyor",
     "Vadeli işlem hacmi ilk beş borsanın gerisinde",
@@ -122,9 +127,9 @@ export const kucoin: ExchangeText = {
   signupTip:
     "Kayıttan hemen sonra kimlik doğrulamasını tamamla – yeni kullanıcılar KuCoin'i ancak bu şekilde kullanabiliyor – ve Rewards Hub'daki süreli görevlere kayıttan sonraki 7 gün içinde başla.",
   safety:
-    "KuCoin düzenli olarak rezerv kanıtı raporları yayımlıyor. 31 Ekim 2026 tarihli veriler BTC için %112, ETH için %115, USDT için %110 ve USDC için %127 rezerv oranı gösterdi; denetim raporu 9 Kasım 2026 tarihli. KuCoin, 2020'deki hack saldırısında hiçbir kullanıcının zarar görmediğini belirtiyor. Botlar risk yönetimini değil, yalnızca emirlerin yürütülmesini otomatikleştirir – her zaman bir durdurma koşulu belirle ve borsada yalnızca işlem sermayeni tut.",
+    "KuCoin düzenli olarak rezerv kanıtı raporları yayımlıyor. 30 Kasım 2026 tarihli veriler BTC için %118, ETH için %117, USDT için %108 ve USDC için %136 rezerv oranı gösterdi; denetim raporu 9 Aralık 2026 tarihli. KuCoin, 2020'deki hack saldırısında hiçbir kullanıcının zarar görmediğini belirtiyor. Botlar risk yönetimini değil, yalnızca emirlerin yürütülmesini otomatikleştirir – her zaman bir durdurma koşulu belirle ve borsada yalnızca işlem sermayeni tut.",
   restricted:
-    "KuCoin'in Kullanım Koşulları (29 Ekim 2026'da güncellendi) şu yerleri kısıtlı bölge olarak sayıyor: bağlı toprakları dahil ABD, Singapur, Çin anakarası ve Hong Kong, Malezya, Kazakistan, Özbekistan, Rusya, Belarus, Kanada'nın Ontario ve Britanya Kolumbiyası eyaletleri, Fransa, Hollanda ile Kırım, Donetsk, Luhansk, Zaporijya ve Herson bölgeleri. Kısıtlamayı VPN ile aşmak yasak.",
+    "AB hukuku, 18 Aralık 2026'dan bu yana KuCoin Global ile işlem yapılmasını yasaklıyor; para yatırma ve çekme de buna dahil. KuCoin'in Kullanım Koşulları (29 Ekim 2026'da güncellendi) şu yerleri kısıtlı bölge olarak sayıyor: bağlı toprakları dahil ABD, Singapur, Çin anakarası ve Hong Kong, Malezya, Kazakistan, Özbekistan, Rusya, Belarus, Kanada'nın Ontario ve Britanya Kolumbiyası eyaletleri, Fransa, Hollanda ile Kırım, Donetsk, Luhansk, Zaporijya ve Herson bölgeleri. Kısıtlamayı VPN ile aşmak yasak.",
   faqs: [
     {
       topic: "referral",
@@ -149,7 +154,7 @@ export const kucoin: ExchangeText = {
     {
       topic: "referral",
       q: "KuCoin referans programı hangi ülkelerde geçerli değil?",
-      a: "KuCoin'e göre program Belçika, Fransa, Hollanda ve hizmetlerinin kısıtlı olduğu diğer ülke ve bölgelerde yaşayanlara açık değil.",
+      a: "KuCoin'e göre program Belçika, Fransa, Hollanda ve hizmetlerinin kısıtlı olduğu diğer ülke ve bölgelerde yaşayanlara açık değil. AB hukuku da 18 Aralık 2026'dan bu yana KuCoin Global ile her türlü işlemi yasaklıyor.",
     },
     {
       topic: "signup",
@@ -199,7 +204,7 @@ export const kucoin: ExchangeText = {
     {
       topic: "fees",
       q: "KuCoin'de maksimum kaldıraç kaç?",
-      a: "Doğrulanmış hesaplar için en küçük pozisyon kademesinde 125x. KuCoin'de vadeli işlem kaldıracı pozisyon büyüklüğüne göre kademelidir – bir sonraki kademede sınır 100x.",
+      a: "125x, ama yalnızca doğrulanmış hesaplar için ve BTCUSDT sürekli vadeli kontratının en küçük pozisyon kademesinde; bir sonraki kademede sınır 100x. ETHUSDT 100x ile, diğer tüm kontratlar ise 75x veya daha düşük bir sınırla başlıyor.",
     },
     {
       topic: "safety",
@@ -209,12 +214,17 @@ export const kucoin: ExchangeText = {
     {
       topic: "safety",
       q: "KuCoin Avrupa'da lisanslı mı?",
-      a: "Viyana'daki KuCoin EU Exchange GmbH, MiCAR kapsamında lisanslı bir kripto varlık hizmet sağlayıcısı ve Avusturya Finans Piyasası Otoritesi'nin denetiminde. Malta hariç AEA'ya hizmet veriyor.",
+      a: "Kullanabileceğin bir şekilde değil. Viyana'daki KuCoin EU Exchange GmbH'nin MiCAR kapsamında lisansı var, ancak şirket 4 Şubat 2026'dan beri işlem hizmeti sunmuyor ve para yatırma kabul etmiyor. Avusturya Finans Piyasası Otoritesi (FMA) 7 Aralık 2026'da, şirketin faaliyetini sürdürmesini yasakladığını duyurdu; KuCoin EU karara itiraz etti. KuCoin Global'in ise AB lisansı yok.",
     },
     {
       topic: "safety",
       q: "KuCoin hacklendi mi?",
       a: "Evet, 2020'de. Yaklaşık 285 milyon ABD dolarlık varlık etkilendi. KuCoin, geri alınamayan yaklaşık 45,55 milyon ABD dolarını (%16) kendisinin ve sigorta fonunun karşıladığını, hiçbir kullanıcının zarar görmediğini belirtiyor.",
+    },
+    {
+      topic: "safety",
+      q: "KuCoin'i AB'de hâlâ kullanabilir miyim?",
+      a: "Hayır. (AB) 2026/2846 sayılı Konsey Tüzüğü, KuCoin'i (Peken Global Limited) 18 Aralık 2026 itibarıyla AB'nin listesine aldı. KuCoin'in kendi açıklamasına göre AB hukuku artık AB'deki kullanıcıların KuCoin Global ile işlem yapmasını yasaklıyor; para yatırma ve çekme de buna dahil. Tüzük, ilişkiyi sona erdirmek için gereken işlemlere 7 Ocak 2027'ye kadar hâlâ izin veriyor. KuCoin, müşteri varlıklarının dondurulmadığını ve karara itiraz edeceğini söylüyor.",
     },
   ],
 };

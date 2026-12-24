@@ -16,7 +16,7 @@ export const okx: AlternativesText = {
     "Referans kodunu girmeyi unutabilirsen – OKX kodu kayıttan sonra eklemiyor",
   ],
   intro:
-    "OKX, düşük standart vadeli işlem komisyonları ve aylık rezerv kanıtıyla Spot ve türev işlemlerde en büyük borsalardan biri. İnsanlar OKX alternatifini çoğunlukla şu nedenlerle arıyor: işlem yapabileceğin ürünler büyük ölçüde nerede yaşadığına bağlı – OKX Europe platformunda sürekli vadeli kontratlarda kaldıraç 10x ile sınırlı –, global site 100x'te duruyor ya da OKX Kanada, Hindistan, Japonya ve Hong Kong'a kapalı. Bu sayfa en yakın altı alternatifi, borsaların kendi sitelerindeki rakamlarla OKX ile karşılaştırıyor.",
+    "CoinMarketCap'in türev sıralamasında ilk üç borsadan biri olan OKX, düşük standart vadeli işlem komisyonları ve aylık rezerv kanıtı sunuyor. İnsanlar OKX alternatifini çoğunlukla şu nedenlerle arıyor: işlem yapabileceğin ürünler büyük ölçüde nerede yaşadığına bağlı – OKX Europe platformunda sürekli vadeli kontratlarda kaldıraç 10x ile sınırlı –, global site 100x'te duruyor ya da OKX Kanada, Hindistan, Japonya ve Hong Kong'a kapalı. Bu sayfa en yakın altı alternatifi, borsaların kendi sitelerindeki rakamlarla OKX ile karşılaştırıyor.",
   reasons: [
     {
       title: "Kaldıraç sınırlı – özellikle Avrupa'da",
@@ -32,7 +32,7 @@ export const okx: AlternativesText = {
     },
     {
       title: "Hoş geldin ödülleri kilitli",
-      text: "OKX Europe platformunda kripto ödüller 45 güne kadar kilitli kalıyor – işlemde kullanılabiliyor ama çekilemiyor. Global sitede ödüllerin 30 gün içinde açılması gerekiyor ve tamamlanmamış görevler kayıttan 180 gün sonra sona eriyor.",
+      text: "OKX Europe platformunda kripto ödüller 45 güne kadar kilitli kalıyor – işlemde kullanılabiliyor ama çekilemiyor. Global sitede ödüllerin 30 gün içinde açılması gerekiyor; kayıttan 180 gün sonra ise görevler ve ödüller artık görüntülenemiyor.",
     },
     {
       title: "Kaçırılan referans kodu sonradan eklenemiyor",
@@ -62,7 +62,7 @@ export const okx: AlternativesText = {
       a: "Yalnızca kısmen. OKX, Birleşik Krallık'ta türev ürünlerle ilgili, CeFi ile ilgili ve P2P hizmetleri kısıtlıyor. Birleşik Krallık'ta yaşayanlar global platformun Birleşik Krallık sayfalarını (okx.com/en-gb) tam ürün yelpazesi olmadan kullanıyor.",
     },
   ],
-  reserves: "BTC %108, ETH %101, USDT %106, USDC %100 (aylık rapor, 1 Kasım 2026 tarihli doğrulama)",
+  reserves: "BTC %108, ETH %100, USDT %106, USDC %103 (aylık rapor, 3 Aralık 2026 tarihli doğrulama)",
   fund: "Yalnızca marjin ve türev işlemleri için güvenlik fonu – likidasyon açıklarını karşılar",
   featureNotes: {
     copyTrading: "Global sitede Spot ve vadeli kopya işlem (copy trading)",
@@ -90,7 +90,7 @@ export const okx: AlternativesText = {
     ae: "Dubai'deki OKX Middle East",
   },
   regional:
-    "OKX birkaç bölge için ayrı platformlar işletiyor: AEA sakinleri için Malta'daki OKX Europe Limited (okx.com/en-eu), MFSA tarafından MiCA kapsamında yetkilendirilmiş; onaylı ABD bölgeleri için OKX US (OKX INC., FinCEN'e kayıtlı bir para hizmetleri işletmesi); OKX Australia; OKX Singapore (OKX SG Pte. Ltd.); Dubai'de VARA lisanslı OKX Middle East Fintech FZE; ve OKX Brazil. Geri kalan herkese Seyşeller'deki Aux Cayes FinTech Co. Ltd. hizmet veriyor. Her bölgesel platformun kendi ürün yelpazesi var – örneğin OKX Europe sürekli vadeli kontratlarda kaldıracı 10x ile sınırlıyor.",
+    "OKX birkaç bölge için ayrı platformlar işletiyor: AEA sakinleri için Malta'daki OKX Europe Limited (okx.com/en-eu), MFSA tarafından MiCA kapsamında yetkilendirilmiş; onaylı ABD bölgeleri için OKX US (OKX INC., FinCEN'e kayıtlı bir para hizmetleri işletmesi); OKX Australia; OKX Singapore (OKX SG Pte. Ltd.); Dubai'de VARA lisanslı OKX Middle East Fintech FZE; OKX Brazil; ve Latin Amerika'nın büyük bölümü için El Salvador'daki OKX Fintech, S.A. de C.V. (19 Şubat 2026'dan bu yana açılan hesaplar). Diğer kullanıcıların çoğuna Seyşeller'deki Aux Cayes FinTech Co. Ltd. hizmet veriyor. Her bölgesel platformun kendi ürün yelpazesi var – örneğin OKX Europe sürekli vadeli kontratlarda kaldıracı 10x ile sınırlıyor.",
   mica: "OKX Europe Limited, Malta, MFSA tarafından yetkilendirilmiş",
   sourceLabels: [
     "OKX: Spot kopya işlem",

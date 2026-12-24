@@ -20,7 +20,7 @@ export const bitget: ExchangeText = {
     ],
   },
   signup: {
-    methods: ["alamat email", "nomor ponsel", "Google", "Telegram", "dompet kripto"],
+    methods: ["alamat email", "nomor ponsel", "Google", "Apple", "Telegram", "dompet kripto"],
     steps: [
       {
         title: "Buka halaman pendaftaran Bitget",
@@ -28,7 +28,7 @@ export const bitget: ExchangeText = {
       },
       {
         title: "Masukkan alamat email atau nomor ponsel",
-        text: "Panduan pendaftaran Bitget juga mencantumkan pendaftaran dengan Google, Telegram, atau dompet.",
+        text: "Halaman pendaftaran juga menyediakan pilihan Google, Apple, Telegram, atau dompet.",
       },
       {
         title: "Periksa kode referral dan setujui ketentuan",
@@ -74,11 +74,13 @@ export const bitget: ExchangeText = {
     "Bitget: Membayar biaya trading dengan BGB",
     "Bitget: Verifikasi identitas (KYC)",
     "Bitget: Batas penarikan",
-    "Bitget: Ketentuan Penggunaan (negara terlarang)",
+    "Bitget: Ketentuan Penggunaan",
+    "Bitget: Yurisdiksi terlarang (Prohibited Jurisdictions)",
     "Bitget: Tentang kami",
     "Bitget: Lisensi regulasi",
     "Bitget: Bukti cadangan (proof of reserves)",
     "Bitget: Dana perlindungan (Protection Fund)",
+    "Bitget: Insiden keamanan 24 September 2026",
     "Bitget: Copy trading untuk follower",
   ],
   feeDiscount: "",
@@ -94,34 +96,35 @@ export const bitget: ExchangeText = {
     "Angka 6.200 USDT merupakan batas maksimum: 200 USDT berupa voucher position boost futures, sisanya berasal dari tantangan deposit dan trading yang hanya membayar tingkat tertinggi yang Anda capai, sehingga hadiah teratas mensyaratkan deposit bersih 100.000 USDT dan volume futures 80 juta USDT. Persyaratan harus dipenuhi dalam tujuh hari; untuk futures hanya order taker yang dihitung, sedangkan transaksi dari copy trading, API, dan bot tidak dihitung. Hadiah diklaim secara manual, dan bonus trading tidak bisa ditarik sebagai uang tunai. Hadiah referral bergantung pada keikutsertaan pengundang dalam promosi Bitget dan tidak dibayarkan kepada atau melalui akun afiliasi.",
   headquarters: "Tidak disebutkan oleh Bitget (operator yang disebut dalam Ketentuan Penggunaan: BTG Technology Holdings Limited)",
   regulation:
-    "Terdaftar atau berlisensi di Australia (AUSTRAC), El Salvador (BSP, DASP), Argentina (VASP), Afrika Selatan, Meksiko, Mauritius, dan Georgia",
+    "Terdaftar atau berlisensi di Australia (AUSTRAC), El Salvador (BSP, DASP), Argentina (VASP), Afrika Selatan, Meksiko, Mauritius, dan Georgia; sudah mendapat izin tetapi belum dibuka: Uni Eropa (MiCAR, FMA Austria) dan Dubai (VARA)",
   users: "150 juta pengguna terdaftar (menurut Bitget)",
   assets: "600+ pasangan trading spot, 200+ pasangan futures",
   maxLeverage: "Hingga 150x (futures BTC dan ETH)",
   feeNote: "Biaya makin rendah di level VIP yang lebih tinggi.",
   products: ["Futures USDT-M, Coin-M & USDC-M", "Spot", "Margin", "Copy trading", "Bot trading", "Saham tokenisasi & CFD", "Earn", "Bitget Wallet"],
-  tagline: "Pusatnya copy trading kripto",
+  tagline: "Copy trading kripto mulai 50 USDT",
   quickAnswer:
     "Kode referral Bitget adalah JZVEV1M3. Masukkan kode ini di kolom “Referral code” saat mendaftar – tombol di halaman ini mengisinya secara otomatis dan menguncinya. Kode harus dimasukkan saat pendaftaran: Pusat Bantuan Bitget menyatakan bahwa kode tidak bisa ditambahkan atau diubah sesudahnya, kecuali lewat tiket support. Pengguna baru bisa mengklaim paket selamat datang hingga 6.200 USDT, dimulai dengan voucher futures senilai 200 USDT untuk check-in selama tiga hari.",
   about: [
     "Bitget didirikan pada 2018 dan melaporkan 150 juta pengguna terdaftar serta volume trading harian lebih dari 20 miliar USDT. Exchange ini dikenal lewat copy trading dan menyebut dirinya platform copy trading kripto terbesar: follower memilih lead trader, menentukan jumlah mulai 50 USDT, lalu Bitget menyalin posisi trader tersebut secara otomatis, sementara lead trader menerima bagian dari keuntungan follower.",
     "Platform ini mencantumkan lebih dari 600 pasangan trading spot dan lebih dari 200 pasangan futures, dengan leverage hingga 150x untuk BTC dan ETH serta hingga 10x untuk margin. Pengguna standar membayar 0,1% untuk spot – 0,08% dengan BGB – dan maker 0,02% / taker 0,06% untuk futures USDT-M, Coin-M, dan USDC-M. Bot trading, produk Earn, saham tokenisasi, CFD, dan Bitget Wallet yang bersifat self-custody melengkapi penawarannya.",
-    "Bitget memublikasikan bukti cadangan (proof of reserves) berbasis Merkle tree setiap bulan; snapshot 12 November 2026 menunjukkan rasio cadangan total 124%, dengan 127% untuk BTC, 114% untuk USDT, dan 103% untuk ETH. Dana perlindungan (Protection Fund) milik Bitget bernilai US$274 juta dan ditujukan untuk menutup kerugian akibat kejadian yang memengaruhi seluruh platform dan bukan kesalahan pengguna. Bitget menyebutkan bahwa exchange ini terdaftar atau berlisensi di Australia, El Salvador, Argentina, Afrika Selatan, Meksiko, Mauritius, dan Georgia, sementara Ketentuan Penggunaannya mengecualikan daftar panjang negara, termasuk Amerika Serikat, Kanada, Jerman, Prancis, dan Austria.",
+    "Bitget memublikasikan bukti cadangan (proof of reserves) berbasis Merkle tree setiap bulan; snapshot 14 Desember 2026 menunjukkan rasio cadangan total 128%, dengan 118% untuk BTC, 107% untuk USDT, dan 138% untuk ETH. Pada 24 September 2026, peretas mencuri sekitar US$388 juta dari hot wallet dan warm wallet Bitget; menurut Bitget, dana perlindungannya (Protection Fund) menutup kerugian itu, dan semua penarikan sudah dibuka kembali pada 2 Oktober. Dana tersebut kini bernilai US$348 juta. Bitget menyebutkan bahwa exchange ini terdaftar atau berlisensi di Australia, El Salvador, Argentina, Afrika Selatan, Meksiko, Mauritius, dan Georgia. Daftar yurisdiksi terlarangnya mencakup seluruh Uni Eropa dan Wilayah Ekonomi Eropa (EEA) serta Amerika Serikat, Kanada, dan Jepang; Bitget EU GmbH mendapat izin berdasarkan MiCAR pada Desember 2026, tetapi layanannya belum dibuka.",
   ],
   highlights: [
-    { title: "Pemimpin copy trading", text: "Ikuti lead trader mulai 50 USDT dan salin posisinya secara otomatis." },
-    { title: "Dana perlindungan US$274 juta", text: "Dana khusus untuk kerugian akibat kejadian yang memengaruhi seluruh platform." },
-    { title: "Cadangan 124%", text: "Bukti cadangan (proof of reserves) bulanan berbasis Merkle tree, snapshot terakhir 12 November 2026." },
+    { title: "Berfokus pada copy trading", text: "Ikuti lead trader mulai 50 USDT dan salin posisinya secara otomatis." },
+    { title: "Dana perlindungan US$348 juta", text: "Untuk kerugian akibat kejadian yang memengaruhi seluruh platform – dipakai setelah peretasan September 2026." },
+    { title: "Cadangan 128%", text: "Bukti cadangan (proof of reserves) bulanan berbasis Merkle tree, snapshot terakhir 14 Desember 2026." },
   ],
   pros: [
     "Copy trading untuk futures dan spot mulai 50 USDT",
-    "Bukti cadangan bulanan sebesar 124% dan dana perlindungan senilai US$274 juta",
+    "Bukti cadangan bulanan sebesar 128% dan dana perlindungan senilai US$348 juta",
     "Biaya futures standar maker 0,02% / taker 0,06% dan diskon 20% untuk biaya spot dengan BGB",
     "Tautan referral mengisi kode dan menguncinya, jadi kode tidak mungkin salah ketik",
   ],
   cons: [
     "Kode referral tidak bisa ditambahkan setelah pendaftaran, kecuali lewat tiket support",
-    "Tidak tersedia di Amerika Serikat, Kanada, Jerman, Prancis, Austria, Jepang, dan Singapura",
+    "Tidak tersedia di Uni Eropa dan Wilayah Ekonomi Eropa (EEA), Amerika Serikat, Kanada, Jepang, Singapura, Hong Kong, dan Uni Emirat Arab",
+    "Peretas mencuri sekitar US$388 juta dari dompet Bitget pada September 2026, dan penarikan diblokir selama beberapa hari",
     "Hadiah selamat datang tertinggi menuntut deposit dan volume trading yang sangat besar",
     "Copy trading bisa menimbulkan rasa aman yang semu – hasil masa lalu tidak menjamin keuntungan di masa depan",
   ],
@@ -129,9 +132,9 @@ export const bitget: ExchangeText = {
   signupTip:
     "Verifikasi identitas segera setelah mendaftar – tanpa itu, Bitget tidak mengizinkan deposit, transaksi, atau penarikan – dan lakukan check-in selama tiga hari untuk mendapatkan voucher position boost futures senilai 200 USDT.",
   safety:
-    "Bitget memublikasikan bukti cadangan (proof of reserves) berbasis Merkle tree setiap bulan – total 124% pada snapshot 12 November 2026 – dan menyimpan dana perlindungan (Protection Fund) senilai US$274 juta; Bitget sendiri yang menilai klaim atas dana tersebut. Aktifkan autentikasi dua faktor saat mendaftar. Hasil copy trading adalah kinerja masa lalu dan tidak menjamin keuntungan di masa depan.",
+    "Bitget memublikasikan bukti cadangan (proof of reserves) berbasis Merkle tree setiap bulan – total 128% pada snapshot 14 Desember 2026 – dan menyimpan dana perlindungan (Protection Fund) senilai US$348 juta; Bitget sendiri yang menilai klaim atas dana tersebut. Pada 24 September 2026, peretas mencuri sekitar US$388 juta dari hot wallet dan warm wallet. Menurut Bitget, private key dan cold wallet tidak terdampak, dana tersebut menutup kerugiannya, dan penarikan dibuka kembali secara bertahap dari 28 September hingga 2 Oktober. Aktifkan autentikasi dua faktor saat mendaftar. Hasil copy trading adalah kinerja masa lalu dan tidak menjamin keuntungan di masa depan.",
   restricted:
-    "Ketentuan Penggunaan Bitget (terakhir diperbarui 4 November 2026) mencantumkan negara terlarang, antara lain: Austria, Belarus, Kanada, Kuba, Prancis, Jerman, Hong Kong, Iran, Jepang, Kazakhstan, Malaysia, Korea Utara, Rusia, Singapura, Sudan, Thailand, Uni Emirat Arab, dan Amerika Serikat beserta wilayahnya. Halaman verifikasi Bitget juga menyebut India, Italia, dan Spanyol. Menggunakan VPN untuk menghindari pembatasan ini dilarang.",
+    "Daftar yurisdiksi terlarang Bitget (terakhir diperbarui 18 Desember 2026) mencantumkan semua negara Uni Eropa dan Wilayah Ekonomi Eropa (EEA) serta, antara lain: Belarus, Kanada, Kuba, Hong Kong, Iran, Jepang, Kazakhstan, Malaysia, Korea Utara, Rusia, Singapura, Sudan, Thailand, Uni Emirat Arab, dan Amerika Serikat beserta wilayahnya. Halaman verifikasi Bitget juga menyebut India. Menggunakan VPN untuk menghindari pembatasan ini dilarang.",
   faqs: [
     {
       topic: "referral",
@@ -166,7 +169,7 @@ export const bitget: ExchangeText = {
     {
       topic: "signup",
       q: "Bisakah saya mendaftar di Bitget dengan Google atau Telegram?",
-      a: "Bisa. Panduan pendaftaran Bitget menyebutkan bahwa selain dengan alamat email atau nomor ponsel, Anda juga bisa langsung mendaftar dengan Google, Telegram, atau dompet.",
+      a: "Bisa. Selain alamat email atau nomor ponsel, halaman pendaftaran menyediakan pilihan Google, Apple, Telegram, dan dompet.",
     },
     {
       topic: "signup",
@@ -211,17 +214,22 @@ export const bitget: ExchangeText = {
     {
       topic: "safety",
       q: "Apa itu Protection Fund Bitget?",
-      a: "Dana perlindungan yang disimpan Bitget untuk menutup kerugian pengguna akibat kejadian yang memengaruhi seluruh platform dan bukan disebabkan oleh tindakan pengguna sendiri. Menurut Bitget, nilainya US$274 juta dan disimpan dalam bentuk 4.204,71 BTC; Bitget sendiri yang menilai setiap klaim.",
+      a: "Dana perlindungan yang disimpan Bitget untuk menutup kerugian pengguna akibat kejadian yang memengaruhi seluruh platform dan bukan disebabkan oleh tindakan pengguna sendiri. Menurut Bitget, nilainya US$348 juta dan disimpan dalam bentuk 4.204,71 BTC dan 150 juta USDGO; Bitget sendiri yang menilai setiap klaim. Bitget menyatakan bahwa dana ini menutup kerugian sekitar US$388 juta akibat peretasan 24 September 2026 dan sejak itu isinya sudah ditambah lagi.",
     },
     {
       topic: "safety",
       q: "Apakah Bitget tersedia di Amerika Serikat atau Jerman?",
-      a: "Tidak. Amerika Serikat, Jerman, Prancis, Austria, Kanada, Jepang, dan Singapura semuanya tercantum dalam daftar negara terlarang di Ketentuan Penggunaan Bitget.",
+      a: "Tidak. Amerika Serikat dan Jerman sama-sama tercantum dalam daftar yurisdiksi terlarang Bitget, begitu pula semua negara lain di Uni Eropa dan Wilayah Ekonomi Eropa (EEA). Bitget EU GmbH mendapat izin berdasarkan MiCAR pada Desember 2026, tetapi layanannya belum dibuka.",
     },
     {
       topic: "safety",
       q: "Apakah Bitget memublikasikan bukti cadangan (proof of reserves)?",
-      a: "Ya, setiap bulan, dalam bentuk bukti berbasis Merkle tree. Snapshot 12 November 2026 menunjukkan rasio cadangan total 124%: 127% untuk BTC, 114% untuk USDT, dan 103% untuk ETH.",
+      a: "Ya, setiap bulan, dalam bentuk bukti berbasis Merkle tree. Snapshot 14 Desember 2026 menunjukkan rasio cadangan total 128%: 118% untuk BTC, 107% untuk USDT, dan 138% untuk ETH.",
+    },
+    {
+      topic: "safety",
+      q: "Apakah Bitget pernah diretas?",
+      a: "Ya. Pada 24 September 2026, peretas memanfaatkan celah di produk keamanan pihak ketiga untuk memindahkan sekitar US$388 juta dari hot wallet dan warm wallet Bitget. Bitget memblokir penarikan pada hari yang sama dan membukanya kembali secara bertahap: BTC pada 28 September, ETH pada 29 September, USDT pada 30 September, dan semua koin lainnya pada 2 Oktober. Menurut Bitget, cold wallet dan private key tidak terdampak, dan saldo akun tidak berubah. Mandiant dan SlowMist telah memublikasikan laporan investigasi.",
     },
   ],
 };

@@ -1,0 +1,6 @@
+{
+  "vi/bitget/safety": "the month is a number in Vietnamese dates (28 tháng 9, 2 tháng 10); before a comma or full stop the check does not skip it",
+  "vi/bitget/about[2]": "the month is a number in Vietnamese dates (2 tháng 10); before a comma or full stop the check does not skip it",
+  "vi/bitget/faqs[18].a": "the month is a number in Vietnamese dates (28 tháng 9, 29 tháng 9, 2 tháng 10); before a comma or full stop the check does not skip it",
+  "vi/alternatives/bitget/reasons[1].text": "the month is a number in Vietnamese dates (28 tháng 9, 2 tháng 10); before a comma or full stop the check does not skip it"
+}

@@ -233,7 +233,7 @@ function buildVersusFaqs(a: Exchange, b: Exchange, s: ScoreSummary, differing: C
 
 /* ------------------------------ comparison hub ------------------------------ */
 
-const hubAnswer = ({ lowF, hi: top, oi, mica }: HubFacts) =>
+const hubAnswer = ({ lowF, hi: top, oi, micaUsable: mica }: HubFacts) =>
   `${names(lowF)} มีค่าธรรมเนียม Futures มาตรฐานต่ำที่สุด (${feePair(lowF[0].futuresFees)} Maker / Taker) ${names(top)} มีเลเวอเรจสูงที่สุด (${leverageOf(top[0])}x) และ ${names(oi)} มี Open Interest ในตลาดอนุพันธ์สูงที่สุด (${formatBn(oi[0].market.openInterestBn)}) ${names(mica)} ระบุแพลตฟอร์มที่ได้รับอนุญาตตาม MiCA สำหรับผู้ที่อาศัยอยู่ในเขตเศรษฐกิจยุโรป (EEA) กระดานเทรดแห่งไหนดีกว่าสำหรับคุณขึ้นอยู่กับคู่ที่กำลังตัดสินใจ เลือกคู่นั้นได้ด้านล่าง`;
 
 function hubFaqs({ all, ranked, lowF, lowS, hi: top, mica, date, marketDate }: HubFacts): Faq[] {

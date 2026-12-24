@@ -212,7 +212,7 @@ function buildVersusFaqs(a: Exchange, b: Exchange, s: ScoreSummary, differing: C
 
 /* ------------------------------ comparison hub ------------------------------ */
 
-const hubAnswer = ({ lowF, hi: top, oi, mica }: HubFacts) =>
+const hubAnswer = ({ lowF, hi: top, oi, micaUsable: mica }: HubFacts) =>
   `सबसे कम स्टैंडर्ड Futures फीस ${names(lowF)} की है (${feePair(lowF[0].futuresFees)} मेकर / टेकर), सबसे ज़्यादा लीवरेज ${names(top)} पर मिलता है (${leverageOf(top[0])}x) और डेरिवेटिव्स में सबसे बड़ा ओपन इंटरेस्ट ${names(oi)} का है (${formatBn(oi[0].market.openInterestBn)})। ${names(mica)} EEA (यूरोपीय आर्थिक क्षेत्र) के निवासियों के लिए MiCA के तहत मंज़ूरी वाले प्लेटफ़ॉर्म का नाम ${verb(mica, "बताता है", "बताते हैं")}। आपके लिए कौन-सा एक्सचेंज बेहतर है, यह इस पर निर्भर करता है कि आप किन दो के बीच फ़ैसला कर रहे हैं – नीचे वह जोड़ी चुनें।`;
 
 function hubFaqs({ all, ranked, lowF, lowS, hi: top, mica, date, marketDate }: HubFacts): Faq[] {

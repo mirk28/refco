@@ -235,7 +235,7 @@ function buildVersusFaqs(a: Exchange, b: Exchange, s: ScoreSummary, differing: C
 
 /* ------------------------------ comparison hub ------------------------------ */
 
-const hubAnswer = ({ lowF, hi, oi, mica }: HubFacts) =>
+const hubAnswer = ({ lowF, hi, oi, micaUsable: mica }: HubFacts) =>
   `${names(lowF)} có mức phí Futures tiêu chuẩn thấp nhất (${feePair(lowF[0].futuresFees)} maker / taker), ${names(hi)} có đòn bẩy cao nhất (${leverageOf(hi[0])}x) và ${names(oi)} có hợp đồng mở (Open Interest) phái sinh lớn nhất (${formatBn(oi[0].market.openInterestBn)}). ${names(mica)} công bố nền tảng được cấp phép theo MiCA cho người cư trú tại Khu vực Kinh tế châu Âu (EEA). Sàn nào tốt hơn với bạn còn tùy vào cặp sàn bạn đang cân nhắc – chọn cặp đó ở bên dưới.`;
 
 function hubFaqs({ all, ranked, lowF, lowS, hi, mica, date, marketDate }: HubFacts): Faq[] {

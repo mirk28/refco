@@ -12,11 +12,11 @@ export const okx: ExchangeText = {
     afterSignup:
       "Hindi. Ayon sa OKX, gumagana lang ang mga invite code sa pag-sign up at hindi na puwedeng idagdag sa account na nagawa na; sinasabi rin ng referral FAQ nito na karaniwang hindi na puwedeng idagdag o palitan ang code pagkatapos. Hindi ka magiging eligible ulit kapag binura mo ang account mo at nag-sign up ka ulit, at puwede pa itong ituring na paglabag. Hindi puwedeng ikabit ang link na may anyong okx.com/join/… sa account na mayroon ka na.",
     inviteeReward:
-      "Bilang inimbitahang user, makukuha mo ang Welcome Rewards ng OKX, na tinatawag ding New User Bonus. Hiwalay ito sa reward ng nag-imbita sa iyo at nakadepende sa bansa mo, sa campaign at sa link na ginamit mo; nakatakda na ang offer sa sandaling mag-sign up ka. Nang suriin namin, nagpakita ang invite page ng code na ito ng welcome reward na hanggang €400 sa OKX Europe, at nangako ang global invite page ng OKX ng hanggang 100 USDT para sa pag-sign up at pagtapos ng mga task.",
+      "Bilang inimbitahang user, makukuha mo ang Welcome Rewards ng OKX, na tinatawag ding New User Bonus. Hiwalay ito sa reward ng nag-imbita sa iyo at nakadepende sa bansa mo, sa campaign at sa link na ginamit mo; nakatakda na ang offer sa sandaling mag-sign up ka. Noong Nobyembre 16, 2026, nagpakita ang invite page ng code na ito ng welcome reward na hanggang €400 sa OKX Europe, at nangako ang global invite page ng OKX ng hanggang 100 USDT para sa pag-sign up at pagtapos ng mga task. Walang halagang binabanggit ang mga tuntunin ng OKX, at nakasaad doon na puwedeng mag-iba ito sa bawat user.",
     guide: [
       "Iniuugnay ng OKX referral code ang bago mong account sa taong nag-imbita sa iyo. Para sa iyo, ang praktikal na epekto nito ay access sa Welcome Rewards: mga deposit at trading task na itinatakda ng OKX ang halaga ayon sa bansa, campaign at grupo ng user. Sa pag-sign up napagpapasyahan kung aling offer ang makukuha mo, kaya dapat nakalagay na ang code sa sandaling iyon.",
       "Nakadepende sa kung saan ka nakatira kung aling OKX ang mapupuntahan mo. Ang mga bisita mula sa EEA (European Economic Area) – at mula sa ilan pang bansa sa Europa – ay dinadala sa OKX Europe (okx.com/en-eu), na pinapatakbo ng OKX Europe Limited sa Malta sa ilalim ng MiCA. Doon, ibinibigay ang mga reward bilang crypto, X-Perps voucher o VIP Pass; naka-lock nang hanggang 45 araw ang mga crypto reward (puwede kang mag-trade gamit ang mga ito, pero hindi ka puwedeng mag-withdraw ng mga ito), at hindi binibilang sa mga trading task ang X-Perps volume.",
-      "Sa global site, dumarating ang mga reward bilang crypto o rebate card na kailangang buksan sa loob ng 30 araw, kailangang matapos ang isang trading task sa iisang trade, at nawawala ang mga hindi natapos na task 180 araw pagkatapos mag-sign up.",
+      "Sa global site, dumarating ang mga reward bilang crypto o rebate card na kailangang buksan sa loob ng 30 araw, kailangang matapos ang isang trading task sa iisang trade, at hindi na makikita ang mga task at reward 180 araw pagkatapos mag-sign up.",
     ],
   },
   signup: {
@@ -90,31 +90,31 @@ export const okx: ExchangeText = {
     "Buwanang proof of reserves na puwede mong ikumpara sa sarili mong balance",
   ],
   benefitNote:
-    "Para sa Welcome Rewards, kailangan mong mag-sign up gamit ang itinakdang link at tapusin ang identity verification, saka gawin ang mga deposit at trading task. Sa OKX Europe, hindi binibilang na deposit ang mga internal transfer, hindi binibilang na trade ang mga trading pair na walang fee at ang X-Perps volume, naka-lock nang hanggang 45 araw ang mga crypto reward, at puwedeng umabot nang hanggang 48 oras bago pumasok ang reward. Sa global site, kailangang buksan ang mga reward sa loob ng 30 araw at mawawalan ng bisa ang mga task 180 araw pagkatapos mag-sign up. Nag-iiba ang halaga at mga task ayon sa bansa at campaign.",
+    "Para sa Welcome Rewards, kailangan mong mag-sign up gamit ang itinakdang link at tapusin ang identity verification, saka gawin ang mga deposit at trading task. Sa OKX Europe, hindi binibilang na deposit ang mga internal transfer, hindi binibilang na trade ang mga trading pair na walang fee at ang X-Perps volume, naka-lock nang hanggang 45 araw ang mga crypto reward, at puwedeng umabot nang hanggang 48 oras bago pumasok ang reward. Sa global site, kailangang buksan ang mga reward sa loob ng 30 araw at hindi na makikita ang mga task at reward 180 araw pagkatapos mag-sign up. Nag-iiba ang halaga at mga task ayon sa bansa at campaign.",
   headquarters: "Aux Cayes FinTech Co. Ltd. (Seychelles) para sa global site; OKX Europe Limited (Malta); OKX Middle East Fintech FZE (Dubai)",
   regulation: "Awtorisasyon sa ilalim ng MiCA para sa OKX Europe Limited (Malta, MFSA); lisensya ng VARA sa Dubai",
   users: "Mahigit 120 milyong user (ayon sa OKX Europe)",
   assets: "270+ coin (ayon sa OKX Europe)",
   maxLeverage: "Hanggang 100x (global site; hanggang 10x sa OKX Europe)",
   feeNote:
-    "Sa OKX Europe, nakadepende sa uri ng account ang spot fees: 0.08% maker / 0.10% taker sa “Spot & derivatives account” (account na may derivatives), at 0.10% / 0.20% sa “Spot-only account” – account na walang derivatives – mula Setyembre 25, 2026; sa spot-only na account, 0% / 0.05% ang fees sa mga stablecoin pair at walang bayad ang mga zero-fee pair. Ito ang fees para sa Regular user; nagsisimula ang kasunod na tier sa asset balance na 100,000 o sa spot volume na 1,000,000 sa loob ng 30 araw (5,000,000 para sa futures), na binibilang sa EUR sa OKX Europe at sa USD sa global site. May 0.01% na settlement fee ang expiry futures.",
+    "Sa OKX Europe, nakadepende sa uri ng account ang spot fees: 0.08% maker / 0.10% taker sa “Spot & derivatives account” (account na may derivatives), at 0.10% / 0.20% sa “Spot-only account” – account na walang derivatives – mula Setyembre 25, 2026; sa spot-only na account, 0% / 0.05% ang fees sa mga stablecoin pair at walang bayad ang mga zero-fee pair. Ito ang fees para sa Regular user; nagsisimula ang kasunod na tier sa asset balance na 100,000 o sa spot volume na 1,000,000 sa loob ng 30 araw (5,000,000 para sa futures), na binibilang sa EUR sa OKX Europe at sa USD sa global site. Sa spot-only na account, nagsisimula na ito sa volume na 100,000 EUR sa loob ng 30 araw. May 0.01% na settlement fee ang expiry futures.",
   products: ["Spot", "Perpetual swap", "Expiry futures", "Options", "Trading bot"],
   tagline: "Spot at derivatives na may buwanang proof of reserves",
   quickAnswer:
     "Ang OKX referral code ay T7IRGAR3. Sa website, inilalagay ito sa field na “Referral code (optional)” sa hakbang ng email sa pag-sign up; awtomatiko itong dala ng button sa page na ito. Gumagana lang ito sa pag-sign up – hindi nagdadagdag ang OKX ng invite code sa account na nagawa na. Makukuha ng mga bagong user ang Welcome Rewards ng OKX: hanggang €400 sa OKX Europe o hanggang 100 USDT sa global site, pagkatapos ng identity verification at ng mga deposit at trading task.",
   about: [
-    "Itinatag ang OKX noong 2017, at isa ito sa pinakamalalaking crypto exchange para sa spot at derivatives. Binabanggit ng mga page ng OKX Europe ang mahigit 120 milyong user at mahigit 270 nakalistang coin. Nagbabayad ang mga Regular user ng 0.02% maker at 0.05% taker sa futures at perpetual swap, at 0.03% sa options; sa spot, naniningil ang OKX Europe ng 0.08% / 0.10% sa account na may derivatives at 0.10% / 0.20% sa spot-only na account.",
+    "Itinatag ang OKX noong 2017, at nasa ikalawang puwesto ito sa derivatives ranking ng CoinMarketCap noong petsa ng market data namin. Binabanggit ng mga page ng OKX Europe ang mahigit 120 milyong user at mahigit 270 nakalistang coin. Nagbabayad ang mga Regular user ng 0.02% maker at 0.05% taker sa futures at perpetual swap, at 0.03% sa options; sa spot, naniningil ang OKX Europe ng 0.08% / 0.10% sa account na may derivatives at 0.10% / 0.20% sa spot-only na account.",
     "Saklaw ng mga produkto nito ang spot, perpetual swap, expiry futures, options at trading bot, pero nakadepende sa kung saan ka nakatira kung alin ang puwede mong gamitin. Sa global site, 100x ang pinakamataas na leverage, sa mga perpetual tulad ng BTC-USDT, ETH-USDT, SOL-USDT at XRP-USDT. Sa OKX Europe, X-Perps ang tawag sa perpetual na produkto at limitado ito sa 10x, at mas mababa pa para sa mas malalaking posisyon.",
-    "Naglalabas ang OKX ng proof of reserves bawat buwan. Saklaw ng ika-49 na report ang $33.87 bilyon sa 21 asset; ipinakita ng verification noong Nobyembre 1, 2026 ang reserve ratio na 108% para sa BTC, 101% para sa ETH, 106% para sa USDT at 100% para sa USDC. Nakabatay ito sa zk-STARK at Merkle tree, kaya masusuri ng mga naka-log in na user na kasama ang sarili nilang balance. Awtorisado ang OKX Europe Limited ng Malta Financial Services Authority bilang crypto-asset service provider sa ilalim ng MiCA, at may lisensya ang OKX Middle East Fintech FZE mula sa VARA ng Dubai.",
+    "Naglalabas ang OKX ng proof of reserves bawat buwan. Saklaw ng ika-50 na report ang $29.92 bilyon sa 21 asset; ipinakita ng verification noong Disyembre 3, 2026 ang reserve ratio na 108% para sa BTC, 100% para sa ETH, 106% para sa USDT at 103% para sa USDC. Nakabatay ito sa zk-STARK at Merkle tree, kaya masusuri ng mga naka-log in na user na kasama ang sarili nilang balance. Awtorisado ang OKX Europe Limited ng Malta Financial Services Authority bilang crypto-asset service provider sa ilalim ng MiCA, at may lisensya ang OKX Middle East Fintech FZE mula sa VARA ng Dubai.",
   ],
   highlights: [
     { title: "Standard fees", text: "0.02% / 0.05% sa futures at mga perpetual contract; sa spot, 0.08% / 0.10% o 0.10% / 0.20%, depende sa uri ng account." },
-    { title: "Buwanang proof of reserves", text: "May 49 report na sa ngayon, na puwedeng i-verify gamit ang zk-STARK at Merkle tree." },
+    { title: "Buwanang proof of reserves", text: "May 50 report na sa ngayon, na puwedeng i-verify gamit ang zk-STARK at Merkle tree." },
     { title: "Awtorisado sa ilalim ng MiCA sa EEA", text: "Awtorisado ang OKX Europe Limited ng MFSA, ang regulator ng Malta." },
   ],
   pros: [
     "Mababang standard fees sa futures, mga perpetual contract at options",
-    "Buwanang proof of reserves na puwede mong i-verify mismo, na may ratio na higit sa 100%",
+    "Buwanang proof of reserves na puwede mong i-verify mismo, na may ratio na hindi bababa sa 100%",
     "Kompanyang awtorisado sa ilalim ng MiCA para sa mga user sa EEA, at lisensya ng VARA sa Dubai",
     "Options at expiry futures bukod sa perpetual swap",
   ],
@@ -128,9 +128,9 @@ export const okx: ExchangeText = {
   signupTip:
     "Sa phone, ilagay muna ang email mo sa invite page at i-download ang app gamit ang link na iyon – kung hiwalay mong i-download ang app at doon ka mag-sign up, puwedeng hindi madala ang referral code.",
   safety:
-    "Naglalabas ang OKX ng buwanang proof of reserves – ratio na 108% para sa BTC, 101% para sa ETH, 106% para sa USDT at 100% para sa USDC sa verification noong Nobyembre 1, 2026 – at hinahayaan nito ang mga naka-log in na user na suriin ang sarili nilang balance sa “View my report”, gamit ang mga open-source tool at mga inilathalang wallet address. Kailangang naka-link sa bawat account ang parehong email address at phone number. Gaya ng sa anumang exchange, itago lang sa platform ang pondong ginagamit mo sa trading.",
+    "Naglalabas ang OKX ng buwanang proof of reserves – ratio na 108% para sa BTC, 100% para sa ETH, 106% para sa USDT at 103% para sa USDC sa verification noong Disyembre 3, 2026 – at hinahayaan nito ang mga naka-log in na user na suriin sa “View my report” kung kasama ang sarili nilang balance. Hindi na sinusuri ng verification tool ng OKX ang balance ng mga wallet address. Kailangang naka-link sa bawat account ang parehong email address at phone number. Gaya ng sa anumang exchange, itago lang sa platform ang pondong ginagamit mo sa trading.",
   restricted:
-    "Ito ang mga lokasyong nakalista bilang restricted sa OKX: Afghanistan, Canada, Cuba, Hong Kong, Iran, India, Japan, Malaysia, Nepal, North Korea, Syria, Uzbekistan, ang mga rehiyon ng Crimea, Donetsk at Luhansk, at ilang hurisdiksyon sa US, kasama ang lahat ng teritoryo ng US. May bahagyang restriction sa Australia, Brazil, South Korea at United Kingdom (walang derivatives) at sa mga fiat payment sa Russia. Huling na-update ang listahan noong Nobyembre 14, 2026.",
+    "Ito ang mga lokasyong nakalista bilang restricted sa OKX: Afghanistan, Canada, Cuba, Hong Kong, Iran, India, Japan, Malaysia, Nepal, North Korea, Syria, Uzbekistan, ang mga rehiyon ng Crimea, Donetsk at Luhansk, at ilang hurisdiksyon sa US, kasama ang lahat ng teritoryo ng US. May binabanggit ding restriction ang OKX sa ilang partikular na serbisyo: derivatives sa Australia, Brazil, South Korea at United Kingdom, mga retail product sa Bahamas, P2P trading sa Eritrea at mga fiat payment sa Russia. Huling na-update ang listahan noong Nobyembre 14, 2026.",
   faqs: [
     {
       topic: "referral",
@@ -175,7 +175,7 @@ export const okx: ExchangeText = {
     {
       topic: "bonus",
       q: "Ano ang welcome bonus ng OKX?",
-      a: "Makukuha ng mga bagong user na nag-sign up gamit ang referral link ang Welcome Rewards ng OKX (New User Bonus). Nang suriin namin, hanggang €400 sa OKX Europe ang ipinakita ng invite page, at hanggang 100 USDT naman ang ipinakita ng global invite page. Nabubuksan ang mga reward kapag natapos mo ang identity verification, ang mga deposit task at ang mga trading task, at nag-iiba ang mga ito ayon sa bansa at campaign.",
+      a: "Makukuha ng mga bagong user na nag-sign up gamit ang referral link ang Welcome Rewards ng OKX (New User Bonus). Noong Nobyembre 16, 2026, hanggang €400 sa OKX Europe ang ipinakita ng invite page, at hanggang 100 USDT naman ang ipinakita ng global invite page. Nabubuksan ang mga reward kapag natapos mo ang identity verification, ang mga deposit task at ang mga trading task, at nag-iiba ang mga ito ayon sa bansa at campaign.",
     },
     {
       topic: "bonus",
@@ -200,7 +200,7 @@ export const okx: ExchangeText = {
     {
       topic: "fees",
       q: "Paano makakuha ng mas mababang fees sa OKX?",
-      a: "Nakadepende ang fee tier sa OKX sa asset balance mo o sa trading volume mo sa loob ng 30 araw. Natatapos ang Regular tier sa asset balance na 100,000, o sa volume na 1,000,000 sa loob ng 30 araw sa spot at 5,000,000 sa futures; lampas doon, VIP fees na ang umiiral.",
+      a: "Nakadepende ang fee tier sa OKX sa asset balance mo o sa trading volume mo sa loob ng 30 araw. Natatapos ang Regular tier sa asset balance na 100,000, o sa volume na 1,000,000 sa loob ng 30 araw sa spot at 5,000,000 sa futures; lampas doon, VIP fees na ang umiiral. Sa spot-only na account ng OKX Europe, natatapos na ito sa volume na 100,000 EUR sa loob ng 30 araw.",
     },
     {
       topic: "safety",
@@ -215,7 +215,7 @@ export const okx: ExchangeText = {
     {
       topic: "safety",
       q: "Naglalabas ba ang OKX ng proof of reserves?",
-      a: "Oo, bawat buwan. Saklaw ng ika-49 na report ang $33.87 bilyon sa 21 asset, at ipinakita ng verification noong Nobyembre 1, 2026 ang 108% para sa BTC, 101% para sa ETH, 106% para sa USDT at 100% para sa USDC.",
+      a: "Oo, bawat buwan. Saklaw ng ika-50 na report ang $29.92 bilyon sa 21 asset, at ipinakita ng verification noong Disyembre 3, 2026 ang 108% para sa BTC, 100% para sa ETH, 106% para sa USDT at 103% para sa USDC.",
     },
   ],
 };

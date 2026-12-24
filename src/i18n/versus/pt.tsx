@@ -259,7 +259,7 @@ function buildVersusFaqs(a: Exchange, b: Exchange, s: ScoreSummary, differing: C
 
 /* ------------------------------ comparison hub ------------------------------ */
 
-const hubAnswer = ({ lowF, hi, oi, mica }: HubFacts) =>
+const hubAnswer = ({ lowF, hi, oi, micaUsable: mica }: HubFacts) =>
   `${cap(theNames(lowF))} ${verb(lowF, "tem", "têm")} as menores taxas padrão de Futuros (${feePair(lowF[0].futuresFees)} maker / taker), ${theNames(hi)}, a maior alavancagem (${leverageOf(hi[0])}x), e ${theNames(oi)}, o maior open interest em derivativos (${formatBn(oi[0].market.openInterestBn)}). ${cap(theNames(mica))} ${verb(mica, "cita", "citam")} uma plataforma autorizada pelo MiCA para residentes do EEE (Espaço Econômico Europeu). Qual corretora é melhor para você depende do par que você está avaliando – escolha-o abaixo.`;
 
 function hubFaqs({ all, ranked, lowF, lowS, hi, mica, date, marketDate }: HubFacts): Faq[] {

@@ -249,7 +249,7 @@ function buildVersusFaqs(a: Exchange, b: Exchange, s: ScoreSummary, differing: C
 
 /* ------------------------------ comparison hub ------------------------------ */
 
-const hubAnswer = ({ lowF, hi: top, oi, mica }: HubFacts) =>
+const hubAnswer = ({ lowF, hi: top, oi, micaUsable: mica }: HubFacts) =>
   `${names(lowF)} មានកម្រៃស្តង់ដារលើ Futures ទាបជាងគេ (${feePair(lowF[0].futuresFees)} Maker / Taker) ${names(top)} មាន Leverage ខ្ពស់ជាងគេ (${leverageOf(top[0])}x) ហើយ ${names(oi)} មាន Open Interest លើទីផ្សារ Derivatives ធំជាងគេ (${formatBn(oi[0].market.openInterestBn)})។ ${names(mica)} បញ្ជាក់អំពីវេទិកាដែលមានអាជ្ញាប័ណ្ណ MiCA សម្រាប់អ្នករស់នៅតំបន់សេដ្ឋកិច្ចអឺរ៉ុប (EEA)។ វេទិកាណាល្អជាងសម្រាប់អ្នក អាស្រ័យលើគូដែលអ្នកកំពុងសម្រេចចិត្ត – ជ្រើសរើសគូនោះនៅខាងក្រោម។`;
 
 function hubFaqs({ all, ranked, lowF, lowS, hi: top, mica, date, marketDate }: HubFacts): Faq[] {

@@ -16,7 +16,7 @@ export const kucoin: ExchangeText = {
     guide: [
       "Chương trình giới thiệu của KuCoin trả cho người giới thiệu hoa hồng trên phí giao dịch của những người họ mời, đồng thời cho phép người giới thiệu chia lại một phần cho người được giới thiệu dưới dạng hoàn tiền. KuCoin không đặt tỷ lệ hoàn tiền cố định – mức áp dụng là mức người giới thiệu đã cài đặt, tối đa bằng tỷ lệ hoa hồng của chính họ.",
       "Quan hệ giới thiệu áp dụng cho giao dịch Spot (với KuCoin gồm Spot, Margin và bot giao dịch), ETF và giao dịch Futures. Lệnh đặt qua API không được tính. Quan hệ này kéo dài 365 ngày kể từ khi bạn đăng ký và kết thúc sớm hơn nếu bạn lên VIP 3. KuCoin thanh toán hoa hồng hằng ngày bằng đúng loại tiền đã dùng để trả phí.",
-      "KuCoin cho biết chương trình giới thiệu không áp dụng cho người cư trú tại Bỉ, Pháp, Hà Lan và các quốc gia hoặc khu vực khác nơi dịch vụ của KuCoin bị hạn chế.",
+      "KuCoin cho biết chương trình giới thiệu không áp dụng cho người cư trú tại Bỉ, Pháp, Hà Lan và các quốc gia hoặc khu vực khác nơi dịch vụ của KuCoin bị hạn chế. Từ ngày 18 tháng 12 năm 2026, luật EU cũng cấm mọi giao dịch với KuCoin Global.",
     ],
   },
   signup: {
@@ -32,7 +32,7 @@ export const kucoin: ExchangeText = {
       },
       {
         title: "Chấp nhận Điều khoản sử dụng",
-        text: "Đánh dấu ô đồng ý với Điều khoản sử dụng và Chính sách quyền riêng tư, rồi chọn “Create Account and Claim Reward” (tạo tài khoản và nhận thưởng).",
+        text: "Đánh dấu ô đồng ý với Điều khoản sử dụng và Chính sách quyền riêng tư, rồi chọn “Unlock Your Bonus Now” (mở khóa tiền thưởng ngay).",
       },
       {
         title: "Nhập mã xác minh",
@@ -70,7 +70,11 @@ export const kucoin: ExchangeText = {
     "KuCoin: Điều khoản sử dụng (khu vực bị hạn chế, độ tuổi tối thiểu)",
     "KuCoin: Về chúng tôi",
     "KuCoin: Bằng chứng dự trữ (Proof of Reserves)",
+    "EUR-Lex: Quy định (EU) 2026/2846 của Hội đồng Liên minh châu Âu (lệnh cấm giao dịch)",
+    "KuCoin: Tuyên bố về lệnh cấm giao dịch của EU",
     "KuCoin EU: Giấy phép MiCAR của KuCoin EU Exchange GmbH",
+    "KuCoin EU: Thông báo về các dịch vụ bị tạm ngừng",
+    "FMA: Quyết định cấm KuCoin EU Exchange GmbH kinh doanh",
     "KuCoin: Tuyên bố về thỏa thuận dàn xếp với Bộ Tư pháp Mỹ",
     "KuCoin: Thư của CEO về sự cố bảo mật năm 2020",
   ],
@@ -86,34 +90,35 @@ export const kucoin: ExchangeText = {
   benefitNote:
     "Con số 10.650 USDT là con số quảng cáo của chính KuCoin và là mức tối đa: Rewards Hub trả thưởng dưới dạng gói coupon, vốn dùng thử, voucher phí giao dịch và phần thưởng tiền mặt nhỏ cho việc đăng ký, xác minh danh tính, nạp tiền lần đầu, giao dịch lần đầu và nhiệm vụ có thời hạn. Nhiệm vụ có thời hạn phải hoàn thành trong vòng 7 ngày sau khi đăng ký, và phần thưởng có hiệu lực 30 ngày. Giao dịch cặp stablecoin và giao dịch miễn phí không được tính; nhà tạo lập thị trường (market maker) và người dùng tổ chức bị loại trừ. Phần câu hỏi thường gặp của Rewards Hub vẫn ghi mức tối đa cũ là 3.200 USDT.",
   headquarters: "KuCoin không công bố (Điều khoản sử dụng chịu sự điều chỉnh của luật Quần đảo Turks và Caicos)",
-  regulation: "Giấy phép MiCAR qua KuCoin EU Exchange GmbH, Vienna (EEA trừ Malta); đăng ký với AUSTRAC tại Úc",
+  regulation: "Đăng ký với AUSTRAC tại Úc; KuCoin EU Exchange GmbH tại Vienna có giấy phép MiCAR, nhưng FMA đã cấm công ty này kinh doanh",
   users: "Hơn 45 triệu người dùng (theo KuCoin)",
-  assets: "1.000+ token niêm yết, 1.300+ cặp giao dịch",
-  maxLeverage: "Tối đa 125x (bậc vị thế nhỏ nhất)",
+  assets: "1.000+ token niêm yết, 1.300+ cặp giao dịch (theo KuCoin)",
+  maxLeverage: "Tối đa 125x (hợp đồng vĩnh cửu BTCUSDT, bậc vị thế nhỏ nhất)",
   feeNote:
     "KuCoin chia token thành nhiều loại: mức phí Spot ở trên áp dụng cho token loại A, còn token loại B và loại C có phí cao hơn. Loại token phụ thuộc vào đồng tiền cơ sở của cặp giao dịch.",
   products: ["Futures ký quỹ USDT và ký quỹ coin", "Spot", "Margin", "Bot giao dịch", "Copy trading", "Earn", "KuCoin Web3 Wallet"],
-  tagline: "Altcoin và bot giao dịch cho mọi người",
+  tagline: "Altcoin và bot giao dịch miễn phí",
   quickAnswer:
-    "Mã giới thiệu KuCoin là QBSS4BT7. Mã này nhập vào ô “Referral Code (Optional)” (mã giới thiệu, không bắt buộc) ở bước đầu tiên khi đăng ký; nút trên trang này mở KuCoin với mã đã điền sẵn và khóa lại. Quan hệ giới thiệu áp dụng cho Spot, Margin, Futures và bot giao dịch trong 365 ngày, và KuCoin quảng cáo khoản thưởng lên đến 10.650 USDT cho người dùng mới. Nếu bạn quên nhập mã, trung tâm trợ giúp của KuCoin có yêu cầu “Link Referrer” (liên kết người giới thiệu), nhưng điều kiện của yêu cầu này không được công khai.",
+    "Mã giới thiệu KuCoin là QBSS4BT7. Mã này nhập vào ô “Referral Code (Optional)” (mã giới thiệu, không bắt buộc) ở bước đầu tiên khi đăng ký; nút trên trang này mở KuCoin với mã đã điền sẵn và khóa lại. Quan hệ giới thiệu áp dụng cho Spot, Margin, Futures và bot giao dịch trong 365 ngày, và KuCoin quảng cáo khoản thưởng lên đến 10.650 USDT cho người dùng mới. Nếu bạn quên nhập mã, trung tâm trợ giúp của KuCoin có yêu cầu “Link Referrer” (liên kết người giới thiệu), nhưng điều kiện của yêu cầu này không được công khai. Người cư trú tại EU không thể dùng KuCoin: từ ngày 18 tháng 12 năm 2026, luật EU cấm giao dịch với sàn này.",
   about: [
-    "KuCoin ra mắt vào quý III năm 2017 và cho biết hiện phục vụ hơn 45 triệu người dùng tại hơn 200 quốc gia và khu vực, với hơn 1.000 token niêm yết. Sàn có được lượng người dùng đông đảo nhờ niêm yết altcoin sớm và giúp giao dịch tự động trở nên dễ dàng: dùng bot giao dịch không mất phí gì ngoài phí giao dịch.",
-    "Mảng phái sinh của KuCoin gồm Futures ký quỹ USDT và ký quỹ coin với đòn bẩy tối đa 125x ở bậc vị thế nhỏ nhất – sang bậc kế tiếp, giới hạn giảm xuống 100x và tiếp tục giảm khi vị thế lớn dần. Sàn còn có giao dịch Margin, giao dịch sao chép (copy trading), sản phẩm Earn và ví Web3, còn token KCS giúp giảm 20% phí Spot và Margin.",
-    "Ngày 27 tháng 1 năm 2025, KuCoin công bố thỏa thuận dàn xếp với Bộ Tư pháp Mỹ; trước đó sàn đã đóng tài khoản của người dùng tại Mỹ, có hiệu lực từ ngày 23 tháng 1 năm 2025. Tại Khu vực Kinh tế châu Âu (EEA), tập đoàn hoạt động qua KuCoin EU Exchange GmbH ở Vienna, nhà cung cấp dịch vụ tài sản mã hóa được cấp phép theo MiCAR và chịu sự giám sát của FMA Áo. Sau vụ hack năm 2020 ảnh hưởng đến khoảng 285 triệu USD, KuCoin cho biết sàn và quỹ bảo hiểm của sàn đã bù đắp khoảng 45,55 triệu USD không thu hồi được và không người dùng nào bị thiệt hại.",
+    "KuCoin ra mắt vào quý III năm 2017 và cho biết hiện phục vụ hơn 45 triệu người dùng tại hơn 200 quốc gia và khu vực, với hơn 1.000 token niêm yết. Chính KuCoin nhấn mạnh việc sàn niêm yết altcoin sớm. Dùng bot giao dịch của sàn không mất phí gì ngoài phí giao dịch.",
+    "Mảng phái sinh của KuCoin gồm Futures ký quỹ USDT và ký quỹ coin với đòn bẩy tối đa 125x trên hợp đồng vĩnh cửu BTCUSDT ở bậc vị thế nhỏ nhất – sang bậc kế tiếp, giới hạn giảm xuống 100x và tiếp tục giảm khi vị thế lớn dần, còn các hợp đồng khác bắt đầu ở mức thấp hơn. Sàn còn có giao dịch Margin, giao dịch sao chép (copy trading), sản phẩm Earn và ví Web3, còn token KCS giúp giảm 20% phí Spot và Margin.",
+    "Từ ngày 18 tháng 12 năm 2026, luật EU cấm mọi giao dịch với KuCoin Global (Peken Global Limited): Hội đồng Liên minh châu Âu đã đưa công ty này vào một danh sách thuộc các biện pháp trừng phạt Nga. KuCoin bác bỏ cáo buộc và cho biết không có gì thay đổi với người dùng ngoài EU. KuCoin EU Exchange GmbH tại Vienna, một công ty riêng cùng thương hiệu, có giấy phép MiCAR, nhưng không còn cung cấp dịch vụ giao dịch từ ngày 4 tháng 2 năm 2026, và FMA của Áo đã cấm công ty tiếp tục kinh doanh. Tại Mỹ, KuCoin đã đóng mọi tài khoản, có hiệu lực từ ngày 23 tháng 1 năm 2025, và công bố thỏa thuận dàn xếp với Bộ Tư pháp ngày 27 tháng 1 năm 2025. Sau vụ hack năm 2020 ảnh hưởng đến khoảng 285 triệu USD, KuCoin cho biết sàn và quỹ bảo hiểm của sàn đã bù đắp khoảng 45,55 triệu USD không thu hồi được và không người dùng nào bị thiệt hại.",
   ],
   highlights: [
     { title: "Bot giao dịch miễn phí", text: "Bản thân bot không tính phí – bạn chỉ trả phí giao dịch của bot." },
     { title: "Mã khóa sẵn trong ô", text: "Liên kết đăng ký tự điền QBSS4BT7 và khóa ô nhập mã." },
-    { title: "Dự trữ trên 100%", text: "BTC 112%, ETH 115%, USDT 110% tính đến ngày 31 tháng 10 năm 2026." },
+    { title: "Dự trữ trên 100%", text: "BTC 118%, ETH 117%, USDT 108% tính đến ngày 30 tháng 11 năm 2026." },
   ],
   pros: [
-    "Giao dịch tự động thân thiện với người mới nhờ bot miễn phí",
-    "Nhiều lựa chọn altcoin với hơn 1.000 token niêm yết",
+    "Bot giao dịch miễn phí – bạn chỉ trả phí giao dịch của bot",
+    "Hơn 1.000 token niêm yết theo số liệu của chính KuCoin",
     "Phí Futures tiêu chuẩn thấp: maker 0,02% / taker 0,06%",
     "Bằng chứng dự trữ trên 100% cho BTC, ETH, USDT và USDC",
   ],
   cons: [
-    "Không phục vụ người dùng tại Mỹ, Pháp, Hà Lan, Singapore và một phần Canada",
+    "Không dùng được tại EU: từ ngày 18 tháng 12 năm 2026, luật EU cấm giao dịch với KuCoin Global",
+    "Cũng không phục vụ người dùng tại Mỹ, Singapore, Hồng Kông và một phần Canada",
     "Phí Spot tăng lên 0,2% và 0,3% với token loại B và loại C",
     "KuCoin không công bố điều kiện để thêm người giới thiệu sau khi đăng ký",
     "Khối lượng Futures thấp hơn năm sàn dẫn đầu",
@@ -122,9 +127,9 @@ export const kucoin: ExchangeText = {
   signupTip:
     "Hãy hoàn tất xác minh danh tính ngay sau khi đăng ký – người dùng mới phải có bước này mới dùng được KuCoin – và bắt đầu các nhiệm vụ có thời hạn trong Rewards Hub trong vòng 7 ngày kể từ khi đăng ký.",
   safety:
-    "KuCoin thường xuyên công bố báo cáo bằng chứng dự trữ (Proof of Reserves). Dữ liệu ngày 31 tháng 10 năm 2026 cho thấy tỷ lệ dự trữ 112% với BTC, 115% với ETH, 110% với USDT và 127% với USDC, kèm báo cáo kiểm toán ngày 9 tháng 11 năm 2026. Về vụ hack năm 2020, KuCoin cho biết không người dùng nào bị thiệt hại. Bot tự động hóa việc đặt lệnh, không tự động hóa việc quản lý rủi ro – hãy luôn đặt điều kiện dừng và chỉ để vốn giao dịch trên sàn.",
+    "KuCoin thường xuyên công bố báo cáo bằng chứng dự trữ (Proof of Reserves). Dữ liệu ngày 30 tháng 11 năm 2026 cho thấy tỷ lệ dự trữ 118% với BTC, 117% với ETH, 108% với USDT và 136% với USDC, kèm báo cáo kiểm toán ngày 9 tháng 12 năm 2026. Về vụ hack năm 2020, KuCoin cho biết không người dùng nào bị thiệt hại. Bot tự động hóa việc đặt lệnh, không tự động hóa việc quản lý rủi ro – hãy luôn đặt điều kiện dừng và chỉ để vốn giao dịch trên sàn.",
   restricted:
-    "Điều khoản sử dụng của KuCoin (cập nhật ngày 29 tháng 10 năm 2026) liệt kê các khu vực bị hạn chế: Mỹ, kể cả các vùng lãnh thổ của Mỹ, Singapore, Trung Quốc đại lục và Hồng Kông, Malaysia, Kazakhstan, Uzbekistan, Nga, Belarus, các tỉnh Ontario và British Columbia của Canada, Pháp, Hà Lan, cùng các vùng Crimea, Donetsk, Luhansk, Zaporizhzhia và Kherson. Dùng VPN để lách hạn chế là hành vi bị cấm.",
+    "Từ ngày 18 tháng 12 năm 2026, luật EU cấm giao dịch với KuCoin Global, kể cả nạp và rút tiền. Điều khoản sử dụng của KuCoin (cập nhật ngày 29 tháng 10 năm 2026) liệt kê các khu vực bị hạn chế: Mỹ, kể cả các vùng lãnh thổ của Mỹ, Singapore, Trung Quốc đại lục và Hồng Kông, Malaysia, Kazakhstan, Uzbekistan, Nga, Belarus, các tỉnh Ontario và British Columbia của Canada, Pháp, Hà Lan, cùng các vùng Crimea, Donetsk, Luhansk, Zaporizhzhia và Kherson. Dùng VPN để lách hạn chế là hành vi bị cấm.",
   faqs: [
     {
       topic: "referral",
@@ -149,7 +154,7 @@ export const kucoin: ExchangeText = {
     {
       topic: "referral",
       q: "Chương trình giới thiệu KuCoin không áp dụng ở những quốc gia nào?",
-      a: "KuCoin cho biết chương trình không áp dụng cho người cư trú tại Bỉ, Pháp, Hà Lan và các quốc gia hoặc khu vực khác nơi dịch vụ của KuCoin bị hạn chế.",
+      a: "KuCoin cho biết chương trình không áp dụng cho người cư trú tại Bỉ, Pháp, Hà Lan và các quốc gia hoặc khu vực khác nơi dịch vụ của KuCoin bị hạn chế. Từ ngày 18 tháng 12 năm 2026, luật EU cũng cấm mọi giao dịch với KuCoin Global.",
     },
     {
       topic: "signup",
@@ -199,7 +204,7 @@ export const kucoin: ExchangeText = {
     {
       topic: "fees",
       q: "Đòn bẩy tối đa trên KuCoin là bao nhiêu?",
-      a: "125x với tài khoản đã xác minh ở bậc vị thế nhỏ nhất. Đòn bẩy Futures trên KuCoin chia bậc theo quy mô vị thế – bậc kế tiếp giới hạn ở 100x.",
+      a: "125x, nhưng chỉ với tài khoản đã xác minh trên hợp đồng vĩnh cửu BTCUSDT ở bậc vị thế nhỏ nhất; bậc kế tiếp giới hạn ở 100x. ETHUSDT bắt đầu ở mức 100x, còn mọi hợp đồng khác từ 75x trở xuống.",
     },
     {
       topic: "safety",
@@ -209,12 +214,17 @@ export const kucoin: ExchangeText = {
     {
       topic: "safety",
       q: "KuCoin có được cấp phép ở châu Âu không?",
-      a: "KuCoin EU Exchange GmbH tại Vienna là nhà cung cấp dịch vụ tài sản mã hóa được cấp phép theo MiCAR và chịu sự giám sát của Cơ quan Giám sát Thị trường Tài chính Áo. Pháp nhân này phục vụ Khu vực Kinh tế châu Âu (EEA), trừ Malta.",
+      a: "Có một giấy phép, nhưng hiện bạn không dùng được dịch vụ nào theo giấy phép đó. KuCoin EU Exchange GmbH tại Vienna có giấy phép theo MiCAR, nhưng từ ngày 4 tháng 2 năm 2026 không còn cung cấp dịch vụ giao dịch và không nhận nạp tiền. Ngày 7 tháng 12 năm 2026, Cơ quan Giám sát Thị trường Tài chính Áo thông báo đã cấm công ty tiếp tục kinh doanh; KuCoin EU đã khiếu nại quyết định này. KuCoin Global không có giấy phép EU.",
     },
     {
       topic: "safety",
       q: "KuCoin có từng bị hack không?",
       a: "Có, vào năm 2020. Khoảng 285 triệu USD bị ảnh hưởng. KuCoin cho biết sàn và quỹ bảo hiểm của sàn đã bù đắp khoảng 45,55 triệu USD (16%) không thu hồi được và không người dùng nào bị thiệt hại.",
+    },
+    {
+      topic: "safety",
+      q: "KuCoin còn dùng được ở EU không?",
+      a: "Không. Quy định (EU) 2026/2846 của Hội đồng Liên minh châu Âu đưa KuCoin (Peken Global Limited) vào danh sách của EU kể từ ngày 18 tháng 12 năm 2026. Chính KuCoin cho biết luật EU hiện cấm người dùng tại EU giao dịch với KuCoin Global, kể cả nạp và rút tiền. Quy định này vẫn cho phép các giao dịch cần thiết để chấm dứt quan hệ đến ngày 7 tháng 1 năm 2027. KuCoin cho biết tài sản của khách hàng không bị đóng băng và sàn sẽ khiếu nại quyết định này.",
     },
   ],
 };

@@ -20,7 +20,7 @@ export const bitget: ExchangeText = {
     ],
   },
   signup: {
-    methods: ["địa chỉ email", "số điện thoại", "Google", "Telegram", "ví tiền mã hóa"],
+    methods: ["địa chỉ email", "số điện thoại", "Google", "Apple", "Telegram", "ví tiền mã hóa"],
     steps: [
       {
         title: "Mở trang đăng ký Bitget",
@@ -28,7 +28,7 @@ export const bitget: ExchangeText = {
       },
       {
         title: "Nhập email hoặc số điện thoại",
-        text: "Hướng dẫn đăng ký của Bitget còn nêu cách đăng ký bằng Google, Telegram hoặc ví.",
+        text: "Trang đăng ký còn có lựa chọn Google, Apple, Telegram hoặc ví.",
       },
       {
         title: "Kiểm tra mã giới thiệu và đồng ý với điều khoản",
@@ -74,11 +74,13 @@ export const bitget: ExchangeText = {
     "Bitget: Trả phí giao dịch bằng BGB",
     "Bitget: Xác minh danh tính (KYC)",
     "Bitget: Hạn mức rút tiền",
-    "Bitget: Điều khoản sử dụng (quốc gia bị cấm)",
+    "Bitget: Điều khoản sử dụng",
+    "Bitget: Danh sách quốc gia và khu vực bị cấm (Prohibited Jurisdictions)",
     "Bitget: Về chúng tôi",
     "Bitget: Giấy phép pháp lý",
     "Bitget: Bằng chứng dự trữ (Proof of Reserves)",
     "Bitget: Quỹ bảo vệ người dùng (Protection Fund)",
+    "Bitget: Sự cố bảo mật ngày 24 tháng 9 năm 2026",
     "Bitget: Copy trading dành cho người sao chép",
   ],
   feeDiscount: "",
@@ -94,34 +96,35 @@ export const bitget: ExchangeText = {
     "Con số 6.200 USDT là mức tối đa: 200 USDT đến từ voucher tăng vị thế Futures, phần còn lại từ thử thách nạp tiền và giao dịch, trong đó Bitget chỉ trả mốc cao nhất bạn đạt được – nên phần thưởng cao nhất đòi hỏi nạp ròng 100.000 USDT và 80 triệu USDT khối lượng Futures. Bạn phải hoàn thành điều kiện trong vòng bảy ngày; với Futures, chỉ lệnh taker được tính, còn giao dịch sao chép, qua API và bằng bot bị loại trừ. Phần thưởng phải nhận thủ công, và bonus giao dịch không thể rút ra thành tiền mặt. Phần thưởng giới thiệu phụ thuộc vào việc người giới thiệu có tham gia chương trình khuyến mãi của Bitget hay không, và Bitget không trả thưởng cho hoặc thông qua tài khoản tiếp thị liên kết.",
   headquarters: "Bitget không công bố (đơn vị vận hành nêu trong điều khoản: BTG Technology Holdings Limited)",
   regulation:
-    "Đăng ký hoặc giấy phép tại Úc (AUSTRAC), El Salvador (BSP, DASP), Argentina (VASP), Nam Phi, Mexico, Mauritius và Gruzia",
+    "Đăng ký hoặc giấy phép tại Úc (AUSTRAC), El Salvador (BSP, DASP), Argentina (VASP), Nam Phi, Mexico, Mauritius và Gruzia; đã được cấp phép nhưng chưa mở dịch vụ: EU (MiCAR, FMA của Áo) và Dubai (VARA)",
   users: "150 triệu người dùng đã đăng ký (theo Bitget)",
   assets: "600+ cặp giao dịch Spot, 200+ cặp Futures",
   maxLeverage: "Tối đa 150x (Futures BTC và ETH)",
   feeNote: "Cấp VIP càng cao, phí càng thấp.",
   products: ["Futures USDT-M, Coin-M & USDC-M", "Spot", "Margin", "Copy trading", "Bot giao dịch", "Cổ phiếu token hóa và CFD", "Earn", "Bitget Wallet"],
-  tagline: "Sân nhà của copy trading tiền mã hóa",
+  tagline: "Copy trading tiền mã hóa từ 50 USDT",
   quickAnswer:
     "Mã giới thiệu Bitget là JZVEV1M3. Nhập mã vào ô “Referral code” (mã giới thiệu) khi đăng ký – nút trên trang này tự điền mã và khóa ô lại. Bạn phải nhập mã ngay trong lúc đăng ký: theo trung tâm trợ giúp của Bitget, sau đó không thể thêm hay đổi mã, trừ khi gửi yêu cầu hỗ trợ. Người dùng mới có thể nhận gói chào mừng lên đến 6.200 USDT, mở đầu bằng voucher Futures 200 USDT khi điểm danh ba ngày.",
   about: [
     "Bitget ra đời năm 2018, công bố 150 triệu người dùng đã đăng ký và khối lượng giao dịch hơn 20 tỷ USDT mỗi ngày. Sàn nổi tiếng nhờ giao dịch sao chép (copy trading) và tự nhận là nền tảng copy trading tiền mã hóa lớn nhất: người sao chép chọn một nhà giao dịch dẫn đầu (lead trader), đặt số vốn từ 50 USDT, rồi Bitget tự động sao chép vị thế của nhà giao dịch đó; đổi lại, lead trader được hưởng một phần lợi nhuận của người sao chép.",
     "Sàn niêm yết hơn 600 cặp giao dịch Spot và hơn 200 cặp Futures, đòn bẩy tối đa 150x với BTC và ETH, tối đa 10x với Margin. Người dùng mức phí tiêu chuẩn trả 0,1% cho Spot – 0,08% nếu dùng BGB – và 0,02% maker / 0,06% taker cho Futures USDT-M, Coin-M và USDC-M. Bot giao dịch, sản phẩm Earn, cổ phiếu token hóa, CFD và ví tự lưu ký Bitget Wallet hoàn thiện danh mục sản phẩm.",
-    "Mỗi tháng, Bitget công bố bằng chứng dự trữ (Proof of Reserves) dựa trên cây Merkle; snapshot ngày 12 tháng 11 năm 2026 cho thấy tỷ lệ dự trữ tổng là 124%, trong đó BTC 127%, USDT 114% và ETH 103%. Quỹ bảo vệ người dùng (Protection Fund) của sàn được định giá 274 triệu USD, dùng để bù lỗ từ sự cố trên toàn nền tảng không do lỗi của người dùng. Bitget liệt kê đăng ký hoặc giấy phép tại Úc, El Salvador, Argentina, Nam Phi, Mexico, Mauritius và Gruzia, còn Điều khoản sử dụng của sàn loại trừ một danh sách dài quốc gia, trong đó có Mỹ, Canada, Đức, Pháp và Áo.",
+    "Mỗi tháng, Bitget công bố bằng chứng dự trữ (Proof of Reserves) dựa trên cây Merkle; snapshot ngày 14 tháng 12 năm 2026 cho thấy tỷ lệ dự trữ tổng là 128%, trong đó BTC 118%, USDT 107% và ETH 138%. Ngày 24 tháng 9 năm 2026, kẻ tấn công đánh cắp khoảng 388 triệu USD từ ví nóng và ví ấm của sàn; Bitget cho biết quỹ bảo vệ người dùng (Protection Fund) đã bù đắp khoản thiệt hại, và đến ngày 2 tháng 10, mọi chức năng rút tiền đã mở lại. Quỹ hiện được định giá 348 triệu USD. Bitget liệt kê đăng ký hoặc giấy phép tại Úc, El Salvador, Argentina, Nam Phi, Mexico, Mauritius và Gruzia. Danh sách quốc gia và khu vực bị cấm của sàn bao gồm toàn bộ EU và Khu vực Kinh tế châu Âu (EEA), cùng với Mỹ, Canada và Nhật Bản; Bitget EU GmbH được cấp phép theo MiCAR vào tháng 12 năm 2026, nhưng chưa mở dịch vụ.",
   ],
   highlights: [
-    { title: "Dẫn đầu mảng copy trading", text: "Theo lead trader từ 50 USDT và tự động sao chép vị thế của họ." },
-    { title: "Protection Fund 274 triệu USD", text: "Quỹ riêng bù lỗ cho sự cố trên toàn nền tảng." },
-    { title: "Dự trữ ở mức 124%", text: "Bằng chứng dự trữ theo cây Merkle hằng tháng, snapshot gần nhất ngày 12 tháng 11 năm 2026." },
+    { title: "Lấy copy trading làm trọng tâm", text: "Theo lead trader từ 50 USDT và tự động sao chép vị thế của họ." },
+    { title: "Protection Fund 348 triệu USD", text: "Bù lỗ từ sự cố trên toàn nền tảng – đã được dùng sau vụ hack tháng 9 năm 2026." },
+    { title: "Dự trữ ở mức 128%", text: "Bằng chứng dự trữ theo cây Merkle hằng tháng, snapshot gần nhất ngày 14 tháng 12 năm 2026." },
   ],
   pros: [
     "Copy trading cho Futures và Spot từ 50 USDT",
-    "Bằng chứng dự trữ hằng tháng ở mức 124% và Protection Fund 274 triệu USD",
+    "Bằng chứng dự trữ hằng tháng ở mức 128% và Protection Fund 348 triệu USD",
     "Phí Futures tiêu chuẩn 0,02% maker / 0,06% taker, giảm 20% phí Spot khi dùng BGB",
     "Liên kết giới thiệu tự điền mã và khóa lại, nên không thể nhập sai",
   ],
   cons: [
     "Không thể thêm mã giới thiệu sau khi đăng ký, trừ khi gửi yêu cầu hỗ trợ",
-    "Không phục vụ người dùng tại Mỹ, Canada, Đức, Pháp, Áo, Nhật Bản và Singapore",
+    "Không phục vụ người dùng tại EU và EEA, Mỹ, Canada, Nhật Bản, Singapore, Hồng Kông và Các Tiểu vương quốc Ả Rập Thống nhất (UAE)",
+    "Kẻ tấn công đánh cắp khoảng 388 triệu USD từ ví của Bitget vào tháng 9 năm 2026, và người dùng không rút được tiền trong nhiều ngày",
     "Phần thưởng chào mừng cao nhất đòi hỏi số tiền nạp và khối lượng giao dịch rất lớn",
     "Copy trading dễ tạo cảm giác an toàn giả tạo – kết quả trong quá khứ không đảm bảo lợi nhuận trong tương lai",
   ],
@@ -133,9 +136,9 @@ export const bitget: ExchangeText = {
   signupTip:
     "Hãy xác minh danh tính ngay sau khi đăng ký – chưa xác minh, Bitget không cho phép nạp tiền, giao dịch hay rút tiền – và điểm danh ba ngày để nhận voucher tăng vị thế Futures 200 USDT.",
   safety:
-    "Bitget công bố bằng chứng dự trữ theo cây Merkle hằng tháng – tổng cộng 124% tại snapshot ngày 12 tháng 11 năm 2026 – và duy trì Protection Fund trị giá 274 triệu USD; Bitget là bên xét duyệt yêu cầu chi trả từ quỹ. Hãy bật xác thực hai yếu tố ngay khi đăng ký. Kết quả copy trading là hiệu suất trong quá khứ, không đảm bảo lợi nhuận trong tương lai.",
+    "Bitget công bố bằng chứng dự trữ theo cây Merkle hằng tháng – tổng cộng 128% tại snapshot ngày 14 tháng 12 năm 2026 – và duy trì Protection Fund trị giá 348 triệu USD; Bitget là bên xét duyệt yêu cầu chi trả từ quỹ. Ngày 24 tháng 9 năm 2026, kẻ tấn công đánh cắp khoảng 388 triệu USD từ ví nóng và ví ấm. Theo Bitget, khóa riêng tư và ví lạnh không bị ảnh hưởng, quỹ bù đắp khoản thiệt hại, và chức năng rút tiền được mở lại theo từng giai đoạn từ ngày 28 tháng 9 đến ngày 2 tháng 10. Hãy bật xác thực hai yếu tố ngay khi đăng ký. Kết quả copy trading là hiệu suất trong quá khứ, không đảm bảo lợi nhuận trong tương lai.",
   restricted:
-    "Điều khoản sử dụng của Bitget (cập nhật lần cuối ngày 4 tháng 11 năm 2026) liệt kê các quốc gia bị cấm, trong đó có: Áo, Belarus, Canada, Cuba, Pháp, Đức, Hồng Kông, Iran, Nhật Bản, Kazakhstan, Malaysia, Triều Tiên, Nga, Singapore, Sudan, Thái Lan, Các Tiểu vương quốc Ả Rập Thống nhất (UAE) và Mỹ, kể cả các vùng lãnh thổ của Mỹ. Trang xác minh của Bitget còn nêu thêm Ấn Độ, Ý và Tây Ban Nha. Dùng VPN để lách hạn chế là hành vi bị cấm.",
+    "Danh sách quốc gia và khu vực bị cấm của Bitget (cập nhật lần cuối ngày 18 tháng 12 năm 2026) nêu tên tất cả các nước thuộc EU và Khu vực Kinh tế châu Âu (EEA) cùng nhiều nơi khác, trong đó có Belarus, Canada, Cuba, Hồng Kông, Iran, Nhật Bản, Kazakhstan, Malaysia, Triều Tiên, Nga, Singapore, Sudan, Thái Lan, Các Tiểu vương quốc Ả Rập Thống nhất (UAE) và Mỹ, kể cả các vùng lãnh thổ của Mỹ. Trang xác minh của Bitget còn nêu thêm Ấn Độ. Dùng VPN để lách hạn chế là hành vi bị cấm.",
   faqs: [
     {
       topic: "referral",
@@ -170,7 +173,7 @@ export const bitget: ExchangeText = {
     {
       topic: "signup",
       q: "Đăng ký Bitget bằng Google hoặc Telegram được không?",
-      a: "Có. Theo hướng dẫn đăng ký của Bitget, ngoài email hoặc số điện thoại, bạn còn có thể đăng ký trực tiếp bằng Google, Telegram hoặc ví.",
+      a: "Có. Ngoài địa chỉ email hoặc số điện thoại, trang đăng ký còn có lựa chọn Google, Apple, Telegram và ví.",
     },
     {
       topic: "signup",
@@ -215,17 +218,22 @@ export const bitget: ExchangeText = {
     {
       topic: "safety",
       q: "Quỹ bảo vệ người dùng Bitget (Protection Fund) là gì?",
-      a: "Đây là quỹ Bitget duy trì để bù lỗ cho người dùng khi xảy ra sự cố trên toàn nền tảng không do chính người dùng gây ra. Bitget định giá quỹ ở mức 274 triệu USD, nắm giữ dưới dạng 4.204,71 BTC, và tự xét duyệt yêu cầu chi trả.",
+      a: "Đây là quỹ Bitget duy trì để bù lỗ cho người dùng khi xảy ra sự cố trên toàn nền tảng không do chính người dùng gây ra. Bitget định giá quỹ ở mức 348 triệu USD, nắm giữ dưới dạng 4.204,71 BTC và 150 triệu USDGO, và tự xét duyệt yêu cầu chi trả. Theo Bitget, quỹ bù đắp khoản thiệt hại khoảng 388 triệu USD từ vụ hack ngày 24 tháng 9 năm 2026 và sau đó đã được bổ sung.",
     },
     {
       topic: "safety",
       q: "Bitget có dùng được ở Mỹ hoặc Đức không?",
-      a: "Không. Mỹ, Đức, Pháp, Áo, Canada, Nhật Bản và Singapore đều nằm trong danh sách quốc gia bị cấm trong Điều khoản sử dụng của Bitget.",
+      a: "Không. Mỹ và Đức đều nằm trong danh sách quốc gia và khu vực bị cấm của Bitget, cũng như mọi nước khác thuộc EU và Khu vực Kinh tế châu Âu (EEA). Bitget EU GmbH được cấp phép theo MiCAR vào tháng 12 năm 2026, nhưng chưa mở dịch vụ.",
     },
     {
       topic: "safety",
       q: "Bitget có công bố bằng chứng dự trữ không?",
-      a: "Có, hằng tháng, dưới dạng bằng chứng theo cây Merkle. Snapshot ngày 12 tháng 11 năm 2026 cho thấy tỷ lệ dự trữ tổng là 124%: BTC 127%, USDT 114% và ETH 103%.",
+      a: "Có, hằng tháng, dưới dạng bằng chứng theo cây Merkle. Snapshot ngày 14 tháng 12 năm 2026 cho thấy tỷ lệ dự trữ tổng là 128%: BTC 118%, USDT 107% và ETH 138%.",
+    },
+    {
+      topic: "safety",
+      q: "Bitget có từng bị hack không?",
+      a: "Có. Ngày 24 tháng 9 năm 2026, kẻ tấn công lợi dụng lỗ hổng trong một sản phẩm bảo mật của bên thứ ba để chuyển khoảng 388 triệu USD ra khỏi ví nóng và ví ấm của Bitget. Bitget chặn rút tiền ngay trong ngày và mở lại theo từng giai đoạn: BTC ngày 28 tháng 9, ETH ngày 29 tháng 9, USDT ngày 30 tháng 9 và tất cả coin còn lại ngày 2 tháng 10. Theo Bitget, ví lạnh và khóa riêng tư không bị ảnh hưởng, số dư tài khoản không thay đổi. Mandiant và SlowMist đã công bố báo cáo điều tra.",
     },
   ],
 };

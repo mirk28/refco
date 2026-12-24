@@ -20,7 +20,7 @@ export const bitget: ExchangeText = {
     ],
   },
   signup: {
-    methods: ["email address", "mobile number", "Google", "Telegram", "crypto wallet"],
+    methods: ["email address", "mobile number", "Google", "Apple", "Telegram", "crypto wallet"],
     steps: [
       {
         title: "Buksan ang sign-up page ng Bitget",
@@ -28,7 +28,7 @@ export const bitget: ExchangeText = {
       },
       {
         title: "Ilagay ang email address o mobile number mo",
-        text: "Nakalista rin sa registration guide ng Bitget ang pag-sign up gamit ang Google, Telegram o wallet.",
+        text: "Sa sign-up page, puwede ring gamitin ang Google, Apple, Telegram o wallet.",
       },
       {
         title: "Tingnan ang referral code at tanggapin ang mga tuntunin",
@@ -74,11 +74,13 @@ export const bitget: ExchangeText = {
     "Bitget: Paggamit ng BGB sa pagbabayad ng trading fees",
     "Bitget: Pag-verify ng identity (KYC)",
     "Bitget: Mga withdrawal limit",
-    "Bitget: Terms of Use (mga ipinagbabawal na bansa)",
+    "Bitget: Terms of Use",
+    "Bitget: Mga ipinagbabawal na hurisdiksyon (Prohibited Jurisdictions)",
     "Bitget: Tungkol sa Bitget",
     "Bitget: Mga lisensya mula sa mga regulator",
     "Bitget: Proof of reserves",
     "Bitget: Protection Fund",
+    "Bitget: Security incident noong Setyembre 24, 2026",
     "Bitget: Copy trading para sa mga follower",
   ],
   feeDiscount: "",
@@ -93,34 +95,35 @@ export const bitget: ExchangeText = {
   benefitNote:
     "Pinakamataas na posibleng halaga ang 6,200 USDT: futures position boost voucher ang 200 USDT, at galing ang natitira sa isang deposit at trading challenge kung saan ang pinakamataas na tier lang na naabot mo ang binabayaran, kaya para sa pinakamalaking reward, kailangan ng net deposit na 100,000 USDT at 80 milyong USDT na futures volume. Dapat matupad ang mga kondisyon sa loob ng pitong araw; taker order lang ang binibilang sa futures, at hindi kasama ang copy, API at bot trade. Kailangang i-claim nang manwal ang mga reward, at hindi puwedeng i-withdraw bilang cash ang mga trading bonus. Nakadepende ang mga referral reward sa pagiging kasali ng nag-imbita sa promo ng Bitget, at hindi ibinibigay ang mga ito sa mga affiliate account, at hindi rin dumadaan sa mga ito.",
   headquarters: "Hindi binabanggit ng Bitget (operator na nakapangalan sa mga tuntunin: BTG Technology Holdings Limited)",
-  regulation: "Mga rehistro o lisensya sa Australia (AUSTRAC), El Salvador (BSP, DASP), Argentina (VASP), South Africa, Mexico, Mauritius at Georgia",
+  regulation: "Mga rehistro o lisensya sa Australia (AUSTRAC), El Salvador (BSP, DASP), Argentina (VASP), South Africa, Mexico, Mauritius at Georgia; awtorisado na pero hindi pa bukas: EU (MiCAR, FMA ng Austria) at Dubai (VARA)",
   users: "150 milyong rehistradong user (ayon sa Bitget)",
   assets: "600+ spot trading pair, 200+ futures pair",
   maxLeverage: "Hanggang 150x (BTC at ETH futures)",
   feeNote: "Mas mababa ang binabayaran sa mas matataas na VIP level.",
   products: ["Futures na USDT-M, Coin-M at USDC-M", "Spot", "Margin", "Copy trading", "Trading bot", "Tokenized stock & CFD", "Earn", "Bitget Wallet"],
-  tagline: "Tahanan ng crypto copy trading",
+  tagline: "Crypto copy trading mula 50 USDT",
   quickAnswer:
     "Ang Bitget referral code ay JZVEV1M3. Ilagay ito sa field na “Referral code” kapag nag-sign up ka – awtomatiko itong inilalagay ng button sa page na ito, at hindi na ito mapapalitan. Dapat itong ilagay sa registration: ayon sa Help Center ng Bitget, hindi na puwedeng idagdag o palitan ang code pagkatapos, maliban kung magsusumite ka ng support ticket. Puwedeng i-claim ng mga bagong user ang welcome package na hanggang 6,200 USDT, simula sa 200 USDT na futures voucher para sa tatlong araw na check-in.",
   about: [
     "Itinatag ang Bitget noong 2018, at nag-uulat ito ng 150 milyong rehistradong user at mahigit 20 bilyong USDT na daily trading volume. Nakilala ito dahil sa copy trading at tinatawag nito ang sarili na pinakamalaking crypto copy-trading platform: pumipili ang mga follower ng lead trader, nagtatakda ng halaga mula 50 USDT, at awtomatikong ginagaya ng Bitget ang mga posisyon ng trader na iyon, habang tumatanggap ang lead trader ng bahagi ng kita ng follower.",
     "Mahigit 600 spot trading pair at mahigit 200 futures pair ang nakalista sa platform, na may leverage na hanggang 150x sa BTC at ETH at hanggang 10x sa margin. Nagbabayad ang mga standard user ng 0.1% sa spot – 0.08% kapag may BGB – at 0.02% maker / 0.06% taker sa USDT-M, Coin-M at USDC-M futures. Kasama rin sa alok ang mga trading bot, Earn product, tokenized stock, CFD at ang self-custody na Bitget Wallet.",
-    "Buwan-buwan, naglalathala ang Bitget ng Merkle-tree proof of reserves; sa snapshot noong Nobyembre 12, 2026, 124% ang kabuuang reserve ratio – 127% para sa BTC, 114% para sa USDT at 103% para sa ETH. Nagkakahalaga ng $274 milyon ang Protection Fund nito, na layong sagutin ang mga pagkalugi mula sa mga pangyayaring sumasaklaw sa buong platform at hindi kasalanan ng user. Naglilista ang Bitget ng mga rehistro o lisensya sa Australia, El Salvador, Argentina, South Africa, Mexico, Mauritius at Georgia, at mahabang listahan ng mga bansa ang hindi kasama sa Terms of Use nito, kabilang ang United States, Canada, Germany, France at Austria.",
+    "Buwan-buwan, naglalathala ang Bitget ng Merkle-tree proof of reserves; sa snapshot noong Disyembre 14, 2026, 128% ang kabuuang reserve ratio – 118% para sa BTC, 107% para sa USDT at 138% para sa ETH. Noong Setyembre 24, 2026, ninakaw ng mga hacker ang humigit-kumulang $388 milyon mula sa mga hot at warm wallet nito; ayon sa Bitget, sinagot ng Protection Fund nito ang pagkalugi, at bukas na ulit ang lahat ng withdrawal pagsapit ng Oktubre 2. Nagkakahalaga na ngayon ng $348 milyon ang pondo. Naglilista ang Bitget ng mga rehistro o lisensya sa Australia, El Salvador, Argentina, South Africa, Mexico, Mauritius at Georgia. Sakop ng listahan nito ng mga ipinagbabawal na hurisdiksyon ang buong EU at EEA (European Economic Area), pati ang United States, Canada at Japan; naging awtorisado ang Bitget EU GmbH sa ilalim ng MiCAR noong Disyembre 2026, pero hindi pa bukas ang mga serbisyo nito.",
   ],
   highlights: [
-    { title: "Nangunguna sa copy trading", text: "Sundan ang mga lead trader mula 50 USDT at awtomatikong gayahin ang mga posisyon nila." },
-    { title: "$274 milyong Protection Fund", text: "Nakalaang pondo para sa mga pagkalugi mula sa mga pangyayaring sumasaklaw sa buong platform." },
-    { title: "Reserves na 124%", text: "Buwanang Merkle-tree proof of reserves, pinakahuling snapshot noong Nobyembre 12, 2026." },
+    { title: "Nakasentro sa copy trading", text: "Sundan ang mga lead trader mula 50 USDT at awtomatikong gayahin ang mga posisyon nila." },
+    { title: "$348 milyong Protection Fund", text: "Para sa mga pagkalugi mula sa mga pangyayaring sumasaklaw sa buong platform – ginamit pagkatapos ng hack noong Setyembre 2026." },
+    { title: "Reserves na 128%", text: "Buwanang Merkle-tree proof of reserves, pinakahuling snapshot noong Disyembre 14, 2026." },
   ],
   pros: [
     "Copy trading para sa futures at spot mula 50 USDT",
-    "Buwanang proof of reserves na 124% at Protection Fund na $274 milyon",
+    "Buwanang proof of reserves na 128% at Protection Fund na $348 milyon",
     "Standard futures fees na 0.02% maker / 0.06% taker at 20% diskwento sa spot fees gamit ang BGB",
     "Awtomatikong inilalagay ng referral link ang code at hindi na ito mapapalitan, kaya walang panganib ng typo",
   ],
   cons: [
     "Hindi na puwedeng magdagdag ng referral code pagkatapos ng registration, maliban kung magsusumite ka ng support ticket",
-    "Hindi available sa United States, Canada, Germany, France, Austria, Japan at Singapore",
+    "Hindi available sa EU at EEA, United States, Canada, Japan, Singapore, Hong Kong at United Arab Emirates",
+    "Noong Setyembre 2026, ninakaw ng mga hacker ang humigit-kumulang $388 milyon mula sa mga wallet ng Bitget, at ilang araw na naka-block ang mga withdrawal",
     "Napakalaking deposit at trading volume ang kailangan para sa pinakamataas na welcome reward",
     "Puwedeng magbigay ang copy trading ng maling pakiramdam na ligtas ka – hindi garantiya ng mga nakaraang resulta ang kita sa hinaharap",
   ],
@@ -132,9 +135,9 @@ export const bitget: ExchangeText = {
   signupTip:
     "I-verify agad ang identity mo pagkatapos mag-sign up – hindi pinapayagan ng Bitget ang deposit, trade o withdrawal kung wala ito – at tapusin ang check-in sa tatlong araw para makuha ang 200 USDT na futures position boost voucher.",
   safety:
-    "Buwan-buwan, naglalathala ang Bitget ng Merkle-tree proof of reserves – 124% sa kabuuan sa snapshot noong Nobyembre 12, 2026 – at may Protection Fund itong nagkakahalaga ng $274 milyon; ang Bitget mismo ang nagsusuri sa mga claim sa pondong ito. Paganahin ang two-factor authentication kapag nag-sign up ka. Nakaraang performance ang mga resulta ng copy trading, at hindi nito ginagarantiya ang kita sa hinaharap.",
+    "Buwan-buwan, naglalathala ang Bitget ng Merkle-tree proof of reserves – 128% sa kabuuan sa snapshot noong Disyembre 14, 2026 – at may Protection Fund itong nagkakahalaga ng $348 milyon; ang Bitget mismo ang nagsusuri sa mga claim sa pondong ito. Noong Setyembre 24, 2026, ninakaw ng mga hacker ang humigit-kumulang $388 milyon mula sa mga hot at warm wallet. Ayon sa Bitget, hindi naapektuhan ang mga private key at cold wallet, sinasagot ng pondo ang pagkalugi, at unti-unting binuksan ulit ang mga withdrawal mula Setyembre 28 hanggang Oktubre 2. Paganahin ang two-factor authentication kapag nag-sign up ka. Nakaraang performance ang mga resulta ng copy trading, at hindi nito ginagarantiya ang kita sa hinaharap.",
   restricted:
-    "Ilan sa mga ipinagbabawal na bansa sa Terms of Use ng Bitget (huling na-update noong Nobyembre 4, 2026): Austria, Belarus, Canada, Cuba, France, Germany, Hong Kong, Iran, Japan, Kazakhstan, Malaysia, North Korea, Russia, Singapore, Sudan, Thailand, United Arab Emirates at United States, kasama ang mga teritoryo nito. Dagdag na binabanggit ng verification page ng Bitget ang India, Italy at Spain. Ipinagbabawal ang paggamit ng VPN para makaiwas sa restriction.",
+    "Nasa listahan ng Bitget ng mga ipinagbabawal na hurisdiksyon (huling na-update noong Disyembre 18, 2026) ang lahat ng bansa sa EU at EEA (European Economic Area) at, bukod sa iba pa, ang Belarus, Canada, Cuba, Hong Kong, Iran, Japan, Kazakhstan, Malaysia, North Korea, Russia, Singapore, Sudan, Thailand, United Arab Emirates at United States, kasama ang mga teritoryo nito. Dagdag na binabanggit ng verification page ng Bitget ang India. Ipinagbabawal ang paggamit ng VPN para makaiwas sa restriction.",
   faqs: [
     {
       topic: "referral",
@@ -169,7 +172,7 @@ export const bitget: ExchangeText = {
     {
       topic: "signup",
       q: "Puwede ko bang gamitin ang Google o Telegram para mag-sign up sa Bitget?",
-      a: "Oo. Ayon sa registration guide ng Bitget, puwede ka ring mag-sign up nang direkta gamit ang Google, Telegram o wallet, bukod sa email address o mobile number.",
+      a: "Oo. Bukod sa email address o mobile number, puwede mong gamitin sa sign-up page ang Google, Apple, Telegram o wallet.",
     },
     {
       topic: "signup",
@@ -214,17 +217,22 @@ export const bitget: ExchangeText = {
     {
       topic: "safety",
       q: "Ano ang Bitget Protection Fund?",
-      a: "Pondo ito na hawak ng Bitget para sagutin ang mga pagkalugi ng user mula sa mga pangyayaring sumasaklaw sa buong platform at hindi dulot ng sariling aksyon ng user. Ayon sa Bitget, nagkakahalaga ito ng $274 milyon, na nakatabi bilang 4,204.71 BTC, at ang Bitget mismo ang nagsusuri sa mga claim.",
+      a: "Pondo ito na hawak ng Bitget para sagutin ang mga pagkalugi ng user mula sa mga pangyayaring sumasaklaw sa buong platform at hindi dulot ng sariling aksyon ng user. Ayon sa Bitget, nagkakahalaga ito ng $348 milyon, na nakatabi bilang 4,204.71 BTC at 150 milyong USDGO, at ang Bitget mismo ang nagsusuri sa mga claim. Ayon din sa Bitget, sinasagot ng pondo ang humigit-kumulang $388 milyong nawala sa hack noong Setyembre 24, 2026, at nadagdagan na ulit ito mula noon.",
     },
     {
       topic: "safety",
       q: "Available ba ang Bitget sa US o sa Germany?",
-      a: "Hindi. Nasa listahan ng mga ipinagbabawal na bansa sa Terms of Use ng Bitget ang United States, Germany, France, Austria, Canada, Japan at Singapore.",
+      a: "Hindi. Parehong nasa listahan ng Bitget ng mga ipinagbabawal na hurisdiksyon ang United States at Germany, gaya ng lahat ng iba pang bansa sa EU at EEA (European Economic Area). Naging awtorisado ang Bitget EU GmbH sa ilalim ng MiCAR noong Disyembre 2026, pero hindi pa bukas ang mga serbisyo nito.",
     },
     {
       topic: "safety",
       q: "Naglalathala ba ang Bitget ng proof of reserves?",
-      a: "Oo, buwan-buwan, bilang Merkle-tree proof. Sa snapshot noong Nobyembre 12, 2026, 124% ang kabuuang reserve ratio: 127% para sa BTC, 114% para sa USDT at 103% para sa ETH.",
+      a: "Oo, buwan-buwan, bilang Merkle-tree proof. Sa snapshot noong Disyembre 14, 2026, 128% ang kabuuang reserve ratio: 118% para sa BTC, 107% para sa USDT at 138% para sa ETH.",
+    },
+    {
+      topic: "safety",
+      q: "Nagkaroon ba ng hack sa Bitget?",
+      a: "Oo. Noong Setyembre 24, 2026, ginamit ng mga hacker ang butas sa isang third-party na security product para mailabas ang humigit-kumulang $388 milyon mula sa mga hot at warm wallet ng Bitget. Nang araw ding iyon, hinarang ng Bitget ang mga withdrawal, saka unti-unting binuksan ulit ang mga ito: BTC noong Setyembre 28, ETH noong Setyembre 29, USDT noong Setyembre 30 at lahat ng iba pang coin noong Oktubre 2. Ayon sa Bitget, hindi naapektuhan ang mga cold wallet at private key, at hindi nagbago ang mga balance ng account. Naglathala ng mga ulat sa imbestigasyon ang Mandiant at SlowMist.",
     },
   ],
 };
