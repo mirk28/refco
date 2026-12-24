@@ -15,7 +15,7 @@ export const binance: Exchange = {
   affiliateUrl: "https://www.binance.com/join?ref=NAKAMOTOS",
   referralCode: "NAKAMOTOS",
   factsChecked: "2026-12-19",
-  pageUpdated: "2026-12-19",
+  pageUpdated: "2026-12-24",
   referral: {
     codeName: "Referral ID",
     whereShort: "“Referral ID (Optional)” field on the last step of registration",

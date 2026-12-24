@@ -21,10 +21,12 @@ export const site = {
    * page's own fact check (factsDate and feesDate in src/lib/seo.ts). So a title can name a later month than the check it sits on.
    */
   titleMonth: "2026-12-02",
-  /** Date the exchange pages were last edited (ISO): visible "updated" line, dateModified, sitemap lastmod. Facts keep lastReviewed. 2026-12-17: Binance code NAKAMOTOS, URLs without trailing slash. */
-  pagesUpdated: "2026-12-17",
-  /** Date of the last edit that touched every page (ISO; 2026-12-17: URLs without trailing slash, Binance code NAKAMOTOS). dateModified and sitemap lastmod of all pages except the exchange pages. */
-  allPagesUpdated: "2026-12-17",
+  /** Date the exchange pages were last edited (ISO): visible "updated" line, dateModified, sitemap lastmod. Facts keep lastReviewed. 2026-12-24: fees by account type, market size as one point, fact and market dates side by side. */
+  pagesUpdated: "2026-12-24",
+  /** Date of the last edit of the home, comparison, pair and alternatives pages (ISO; 2026-12-24: fees by account type, market size as one point, two dates). dateModified and sitemap lastmod of these pages. */
+  allPagesUpdated: "2026-12-24",
+  /** Date the about, affiliate disclosure and imprint pages were last edited (ISO; 2026-12-17: URLs without trailing slash). Sitemap lastmod only; the privacy page uses privacyUpdated. */
+  legalPagesUpdated: "2026-12-17",
   /** Day the translated pages went live (ISO, fixed): datePublished of every page that is not English. */
   translationsPublished: "2026-11-17",
   /** Snapshot date of the CoinMarketCap market data shown on the pages. */

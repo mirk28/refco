@@ -40,10 +40,10 @@ const rows: Row[] = [
   ...exchanges.map((e): Row => ({ path: (l) => alternativesPath(e.slug, l), changeFrequency: "weekly", priority: 0.8, updated: e.pageUpdated })),
   { path: (l) => pagePath("compare", l), changeFrequency: "weekly", priority: 0.8 },
   ...versusPairs.map((p): Row => ({ path: (l) => versusPath(p.a, p.b, l), changeFrequency: "weekly", priority: 0.7 })),
-  { path: (l) => pagePath("about", l), changeFrequency: "monthly", priority: 0.5 },
-  { path: (l) => pagePath("affiliateDisclosure", l), changeFrequency: "yearly", priority: 0.3 },
-  { path: (l) => pagePath("imprint", l), changeFrequency: "yearly", priority: 0.2 },
-  { path: (l) => pagePath("privacy", l), changeFrequency: "yearly", priority: 0.2 },
+  { path: (l) => pagePath("about", l), changeFrequency: "monthly", priority: 0.5, updated: site.legalPagesUpdated },
+  { path: (l) => pagePath("affiliateDisclosure", l), changeFrequency: "yearly", priority: 0.3, updated: site.legalPagesUpdated },
+  { path: (l) => pagePath("imprint", l), changeFrequency: "yearly", priority: 0.2, updated: site.legalPagesUpdated },
+  { path: (l) => pagePath("privacy", l), changeFrequency: "yearly", priority: 0.2, updated: site.privacyUpdated },
 ];
 
 /** The English pages first, then the same pages of every other language. Each entry names all its language versions (hreflang). */
