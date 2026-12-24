@@ -124,6 +124,7 @@ export const km: Dictionary = {
   blocks: {
     signUpOn: (name) => `ចុះឈ្មោះលើ ${name}`,
     signUp: "ចុះឈ្មោះ",
+    notInEu: "មិនអាចប្រើបាននៅសហភាពអឺរ៉ុប",
     details: "ព័ត៌មានលម្អិត",
     breadcrumb: "ផ្លូវរុករក",
     copy: "ចម្លង",

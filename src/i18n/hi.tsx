@@ -118,6 +118,7 @@ export const hi: Dictionary = {
   blocks: {
     signUpOn: (name) => `${name} पर साइन अप करें`,
     signUp: "साइन अप करें",
+    notInEu: "EU में उपलब्ध नहीं",
     details: "विवरण",
     breadcrumb: "नेविगेशन पथ",
     copy: "कॉपी करें",

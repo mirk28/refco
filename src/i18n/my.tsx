@@ -139,6 +139,7 @@ export const my: Dictionary = {
   blocks: {
     signUpOn: (name) => `${name} တွင် အကောင့်ဖွင့်မည်`,
     signUp: "အကောင့်ဖွင့်မည်",
+    notInEu: "EU တွင် အသုံးပြု၍ မရ",
     details: "အသေးစိတ်",
     breadcrumb: "စာမျက်နှာ လမ်းကြောင်း",
     copy: "ကူးယူမည်",

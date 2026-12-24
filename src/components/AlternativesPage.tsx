@@ -323,7 +323,7 @@ export function AlternativesPage({ exchange: x, locale }: { exchange: Exchange; 
                           </Link>
                         </td>
                         <td>
-                          <CtaLink exchange={e} className="btn btn-primary btn-sm">
+                          <CtaLink exchange={e} className="btn btn-primary btn-sm" locale={locale}>
                             {t.signUp}
                           </CtaLink>
                         </td>
@@ -446,7 +446,7 @@ export function AlternativesPage({ exchange: x, locale }: { exchange: Exchange; 
                             </span>
                             <CopyCode code={a.referralCode} label={dict.blocks.copy} copiedLabel={dict.blocks.copied} />
                           </div>
-                          <CtaLink exchange={a} className="btn btn-primary">
+                          <CtaLink exchange={a} className="btn btn-primary" locale={locale}>
                             {t.signUpOn(a.name)}
                           </CtaLink>
                         </div>

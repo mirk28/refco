@@ -79,6 +79,16 @@ const reverseVersus = languageFolders.flatMap((folder) =>
   ),
 );
 
+// Some exchanges must not be offered to visitors from the EU (`signupHiddenInEu` in src/data/exchanges/). Pages with a
+// sign-up link of such an exchange load /region.css. The pages themselves stay static and the same for everyone; only
+// this small file depends on the country, which Vercel puts into the header `x-vercel-ip-country`.
+// The list: the 27 member states, plus the parts of Finland and France that belong to the EU and have a code of their own.
+export const euCountries = [
+  "AT", "BE", "BG", "CY", "CZ", "DE", "DK", "EE", "ES", "FI", "FR", "GR", "HR", "HU", "IE", "IT", "LT", "LU", "LV", "MT", "NL", "PL", "PT", "RO", "SE", "SI", "SK",
+  "AX", "GF", "GP", "MF", "MQ", "RE", "YT",
+];
+const countryHeader = { type: "header", key: "x-vercel-ip-country" };
+
 const nextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
@@ -93,6 +103,8 @@ const nextConfig = {
   async headers() {
     return [
       { source: "/:path*", headers: securityHeaders },
+      // Differs by country, so only the visitor's own browser may keep it.
+      { source: "/region.css", headers: [{ key: "Cache-Control", value: "private, max-age=3600" }] },
       { source: "/site.js", headers: [{ key: "Cache-Control", value: "public, max-age=0, must-revalidate" }] },
       {
         source: "/logos/:file*",
@@ -108,6 +120,14 @@ const nextConfig = {
       { source: "/besuch/:file*", headers: [{ key: "Cache-Control", value: "no-store" }, { key: "X-Robots-Tag", value: "noindex" }] },
       // The full-text file for language models must not show up in search results instead of the pages.
       { source: "/llms-full.txt", headers: [{ key: "X-Robots-Tag", value: "noindex" }] },
+    ];
+  },
+  async rewrites() {
+    return [
+      { source: "/region.css", has: [{ ...countryHeader, value: `(${euCountries.join("|")})` }], destination: "/region/eu.css" },
+      // Country unknown (also on every server that is not Vercel, e.g. `next start`): better no link than a wrong one.
+      { source: "/region.css", missing: [countryHeader], destination: "/region/eu.css" },
+      { source: "/region.css", destination: "/region/world.css" },
     ];
   },
   // Destinations have no trailing slash (trailingSlash: false), so every old URL reaches its page in one redirect.

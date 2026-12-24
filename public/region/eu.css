@@ -1,0 +1,3 @@
+/* Served as /region.css to visitors from the EU, and when the country is unknown (next.config.mjs). */
+.eu-hide { display: none !important; }
+.eu-only { display: inline-block !important; }

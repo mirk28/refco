@@ -124,6 +124,8 @@ export const en = {
   blocks: {
     signUpOn: (name: string) => `Sign up on ${name}`,
     signUp: "Sign up",
+    /** In place of the sign-up button, for visitors from the EU (`signupHiddenInEu`). */
+    notInEu: "Not available in the EU",
     details: "Details",
     breadcrumb: "Breadcrumb",
     copy: "Copy",

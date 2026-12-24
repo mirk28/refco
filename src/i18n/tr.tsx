@@ -148,6 +148,7 @@ export const tr: Dictionary = {
   blocks: {
     signUpOn: (name) => `${dat(name)} kaydol`,
     signUp: "Kaydol",
+    notInEu: "AB'de kullanılamıyor",
     details: "Ayrıntılar",
     breadcrumb: "Sayfa yolu",
     copy: "Kopyala",

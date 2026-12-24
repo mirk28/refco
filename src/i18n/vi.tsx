@@ -128,6 +128,7 @@ export const vi: Dictionary = {
   blocks: {
     signUpOn: (name) => `Đăng ký ${name}`,
     signUp: "Đăng ký",
+    notInEu: "Không dùng được tại EU",
     details: "Chi tiết",
     breadcrumb: "Đường dẫn trang",
     copy: "Sao chép",

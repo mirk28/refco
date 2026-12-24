@@ -134,6 +134,7 @@ export const fr: Dictionary = {
   blocks: {
     signUpOn: (name) => `S'inscrire sur ${name}`,
     signUp: "S'inscrire",
+    notInEu: "Indisponible dans l'UE",
     details: "Détails",
     breadcrumb: "Fil d'Ariane",
     copy: "Copier",

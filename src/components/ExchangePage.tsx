@@ -13,7 +13,7 @@ import { dashFor, homeAnchor, homePath, languageAlternates, localeInfo, pagePath
 import type { Locale } from "@/i18n/config";
 import { QrCode } from "@/components/QrCode";
 import { ExchangeLogo } from "@/components/ExchangeLogo";
-import { Breadcrumbs, CtaLink, ExchangeCard, FaqList, codePageOf, featuredGuideOf } from "@/components/Blocks";
+import { Breadcrumbs, CtaLink, ExchangeCard, FaqList, codePageOf, euHide, featuredGuideOf } from "@/components/Blocks";
 import { CopyCode } from "@/components/CopyCode";
 import { JsonLd } from "@/components/JsonLd";
 import { CheckIcon, MinusIcon } from "@/components/Icons";
@@ -73,6 +73,8 @@ const tocOrder = [
   "sources",
   "alternatives",
 ] as const;
+
+const cx = (...names: (string | undefined)[]) => names.filter(Boolean).join(" ");
 
 export function ExchangePage({ exchange: e, locale = "en" }: { exchange: Exchange; locale?: Locale }) {
   const dict = getDictionary(locale);
@@ -182,7 +184,7 @@ export function ExchangePage({ exchange: e, locale = "en" }: { exchange: Exchang
             <aside className="code-card" aria-labelledby="signup-box">
               {e.feeDiscount ? <span className="discount-badge">{e.feeDiscount}</span> : null}
               <h2 id="signup-box">{t.yourSignup(e)}</h2>
-              <p className="small muted" style={{ margin: 0 }}>
+              <p className={cx("small muted", euHide(e))} style={{ margin: 0 }}>
                 {affiliate ? t.appliedByLink : t.goesToOfficial(domain)}
               </p>
               <div className="code-box">
@@ -214,7 +216,7 @@ export function ExchangePage({ exchange: e, locale = "en" }: { exchange: Exchang
                 </li>
               </ul>
               {qrUrl(e) ? (
-                <div className="qr-box">
+                <div className={cx("qr-box", euHide(e))}>
                   <QrCode value={qrUrl(e)} size={112} label={t.qrLabel(e)} />
                   <div>
                     <strong>{t.preferApp}</strong>
@@ -293,7 +295,7 @@ export function ExchangePage({ exchange: e, locale = "en" }: { exchange: Exchang
                 <p className="small muted" style={{ margin: "14px 0 0" }}>
                   {e.benefitNote}
                 </p>
-                <CtaLink exchange={e} className="btn btn-primary benefit-cta">
+                <CtaLink exchange={e} className="btn btn-primary benefit-cta" locale={locale}>
                   {t.claimOffer(e)}
                 </CtaLink>
               </div>
@@ -381,7 +383,7 @@ export function ExchangePage({ exchange: e, locale = "en" }: { exchange: Exchang
                 </figure>
               ) : null}
               <p>
-                <CtaLink exchange={e}>{t.startRegistration(e)}</CtaLink>
+                <CtaLink exchange={e} locale={locale}>{t.startRegistration(e)}</CtaLink>
               </p>
             </section>
 
@@ -573,7 +575,7 @@ export function ExchangePage({ exchange: e, locale = "en" }: { exchange: Exchang
                 ))}
               </ul>
               <p style={{ marginTop: 18 }}>
-                <CtaLink exchange={e}>{t.openAccount(e)}</CtaLink>
+                <CtaLink exchange={e} locale={locale}>{t.openAccount(e)}</CtaLink>
               </p>
               <p>{t.notAMatch(e, alts.length, links, [pairLink(alts[0]), pairLink(alts[1])])}</p>
             </section>
@@ -687,7 +689,7 @@ export function ExchangePage({ exchange: e, locale = "en" }: { exchange: Exchang
 
       {/* ---------------- Banner (linked to sign-up) ---------------- */}
       {bannerFiles[e.slug] ? (
-        <div className="container lp-banner lp-banner-bottom">
+        <div className={cx("container lp-banner lp-banner-bottom", euHide(e))}>
           <a href={outboundUrl(e)} target="_blank" rel="sponsored nofollow noopener" data-exchange={e.slug} title={dict.layout.referralCodeOf(e.name)}>
             <picture>
               <source media="(max-width: 640px)" srcSet={`/banners/${locale}/${bannerFiles[e.slug]![locale]}-mobile.webp`} width={720} height={960} />
@@ -704,7 +706,7 @@ export function ExchangePage({ exchange: e, locale = "en" }: { exchange: Exchang
         </div>
       ) : null}
 
-      <section className="section" style={{ paddingTop: 0 }}>
+      <section className={cx("section", euHide(e))} style={{ paddingTop: 0 }}>
         <div className="container">
           <div className="cta-band">
             <div>

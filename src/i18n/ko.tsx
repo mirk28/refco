@@ -134,6 +134,7 @@ export const ko: Dictionary = {
   blocks: {
     signUpOn: (name) => `${name} 가입하기`,
     signUp: "가입하기",
+    notInEu: "EU에서 이용 불가",
     details: "자세히 보기",
     breadcrumb: "이동 경로",
     copy: "복사",

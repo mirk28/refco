@@ -118,6 +118,7 @@ export const fil: Dictionary = {
   blocks: {
     signUpOn: (name) => `Mag-sign up sa ${name}`,
     signUp: "Mag-sign up",
+    notInEu: "Hindi available sa EU",
     details: "Detalye",
     breadcrumb: "Breadcrumb",
     copy: "I-copy",

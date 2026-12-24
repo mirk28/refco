@@ -118,6 +118,7 @@ export const ur: Dictionary = {
   blocks: {
     signUpOn: (name) => `${name} پر سائن اپ کریں`,
     signUp: "سائن اپ کریں",
+    notInEu: "EU میں دستیاب نہیں",
     details: "تفصیلات",
     breadcrumb: "نیویگیشن",
     copy: "کاپی کریں",

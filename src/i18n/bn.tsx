@@ -121,6 +121,7 @@ export const bn: Dictionary = {
   blocks: {
     signUpOn: (name) => `${at(name)} সাইন আপ করুন`,
     signUp: "সাইন আপ করুন",
+    notInEu: "EU-তে ব্যবহার করা যায় না",
     details: "বিস্তারিত",
     breadcrumb: "পেজের অবস্থান",
     copy: "কপি করুন",

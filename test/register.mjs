@@ -1,6 +1,6 @@
 // Lets `node --test` import the TypeScript sources of this project directly, so the tests run the real
 // functions (src/lib/compare.ts, src/lib/versus.ts, the sentence files) and not a copy of them.
-//   node --import ./test/register.mjs --test test/compare.test.mjs test/cost.test.mjs      (npm test)
+//   node --import ./test/register.mjs --test test/compare.test.mjs test/cost.test.mjs test/region.test.mjs      (npm test)
 // It transpiles each .ts/.tsx file with the TypeScript compiler that is already a dev dependency (no type
 // check – that is `npm run typecheck`) and resolves the "@/…" alias to src/. Needs Node 22.15 or later.
 import { registerHooks } from "node:module";

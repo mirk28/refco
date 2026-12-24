@@ -180,7 +180,7 @@ export function VersusPage({ pair, locale }: { pair: Pair; locale: Locale }) {
                     </span>
                     <CopyCode code={e.referralCode} label={blocks.copy} copiedLabel={blocks.copied} />
                   </div>
-                  <CtaLink exchange={e} className="btn btn-primary btn-block">
+                  <CtaLink exchange={e} className="btn btn-primary btn-block" locale={locale}>
                     {blocks.signUpOn(e.name)}
                   </CtaLink>
                 </div>
@@ -295,7 +295,7 @@ export function VersusPage({ pair, locale }: { pair: Pair; locale: Locale }) {
                         ))}
                       </ul>
                       <div className="alt-cta">
-                        <CtaLink exchange={e} className="btn btn-primary">
+                        <CtaLink exchange={e} className="btn btn-primary" locale={locale}>
                           {blocks.signUpOn(e.name)}
                         </CtaLink>
                         <Link href={exchangePath(e.slug, locale)} className="btn btn-secondary">

@@ -119,6 +119,7 @@ export const pt: Dictionary = {
   blocks: {
     signUpOn: (name) => `Cadastre-se na ${name}`,
     signUp: "Cadastre-se",
+    notInEu: "Indisponível na UE",
     details: "Detalhes",
     breadcrumb: "Trilha de navegação",
     copy: "Copiar",

@@ -320,6 +320,11 @@ export type Exchange = {
   homepage: string;
   affiliateUrl: string;
   referralCode: string;
+  /**
+   * Visitors from the EU do not see the sign-up links, the QR code and the banner of this exchange, but a short
+   * note instead (`blocks.notInEu`). The country is decided by /region.css, see `rewrites` in next.config.mjs.
+   */
+  signupHiddenInEu?: boolean;
   /** Optional separate app-download referral link for the QR code (defaults to affiliateUrl). */
   appUrl?: string;
   referral: ReferralInfo;

@@ -138,6 +138,7 @@ export const uk: Dictionary = {
   blocks: {
     signUpOn: (name) => `Зареєструватися на ${name}`,
     signUp: "Зареєструватися",
+    notInEu: "Недоступна в ЄС",
     details: "Докладніше",
     breadcrumb: "Навігаційний ланцюжок",
     copy: "Копіювати",

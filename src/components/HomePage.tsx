@@ -244,7 +244,7 @@ export function HomePage({ locale = "en" }: { locale?: Locale }) {
                     <td className="offer-cell">{e.feeDiscount || e.bonusHeadline}</td>
                     <td style={{ whiteSpace: "normal" }}>{e.referralCovers.join(" · ")}</td>
                     <td>
-                      <CtaLink exchange={e} className="btn btn-primary btn-sm">
+                      <CtaLink exchange={e} className="btn btn-primary btn-sm" locale={locale}>
                         {t.claim}
                       </CtaLink>
                     </td>

@@ -121,6 +121,7 @@ export const sw: Dictionary = {
   blocks: {
     signUpOn: (name) => `Jisajili kwenye ${name}`,
     signUp: "Jisajili",
+    notInEu: "Haipatikani katika EU",
     details: "Maelezo",
     breadcrumb: "Njia ya ukurasa",
     copy: "Nakili",

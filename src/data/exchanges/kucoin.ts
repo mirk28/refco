@@ -11,6 +11,8 @@ export const kucoin: Exchange = {
   homepage: "https://www.kucoin.com/",
   affiliateUrl: "https://www.kucoin.com/r/rf/QBSS4BT7",
   referralCode: "QBSS4BT7",
+  // Council Regulation (EU) 2026/2846: no transactions with KuCoin Global since 18 December 2026 (Marko, 2026-12-24).
+  signupHiddenInEu: true,
   factsChecked: "2026-12-24",
   needsReview: [
     { field: "bonusHeadline", status: "needs_review", confirmed: "2026-12-24", reason: "Visitors see 10,650 USDT on the homepage and the sign-up page; the raw code of the homepage says 11,000." },

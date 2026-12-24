@@ -152,6 +152,13 @@ While `affiliateUrl` is empty, every button links to the official homepage and t
 "applied via link". If you also set `referralCode`, a copy-to-clipboard code box appears.
 All outbound links carry `rel="sponsored nofollow noopener"` (Google guideline).
 
+**Hidden in the EU:** `signupHiddenInEu: true` in `src/data/exchanges/<slug>.ts` (KuCoin since 24 December 2026)
+hides the sign-up buttons, the QR code, the banner and the closing band from visitors in the EU and shows
+"Not available in the EU" (`blocks.notInEu`) instead. The pages stay static: they load `/region.css`, which
+`rewrites` in `next.config.mjs` answers with `public/region/eu.css` or `world.css`, depending on Vercel's
+header `x-vercel-ip-country`. Without that header (also with `npm start`) the links are hidden. The code itself
+stays on the pages, and the address of the link stays in the page source. Test: `test/region.test.mjs`.
+
 ### New-user benefits & your own fee discount
 Each exchange has `bonusHeadline`, `benefits`, `benefitNote` and `referralCovers` (verified offers –
 re-check them when you update `lastReviewed`). If you share part of your commission with users

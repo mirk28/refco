@@ -123,6 +123,7 @@ export const th: Dictionary = {
   blocks: {
     signUpOn: (name) => `สมัคร ${name}`,
     signUp: "สมัครเลย",
+    notInEu: "ใช้ใน EU ไม่ได้",
     details: "รายละเอียด",
     breadcrumb: "ลำดับหน้า",
     copy: "คัดลอก",

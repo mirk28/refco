@@ -128,6 +128,7 @@ export const id: Dictionary = {
   blocks: {
     signUpOn: (name) => `Daftar di ${name}`,
     signUp: "Daftar",
+    notInEu: "Tidak tersedia di Uni Eropa",
     details: "Detail",
     breadcrumb: "Jejak navigasi",
     copy: "Salin",

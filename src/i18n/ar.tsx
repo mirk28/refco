@@ -119,6 +119,7 @@ export const ar: Dictionary = {
   blocks: {
     signUpOn: (name) => `سجّل في ${name}`,
     signUp: "سجّل الآن",
+    notInEu: "غير متاحة في الاتحاد الأوروبي",
     details: "التفاصيل",
     breadcrumb: "مسار التنقل",
     copy: "نسخ",

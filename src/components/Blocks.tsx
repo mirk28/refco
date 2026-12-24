@@ -12,23 +12,46 @@ import { ArrowIcon, CheckIcon, ExternalIcon } from "./Icons";
  * (`exchangesFor(locale)`), because taglines, offers and leverage notes are part of the entry.
  */
 
-/** Outbound CTA. Affiliate links are marked rel="sponsored" as Google requires. */
+/** Class for everything that belongs to the sign-up link of an exchange and is hidden from visitors in the EU. */
+export const euHide = (e: Exchange) => (e.signupHiddenInEu ? "eu-hide" : undefined);
+
+/**
+ * Outbound CTA. Affiliate links are marked rel="sponsored" as Google requires.
+ * With `signupHiddenInEu` the page also loads /region.css, which hides the button in the EU and shows the note.
+ * `locale` is required, because the note is in the language of the page even if the button has its own label.
+ */
 export function CtaLink({
   exchange,
   children,
   className = "btn btn-primary",
-  locale = "en",
+  locale,
 }: {
   exchange: Exchange;
   children?: React.ReactNode;
   className?: string;
-  locale?: Locale;
+  locale: Locale;
 }) {
+  const t = getDictionary(locale).blocks;
+  const hide = euHide(exchange);
   return (
-    <a href={outboundUrl(exchange)} className={className} target="_blank" rel="sponsored nofollow noopener" data-exchange={exchange.slug}>
-      {children ?? getDictionary(locale).blocks.signUpOn(exchange.name)}
-      <ExternalIcon />
-    </a>
+    <>
+      <a
+        href={outboundUrl(exchange)}
+        className={hide ? `${className} ${hide}` : className}
+        target="_blank"
+        rel="sponsored nofollow noopener"
+        data-exchange={exchange.slug}
+      >
+        {children ?? t.signUpOn(exchange.name)}
+        <ExternalIcon />
+      </a>
+      {hide ? (
+        <>
+          <link rel="stylesheet" href="/region.css" precedence="region" />
+          <span className="eu-only">{t.notInEu}</span>
+        </>
+      ) : null}
+    </>
   );
 }
 
@@ -130,7 +153,7 @@ export function ExchangeCard({ exchange: e, locale = "en", guide = false }: { ex
         <Link href={exchangePath(e.slug, locale)} className="btn btn-secondary btn-sm">
           {t.details} <ArrowIcon size={16} />
         </Link>
-        <CtaLink exchange={e} className="btn btn-primary btn-sm">
+        <CtaLink exchange={e} className="btn btn-primary btn-sm" locale={locale}>
           {t.signUp}
         </CtaLink>
       </div>
@@ -179,7 +202,7 @@ export function ComparisonTable({ list, locale = "en" }: { list: Exchange[]; loc
               <td className="num">{e.market.markets}</td>
               <td>{e.founded}</td>
               <td>
-                <CtaLink exchange={e} className="btn btn-primary btn-sm">
+                <CtaLink exchange={e} className="btn btn-primary btn-sm" locale={locale}>
                   {t.signUp}
                 </CtaLink>
               </td>

@@ -122,6 +122,7 @@ export const am: Dictionary = {
   blocks: {
     signUpOn: (name) => `በ${name} ይመዝገቡ`,
     signUp: "ይመዝገቡ",
+    notInEu: "በአውሮፓ ኅብረት (EU) አይገኝም",
     details: "ዝርዝር",
     breadcrumb: "የአሰሳ መንገድ",
     copy: "ይቅዱ",
