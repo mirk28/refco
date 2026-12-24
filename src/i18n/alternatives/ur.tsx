@@ -59,7 +59,8 @@ export const ur: AlternativesTexts = {
   noneOfThem: "ان میں سے کوئی نہیں",
 
   /* ---------------------------------- hero ---------------------------------- */
-  updated: (date) => `${date} کو چیک اور اپ ڈیٹ کیا گیا`,
+  updated: (checked, updated) =>
+    checked === updated ? `${updated} کو چیک اور اپ ڈیٹ کیا گیا` : `حقائق ${checked} کو چیک کیے گئے · پیج ${updated} کو اپ ڈیٹ ہوا`,
   h1: (name, n) => `${name} کے متبادل: ${n} ایکسچینجز کا موازنہ`,
   quickAnswer: "مختصر جواب",
   chipsLabel: "کن چیزوں کا موازنہ کیا گیا ہے",
@@ -158,7 +159,7 @@ export const ur: AlternativesTexts = {
   needLowestFutures: "سب سے کم Futures فیس",
   needLowestSpot: "سب سے کم Spot فیس",
   needHighestLeverage: "سب سے زیادہ لیوریج",
-  needDeepest: "سب سے گہری ڈیریویٹوز مارکیٹ",
+  needDeepest: "سب سے زیادہ ڈیریویٹوز اوپن انٹرسٹ",
   needMostMarkets: "سب سے زیادہ ڈیریویٹوز مارکیٹس",
   needMica: "EEA (یورپی اکنامک ایریا) کے لیے MiCA کے تحت منظور شدہ پلیٹ فارم",
   needAddLater: "سائن اپ کے بعد بھی ریفرل کوڈ ڈالا جا سکتا ہے",

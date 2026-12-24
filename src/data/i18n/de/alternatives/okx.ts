@@ -1,12 +1,12 @@
 import type { AlternativesText } from "../../../types";
 
 export const okx: AlternativesText = {
-  role: "Niedrige Gebühren, Optionen und MiCA",
-  pick: "OKX verbindet niedrige Gebühren mit Optionen und einer MiCA-zugelassenen Plattform für den EWR",
+  role: "Niedrige Futures-Gebühren, Optionen und MiCA",
+  pick: "OKX verbindet niedrige Futures-Gebühren mit Optionen und einer MiCA-zugelassenen Plattform für den EWR",
   pitch:
-    "OKX verlangt im Spot-Handel 0,08 % Maker / 0,10 % Taker und bei Futures und Perpetuals 0,02 % / 0,05 %, bietet Optionen für 0,03 % an und veröffentlicht jeden Monat einen Reservenachweis. Wer im EWR wohnt, bekommt mit OKX Europe eine MiCA-zugelassene Plattform – auf der Perpetuals allerdings auf 10x begrenzt sind.",
+    "OKX verlangt bei Futures und Perpetuals 0,02 % Maker / 0,05 % Taker und auf OKX Europe im Spot-Handel je nach Kontotyp 0,08 % / 0,10 % oder 0,10 % / 0,20 %, bietet Optionen für 0,03 % an und veröffentlicht jeden Monat einen Reservenachweis. Wer im EWR wohnt, bekommt mit OKX Europe eine MiCA-zugelassene Plattform – auf der Perpetuals allerdings auf 10x begrenzt sind.",
   chooseIf: [
-    "du niedrige Standardgebühren für Spot, Futures und Optionen willst",
+    "du niedrige Standardgebühren für Futures und Optionen willst",
     "du im EWR lebst und eine Börse mit MiCA-Zulassung suchst",
     "du Wert auf einen monatlichen Reservenachweis legst, den du mit deinem eigenen Guthaben abgleichen kannst",
   ],
@@ -16,7 +16,7 @@ export const okx: AlternativesText = {
     "du den Empfehlungscode vergessen könntest – OKX trägt ihn nach der Registrierung nicht nach",
   ],
   intro:
-    "OKX gehört zu den größten Börsen für Spot und Derivate, mit niedrigen Standardgebühren und einem monatlichen Reservenachweis. Wer eine OKX-Alternative sucht, tut das meist, weil das handelbare Angebot stark vom Wohnort abhängt – auf OKX Europe sind Perpetuals auf 10x begrenzt –, weil auf der globalen Website bei 100x Schluss ist oder weil OKX für Kanada, Indien, Japan und Hongkong gesperrt ist. Diese Seite vergleicht OKX mit den sechs naheliegendsten Alternativen, mit Zahlen von den Websites der Börsen selbst.",
+    "OKX gehört zu den größten Börsen für Spot und Derivate, mit niedrigen Standardgebühren für Futures und einem monatlichen Reservenachweis. Wer eine OKX-Alternative sucht, tut das meist, weil das handelbare Angebot stark vom Wohnort abhängt – auf OKX Europe sind Perpetuals auf 10x begrenzt –, weil auf der globalen Website bei 100x Schluss ist oder weil OKX für Kanada, Indien, Japan und Hongkong gesperrt ist. Diese Seite vergleicht OKX mit den sechs naheliegendsten Alternativen, mit Zahlen von den Websites der Börsen selbst.",
   reasons: [
     {
       title: "Der Hebel ist begrenzt – vor allem in Europa",
@@ -44,7 +44,7 @@ export const okx: AlternativesText = {
     },
   ],
   stayIf: [
-    "du auf Gebühren achtest: 0,08 % / 0,10 % im Spot-Handel und 0,02 % / 0,05 % bei Futures sind niedrige Standardsätze",
+    "du bei Futures auf die Gebühren achtest: 0,02 % Maker / 0,05 % Taker ist ein niedriger Standardsatz",
     "du neben Perpetual Swaps auch Optionen oder Futures mit Verfallstermin handelst",
     "du im EWR wohnst und auf einer MiCA-zugelassenen Plattform bleiben willst",
   ],

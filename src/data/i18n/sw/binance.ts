@@ -10,7 +10,7 @@ export const binance: ExchangeText = {
       "Binance inaomba msimbo wa rufaa katika hatua ya mwisho ya usajili – baada ya kuthibitisha barua pepe au namba yako ya simu na kuweka nenosiri – kwenye tovuti na pia kwenye app. Ukifika kupitia kiungo cha rufaa, Binance inakujazia msimbo yenyewe na kuonyesha alama ya vema ya kijani yenye “Linked” kando yake. Vinginevyo, andika NAKAMOTOS kwenye sehemu ya “Referral ID (Optional)”. Hatua hii ni ya hiari na unaweza kuiruka.",
     afterSignupShort: "Ndiyo – ndani ya siku 30, kabla ya kuweka pesa au kufanya biashara yoyote",
     afterSignup:
-      "Ndiyo, kwa masharti. Binance inakuruhusu kuunganisha msimbo wa rufaa uliokosekana kwenye ukurasa wake wa kuunganisha rufaa (binance.com/en/activity/referral/bind-ref) ikiwa akaunti yako ina umri wa chini ya siku 30, haina amana wala shughuli yoyote ya biashara, bado haina rufaa na ni akaunti kuu; ikiwa uthibitishaji wa utambulisho wako haukutumika kwenye akaunti nyingine katika siku 180 zilizopita; na ikiwa akaunti haijawekewa alama ya wash trading. Rufaa ikishaunganishwa, Binance inasema haiwezi kubadilishwa wala kuondolewa.",
+      "Ndiyo, kwa masharti. Kupitia uunganishaji wa kawaida wa Binance, unaunganisha msimbo wa rufaa uliokosekana kwenye ukurasa wake wa kuunganisha rufaa (binance.com/en/activity/referral/bind-ref) ikiwa akaunti yako ina umri wa chini ya siku 30, haina amana wala shughuli yoyote ya biashara, bado haina rufaa na ni akaunti kuu; ikiwa uthibitishaji wa utambulisho wako haukutumika kwenye akaunti nyingine katika siku 180 zilizopita; na ikiwa akaunti haijawekewa alama ya wash trading. Rufaa ikishaunganishwa, Binance inasema haiwezi kubadilishwa wala kuondolewa. Kwa baadhi ya akaunti zilizopo ambazo hazina mwalikaji, Binance inaeleza ombi tofauti, Affiliate Rebind (kuunganishwa upya kupitia affiliate): affiliate ndiye anayelianzisha, Binance inaweka masharti yake yenyewe – miongoni mwake kiasi cha biashara cha chini ya 5,000 USD katika siku 90 zilizopita na kiasi cha biashara cha 150,000 USD ndani ya siku 30 tangu ombi – na haihakikishi kwamba italikubali. Kufanya biashara ya kiasi hicho kunagharimu ada na kuna hatari halisi ya kupata hasara, kwa hiyo kamwe si sababu ya kufanya biashara zaidi.",
     inviteeReward:
       "NAKAMOTOS inakurudishia hadi 20% ya ada zako za biashara: tarehe 17 Desemba 2026, ukurasa wa usajili wa Binance kwa msimbo huu ulionyesha “Son of Nakamoto (Code: NAKAMOTOS)” pamoja na “Up to 20% trade rebates”. Binance hujumlisha marejesho kila saa na kuyaweka kwenye akaunti yako ya Spot ndani ya takriban saa sita baada ya kila muamala uliotozwa ada. Zaidi ya hayo, NAKAMOTOS ni msimbo wa affiliate unaokupa Affiliate-Boosted Welcome Bonus ya Binance: kazi zenye thamani ya hadi 100 USD mara baada ya usajili na, utambulisho wako ukithibitishwa ndani ya siku 30, ngazi saba za kuweka pesa na kufanya biashara zenye thamani ya hadi 19,700 USD zaidi – jumla ya hadi 19,800 USD katika vocha.",
     guide: [
@@ -70,6 +70,7 @@ export const binance: ExchangeText = {
     "Binance: Jinsi ya kujisajili kwenye tovuti (hatua ya msimbo wa rufaa)",
     "Binance: Jinsi ya kujisajili kwenye app",
     "Binance: Kuunganisha msimbo wa rufaa baada ya usajili",
+    "Binance: Huduma ya Affiliates Rebind (ombi tofauti kwa akaunti zilizopo)",
     "Binance: Njia za Referral Pro na Referral Lite",
     "Binance: Referral Program Additional Notes (vizuizi vya kikanda)",
     "Binance: Zawadi za ukaribisho kwa watumiaji wapya (vocha za marejesho ya ada)",
@@ -100,7 +101,7 @@ export const binance: ExchangeText = {
     "Bonasi ya ukaribisho ya affiliate: kazi zenye thamani ya hadi 100 USD baada ya usajili, kisha hadi 19,700 USD zaidi katika ngazi saba baada ya uthibitishaji wa utambulisho ndani ya siku 30",
     "Rufaa moja inahusu spot, margin na futures – hakuna haja ya msimbo wa pili",
     "Punguzo la 25% kwenye ada za spot na la 10% kwenye ada za futures za USDⓈ-M unapolipa ada kwa BNB",
-    "Msimbo bado unaweza kuunganishwa hadi siku 30 baada ya usajili ikiwa hujaweka pesa wala kufanya biashara",
+    "Kupitia uunganishaji wa kawaida wa Binance, bado unaweza kuunganisha msimbo hadi siku 30 baada ya usajili ikiwa hujaweka pesa wala kufanya biashara",
   ],
   benefitNote:
     "Bonasi hii ya ukaribisho ni Affiliate-Boosted Welcome Bonus ya Binance. Inahusu tu usajili unaofanywa kupitia kiungo cha affiliate aliyeidhinishwa, kama NAKAMOTOS (tumekagua tarehe 19 Desemba 2026; tarehe 17 Desemba 2026 ukurasa wa usajili wa NAKAMOTOS ulionyesha “Up to $19,800 new user bonus”). Binance hulipa zawadi kama vocha ndani ya Rewards Hub. Kazi zenye thamani ya hadi 19,700 USD hutolewa ndani ya saa 2 baada ya uthibitishaji wa utambulisho, na ni pale tu unapothibitisha ndani ya siku 30 tangu usajili. Kila ngazi inahitaji amana halisi na kiasi cha biashara ndani ya siku 7 hadi 30: ngazi ya kwanza 100 USD na 3,000 USD, ngazi ya mwisho, inayohitajika ili kupata kiasi chote, 20,000 USD na 50,000,000 USD. Binance inatoa kazi hizi kwa watumiaji wapya 1,000 wa kwanza wa kila affiliate katika kila kipindi kinachosonga cha siku 30, inaweza kuonyesha kazi tofauti kulingana na mtumiaji na eneo, na inaweza kubadilisha mpango bila taarifa. Pale ambapo mpango wa rufaa hautumiki, kwa mfano katika EEA, bonasi hii haitumiki pia.",
@@ -112,24 +113,24 @@ export const binance: ExchangeText = {
   maxLeverage: "Hadi 150x (mikataba ya perpetual ya BTCUSDT na ETHUSDT)",
   feeNote: "Ngazi za juu za VIP hupunguza viwango hivi zaidi.",
   products: ["Spot", "Margin", "Futures za USDⓈ-M na COIN-M", "Options", "Copy trading", "Roboti za biashara", "Earn na Launchpool"],
-  tagline: "Ukwasi mkubwa zaidi kwenye derivatives za crypto",
+  tagline: "Soko kubwa zaidi la derivatives kwa open interest",
   quickAnswer:
-    "Msimbo wa rufaa wa Binance ni NAKAMOTOS. Unakurudishia hadi 20% ya ada zako za biashara na unafungua bonasi ya ukaribisho ya Binance ya hadi 19,800 USD katika vocha: hadi 100 USD baada ya usajili, na kiasi kinachobaki katika kazi za kuweka pesa na kufanya biashara baada ya uthibitishaji wa utambulisho. Uweke kwenye sehemu ya “Referral ID (Optional)” katika hatua ya mwisho ya usajili; kitufe kilicho kwenye ukurasa huu kinakujazia moja kwa moja. Umesahau kuuweka? Unaweza kuunganisha msimbo huo ndani ya siku 30, kabla ya kuweka pesa au kufanya biashara yoyote. Wakazi wa EEA wameondolewa tangu 1 Julai 2026. Msimbo ulikaguliwa tarehe 17 Desemba 2026. NAKAMOTOS ni msimbo wetu: Binance inatulipa kamisheni, bila gharama yoyote ya ziada kwako.",
+    "Msimbo wa rufaa wa Binance ni NAKAMOTOS. Unakurudishia hadi 20% ya ada zako za biashara na unafungua bonasi ya ukaribisho ya Binance ya hadi 19,800 USD katika vocha: hadi 100 USD baada ya usajili, na kiasi kinachobaki katika kazi za kuweka pesa na kufanya biashara baada ya uthibitishaji wa utambulisho. Uweke kwenye sehemu ya “Referral ID (Optional)” katika hatua ya mwisho ya usajili; kitufe kilicho kwenye ukurasa huu kinakujazia moja kwa moja. Umesahau kuuweka? Kupitia uunganishaji wa kawaida wa Binance, unaweza kuunganisha msimbo huo ndani ya siku 30, kabla ya kuweka pesa au kufanya biashara yoyote. Wakazi wa EEA wameondolewa tangu 1 Julai 2026. Msimbo ulikaguliwa tarehe 17 Desemba 2026. NAKAMOTOS ni msimbo wetu: Binance inatulipa kamisheni, bila gharama yoyote ya ziada kwako.",
   about: [
-    "Binance ilianzishwa Julai 2017 na, kwa maelezo yake yenyewe, ndani ya siku 180 ikawa jukwaa kubwa zaidi la crypto (exchange) duniani. Leo inaripoti kuwa na watumiaji waliosajiliwa zaidi ya milioni 320 katika nchi zaidi ya 180, na inaorodhesha sarafu za kidijitali (crypto) zaidi ya 600. Kwenye derivatives ndiyo namba moja bila ubishi: katika tarehe ya takwimu zetu za soko, ilikuwa na open interest (jumla ya mikataba iliyo wazi) kubwa kuliko majukwaa matatu yanayoifuata kwenye orodha ya derivatives ya CoinMarketCap yakijumlishwa. Hili ni muhimu kwa wafanyabiashara, kwa sababu vitabu vya oda vyenye kina humaanisha spread ndogo zaidi na slippage ndogo kwenye oda kubwa.",
+    "Binance ilianzishwa Julai 2017 na, kwa maelezo yake yenyewe, ndani ya siku 180 ikawa jukwaa kubwa zaidi la crypto (exchange) duniani. Leo inaripoti kuwa na watumiaji waliosajiliwa zaidi ya milioni 320 katika nchi zaidi ya 180, na inaorodhesha sarafu za kidijitali (crypto) zaidi ya 600. Kwenye derivatives ndiyo kubwa zaidi kati ya majukwaa saba yanayolinganishwa hapa: katika tarehe ya takwimu zetu za soko, ilikuwa na open interest (jumla ya mikataba iliyo wazi) kubwa kuliko majukwaa matatu yanayoifuata kwenye orodha ya derivatives ya CoinMarketCap yakijumlishwa. Open interest huonyesha ukubwa wa soko, si gharama za biashara – hatukupima spread wala slippage.",
     "Kwa akaunti moja unapata biashara ya spot na margin, futures zenye margin ya USDⓈ na zenye margin ya sarafu, options, roboti za biashara (trading bots) na copy trading, pamoja na Earn na Launchpool. Kwenye futures za USDⓈ-M, leverage inafika hadi 150x kwenye mikataba ya perpetual ya BTCUSDT na ETHUSDT kwa nafasi za hadi 300,000 USDT; mikataba yenye margin ya sarafu inafika hadi 125x. Akaunti mpya za futures haziwezi kutumia zaidi ya 20x katika siku 30 za kwanza.",
     "Binance.com inasimamiwa na Financial Services Regulatory Authority ya Abu Dhabi Global Market (ADGM) kupitia kampuni tatu zenye leseni. Binance pia inaorodhesha leseni na usajili katika Dubai (VARA), Bahrain, Kazakhstan, Australia (AUSTRAC), India, Indonesia, Japani, New Zealand, Thailand, Mexico, El Salvador, Argentina, Brazili na Afrika Kusini. Binance inachapisha uthibitisho wa akiba (proof of reserves) na inawaruhusu watumiaji walioingia kwenye akaunti kukagua kwamba salio lao wenyewe limejumuishwa, na mfuko wake wa dharura wa SAFU ulikuwa na takriban dola bilioni 1 za Marekani kufikia Februari 2026.",
   ],
   highlights: [
-    { title: "#1 kwa ukwasi", text: "Open interest kubwa zaidi na kiasi kikubwa zaidi cha biashara ya futures kuliko jukwaa lolote." },
+    { title: "Soko kubwa zaidi la derivatives", text: "Nafasi ya 1 kwa open interest kwenye orodha ya derivatives ya CoinMarketCap." },
     { title: "Ada za chini za futures", text: "0.02% maker / 0.05% taker katika kiwango cha kawaida, 10% chini zaidi ukitumia BNB." },
     { title: "Kila kitu ndani ya app moja", text: "Futures, options, roboti, copy trading na Earn chini ya akaunti moja." },
   ],
   pros: [
-    "Ukwasi (liquidity) usio na mpinzani kwenye mikataba ya perpetual ya BTC, ETH na altcoin kubwa",
+    "Open interest kubwa zaidi kwenye orodha ya derivatives ya CoinMarketCap",
     "Ada za kawaida zenye ushindani, pamoja na punguzo la ziada la BNB",
     "Uthibitisho wa akiba uliochapishwa na mfuko wa SAFU wa takriban dola bilioni 1 za Marekani",
-    "Msimbo wa rufaa uliokosekana bado unaweza kuunganishwa ndani ya siku 30",
+    "Msimbo wa rufaa uliokosekana bado unaweza kuunganishwa ndani ya siku 30 kupitia uunganishaji wa kawaida, kabla ya kuweka pesa au kufanya biashara yoyote",
   ],
   cons: [
     "Haipatikani nchini Marekani, Kanada na Uholanzi",
@@ -138,7 +139,7 @@ export const binance: ExchangeText = {
     "Wakazi wa EEA wameondolewa kwenye mpango wa rufaa tangu Julai 2026",
   ],
   bestFor: [
-    "Wafanyabiashara wa futures wanaofanya biashara mara kwa mara na wanaohitaji ukwasi mkubwa",
+    "Wafanyabiashara wa futures wanaofanya biashara mara kwa mara na wanaotaka soko kubwa zaidi la derivatives",
     "Wafanyabiashara wanaotaka jukwaa moja kwa kila kitu",
     "Watumiaji wenye kiasi kikubwa cha biashara wanaonufaika na ngazi za VIP",
   ],
@@ -180,7 +181,7 @@ export const binance: ExchangeText = {
     {
       topic: "referral",
       q: "Je, naweza kubadilisha msimbo wangu wa rufaa wa Binance baadaye?",
-      a: "Hapana. Binance inasema kwamba uhusiano wa rufaa ukishaanzishwa hauwezi kubadilishwa wala kuondolewa. Ni akaunti isiyo na rufaa yoyote pekee inayoweza kuunganisha msimbo, ndani ya siku 30 baada ya usajili na kabla ya kuweka pesa au kufanya biashara kwa mara ya kwanza.",
+      a: "Hapana. Binance inasema kwamba uhusiano wa rufaa ukishaanzishwa hauwezi kubadilishwa wala kuondolewa. Ni akaunti isiyo na rufaa yoyote pekee inayoweza kuunganisha msimbo: kupitia uunganishaji wa kawaida ndani ya siku 30 baada ya usajili na kabla ya kuweka pesa au kufanya biashara kwa mara ya kwanza, au – kwa baadhi ya akaunti zilizopo – kupitia ombi tofauti la Affiliate Rebind, ambalo lina masharti yake yenyewe na halina uhakika wa kukubaliwa.",
     },
     {
       topic: "referral",

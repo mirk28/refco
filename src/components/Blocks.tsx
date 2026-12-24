@@ -3,6 +3,7 @@ import type { Exchange, Faq } from "@/data/exchanges";
 import { exchangePath, outboundUrl } from "@/data/exchanges";
 import { getDictionary } from "@/i18n";
 import type { Locale } from "@/i18n/config";
+import { spotPair } from "@/lib/fees";
 import { ExchangeLogo } from "./ExchangeLogo";
 import { ArrowIcon, CheckIcon, ExternalIcon } from "./Icons";
 
@@ -101,9 +102,7 @@ export function ExchangeCard({ exchange: e, locale = "en", guide = false }: { ex
       <dl>
         <div>
           <dt>{t.spotMakerTaker}</dt>
-          <dd className="num">
-            {e.spotFees.maker} / {e.spotFees.taker}
-          </dd>
+          <dd className="num">{spotPair(e)}</dd>
         </div>
         <div>
           <dt>{t.futuresMakerTaker}</dt>
@@ -174,9 +173,7 @@ export function ComparisonTable({ list, locale = "en" }: { list: Exchange[]; loc
               <td className="num">
                 {e.futuresFees.maker} / {e.futuresFees.taker}
               </td>
-              <td className="num">
-                {e.spotFees.maker} / {e.spotFees.taker}
-              </td>
+              <td className="num">{spotPair(e)}</td>
               <td>{e.maxLeverage.replace(/\s*\(.*\)/, "")}</td>
               <td className="num">{dict.format.billionsExact(e.market.openInterestBn)}</td>
               <td className="num">{e.market.markets}</td>

@@ -10,7 +10,7 @@ export const binance: ExchangeText = {
       "Binance referans kodunu hem web sitesinde hem de uygulamada kaydın son adımında ister – yani e-posta adresini ya da telefon numaranı doğrulayıp şifreni belirledikten sonra. Bir referans bağlantısıyla gelirsen Binance kodu senin yerine doldurur ve yanında yeşil bir onay işaretiyle birlikte “Linked” ibaresini gösterir. Aksi halde “Referral ID (Optional)” alanına NAKAMOTOS yaz. Bu adım isteğe bağlıdır ve atlanabilir.",
     afterSignupShort: "Evet – 30 gün içinde, ilk para yatırma veya işlemden önce",
     afterSignup:
-      "Evet, ama belirli şartlarla. Binance, eksik bir referans kodunu kendi referans bağlama sayfasında (binance.com/en/activity/referral/bind-ref) sonradan bağlamana şu durumlarda izin verir: hesabının açılışının üzerinden henüz 30 gün geçmediyse, hesapta hiç para yatırma veya işlem hareketi yoksa, hesap henüz bir referansa bağlı değilse ve bir ana hesapsa; ayrıca kimlik doğrulaman son 180 gün içinde başka bir hesapta kullanılmadıysa ve hesap wash trading nedeniyle işaretlenmemişse. Binance'e göre referans bir kez bağlandıktan sonra değiştirilemez ve kaldırılamaz.",
+      "Evet, ama belirli şartlarla. Binance'in standart bağlama yoluyla, eksik bir referans kodunu borsanın referans bağlama sayfasında (binance.com/en/activity/referral/bind-ref) şu durumlarda sonradan bağlayabilirsin: hesabının açılışının üzerinden henüz 30 gün geçmediyse, hesapta hiç para yatırma veya işlem hareketi yoksa, hesap henüz bir referansa bağlı değilse ve bir ana hesapsa; ayrıca kimlik doğrulaman son 180 gün içinde başka bir hesapta kullanılmadıysa ve hesap wash trading nedeniyle işaretlenmemişse. Binance'e göre referans bir kez bağlandıktan sonra değiştirilemez ve kaldırılamaz. Davet edeni olmayan bazı mevcut hesaplar için Binance ayrı bir talep de tanımlıyor: Affiliate Rebind (affiliate aracılığıyla yeniden bağlama). Talebi affiliate başlatır; Binance kendi koşullarını koyar – bunların arasında son 90 günde 5.000 USD'den az işlem hacmi ve talepten sonraki 30 gün içinde 150.000 USD hacim de var – ve onayı garanti etmez. Bu kadar işlem yapmak komisyon maliyeti doğurur ve gerçek bir zarar riski taşır; bu yüzden Affiliate Rebind asla daha fazla işlem yapmak için bir neden değildir.",
     inviteeReward:
       "NAKAMOTOS, işlem komisyonlarının %20'ye varan kısmını sana geri verir: 17 Aralık 2026'da Binance'in bu koda ait kayıt sayfasında “Son of Nakamoto (Code: NAKAMOTOS)” ibaresi “Up to 20% trade rebates” ile birlikte yer alıyordu. Binance iadeyi her saat toplar ve komisyon kesilen her işlemden sonra yaklaşık altı saat içinde Spot hesabına yatırır. Bunun yanında NAKAMOTOS, Binance'in Affiliate-Boosted Welcome Bonus kampanyasına bağlı bir affiliate (iş ortağı) kodudur: kayıttan hemen sonra 100 USD'ye kadar değerinde görevler, kimliğini 30 gün içinde doğruladıktan sonra da 19.700 USD'ye kadar değerinde yedi para yatırma ve işlem kademesi – toplamda 19.800 USD'ye kadar kupon.",
     guide: [
@@ -70,6 +70,7 @@ export const binance: ExchangeText = {
     "Binance: Web sitesinde kayıt olma (referans adımı)",
     "Binance: Uygulamada kayıt olma",
     "Binance: Kayıttan sonra referans kodu bağlama",
+    "Binance: Affiliates Rebind özelliği (mevcut hesaplar için ayrı talep)",
     "Binance: Referral Pro ve Referral Lite modları",
     "Binance: Referral Program Additional Notes (bölgesel kısıtlamalar)",
     "Binance: Yeni kullanıcı hoş geldin ödülleri (komisyon iade kuponları)",
@@ -100,7 +101,7 @@ export const binance: ExchangeText = {
     "Affiliate hoş geldin bonusu: kayıttan sonra 100 USD'ye kadar görevler, 30 gün içinde yapılan kimlik doğrulamasının ardından yedi kademede 19.700 USD'ye kadar daha",
     "Tek referans Spot, Marjin ve Vadeli İşlemler için geçerli – ikinci bir koda gerek yok",
     "Komisyonları BNB ile ödediğinde Spot komisyonlarında %25, USDⓈ-M vadeli işlem komisyonlarında %10 indirim",
-    "Para yatırmadıysan ve işlem yapmadıysan kod, kayıttan sonraki 30 güne kadar hâlâ bağlanabilir",
+    "Para yatırmadıysan ve işlem yapmadıysan kod, Binance'in standart bağlama yoluyla kayıttan sonraki 30 güne kadar hâlâ bağlanabilir",
   ],
   benefitNote:
     "Hoş geldin bonusu, Binance'in Affiliate-Boosted Welcome Bonus kampanyasıdır. Yalnızca NAKAMOTOS gibi onaylı bir affiliate'in bağlantısıyla yapılan kayıtlarda geçerlidir (19 Aralık 2026'da kontrol edildi; 17 Aralık 2026'da NAKAMOTOS kodunun kayıt sayfasında “Up to $19,800 new user bonus” yazıyordu). Binance ödülleri Rewards Hub'da kupon olarak verir. 19.700 USD'ye kadar değerindeki görevler kimlik doğrulamasından sonraki 2 saat içinde tanımlanır; bunun için kimliğini kayıttan sonraki 30 gün içinde doğrulaman gerekir. Her kademe 7 ila 30 gün içinde net para yatırma ve işlem hacmi ister: ilk kademede 100 USD ve 3.000 USD, tam tutar için gereken son kademede ise 20.000 USD ve 50.000.000 USD. Binance bu görevleri her affiliate için kayan her 30 günlük dönemde ilk 1.000 yeni kullanıcıya verir, kullanıcıya ve bölgeye göre farklı görevler gösterebilir ve kampanyayı önceden haber vermeden değiştirebilir. Referans programının geçerli olmadığı yerlerde, örneğin AEA'da, bonus da geçerli olmaz.",
@@ -120,24 +121,24 @@ export const binance: ExchangeText = {
     "Trading botları",
     "Earn ve Launchpool",
   ],
-  tagline: "Kripto türev piyasasında en derin likidite",
+  tagline: "Açık pozisyona göre en büyük türev piyasası",
   quickAnswer:
-    "Binance referans kodu: NAKAMOTOS. Bu kod, işlem komisyonlarının %20'ye varan kısmını sana geri verir ve Binance'in 19.800 USD'ye kadar kupon değerindeki hoş geldin bonusunun kilidini açar: kayıttan sonra 100 USD'ye kadar, kalanı ise kimlik doğrulamasından sonra para yatırma ve işlem görevleriyle. Kodu kaydın son adımındaki “Referral ID (Optional)” alanına gir; bu sayfadaki buton kodu senin yerine doldurur. Girmeyi mi unuttun? Herhangi bir para yatırma veya işlemden önce olmak şartıyla kodu 30 gün içinde bağlayabilirsin. AEA sakinleri 1 Temmuz 2026'dan bu yana referans programının dışında. Kod 17 Aralık 2026'da kontrol edildi. NAKAMOTOS bizim kodumuz: Binance bize komisyon öder, sana ek bir maliyeti olmaz.",
+    "Binance referans kodu: NAKAMOTOS. Bu kod, işlem komisyonlarının %20'ye varan kısmını sana geri verir ve Binance'in 19.800 USD'ye kadar kupon değerindeki hoş geldin bonusunun kilidini açar: kayıttan sonra 100 USD'ye kadar, kalanı ise kimlik doğrulamasından sonra para yatırma ve işlem görevleriyle. Kodu kaydın son adımındaki “Referral ID (Optional)” alanına gir; bu sayfadaki buton kodu senin yerine doldurur. Girmeyi mi unuttun? Herhangi bir para yatırma veya işlemden önce olmak şartıyla kodu Binance'in standart bağlama yoluyla 30 gün içinde bağlayabilirsin. AEA sakinleri 1 Temmuz 2026'dan bu yana referans programının dışında. Kod 17 Aralık 2026'da kontrol edildi. NAKAMOTOS bizim kodumuz: Binance bize komisyon öder, sana ek bir maliyeti olmaz.",
   about: [
-    "Binance Temmuz 2017'de faaliyete geçti ve kendi açıklamasına göre 180 gün içinde dünyanın en büyük kripto para borsası oldu. Bugün 180'den fazla ülkede 320 milyonun üzerinde kayıtlı kullanıcısı olduğunu açıklıyor ve 600'den fazla kripto parayı listeliyor. Türev ürünlerde açık ara bir numara: piyasa verilerimizin tarihinde, CoinMarketCap türev sıralamasında kendisinden sonra gelen üç borsanın toplamından daha fazla açık pozisyona (open interest) sahipti. Bu, trader'lar için önemli; çünkü derin emir defterleri daha dar spread ve büyük emirlerde daha az kayma (slippage) anlamına gelir.",
+    "Binance Temmuz 2017'de faaliyete geçti ve kendi açıklamasına göre 180 gün içinde dünyanın en büyük kripto para borsası oldu. Bugün 180'den fazla ülkede 320 milyonun üzerinde kayıtlı kullanıcısı olduğunu açıklıyor ve 600'den fazla kripto parayı listeliyor. Türev ürünlerde, burada karşılaştırdığımız yedi borsanın en büyüğü: piyasa verilerimizin tarihinde, CoinMarketCap türev sıralamasında kendisinden sonra gelen üç borsanın toplamından daha fazla açık pozisyona (open interest) sahipti. Açık pozisyon işlem maliyetlerini değil, büyüklüğü gösterir – alış-satış makasını (spread) ve kaymayı (slippage) ölçmedik.",
     "Tek bir girişle Spot ve marjin işlemlerine, USDⓈ teminatlı ve coin teminatlı vadeli işlemlere, opsiyonlara, trading botlarına ve kopya işleme, ayrıca Earn ve Launchpool ürünlerine erişirsin. USDⓈ-M vadeli işlemlerde kaldıraç, 300.000 USDT'ye kadar olan pozisyonlarda BTCUSDT ve ETHUSDT sürekli vadeli kontratlarında (perpetual) 150x'e kadar çıkar; coin teminatlı kontratlarda üst sınır 125x. Yeni vadeli işlem hesapları ilk 30 gün boyunca 20x'ten fazla kaldıraç kullanamaz.",
     "Binance.com, üç lisanslı şirket aracılığıyla Abu Dhabi Global Market (ADGM) bünyesindeki Financial Services Regulatory Authority tarafından düzenleniyor. Binance ayrıca Dubai (VARA), Bahreyn, Kazakistan, Avustralya (AUSTRAC), Hindistan, Endonezya, Japonya, Yeni Zelanda, Tayland, Meksika, El Salvador, Arjantin, Brezilya ve Güney Afrika'daki lisans ve kayıtlarını listeliyor. Binance bir rezerv kanıtı yayımlıyor ve giriş yapmış kullanıcıların kendi bakiyelerinin buna dahil olduğunu kontrol etmesine olanak tanıyor; SAFU acil durum fonunda ise Şubat 2026 itibarıyla yaklaşık 1 milyar ABD doları bulunuyordu.",
   ],
   highlights: [
-    { title: "Likiditede 1 numara", text: "Tüm borsalar arasında en büyük açık pozisyon ve vadeli işlem hacmi." },
+    { title: "En büyük türev piyasası", text: "CoinMarketCap türev sıralamasında açık pozisyona göre 1. sırada." },
     { title: "Düşük vadeli işlem komisyonu", text: "Standart seviyede %0,02 maker / %0,05 taker, BNB ile %10 daha az." },
     { title: "Her şey tek uygulamada", text: "Vadeli işlemler, opsiyonlar, botlar, kopya işlem ve Earn tek bir hesapta." },
   ],
   pros: [
-    "BTC, ETH ve büyük altcoinlerin sürekli vadeli kontratlarında rakipsiz likidite",
+    "CoinMarketCap türev sıralamasındaki en yüksek açık pozisyon",
     "Ek BNB indirimiyle rekabetçi standart komisyonlar",
     "Yayımlanmış bir rezerv kanıtı ve yaklaşık 1 milyar ABD dolarlık SAFU fonu",
-    "Eksik referans kodu 30 gün içinde hâlâ bağlanabiliyor",
+    "Eksik referans kodu, herhangi bir para yatırma veya işlemden önce standart bağlama yoluyla 30 gün içinde hâlâ bağlanabiliyor",
   ],
   cons: [
     "ABD, Kanada ve Hollanda'da kullanılamıyor",
@@ -146,7 +147,7 @@ export const binance: ExchangeText = {
     "AEA sakinleri Temmuz 2026'dan bu yana referans programının dışında",
   ],
   bestFor: [
-    "Derin likiditeye ihtiyaç duyan aktif vadeli işlem trader'ları",
+    "En büyük türev piyasasını isteyen aktif vadeli işlem trader'ları",
     "Her şey için tek bir platform isteyen trader'lar",
     "VIP seviyelerinden yararlanan yüksek hacimli kullanıcılar",
   ],
@@ -188,7 +189,7 @@ export const binance: ExchangeText = {
     {
       topic: "referral",
       q: "Binance referans kodunu sonradan değiştirebilir miyim?",
-      a: "Hayır. Binance, referans ilişkisi bir kez kurulduktan sonra değiştirilemeyeceğini ve kaldırılamayacağını belirtiyor. Yalnızca hiçbir referansa bağlı olmayan bir hesap, kayıttan sonraki 30 gün içinde ve ilk para yatırma ya da ilk işlemden önce kod bağlayabilir.",
+      a: "Hayır. Binance, referans ilişkisi bir kez kurulduktan sonra değiştirilemeyeceğini ve kaldırılamayacağını belirtiyor. Yalnızca hiçbir referansa bağlı olmayan bir hesap kod bağlayabilir: standart bağlama yoluyla, kayıttan sonraki 30 gün içinde ve ilk para yatırma ya da ilk işlemden önce; ya da – bazı mevcut hesaplar için – kendi koşulları olan ve onayı garanti edilmeyen ayrı Affiliate Rebind talebiyle.",
     },
     {
       topic: "referral",

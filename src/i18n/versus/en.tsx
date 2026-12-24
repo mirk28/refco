@@ -14,7 +14,7 @@ import type { Exchange, Faq } from "@/data/exchanges";
 import type { CountryKey, FeatureKey } from "@/data/alternatives";
 import { getDictionary } from "@/i18n";
 import { compareText } from "@/i18n/compare";
-import { addLater, altInfo as altInfoIn, feePair, lcFirst, leverageOf, verb } from "@/lib/compare";
+import { addLater, altInfo as altInfoIn, byAccountType, feePair, lcFirst, leverageOf, spotPair, verb } from "@/lib/compare";
 import { formatBn as formatBnIn, prettyDate as prettyDateIn } from "@/lib/seo";
 import type { ScoreRow, ScoreSummary } from "@/lib/versus";
 import { site } from "@/config/site";
@@ -26,7 +26,7 @@ const joinList = getDictionary(locale).list;
 const altInfo = (e: Exchange) => altInfoIn(e, locale);
 const formatBn = (n: number) => formatBnIn(n, locale);
 const prettyDate = (iso: string) => prettyDateIn(iso, locale);
-const { advantages, feeSentence, names } = ct;
+const { advantages, byAccount, feeSentence, names } = ct;
 const featureList = ct.features;
 const countryList = ct.countries;
 type Country = (typeof countryList)[number];
@@ -55,8 +55,8 @@ function leverageSentence(a: Exchange, b: Exchange): string {
 }
 
 function depthSentence(a: Exchange, b: Exchange): string {
-  const deeper = a.market.openInterestBn >= b.market.openInterestBn ? a : b;
-  return `On CoinMarketCap's derivatives ranking (${prettyDate(site.marketDataDate)}) ${a.name} held ${formatBn(a.market.openInterestBn)} of open interest across ${a.market.markets} markets and ${b.name} ${formatBn(b.market.openInterestBn)} across ${b.market.markets}. ${deeper.name} has the deeper market, which usually means tighter spreads on large orders.`;
+  const larger = a.market.openInterestBn >= b.market.openInterestBn ? a : b;
+  return `On CoinMarketCap's derivatives ranking (${prettyDate(site.marketDataDate)}) ${a.name} held ${formatBn(a.market.openInterestBn)} of open interest across ${a.market.markets} markets and ${b.name} ${formatBn(b.market.openInterestBn)} across ${b.market.markets}. ${larger.name} has the larger open interest. Open interest shows the size of a market, not its trading costs: we did not measure spreads or order-book depth.`;
 }
 
 /** Products that `a` shows on its site and `b` does not, as one sentence ("" when there are none). */
@@ -224,17 +224,18 @@ export type HubFacts = {
 };
 
 const hubAnswer = ({ lowF, hi, oi, mica }: HubFacts) =>
-  `${names(lowF)} ${verb(lowF, "has", "have")} the lowest standard futures fees (${feePair(lowF[0].futuresFees)} maker / taker), ${names(hi)} the highest leverage (${leverageOf(hi[0])}x) and ${names(oi)} the deepest derivatives market (${formatBn(oi[0].market.openInterestBn)} open interest). ${names(mica)} ${verb(mica, "names", "name")} a MiCA-authorised platform for EEA residents. Which exchange is better for you depends on the pair you are deciding between – pick it below.`;
+  `${names(lowF)} ${verb(lowF, "has", "have")} the lowest standard futures fees (${feePair(lowF[0].futuresFees)} maker / taker), ${names(hi)} the highest leverage (${leverageOf(hi[0])}x) and ${names(oi)} the largest derivatives open interest (${formatBn(oi[0].market.openInterestBn)}). ${names(mica)} ${verb(mica, "names", "name")} a MiCA-authorised platform for EEA residents. Which exchange is better for you depends on the pair you are deciding between – pick it below.`;
 
 function hubFaqs({ all, ranked, lowF, lowS, hi, mica, date, marketDate }: HubFacts): Faq[] {
   const later = all.filter((e) => addLater(e) !== "no");
+  const multi = byAccountType(all);
   return [
     {
       q: "Which crypto exchange has the lowest fees?",
-      a: `On the standard tier ${names(lowF)} ${verb(lowF, "has", "have")} the lowest futures fees with ${feePair(lowF[0].futuresFees)} (maker / taker), and ${names(lowS)} the lowest spot fees with ${feePair(lowS[0].spotFees)}. The other exchanges: ${ranked
+      a: `On the standard tier ${names(lowF)} ${verb(lowF, "has", "have")} the lowest futures fees with ${feePair(lowF[0].futuresFees)} (maker / taker), and ${names(lowS)} the lowest spot fees with ${spotPair(lowS[0])}. The other exchanges: ${ranked
         .filter((e) => !lowF.includes(e))
-        .map((e) => `${e.name} ${feePair(e.futuresFees)} on futures and ${feePair(e.spotFees)} on spot`)
-        .join("; ")}. VIP levels and exchange tokens lower these rates further.`,
+        .map((e) => `${e.name} ${feePair(e.futuresFees)} on futures and ${spotPair(e)} on spot`)
+        .join("; ")}.${multi.length ? ` ${byAccount(multi)}` : ""} VIP levels and exchange tokens lower these rates further.`,
     },
     {
       q: "Which crypto exchange offers the highest leverage?",
@@ -244,8 +245,8 @@ function hubFaqs({ all, ranked, lowF, lowS, hi, mica, date, marketDate }: HubFac
         .join(", ")}. High leverage sharply increases the risk of liquidation.`,
     },
     {
-      q: "Which crypto exchange has the deepest futures market?",
-      a: `Measured by open interest on CoinMarketCap's derivatives ranking (${marketDate}): ${ranked.map((e) => `${e.name} ${formatBn(e.market.openInterestBn)}`).join(", ")}. A deeper market usually means tighter spreads on large orders.`,
+      q: "Which crypto exchange has the largest futures market?",
+      a: `Measured by open interest on CoinMarketCap's derivatives ranking (${marketDate}): ${ranked.map((e) => `${e.name} ${formatBn(e.market.openInterestBn)}`).join(", ")}. Open interest shows the size of a market, not its trading costs: we did not measure spreads or order-book depth.`,
     },
     {
       q: "Which exchanges have a MiCA-authorised platform for the EEA?",
@@ -269,10 +270,8 @@ export const en = {
   rows: {
     futuresFees: { label: "Futures fees (maker / taker)", topic: "futures fees" },
     spotFees: { label: "Spot fees (maker / taker)", topic: "spot fees" },
-    leverage: { label: "Maximum leverage", topic: "maximum leverage" },
-    openInterest: { label: "Derivatives open interest", topic: "open interest" },
-    volume: { label: "24h derivatives volume", topic: "24-hour derivatives volume" },
-    markets: { label: "Derivatives markets", topic: "number of derivatives markets" },
+    leverage: { label: "Maximum leverage (not counted)", topic: "" },
+    marketSize: { label: "Derivatives market: open interest · 24h volume · markets", topic: "size of the derivatives market" },
     users: { label: "Users (own figures)", topic: "user numbers" },
     assets: { label: "Listed assets (own figures)", topic: "" },
     founded: { label: "Founded", topic: "" },
@@ -344,7 +343,7 @@ export const en = {
       "at-a-glance": "At a glance",
       verdict: "Which one to choose",
       fees: "Fees",
-      leverage: "Leverage & depth",
+      leverage: "Leverage & market size",
       products: "Products",
       countries: "Countries",
       kyc: "Verification (KYC)",
@@ -357,14 +356,15 @@ export const en = {
     onThisPage: "On this page",
 
     /* Hero */
-    updated: (date: string) => `Checked and updated ${date}`,
+    updated: (checked: string, updated: string) =>
+      checked === updated ? `Checked and updated ${updated}` : `Facts checked ${checked} · page updated ${updated}`,
     h1: (a: Exchange, b: Exchange) => `${a.name} vs ${b.name}: Fees, Leverage and Safety Compared`,
     quickAnswer: "Quick answer",
     keyFigures: "Key figures",
     /** `oiA`, `oiB`: open interest, already formatted. */
     chips: (a: Exchange, b: Exchange, oiA: string, oiB: string) => [
       `Futures ${feePair(a.futuresFees)} vs ${feePair(b.futuresFees)}`,
-      `Spot ${feePair(a.spotFees)} vs ${feePair(b.spotFees)}`,
+      `Spot ${spotPair(a)} vs ${spotPair(b)}`,
       `${leverageOf(a)}x vs ${leverageOf(b)}x leverage`,
       `${oiA} vs ${oiB} open interest`,
     ],
@@ -382,12 +382,14 @@ export const en = {
     glanceText: (a: Exchange, b: Exchange, s: ScoreSummary) =>
       `Whether you search for ${a.name} vs ${b.name} or ${b.name} vs ${a.name}, the comparison is the same. Of the ${s.measurable} points that can be decided by the figures, ${a.name} is ahead on ${s.a.length} and ${b.name} on ${s.b.length}${s.tie.length ? `; ${s.tie.length} ${s.tie.length === 1 ? "is" : "are"} level` : ""}. The points are not equally important – lower fees matter more to an active trader than a longer coin list – so read the column that fits how you trade.`,
     glanceCaption: (a: Exchange, b: Exchange) => `${a.name} vs ${b.name}: fees, leverage, market size, products, countries, verification and referral rules`,
+    /** Read out before the small line under a fee, which names the platform and the pairs the rate applies to. */
+    appliesTo: "Applies to:",
     compared: "Compared",
     ahead: "Ahead",
     /** Cell of the "Ahead" column when the two are level. */
     level: "Level",
     glanceNote: (marketDate: string, date: string) =>
-      `Fees: standard (non-VIP) tier. Open interest, volume and markets: CoinMarketCap derivatives ranking, ${marketDate}. "–" means the two values cannot be ranked against each other. Everything else was read on the exchanges' own sites on ${date}.`,
+      `Fees: standard (non-VIP) tier of the platform named under each rate; a regional platform of the same exchange can charge differently. A range means the rate depends on the account type. Maximum leverage is listed, but not counted as a point. Open interest, 24-hour volume and markets (CoinMarketCap derivatives ranking, ${marketDate}) count as one point, and only when all three point the same way. "–" means the two values cannot be ranked against each other. Everything else was read on the exchanges' own sites on ${date}.`,
 
     /* Verdict */
     verdictTitle: (a: Exchange, b: Exchange) => `${a.name} or ${b.name}: which one should you choose?`,
@@ -415,7 +417,7 @@ export const en = {
     noTokenDiscount: "No discount for paying fees with an exchange token is published.",
 
     /* Leverage */
-    leverageTitle: "Leverage and market depth",
+    leverageTitle: "Leverage and market size",
     leverageRisk: "High leverage sharply increases the risk of liquidation – the maximum is a limit, not a recommendation.",
     leverageCaption: (a: Exchange, b: Exchange) => `Leverage and derivatives market data of ${a.name} and ${b.name}`,
     maxLeverage: "Maximum leverage",
@@ -546,10 +548,11 @@ export const en = {
     answer: hubAnswer,
     faqs: hubFaqs,
 
-    updated: (date: string) => `Checked and updated ${date}`,
+    updated: (checked: string, updated: string) =>
+      checked === updated ? `Checked and updated ${updated}` : `Facts checked ${checked} · page updated ${updated}`,
     h1: (pairs: number) => `Crypto exchange comparisons: ${pairs} head-to-head matchups`,
     lead: (exchangeCount: number) =>
-      `${exchangeCount} exchanges, every pair compared on the same points: fees, leverage, market depth, products, country availability, identity verification, regulation and referral offers. Each comparison uses the figures from the exchanges' own sites.`,
+      `${exchangeCount} exchanges, every pair compared on the same points: fees, leverage, market size, products, country availability, identity verification, regulation and referral offers. Each comparison uses the figures from the exchanges' own sites.`,
     quickAnswer: "Quick answer",
 
     pickTitle: "Pick two exchanges to compare",
@@ -559,7 +562,7 @@ export const en = {
     referralCodeOf: (e: Exchange) => `${e.name} referral code`,
 
     tableTitle: (exchangeCount: number) => `All ${exchangeCount} exchanges side by side`,
-    tableText: "New-user offers, standard (non-VIP) fees, leverage and market depth of every exchange in one table.",
+    tableText: "New-user offers, standard (non-VIP) fees, leverage and market size of every exchange in one table.",
     tableNote: (date: string, marketDate: string) =>
       `Fees: standard tier as published by each exchange, checked ${date}. Open interest and markets: CoinMarketCap, ${marketDate}.`,
 

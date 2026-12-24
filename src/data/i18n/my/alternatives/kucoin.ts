@@ -28,7 +28,7 @@ export const kucoin: AlternativesText = {
     },
     {
       title: "Futures ဈေးကွက် ပိုသေးခြင်း",
-      text: "KuCoin ၏ Futures အရောင်းအဝယ်ပမာဏသည် CoinMarketCap ၏ Derivatives အဆင့်သတ်မှတ်ချက်ရှိ ထိပ်ဆုံး Exchange ငါးခုထက် နည်းပါသည်။ Order Book ကြီးလေ Order ကြီးများတွင် Spread ကျဉ်းလေ ဖြစ်တတ်ပါသည်။",
+      text: "KuCoin ၏ Futures အရောင်းအဝယ်ပမာဏသည် CoinMarketCap ၏ Derivatives အဆင့်သတ်မှတ်ချက်ရှိ ထိပ်ဆုံး Exchange ငါးခုထက် နည်းပါသည်။ Spread နှင့် Order Book အတိမ်အနက်ကို ကျွန်ုပ်တို့ မတိုင်းတာခဲ့ပါ။",
     },
     {
       title: "Token အသေးများတွင် အခကြေးငွေ ပိုမြင့်ခြင်း",

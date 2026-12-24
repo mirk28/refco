@@ -82,7 +82,8 @@ export const my: AlternativesTexts = {
   noneOfThem: "တစ်ခုမျှ မရှိ",
 
   /* ---------------------------------- hero ---------------------------------- */
-  updated: (date) => `${date} ရက်တွင် စစ်ဆေးပြီး အပ်ဒိတ်လုပ်ထားသည်`,
+  updated: (checked, updated) =>
+    checked === updated ? `${updated} ရက်တွင် စစ်ဆေးပြီး အပ်ဒိတ်လုပ်ထားသည်` : `အချက်အလက် စစ်ဆေးသည့်ရက်: ${checked} · စာမျက်နှာ အပ်ဒိတ်လုပ်သည့်ရက်: ${updated}`,
   h1: (name, n) => `${name} အစားထိုး Exchange များ: Exchange ${n} ခု နှိုင်းယှဉ်ချက်`,
   quickAnswer: "အတိုချုပ် အဖြေ",
   chipsLabel: "နှိုင်းယှဉ်ထားသည့် အချက်များ",
@@ -178,7 +179,7 @@ export const my: AlternativesTexts = {
   needLowestFutures: "အနိမ့်ဆုံး Futures အခကြေးငွေ",
   needLowestSpot: "အနိမ့်ဆုံး Spot အခကြေးငွေ",
   needHighestLeverage: "အမြင့်ဆုံး Leverage",
-  needDeepest: "Liquidity အကောင်းဆုံး Derivatives ဈေးကွက်",
+  needDeepest: "Derivatives Open Interest အများဆုံး",
   needMostMarkets: "Derivatives ဈေးကွက် အများဆုံး",
   needMica: "ဥရောပ စီးပွားရေးဒေသ (EEA) အတွက် MiCA ခွင့်ပြုချက်ရ ပလက်ဖောင်း",
   needAddLater: "အကောင့်ဖွင့်ပြီးမှ Referral Code ထည့်ခွင့်",

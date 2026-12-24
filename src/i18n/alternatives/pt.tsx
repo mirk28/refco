@@ -91,7 +91,8 @@ export const pt: AlternativesTexts = {
   noneOfThem: "Nenhuma delas",
 
   /* ---------------------------------- hero ---------------------------------- */
-  updated: (date) => `Verificado e atualizado em ${date}`,
+  updated: (checked, updated) =>
+    checked === updated ? `Verificado e atualizado em ${updated}` : `Dados verificados em ${checked} · página atualizada em ${updated}`,
   h1: (name, n) => `Alternativas à ${name}: ${n} corretoras comparadas`,
   quickAnswer: "Resposta rápida",
   chipsLabel: "O que é comparado",
@@ -188,7 +189,7 @@ export const pt: AlternativesTexts = {
   needLowestFutures: "Taxas de Futuros mais baixas",
   needLowestSpot: "Taxas Spot mais baixas",
   needHighestLeverage: "Maior alavancagem",
-  needDeepest: "Mercado de derivativos mais profundo",
+  needDeepest: "Maior open interest em derivativos",
   needMostMarkets: "Mais mercados de derivativos",
   needMica: "Plataforma com autorização MiCA para o EEE",
   needAddLater: "Código de indicação que pode ser adicionado depois do cadastro",

@@ -18,7 +18,7 @@ import type { Exchange, Faq } from "@/data/exchanges";
 import type { CountryKey, FeatureKey } from "@/data/alternatives";
 import { getDictionary } from "@/i18n";
 import { compareText } from "@/i18n/compare";
-import { addLater, altInfo as altInfoIn, feePair, leverageOf } from "@/lib/compare";
+import { addLater, altInfo as altInfoIn, byAccountType, feePair, leverageOf, spotPair } from "@/lib/compare";
 import { formatBn as formatBnIn, prettyDate as prettyDateIn } from "@/lib/seo";
 import type { ScoreRow, ScoreSummary } from "@/lib/versus";
 import { site } from "@/config/site";
@@ -32,7 +32,7 @@ const joinList = getDictionary(locale).list;
 const altInfo = (e: Exchange) => altInfoIn(e, locale);
 const formatBn = (n: number) => formatBnIn(n, locale);
 const prettyDate = (iso: string) => prettyDateIn(iso, locale);
-const { advantages, feeSentence, names } = ct;
+const { advantages, byAccount, feeSentence, names } = ct;
 const featureList = ct.features;
 const countryList = ct.countries;
 type Country = (typeof countryList)[number];
@@ -99,8 +99,8 @@ function leverageSentence(a: Exchange, b: Exchange): string {
 }
 
 function depthSentence(a: Exchange, b: Exchange): string {
-  const deeper = a.market.openInterestBn >= b.market.openInterestBn ? a : b;
-  return `${cmcRanking}য়ে (${prettyDate(site.marketDataDate)}) ${a.name}-এর ওপেন ইন্টারেস্ট ছিল ${a.market.markets}টি মার্কেটে মোট ${formatBn(a.market.openInterestBn)}, ${b.name}-এর ${b.market.markets}টি মার্কেটে ${formatBn(b.market.openInterestBn)}। ${deeper.name}-এর মার্কেট বেশি গভীর, ফলে বড় অর্ডারে সাধারণত স্প্রেড কম থাকে।`;
+  const larger = a.market.openInterestBn >= b.market.openInterestBn ? a : b;
+  return `${cmcRanking}য়ে (${prettyDate(site.marketDataDate)}) ${a.name}-এর ওপেন ইন্টারেস্ট ছিল ${a.market.markets}টি মার্কেটে মোট ${formatBn(a.market.openInterestBn)}, ${b.name}-এর ${b.market.markets}টি মার্কেটে ${formatBn(b.market.openInterestBn)}। ${larger.name}-এর ওপেন ইন্টারেস্ট বেশি। ওপেন ইন্টারেস্ট একটি মার্কেটের আকার বোঝায়, ট্রেডিংয়ের খরচ নয়: আমরা স্প্রেড বা অর্ডার বুকের গভীরতা মাপিনি।`;
 }
 
 /** Products that `a` shows on its site and `b` does not, as one sentence ("" when there are none). */
@@ -253,19 +253,20 @@ function buildVersusFaqs(a: Exchange, b: Exchange, s: ScoreSummary, differing: C
 /* ------------------------------ comparison hub ------------------------------ */
 
 const hubAnswer = ({ lowF, hi: top, oi, mica }: HubFacts) =>
-  `সবচেয়ে কম স্ট্যান্ডার্ড ফিউচার্স ফি ${names(lowF)}-এর (${feePair(lowF[0].futuresFees)}, মেকার / টেকার), সবচেয়ে বেশি লিভারেজ ${at(names(top))} (${leverageOf(top[0])}x) আর সবচেয়ে গভীর ডেরিভেটিভস মার্কেট ${names(oi)}-এর (ওপেন ইন্টারেস্ট ${formatBn(oi[0].market.openInterestBn)})। ${names(mica)} ইউরোপীয় অর্থনৈতিক অঞ্চলের (EEA) বাসিন্দাদের জন্য MiCA অনুমোদিত প্ল্যাটফর্মের নাম জানায়। আপনার জন্য কোন এক্সচেঞ্জ ভালো, তা নির্ভর করে কোন দুটির মধ্যে বেছে নিচ্ছেন তার ওপর – নিচে সেই জোড়াটি বেছে নিন।`;
+  `সবচেয়ে কম স্ট্যান্ডার্ড ফিউচার্স ফি ${names(lowF)}-এর (${feePair(lowF[0].futuresFees)}, মেকার / টেকার), সবচেয়ে বেশি লিভারেজ ${at(names(top))} (${leverageOf(top[0])}x) আর ডেরিভেটিভসে সবচেয়ে বেশি ওপেন ইন্টারেস্ট ${names(oi)}-এর (${formatBn(oi[0].market.openInterestBn)})। ${names(mica)} ইউরোপীয় অর্থনৈতিক অঞ্চলের (EEA) বাসিন্দাদের জন্য MiCA অনুমোদিত প্ল্যাটফর্মের নাম জানায়। আপনার জন্য কোন এক্সচেঞ্জ ভালো, তা নির্ভর করে কোন দুটির মধ্যে বেছে নিচ্ছেন তার ওপর – নিচে সেই জোড়াটি বেছে নিন।`;
 
 function hubFaqs({ all, ranked, lowF, lowS, hi: top, mica, date, marketDate }: HubFacts): Faq[] {
   const later = all.filter((e) => addLater(e) !== "no");
+  const multi = byAccountType(all);
   const signupOnly = all.filter((e) => addLater(e) === "no");
   const noMica = all.filter((e) => !altInfo(e).mica);
   return [
     {
       q: "কোন ক্রিপ্টো এক্সচেঞ্জের ট্রেডিং ফি সবচেয়ে কম?",
-      a: `স্ট্যান্ডার্ড লেভেলে সবচেয়ে কম ফিউচার্স ফি ${names(lowF)}-এর: ${feePair(lowF[0].futuresFees)} (মেকার / টেকার), আর সবচেয়ে কম স্পট ফি ${names(lowS)}-এর: ${feePair(lowS[0].spotFees)}। বাকি এক্সচেঞ্জগুলো: ${ranked
+      a: `স্ট্যান্ডার্ড লেভেলে সবচেয়ে কম ফিউচার্স ফি ${names(lowF)}-এর: ${feePair(lowF[0].futuresFees)} (মেকার / টেকার), আর সবচেয়ে কম স্পট ফি ${names(lowS)}-এর: ${spotPair(lowS[0])}। বাকি এক্সচেঞ্জগুলো: ${ranked
         .filter((e) => !lowF.includes(e))
-        .map((e) => `${e.name} – ফিউচার্সে ${feePair(e.futuresFees)}, স্পটে ${feePair(e.spotFees)}`)
-        .join("; ")}। VIP লেভেল ও এক্সচেঞ্জের নিজস্ব টোকেনে এই রেট আরও কমে।`,
+        .map((e) => `${e.name} – ফিউচার্সে ${feePair(e.futuresFees)}, স্পটে ${spotPair(e)}`)
+        .join("; ")}।${multi.length ? ` ${byAccount(multi)}` : ""} VIP লেভেল ও এক্সচেঞ্জের নিজস্ব টোকেনে এই রেট আরও কমে।`,
     },
     {
       q: "কোন ক্রিপ্টো এক্সচেঞ্জে সবচেয়ে বেশি লিভারেজ পাওয়া যায়?",
@@ -275,8 +276,8 @@ function hubFaqs({ all, ranked, lowF, lowS, hi: top, mica, date, marketDate }: H
         .join(", ")}। ${leverageRisk}`,
     },
     {
-      q: "কোন ক্রিপ্টো এক্সচেঞ্জের ফিউচার্স মার্কেট সবচেয়ে গভীর?",
-      a: `${cmcRanking}য়ের ওপেন ইন্টারেস্ট অনুযায়ী (${marketDate}): ${ranked.map((e) => `${e.name} ${formatBn(e.market.openInterestBn)}`).join(", ")}। মার্কেট যত গভীর, বড় অর্ডারে স্প্রেড সাধারণত তত কম।`,
+      q: "কোন ক্রিপ্টো এক্সচেঞ্জের ফিউচার্স মার্কেট সবচেয়ে বড়?",
+      a: `${cmcRanking}য়ের ওপেন ইন্টারেস্ট অনুযায়ী (${marketDate}): ${ranked.map((e) => `${e.name} ${formatBn(e.market.openInterestBn)}`).join(", ")}। ওপেন ইন্টারেস্ট একটি মার্কেটের আকার বোঝায়, ট্রেডিংয়ের খরচ নয়: আমরা স্প্রেড বা অর্ডার বুকের গভীরতা মাপিনি।`,
     },
     {
       q: "কোন কোন এক্সচেঞ্জের EEA প্ল্যাটফর্ম MiCA অনুমোদিত?",
@@ -301,10 +302,8 @@ export const bn: VersusText = {
   rows: {
     futuresFees: { label: "ফিউচার্স ফি (মেকার / টেকার)", topic: "ফিউচার্স ফি" },
     spotFees: { label: "স্পট ফি (মেকার / টেকার)", topic: "স্পট ফি" },
-    leverage: { label: "সর্বোচ্চ লিভারেজ", topic: "সর্বোচ্চ লিভারেজ" },
-    openInterest: { label: "ডেরিভেটিভস ওপেন ইন্টারেস্ট", topic: "ওপেন ইন্টারেস্ট" },
-    volume: { label: "24 ঘণ্টার ডেরিভেটিভস ভলিউম", topic: "24 ঘণ্টার ডেরিভেটিভস ভলিউম" },
-    markets: { label: "ডেরিভেটিভস মার্কেট", topic: "ডেরিভেটিভস মার্কেটের সংখ্যা" },
+    leverage: { label: "সর্বোচ্চ লিভারেজ (গোনা হয় না)", topic: "" },
+    marketSize: { label: "ডেরিভেটিভস মার্কেট: ওপেন ইন্টারেস্ট · 24 ঘণ্টার ভলিউম · মার্কেটের সংখ্যা", topic: "ডেরিভেটিভস মার্কেটের আকার" },
     users: { label: "ব্যবহারকারী (এক্সচেঞ্জের নিজস্ব হিসাব)", topic: "ব্যবহারকারীর সংখ্যা" },
     assets: { label: "লিস্টেড অ্যাসেট (এক্সচেঞ্জের নিজস্ব হিসাব)", topic: "" },
     founded: { label: "প্রতিষ্ঠার বছর", topic: "" },
@@ -382,7 +381,7 @@ export const bn: VersusText = {
       "at-a-glance": "এক নজরে",
       verdict: "কোনটি বেছে নেবেন",
       fees: "ফি",
-      leverage: "লিভারেজ ও মার্কেটের গভীরতা",
+      leverage: "লিভারেজ ও মার্কেটের আকার",
       products: "প্রোডাক্ট",
       countries: "দেশ",
       kyc: "পরিচয় যাচাই (KYC)",
@@ -395,13 +394,14 @@ export const bn: VersusText = {
     onThisPage: "এই পেজে",
 
     /* Hero */
-    updated: (date) => `${date} তারিখে যাচাই ও হালনাগাদ করা`,
+    updated: (checked, updated) =>
+      checked === updated ? `${updated} তারিখে যাচাই ও হালনাগাদ করা` : `তথ্য যাচাই: ${checked} · পেজ হালনাগাদ: ${updated}`,
     h1: (a, b) => `${named(a)} বনাম ${named(b)}: ফি, লিভারেজ ও নিরাপত্তার তুলনা`,
     quickAnswer: "সংক্ষিপ্ত উত্তর",
     keyFigures: "মূল সংখ্যা",
     chips: (a, b, oiA, oiB) => [
       `ফিউচার্স ${feePair(a.futuresFees)} vs ${feePair(b.futuresFees)}`,
-      `স্পট ${feePair(a.spotFees)} vs ${feePair(b.spotFees)}`,
+      `স্পট ${spotPair(a)} vs ${spotPair(b)}`,
       `লিভারেজ ${leverageOf(a)}x vs ${leverageOf(b)}x`,
       `ওপেন ইন্টারেস্ট ${oiA} vs ${oiB}`,
     ],
@@ -419,11 +419,13 @@ export const bn: VersusText = {
     glanceText: (a, b, s) =>
       `${a.name} বনাম ${b.name} লিখে খুঁজুন বা ${b.name} বনাম ${a.name} – তুলনা একই। সংখ্যা দিয়ে বিচার করা যায় এমন ${s.measurable}টি বিষয়ের মধ্যে ${a.name} এগিয়ে ${s.a.length}টিতে, ${b.name} ${s.b.length}টিতে${s.tie.length ? `; ${s.tie.length}টিতে দুটি সমান` : ""}। সব বিষয় সমান গুরুত্বপূর্ণ নয় – সক্রিয় ট্রেডারের কাছে লম্বা কয়েন তালিকার চেয়ে কম ফি বেশি জরুরি – তাই আপনার ট্রেডিংয়ের ধরনের সঙ্গে যে কলাম মেলে, সেটিই দেখুন।`,
     glanceCaption: (a, b) => `${a.name} বনাম ${b.name}: ফি, লিভারেজ, মার্কেটের আকার, প্রোডাক্ট, দেশ, পরিচয় যাচাই ও রেফারেলের নিয়ম`,
+    /** Read out before the small line under a fee, which names the platform and the pairs the rate applies to. */
+    appliesTo: "প্রযোজ্য:",
     compared: "বিষয়",
     ahead: "এগিয়ে",
     level: "সমান",
     glanceNote: (marketDate, date) =>
-      `ফি: স্ট্যান্ডার্ড (নন-VIP) লেভেল। ওপেন ইন্টারেস্ট, ভলিউম ও মার্কেট: CoinMarketCap ডেরিভেটিভস ${ranking}, ${marketDate}। ‘–’ মানে দুটি মানের মধ্যে কোনটি এগিয়ে, তা বলা যায় না। বাকি সব তথ্য ${date} তারিখে এক্সচেঞ্জগুলোর নিজস্ব সাইটে পড়া।`,
+      `ফি: প্রতিটি রেটের নিচে যে প্ল্যাটফর্মের নাম আছে, তার স্ট্যান্ডার্ড (নন-VIP) লেভেল; একই এক্সচেঞ্জের আঞ্চলিক প্ল্যাটফর্মে ফি আলাদা হতে পারে। কোনো রেট রেঞ্জ হিসেবে দেওয়া থাকলে তার মানে, রেটটি অ্যাকাউন্টের ধরনের ওপর নির্ভর করে। সর্বোচ্চ লিভারেজ দেখানো আছে, তবে তুলনার বিষয় হিসেবে গোনা হয় না। ওপেন ইন্টারেস্ট, 24 ঘণ্টার ভলিউম ও মার্কেটের সংখ্যা (CoinMarketCap ডেরিভেটিভস ${ranking}, ${marketDate}) মিলিয়ে একটিই বিষয় হিসেবে গোনা হয় – তা-ও কেবল তখন, যখন তিনটিই একই এক্সচেঞ্জের পক্ষে যায়। ‘–’ মানে দুটি মানের মধ্যে কোনটি এগিয়ে, তা বলা যায় না। বাকি সব তথ্য ${date} তারিখে এক্সচেঞ্জগুলোর নিজস্ব সাইটে পড়া।`,
 
     /* Verdict */
     verdictTitle: (a, b) => `${a.name} নাকি ${b.name}: কোনটি বেছে নেবেন?`,
@@ -451,7 +453,7 @@ export const bn: VersusText = {
     noTokenDiscount: "এক্সচেঞ্জের টোকেনে ফি দিলে কোনো ছাড়ের কথা প্রকাশিত নেই।",
 
     /* Leverage */
-    leverageTitle: "লিভারেজ ও মার্কেটের গভীরতা",
+    leverageTitle: "লিভারেজ ও মার্কেটের আকার",
     leverageRisk: "বেশি লিভারেজে লিকুইডেশনের ঝুঁকি অনেক বেড়ে যায় – সর্বোচ্চ লিভারেজ একটি সীমা, পরামর্শ নয়।",
     leverageCaption: (a, b) => `${a.name} ও ${b.name}-এর লিভারেজ ও ডেরিভেটিভস মার্কেটের ডেটা`,
     maxLeverage: "সর্বোচ্চ লিভারেজ",
@@ -586,10 +588,11 @@ export const bn: VersusText = {
     answer: hubAnswer,
     faqs: hubFaqs,
 
-    updated: (date) => `${date} তারিখে যাচাই ও হালনাগাদ করা`,
+    updated: (checked, updated) =>
+      checked === updated ? `${updated} তারিখে যাচাই ও হালনাগাদ করা` : `তথ্য যাচাই: ${checked} · পেজ হালনাগাদ: ${updated}`,
     h1: (pairs) => `ক্রিপ্টো এক্সচেঞ্জ তুলনা: ${pairs}টি জোড়ার মুখোমুখি তুলনা`,
     lead: (exchangeCount) =>
-      `${exchangeCount}টি এক্সচেঞ্জ, প্রতিটি জোড়ার তুলনা একই বিষয়ে: ফি, লিভারেজ, মার্কেটের গভীরতা, প্রোডাক্ট, দেশভিত্তিক প্রাপ্যতা, পরিচয় যাচাই, রেগুলেশন ও রেফারেল অফার। প্রতিটি তুলনায় এক্সচেঞ্জগুলোর নিজস্ব সাইটের সংখ্যা ব্যবহার করা হয়েছে।`,
+      `${exchangeCount}টি এক্সচেঞ্জ, প্রতিটি জোড়ার তুলনা একই বিষয়ে: ফি, লিভারেজ, মার্কেটের আকার, প্রোডাক্ট, দেশভিত্তিক প্রাপ্যতা, পরিচয় যাচাই, রেগুলেশন ও রেফারেল অফার। প্রতিটি তুলনায় এক্সচেঞ্জগুলোর নিজস্ব সাইটের সংখ্যা ব্যবহার করা হয়েছে।`,
     quickAnswer: "সংক্ষিপ্ত উত্তর",
 
     pickTitle: "তুলনার জন্য দুটি এক্সচেঞ্জ বেছে নিন",
@@ -599,7 +602,7 @@ export const bn: VersusText = {
     referralCodeOf: (e) => `${e.name} রেফারেল কোড`,
 
     tableTitle: (exchangeCount) => `${exchangeCount}টি এক্সচেঞ্জই পাশাপাশি`,
-    tableText: "প্রতিটি এক্সচেঞ্জের নতুন ব্যবহারকারীদের অফার, স্ট্যান্ডার্ড (নন-VIP) ফি, লিভারেজ ও মার্কেটের গভীরতা – এক টেবিলে।",
+    tableText: "প্রতিটি এক্সচেঞ্জের নতুন ব্যবহারকারীদের অফার, স্ট্যান্ডার্ড (নন-VIP) ফি, লিভারেজ ও মার্কেটের আকার – এক টেবিলে।",
     tableNote: (date, marketDate) =>
       `ফি: প্রতিটি এক্সচেঞ্জের প্রকাশিত স্ট্যান্ডার্ড লেভেল, ${date} তারিখে যাচাই করা। ওপেন ইন্টারেস্ট ও মার্কেট: CoinMarketCap, ${marketDate}।`,
 

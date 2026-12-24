@@ -1,12 +1,12 @@
 import type { AlternativesText } from "../../../types";
 
 export const binance: AlternativesText = {
-  role: "Pinakamalalim na liquidity",
-  pick: "Ang Binance ay may pinakamalalim na derivatives market at hinahayaan kang i-link ang nakalimutang referral code sa loob ng 30 araw",
+  role: "Pinakamalaking derivatives market",
+  pick: "Ang Binance ay may pinakamalaking derivatives market batay sa open interest at hinahayaan kang i-link ang nakalimutang referral code sa loob ng 30 araw",
   pitch:
-    "Binance ang pinakamalaking exchange sa derivatives ranking ng CoinMarketCap at ang batayan pagdating sa liquidity: makitid na spread sa BTC, ETH at mga large-cap perpetual contract, 0.02% maker / 0.05% taker sa futures at hanggang 150x sa BTCUSDT at ETHUSDT. Tumatakbo sa iisang login ang spot, margin, futures, options, mga bot at copy trading.",
+    "Binance ang pinakamalaking exchange sa derivatives ranking ng CoinMarketCap, na may 0.02% maker / 0.05% taker sa futures at hanggang 150x sa BTCUSDT at ETHUSDT. Tumatakbo sa iisang login ang spot, margin, futures, options, mga bot at copy trading.",
   chooseIf: [
-    "Malaki ang mga trade mo at kailangan mo ang pinakamakitid na spread sa BTC, ETH at mga large-cap perpetual contract",
+    "Malaki ang mga trade mo at gusto mo ang pinakamalaking derivatives market batay sa open interest",
     "Gusto mo ng spot, margin, futures, options, mga bot at copy trading sa iisang login",
     "Wala kang inilagay na referral code sa pag-sign up – hinahayaan ka ng Binance na i-link ang isa sa loob ng 30 araw kung wala ka pang deposit o trade",
   ],
@@ -44,7 +44,7 @@ export const binance: AlternativesText = {
     },
   ],
   stayIf: [
-    "Pinakamahalaga sa iyo ang liquidity – nasa Binance ang pinakamalaking open interest at futures volume sa lahat ng exchange",
+    "Pinakamahalaga sa iyo ang laki ng market – nasa Binance ang pinakamalaking open interest at 24-oras na volume sa pitong exchange sa derivatives ranking ng CoinMarketCap",
     "Nagbabayad ka ng fees sa BNB: 25% diskwento sa spot fees at 10% diskwento sa USDⓈ-M futures fees",
     "Mahalaga sa iyo ang regulasyon ng ADGM FSRA, isang inilalathalang proof of reserves at ang SAFU fund na humigit-kumulang US$1 bilyon",
   ],

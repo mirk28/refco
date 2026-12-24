@@ -21,18 +21,27 @@ import type { CountryKey, CountryStatus, FeatureKey } from "@/data/alternatives"
 import { getDictionary } from "@/i18n";
 import {
   addLater,
-  altInfo as altInfoIn,
   alternativesTo as alternativesIn,
+  altInfo as altInfoIn,
+  byAccountType,
+  byFees,
   cheaper,
+  cheaperOnSpot,
   countryGroups,
   feePair,
   highestLeverage,
+  largerMarket,
   largestOpenInterest,
   lcFirst,
   leverageOf,
   lowestFutures,
   lowestSpot,
   pct,
+  spotComparable,
+  spotEdge,
+  spotFee,
+  spotPair,
+  spotRivals,
   verb,
   withFeature,
   withMica,
@@ -157,8 +166,30 @@ const marketName = (market: "spot" | "futures") => (market === "spot" ? "spot" :
 
 /* ------------------------------ pair comparison ----------------------------- */
 
+/** Said wherever the range of an exchange with account-dependent spot rates is shown, or the exchange was left out of a ranking. One sentence per exchange. */
+const byAccount = (list: Exchange[]) => list.map((e) => `Nakadepende sa uri ng account ang spot fees ng ${e.name}: ${spotPair(e)} (maker / taker).`).join(" ");
+
+/** Who is cheapest on spot – or, when an exchange with account-dependent rates could undercut them (`rivals`), that no one is for everyone. */
+const spotLowest = (lowS: Exchange[], rivals: Exchange[]) =>
+  rivals.length
+    ? `Sa spot, walang exchange na pinakamura para sa lahat: naniningil ang ${names(lowS)} ng ${spotPair(lowS[0])}, samantalang puwedeng mas mura o mas mahal ang ${joinList(rivals.map((e) => `${e.name} (${spotPair(e)})`))}, depende sa uri ng account.`
+    : `Sa spot, ang ${names(lowS)} ang pinakamura, na may ${spotPair(lowS[0])}.`;
+
+/** The spot sentence of two exchanges when the rate of at least one depends on the account type. */
+function spotByAccount(a: Exchange, x: Exchange): string {
+  const edge = spotEdge(a, x);
+  const verdict =
+    edge === "a"
+      ? `mas mura ang ${a.name} anuman ang uri ng account`
+      : edge === "b"
+        ? `mas mura ang ${x.name} anuman ang uri ng account`
+        : "nakadepende sa uri ng account kung alin sa dalawa ang mas mura";
+  return `Sa spot, naniningil ang ${a.name} ng ${spotPair(a)} at ang ${x.name} ng ${spotPair(x)} (maker / taker) – ${verdict}.`;
+}
+
 /** One sentence comparing the standard fees of two exchanges on one market. */
 function feeSentence(a: Exchange, x: Exchange, market: "spot" | "futures"): string {
+  if (market === "spot" && byAccountType([a, x]).length) return spotByAccount(a, x);
   const fa = market === "spot" ? a.spotFees : a.futuresFees;
   const fx = market === "spot" ? x.spotFees : x.futuresFees;
   const label = marketName(market);
@@ -184,20 +215,23 @@ function feeSentence(a: Exchange, x: Exchange, market: "spot" | "futures"): stri
 
 /** Which alternatives are cheaper than, level with or more expensive than `x` on one market (standard tier). */
 function feeSummary(x: Exchange, alts: Exchange[], market: "spot" | "futures"): string {
-  const fee = (e: Exchange) => (market === "spot" ? e.spotFees : e.futuresFees);
-  const fx = fee(x);
-  const diff = (a: Exchange) => [Math.sign(pct(fee(a).maker) - pct(fx.maker)), Math.sign(pct(fee(a).taker) - pct(fx.taker))];
-  const same = alts.filter((a) => diff(a).every((d) => d === 0));
-  const lower = alts.filter((a) => !same.includes(a) && diff(a).every((d) => d <= 0));
-  const higher = alts.filter((a) => !same.includes(a) && diff(a).every((d) => d >= 0));
-  const mixed = alts.filter((a) => !same.includes(a) && !lower.includes(a) && !higher.includes(a));
-  const rates = (list: Exchange[]) => joinList(list.map((a) => `${a.name} (${feePair(fee(a))})`));
+  const pair = (e: Exchange) => (market === "spot" ? spotPair(e) : feePair(e.futuresFees));
+  // "a" – the alternative is cheaper, "b" – dearer, "tie" – same rates, null – no single answer.
+  const edge = (a: Exchange) => (market === "spot" ? spotEdge(a, x) : byFees(a.futuresFees, x.futuresFees));
+  const same = alts.filter((a) => edge(a) === "tie");
+  const lower = alts.filter((a) => edge(a) === "a");
+  const higher = alts.filter((a) => edge(a) === "b");
+  // No single answer: on spot the rate of one of the two depends on the account type (`open`), or one is cheaper for makers and the other for takers (`mixed`).
+  const open = alts.filter((a) => edge(a) === null && market === "spot" && byAccountType([a, x]).length > 0);
+  const mixed = alts.filter((a) => edge(a) === null && !open.includes(a));
+  const rates = (list: Exchange[]) => joinList(list.map((a) => `${a.name} (${pair(a)})`));
   return [
-    `Sa ${marketName(market)}, naniningil ang ${x.name} ng ${feePair(fx)} (maker / taker).`,
+    `Sa ${marketName(market)}, naniningil ang ${x.name} ng ${pair(x)} (maker / taker).`,
     lower.length ? `Mas mura: ${rates(lower)}.` : `Wala sa ${alts.length} alternatibo ang mas mura.`,
     same.length ? `Parehong fees: ${names(same)}.` : "",
     higher.length ? `Mas mahal: ${rates(higher)}.` : "",
     mixed.length ? `Mas mura lang sa maker o sa taker: ${rates(mixed)}.` : "",
+    open.length ? `Depende sa uri ng account: ${rates(open)}.` : "",
   ]
     .filter(Boolean)
     .join(" ");
@@ -215,12 +249,11 @@ function advantages(a: Exchange, x: Exchange): string[] {
     else if (m < 0) out.push(`Mas mababang ${label} maker fee: ${fa.maker} sa halip na ${fx.maker} (pero mas mataas ang taker fee)`);
     else if (t < 0) out.push(`Mas mababang ${label} taker fee: ${fa.taker} sa halip na ${fx.taker} (pero mas mataas ang maker fee)`);
   };
-  fee("spot", a.spotFees, x.spotFees);
+  if (spotComparable(a, x)) fee("spot", spotFee(a), spotFee(x));
   fee("futures", a.futuresFees, x.futuresFees);
-  if (leverageOf(a) > leverageOf(x)) out.push(`Mas mataas na maximum leverage: ${leverageOf(a)}x sa halip na ${leverageOf(x)}x`);
-  if (a.market.openInterestBn > x.market.openInterestBn)
+  // Market size is one point (open interest, volume and markets must agree); maximum leverage is no advantage.
+  if (largerMarket(a, x))
     out.push(`Mas malaking open interest sa derivatives: ${formatBn(a.market.openInterestBn)} kumpara sa ${formatBn(x.market.openInterestBn)}`);
-  if (a.market.markets > x.market.markets) out.push(`Mas maraming derivatives market: ${count(a.market.markets)} kumpara sa ${count(x.market.markets)}`);
   if (addLater(a) === "yes" && addLater(x) !== "yes")
     out.push(`Puwede pang idagdag ang nakalimutang referral code (${withoutYes(bare(a.referral.afterSignupShort))})`);
 
@@ -328,7 +361,7 @@ function buildAlternativesFaqs(x: Exchange, alts: Exchange[]): AltFaqGroup[] {
   const highest = highestLeverage(alts);
   const oi = largestOpenInterest(alts);
   const cheaperF = alts.filter((a) => cheaper(a.futuresFees, x.futuresFees));
-  const cheaperS = alts.filter((a) => cheaper(a.spotFees, x.spotFees));
+  const cheaperS = alts.filter((a) => cheaperOnSpot(a, x));
   const mica = withMica(alts);
   const noMica = alts.filter((a) => !altInfo(a).mica);
   const xInfo = altInfo(x);
@@ -351,14 +384,14 @@ function buildAlternativesFaqs(x: Exchange, alts: Exchange[]): AltFaqGroup[] {
   const fees: Faq[] = [
     {
       q: `Aling alternatibo sa ${x.name} ang may pinakamababang fees?`,
-      a: `Ang ${names(lowF)} ang may pinakamababang standard futures fees sa ${n} alternatibo: ${feePair(lowF[0].futuresFees)} (maker / taker). Sa spot, ang ${names(lowS)} ang pinakamura, na may ${feePair(lowS[0].spotFees)}. Naniningil ang ${x.name} ng ${feePair(x.futuresFees)} sa futures at ${feePair(x.spotFees)} sa spot.${lowF.length === 1 ? ` ${stop(lowF[0].feeNote)}` : ""} Mga rate ito ng standard tier; lalo pa itong ibinababa ng mga VIP level at ng sariling token ng exchange.`,
+      a: `Ang ${names(lowF)} ang may pinakamababang standard futures fees sa ${n} alternatibo: ${feePair(lowF[0].futuresFees)} (maker / taker). ${spotLowest(lowS, spotRivals(alts))} Naniningil ang ${x.name} ng ${feePair(x.futuresFees)} sa futures at ${spotPair(x)} sa spot.${lowF.length === 1 ? ` ${stop(lowF[0].feeNote)}` : ""} Mga rate ito ng standard tier; lalo pa itong ibinababa ng mga VIP level at ng sariling token ng exchange.`,
     },
     {
       q: `Aling mga exchange ang mas mura kaysa sa ${x.name}?`,
       a:
         cheaperF.length || cheaperS.length
-          ? `${cheaperF.length ? `Sa perpetual futures: ${joinList(cheaperF.map((a) => `${a.name} (${feePair(a.futuresFees)})`))}, kumpara sa ${feePair(x.futuresFees)} sa ${x.name}.` : `Sa perpetual futures, wala sa ${n} alternatibo ang mas mura kaysa sa ${feePair(x.futuresFees)} ng ${x.name}.`} ${cheaperS.length ? `Sa spot: ${joinList(cheaperS.map((a) => `${a.name} (${feePair(a.spotFees)})`))}, kumpara sa ${feePair(x.spotFees)} sa ${x.name}.` : `Sa spot, wala sa mga ito ang mas mura kaysa sa ${feePair(x.spotFees)} ng ${x.name}.`} Maker / taker sa standard tier ang lahat ng numero.`
-          : `Sa standard tier, wala sa ${n} alternatibo ang mas mura kaysa sa ${x.name}: naniningil ang ${x.name} ng ${feePair(x.futuresFees)} sa futures at ${feePair(x.spotFees)} sa spot (maker / taker), ang pinakamababang rate sa paghahambing na ito. Sulit pa ring tingnan ang mga alternatibo dahil sa ibang dahilan – regulasyon, mga produkto o mga bansang tinatanggap ng mga ito.`,
+          ? `${cheaperF.length ? `Sa perpetual futures: ${joinList(cheaperF.map((a) => `${a.name} (${feePair(a.futuresFees)})`))}, kumpara sa ${feePair(x.futuresFees)} sa ${x.name}.` : `Sa perpetual futures, wala sa ${n} alternatibo ang mas mura kaysa sa ${feePair(x.futuresFees)} ng ${x.name}.`} ${cheaperS.length ? `Sa spot: ${joinList(cheaperS.map((a) => `${a.name} (${spotPair(a)})`))}, kumpara sa ${spotPair(x)} sa ${x.name}.` : `Sa spot, wala sa mga ito ang mas mura kaysa sa ${spotPair(x)} ng ${x.name}.`} Maker / taker sa standard tier ang lahat ng numero.`
+          : `Sa standard tier, wala sa ${n} alternatibo ang mas mura kaysa sa ${x.name}: naniningil ang ${x.name} ng ${feePair(x.futuresFees)} sa futures at ${spotPair(x)} sa spot (maker / taker), ang pinakamababang rate sa paghahambing na ito. Sulit pa ring tingnan ang mga alternatibo dahil sa ibang dahilan – regulasyon, mga produkto o mga bansang tinatanggap ng mga ito.`,
     },
     {
       q: `Aling alternatibo sa ${x.name} ang may pinakamataas na leverage?`,
@@ -369,6 +402,10 @@ function buildAlternativesFaqs(x: Exchange, alts: Exchange[]): AltFaqGroup[] {
     },
   ];
 
+  // An exchange whose spot rate depends on the account type is named wherever its range is shown or it was left out of the comparison.
+  const accountNote = (list: Exchange[]) => (byAccountType(list).length ? ` ${byAccount(byAccountType(list))}` : "");
+  fees[0].a += accountNote([x]);
+  fees[1].a += accountNote([x, ...alts.filter((a) => cheaperS.includes(a) || !spotComparable(a, x))]);
   const restrictedAtHome = countries.filter((c) => xInfo.countries[c.key].status === "restricted" || xInfo.countries[c.key].status === "partial");
   const countryFaqs: Faq[] = [
     ...restrictedAtHome.slice(0, 4).map((c) => ({
@@ -471,6 +508,7 @@ export const fil: CompareText = {
   statusLabel,
   mark: { yes: "Oo", no: "Hindi", notFound: "Hindi nakita sa sariling website" },
   names,
+  byAccount,
   feeSentence,
   feeSummary,
   advantages,

@@ -23,17 +23,26 @@ import type { CountryKey, CountryStatus, FeatureKey } from "@/data/alternatives"
 import { getDictionary } from "@/i18n";
 import {
   addLater,
-  altInfo as altInfoIn,
   alternativesTo as alternativesIn,
+  altInfo as altInfoIn,
+  byAccountType,
+  byFees,
   cheaper,
+  cheaperOnSpot,
   countryGroups,
   feePair,
   highestLeverage,
+  largerMarket,
   largestOpenInterest,
   leverageOf,
   lowestFutures,
   lowestSpot,
   pct,
+  spotComparable,
+  spotEdge,
+  spotFee,
+  spotPair,
+  spotRivals,
   withFeature,
   withMica,
 } from "@/lib/compare";
@@ -112,8 +121,31 @@ const marketName = (market: "spot" | "futures") => (market === "spot" ? "Spot" :
 
 /* ------------------------------ pair comparison ----------------------------- */
 
+/** Said wherever the range of an exchange with account-dependent spot rates is shown, or the exchange was left out of a ranking. One sentence per exchange. */
+const byAccount = (list: Exchange[]) =>
+  list.map((e) => `${e.name} ၏ Spot အခကြေးငွေနှုန်းသည် အကောင့်အမျိုးအစားပေါ် မူတည်ပါသည်: ${spotPair(e)} (Maker / Taker)။`).join(" ");
+
+/** Who is cheapest on spot – or, when an exchange with account-dependent rates could undercut them (`rivals`), that no one is for everyone. */
+const spotLowest = (lowS: Exchange[], rivals: Exchange[]) =>
+  rivals.length
+    ? `Spot တွင် လူတိုင်းအတွက် အသက်သာဆုံး ဖြစ်သော Exchange မရှိပါ။ ${names(lowS)} က ${spotPair(lowS[0])} ကောက်ခံပြီး ${joinList(rivals.map((e) => `${e.name} (${spotPair(e)})`))} ကမူ အကောင့်အမျိုးအစားပေါ် မူတည်၍ ပိုသက်သာနိုင်သလို ပိုဈေးကြီးနိုင်ပါသည်။`
+    : `Spot တွင် ${names(lowS)} က ${spotPair(lowS[0])} ဖြင့် အသက်သာဆုံး ဖြစ်ပါသည်။`;
+
+/** The spot sentence of two exchanges when the rate of at least one depends on the account type. */
+function spotByAccount(a: Exchange, x: Exchange): string {
+  const edge = spotEdge(a, x);
+  const verdict =
+    edge === "a"
+      ? `မည်သည့် အကောင့်အမျိုးအစားဖြစ်စေ ${a.name} က ပိုသက်သာပါသည်`
+      : edge === "b"
+        ? `မည်သည့် အကောင့်အမျိုးအစားဖြစ်စေ ${x.name} က ပိုသက်သာပါသည်`
+        : "နှစ်ခုအနက် မည်သည့် Exchange က ပိုသက်သာသည်မှာ အကောင့်အမျိုးအစားပေါ် မူတည်ပါသည်";
+  return `Spot တွင် ${a.name} က ${spotPair(a)}၊ ${x.name} က ${spotPair(x)} (Maker / Taker) ကောက်ခံပါသည်။ ${verdict}။`;
+}
+
 /** One sentence comparing the standard fees of two exchanges on one market. */
 function feeSentence(a: Exchange, x: Exchange, market: "spot" | "futures"): string {
+  if (market === "spot" && byAccountType([a, x]).length) return spotByAccount(a, x);
   const fa = market === "spot" ? a.spotFees : a.futuresFees;
   const fx = market === "spot" ? x.spotFees : x.futuresFees;
   const label = marketName(market);
@@ -139,20 +171,23 @@ function feeSentence(a: Exchange, x: Exchange, market: "spot" | "futures"): stri
 
 /** Which alternatives are cheaper than, level with or more expensive than `x` on one market (standard tier). */
 function feeSummary(x: Exchange, alts: Exchange[], market: "spot" | "futures"): string {
-  const fee = (e: Exchange) => (market === "spot" ? e.spotFees : e.futuresFees);
-  const fx = fee(x);
-  const diff = (a: Exchange) => [Math.sign(pct(fee(a).maker) - pct(fx.maker)), Math.sign(pct(fee(a).taker) - pct(fx.taker))];
-  const same = alts.filter((a) => diff(a).every((d) => d === 0));
-  const lower = alts.filter((a) => !same.includes(a) && diff(a).every((d) => d <= 0));
-  const higher = alts.filter((a) => !same.includes(a) && diff(a).every((d) => d >= 0));
-  const mixed = alts.filter((a) => !same.includes(a) && !lower.includes(a) && !higher.includes(a));
-  const rates = (list: Exchange[]) => joinList(list.map((a) => `${a.name} (${feePair(fee(a))})`));
+  const pair = (e: Exchange) => (market === "spot" ? spotPair(e) : feePair(e.futuresFees));
+  // "a" – the alternative is cheaper, "b" – dearer, "tie" – same rates, null – no single answer.
+  const edge = (a: Exchange) => (market === "spot" ? spotEdge(a, x) : byFees(a.futuresFees, x.futuresFees));
+  const same = alts.filter((a) => edge(a) === "tie");
+  const lower = alts.filter((a) => edge(a) === "a");
+  const higher = alts.filter((a) => edge(a) === "b");
+  // No single answer: on spot the rate of one of the two depends on the account type (`open`), or one is cheaper for makers and the other for takers (`mixed`).
+  const open = alts.filter((a) => edge(a) === null && market === "spot" && byAccountType([a, x]).length > 0);
+  const mixed = alts.filter((a) => edge(a) === null && !open.includes(a));
+  const rates = (list: Exchange[]) => joinList(list.map((a) => `${a.name} (${pair(a)})`));
   return [
-    `${marketName(market)} တွင် ${x.name} က ${feePair(fx)} (Maker / Taker) ကောက်ခံပါသည်။`,
+    `${marketName(market)} တွင် ${x.name} က ${pair(x)} (Maker / Taker) ကောက်ခံပါသည်။`,
     lower.length ? `ပိုသက်သာသည်: ${rates(lower)}။` : `အစားထိုး Exchange ${alts.length} ခုအနက် ပိုသက်သာသည့် Exchange မရှိပါ။`,
     same.length ? `နှုန်း တူညီသည်: ${names(same)}။` : "",
     higher.length ? `ပိုဈေးကြီးသည်: ${rates(higher)}။` : "",
     mixed.length ? `တစ်ဖက်တွင်သာ ပိုသက်သာသည်: ${rates(mixed)}။` : "",
+    open.length ? `အကောင့်အမျိုးအစားပေါ် မူတည်သည်: ${rates(open)}။` : "",
   ]
     .filter(Boolean)
     .join(" ");
@@ -173,12 +208,11 @@ function advantages(a: Exchange, x: Exchange): string[] {
     else if (m < 0) out.push(`${label} Maker အခကြေးငွေ ပိုနည်းသည်: ${fx.maker} အစား ${fa.maker} (သို့သော် Taker အခကြေးငွေ ပိုများသည်)`);
     else if (t < 0) out.push(`${label} Taker အခကြေးငွေ ပိုနည်းသည်: ${fx.taker} အစား ${fa.taker} (သို့သော် Maker အခကြေးငွေ ပိုများသည်)`);
   };
-  fee("Spot", a.spotFees, x.spotFees);
+  if (spotComparable(a, x)) fee("Spot", spotFee(a), spotFee(x));
   fee("Futures", a.futuresFees, x.futuresFees);
-  if (leverageOf(a) > leverageOf(x)) out.push(`အများဆုံး Leverage ပိုမြင့်သည်: ${leverageOf(x)}x အစား ${leverageOf(a)}x`);
-  if (a.market.openInterestBn > x.market.openInterestBn)
+  // Market size is one point (open interest, volume and markets must agree); maximum leverage is no advantage.
+  if (largerMarket(a, x))
     out.push(`Derivatives Open Interest ပိုများသည်: ${withParticle(formatBn(x.market.openInterestBn), "နှင့်")} ယှဉ်လျှင် ${formatBn(a.market.openInterestBn)}`);
-  if (a.market.markets > x.market.markets) out.push(`Derivatives ဈေးကွက် ပိုများသည်: ${x.market.markets} ခုနှင့် ယှဉ်လျှင် ${a.market.markets} ခု`);
   if (addLater(a) === "yes" && addLater(x) !== "yes")
     out.push(`မေ့ကျန်ခဲ့သော Referral Code ကို နောက်မှ ထည့်နိုင်သေးသည် (${withoutYes(a.referral.afterSignupShort)})`);
 
@@ -283,7 +317,7 @@ function buildAlternativesFaqs(x: Exchange, alts: Exchange[]): AltFaqGroup[] {
   const highest = highestLeverage(alts);
   const oi = largestOpenInterest(alts);
   const cheaperF = alts.filter((a) => cheaper(a.futuresFees, x.futuresFees));
-  const cheaperS = alts.filter((a) => cheaper(a.spotFees, x.spotFees));
+  const cheaperS = alts.filter((a) => cheaperOnSpot(a, x));
   const mica = withMica(alts);
   const noMica = alts.filter((a) => !altInfo(a).mica);
   const xInfo = altInfo(x);
@@ -306,14 +340,14 @@ function buildAlternativesFaqs(x: Exchange, alts: Exchange[]): AltFaqGroup[] {
   const fees: Faq[] = [
     {
       q: `${x.name} အစားထိုး Exchange တွေထဲမှာ ဘယ်ဟာ အခကြေးငွေ အနည်းဆုံးလဲ?`,
-      a: `${names(lowF)} သည် ${n} ခုအနက် ပုံမှန် Futures အခကြေးငွေ အနည်းဆုံး ဖြစ်ပါသည်: ${feePair(lowF[0].futuresFees)} (Maker / Taker)။ Spot တွင် ${names(lowS)} က ${feePair(lowS[0].spotFees)} ဖြင့် အသက်သာဆုံး ဖြစ်ပါသည်။ ${x.name} က Futures တွင် ${feePair(x.futuresFees)} နှင့် Spot တွင် ${feePair(x.spotFees)} ကောက်ခံပါသည်။${lowF.length === 1 ? ` ${stop(lowF[0].feeNote)}` : ""} ဤနှုန်းများသည် ပုံမှန်အဆင့် နှုန်းများ ဖြစ်ပြီး VIP အဆင့်များနှင့် Exchange ၏ ကိုယ်ပိုင် Token များဖြင့် ထပ်မံ လျှော့ချနိုင်ပါသည်။`,
+      a: `${names(lowF)} သည် ${n} ခုအနက် ပုံမှန် Futures အခကြေးငွေ အနည်းဆုံး ဖြစ်ပါသည်: ${feePair(lowF[0].futuresFees)} (Maker / Taker)။ ${spotLowest(lowS, spotRivals(alts))} ${x.name} က Futures တွင် ${feePair(x.futuresFees)} နှင့် Spot တွင် ${spotPair(x)} ကောက်ခံပါသည်။${lowF.length === 1 ? ` ${stop(lowF[0].feeNote)}` : ""} ဤနှုန်းများသည် ပုံမှန်အဆင့် နှုန်းများ ဖြစ်ပြီး VIP အဆင့်များနှင့် Exchange ၏ ကိုယ်ပိုင် Token များဖြင့် ထပ်မံ လျှော့ချနိုင်ပါသည်။`,
     },
     {
       q: `${x.name} ထက် အခကြေးငွေ သက်သာတဲ့ Exchange တွေ ဘာတွေလဲ?`,
       a:
         cheaperF.length || cheaperS.length
-          ? `${cheaperF.length ? `Perpetual Futures တွင် ပိုသက်သာသည်မှာ ${joinList(cheaperF.map((a) => `${a.name} (${feePair(a.futuresFees)})`))} ဖြစ်ပြီး ${x.name} တွင် ${feePair(x.futuresFees)} ဖြစ်ပါသည်။` : `Perpetual Futures တွင် အစားထိုး Exchange ${n} ခုအနက် မည်သည့် Exchange မျှ ${x.name} ၏ ${feePair(x.futuresFees)} ထက် မသက်သာပါ။`} ${cheaperS.length ? `Spot တွင် ပိုသက်သာသည်မှာ ${joinList(cheaperS.map((a) => `${a.name} (${feePair(a.spotFees)})`))} ဖြစ်ပြီး ${x.name} တွင် ${feePair(x.spotFees)} ဖြစ်ပါသည်။` : `Spot တွင်မူ မည်သည့် Exchange မျှ ${x.name} ၏ ${feePair(x.spotFees)} ထက် မသက်သာပါ။`} ကိန်းဂဏန်းအားလုံးသည် ပုံမှန်အဆင့်ရှိ Maker / Taker နှုန်းများ ဖြစ်ပါသည်။`
-          : `ပုံမှန်အဆင့်တွင် အစားထိုး Exchange ${n} ခုအနက် မည်သည့် Exchange မျှ ${x.name} ထက် မသက်သာပါ: ${x.name} က Futures တွင် ${feePair(x.futuresFees)} နှင့် Spot တွင် ${feePair(x.spotFees)} (Maker / Taker) ကောက်ခံပြီး ဤနှိုင်းယှဉ်ချက်တွင် အနိမ့်ဆုံး နှုန်းများ ဖြစ်ပါသည်။ သို့သော် အစားထိုး Exchange များကို ကြီးကြပ်မှု၊ ထုတ်ကုန်များ သို့မဟုတ် လက်ခံသည့် နိုင်ငံများကဲ့သို့ အခြား အကြောင်းရင်းများအတွက် ကြည့်ရှုသင့်ပါသည်။`,
+          ? `${cheaperF.length ? `Perpetual Futures တွင် ပိုသက်သာသည်မှာ ${joinList(cheaperF.map((a) => `${a.name} (${feePair(a.futuresFees)})`))} ဖြစ်ပြီး ${x.name} တွင် ${feePair(x.futuresFees)} ဖြစ်ပါသည်။` : `Perpetual Futures တွင် အစားထိုး Exchange ${n} ခုအနက် မည်သည့် Exchange မျှ ${x.name} ၏ ${feePair(x.futuresFees)} ထက် မသက်သာပါ။`} ${cheaperS.length ? `Spot တွင် ပိုသက်သာသည်မှာ ${joinList(cheaperS.map((a) => `${a.name} (${spotPair(a)})`))} ဖြစ်ပြီး ${x.name} တွင် ${spotPair(x)} ဖြစ်ပါသည်။` : `Spot တွင်မူ မည်သည့် Exchange မျှ ${x.name} ၏ ${spotPair(x)} ထက် မသက်သာပါ။`} ကိန်းဂဏန်းအားလုံးသည် ပုံမှန်အဆင့်ရှိ Maker / Taker နှုန်းများ ဖြစ်ပါသည်။`
+          : `ပုံမှန်အဆင့်တွင် အစားထိုး Exchange ${n} ခုအနက် မည်သည့် Exchange မျှ ${x.name} ထက် မသက်သာပါ: ${x.name} က Futures တွင် ${feePair(x.futuresFees)} နှင့် Spot တွင် ${spotPair(x)} (Maker / Taker) ကောက်ခံပြီး ဤနှိုင်းယှဉ်ချက်တွင် အနိမ့်ဆုံး နှုန်းများ ဖြစ်ပါသည်။ သို့သော် အစားထိုး Exchange များကို ကြီးကြပ်မှု၊ ထုတ်ကုန်များ သို့မဟုတ် လက်ခံသည့် နိုင်ငံများကဲ့သို့ အခြား အကြောင်းရင်းများအတွက် ကြည့်ရှုသင့်ပါသည်။`,
     },
     {
       q: `${x.name} အစားထိုး Exchange တွေထဲမှာ ဘယ်ဟာ Leverage အမြင့်ဆုံးလဲ?`,
@@ -323,6 +357,10 @@ function buildAlternativesFaqs(x: Exchange, alts: Exchange[]): AltFaqGroup[] {
     },
   ];
 
+  // An exchange whose spot rate depends on the account type is named wherever its range is shown or it was left out of the comparison.
+  const accountNote = (list: Exchange[]) => (byAccountType(list).length ? ` ${byAccount(byAccountType(list))}` : "");
+  fees[0].a += accountNote([x]);
+  fees[1].a += accountNote([x, ...alts.filter((a) => cheaperS.includes(a) || !spotComparable(a, x))]);
   const restrictedAtHome = countries.filter((c) => xInfo.countries[c.key].status === "restricted" || xInfo.countries[c.key].status === "partial");
   const countryFaqs: Faq[] = [
     ...restrictedAtHome.slice(0, 4).map((c) => ({
@@ -430,6 +468,7 @@ export const my: CompareText = {
   statusLabel,
   mark: { yes: "ရှိ", no: "မရှိ", notFound: "Exchange ၏ ဝက်ဘ်ဆိုက်တွင် မတွေ့ပါ" },
   names,
+  byAccount,
   feeSentence,
   feeSummary,
   advantages,

@@ -15,7 +15,7 @@ import type { FeatureKey } from "@/data/alternatives";
 import type { Locale } from "@/i18n/config";
 import { versusText } from "@/i18n/versus";
 import { formatBn } from "./seo";
-import { addLater, altInfo, feePair, leverageOf, pct } from "./compare";
+import { addLater, altInfo, byFees, feePair, largerMarket, spotEdge, spotPair } from "./compare";
 
 export type { VersusFaqGroup } from "@/i18n/versus";
 
@@ -23,17 +23,12 @@ export type { VersusFaqGroup } from "@/i18n/versus";
 
 /** "a" / "b" – that exchange is ahead; "tie" – level; null – not comparable. */
 export type Edge = "a" | "b" | "tie" | null;
-export type ScoreRow = { label: string; topic: string; a: string; b: string; edge: Edge };
+/** `noteA` / `noteB`: what the value applies to (platform, contracts), shown under it. */
+export type ScoreRow = { label: string; topic: string; a: string; b: string; edge: Edge; noteA?: string; noteB?: string };
 
 const byNumber = (va: number, vb: number, higherWins: boolean): Edge => (va === vb ? "tie" : va > vb === higherWins ? "a" : "b");
-const byFees = (fa: Fee, fb: Fee): Edge => {
-  const m = Math.sign(pct(fa.maker) - pct(fb.maker));
-  const t = Math.sign(pct(fa.taker) - pct(fb.taker));
-  if (m === 0 && t === 0) return "tie";
-  if (m <= 0 && t <= 0) return "a";
-  if (m >= 0 && t >= 0) return "b";
-  return null; // one is cheaper for makers, the other for takers
-};
+/** Platform and, where the rate is limited to them, the contracts a fee was read for ("mexc.com · BTCUSDT, ETHUSDT"). */
+export const feeScope = (f: Fee) => [f.entity, f.pairGroup].filter(Boolean).join(" · ") || undefined;
 const laterRank = { yes: 2, request: 1, no: 0 } as const;
 const offer = (e: Exchange) => e.feeDiscount || e.bonusHeadline;
 /** The English entry of an exchange – for numbers that are read off its (English) wording. */
@@ -55,23 +50,24 @@ export function scoreRows(a: Exchange, b: Exchange, locale: Locale = "en"): Scor
   const ib = altInfo(b, locale);
   const bn = (n: number) => formatBn(n, locale);
   const micaEdge: Edge = ia.mica && !ib.mica ? "a" : ib.mica && !ia.mica ? "b" : "tie";
+  const size = (e: Exchange) => [bn(e.market.openInterestBn), bn(e.market.volume24hBn), String(e.market.markets)].join(" · ");
+  const sameSize = (x: Exchange, y: Exchange) =>
+    x.market.openInterestBn === y.market.openInterestBn && x.market.volume24hBn === y.market.volume24hBn && x.market.markets === y.market.markets;
   return [
-    { ...r.futuresFees, a: feePair(a.futuresFees), b: feePair(b.futuresFees), edge: byFees(a.futuresFees, b.futuresFees) },
-    { ...r.spotFees, a: feePair(a.spotFees), b: feePair(b.spotFees), edge: byFees(a.spotFees, b.spotFees) },
-    { ...r.leverage, a: a.maxLeverage, b: b.maxLeverage, edge: byNumber(leverageOf(a), leverageOf(b), true) },
     {
-      ...r.openInterest,
-      a: bn(a.market.openInterestBn),
-      b: bn(b.market.openInterestBn),
-      edge: byNumber(a.market.openInterestBn, b.market.openInterestBn, true),
+      ...r.futuresFees,
+      a: feePair(a.futuresFees),
+      b: feePair(b.futuresFees),
+      edge: byFees(a.futuresFees, b.futuresFees),
+      noteA: feeScope(a.futuresFees),
+      noteB: feeScope(b.futuresFees),
     },
-    {
-      ...r.volume,
-      a: bn(a.market.volume24hBn),
-      b: bn(b.market.volume24hBn),
-      edge: byNumber(a.market.volume24hBn, b.market.volume24hBn, true),
-    },
-    { ...r.markets, a: String(a.market.markets), b: String(b.market.markets), edge: byNumber(a.market.markets, b.market.markets, true) },
+    // Where a spot rate depends on the account model the cell shows the range, and a side is ahead only if it is cheaper on every account.
+    { ...r.spotFees, a: spotPair(a), b: spotPair(b), edge: spotEdge(a, b), noteA: feeScope(a.spotFees), noteB: feeScope(b.spotFees) },
+    // Listed, not scored: a higher limit is more risk, not a better offer.
+    { ...r.leverage, a: a.maxLeverage, b: b.maxLeverage, edge: null },
+    // Open interest, volume and number of markets all measure size: one row, one point, decided only when all three agree.
+    { ...r.marketSize, a: size(a), b: size(b), edge: largerMarket(a, b) ? "a" : largerMarket(b, a) ? "b" : sameSize(a, b) ? "tie" : null },
     { ...r.users, a: a.users, b: b.users, edge: byNumber(Number.parseFloat(english(a).users), Number.parseFloat(english(b).users), true) },
     { ...r.assets, a: a.assets, b: b.assets, edge: null },
     { ...r.founded, a: a.founded, b: b.founded, edge: null },
@@ -103,7 +99,7 @@ export function scoreRows(a: Exchange, b: Exchange, locale: Locale = "en"): Scor
   ];
 }
 
-/** How many of the measurable rows each side is ahead on. */
+/** How many of the scored rows each side is ahead on. Rows with `edge: null` are listed in the table and not counted. */
 export function scoreSummary(a: Exchange, b: Exchange, locale: Locale = "en") {
   const rows = scoreRows(a, b, locale).filter((r) => r.edge !== null);
   return {

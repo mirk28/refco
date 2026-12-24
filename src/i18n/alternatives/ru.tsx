@@ -104,7 +104,8 @@ export const ru: AlternativesTexts = {
   noneOfThem: "Ни одна из них",
 
   /* ---------------------------------- hero ---------------------------------- */
-  updated: (date) => `Проверено и обновлено ${date}`,
+  updated: (checked, updated) =>
+    checked === updated ? `Проверено и обновлено ${updated}` : `Факты проверены ${checked} · страница обновлена ${updated}`,
   h1: (name, n) => `Альтернативы ${read(name)}: сравнение ${n} ${slavicForm(n, exchangesGen)}`,
   quickAnswer: "Краткий ответ",
   chipsLabel: "Что сравниваем",
@@ -210,7 +211,7 @@ export const ru: AlternativesTexts = {
   needLowestFutures: "Самые низкие комиссии на фьючерсах",
   needLowestSpot: "Самые низкие комиссии на споте",
   needHighestLeverage: "Самое высокое кредитное плечо",
-  needDeepest: "Самый глубокий рынок деривативов",
+  needDeepest: "Самый большой открытый интерес по деривативам",
   needMostMarkets: "Больше всего рынков деривативов",
   needMica: "Платформа с разрешением по MiCA для Европейской экономической зоны (ЕЭЗ)",
   needAddLater: "Реферальный код можно привязать после регистрации",

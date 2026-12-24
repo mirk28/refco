@@ -12,7 +12,7 @@ import { exchanges } from "@/data/exchanges";
 import type { CountryKey, FeatureKey } from "@/data/alternatives";
 import { getDictionary } from "@/i18n";
 import { compareText } from "@/i18n/compare";
-import { addLater, altInfo as altInfoIn, feePair, leverageOf, verb } from "@/lib/compare";
+import { addLater, altInfo as altInfoIn, byAccountType, feePair, leverageOf, spotPair, verb } from "@/lib/compare";
 import { formatBn as formatBnIn, prettyDate as prettyDateIn } from "@/lib/seo";
 import type { ScoreRow, ScoreSummary } from "@/lib/versus";
 import { site } from "@/config/site";
@@ -24,7 +24,7 @@ const joinList = getDictionary(locale).list;
 const altInfo = (e: Exchange) => altInfoIn(e, locale);
 const formatBn = (n: number) => formatBnIn(n, locale);
 const prettyDate = (iso: string) => prettyDateIn(iso, locale);
-const { advantages, feeSentence, names } = ct;
+const { advantages, byAccount, feeSentence, names } = ct;
 const featureList = ct.features;
 const countryList = ct.countries;
 type Country = (typeof countryList)[number];
@@ -63,8 +63,8 @@ function leverageSentence(a: Exchange, b: Exchange): string {
 }
 
 function depthSentence(a: Exchange, b: Exchange): string {
-  const deeper = a.market.openInterestBn >= b.market.openInterestBn ? a : b;
-  return `En el ranking de derivados de CoinMarketCap (${prettyDate(site.marketDataDate)}), ${a.name} tenía ${formatBn(a.market.openInterestBn)} de interés abierto en ${a.market.markets} mercados y ${b.name} ${formatBn(b.market.openInterestBn)} en ${b.market.markets}. ${deeper.name} tiene el mercado más profundo, lo que suele traducirse en spreads más ajustados en órdenes grandes.`;
+  const larger = a.market.openInterestBn >= b.market.openInterestBn ? a : b;
+  return `En el ranking de derivados de CoinMarketCap (${prettyDate(site.marketDataDate)}), ${a.name} tenía ${formatBn(a.market.openInterestBn)} de interés abierto en ${a.market.markets} mercados y ${b.name} ${formatBn(b.market.openInterestBn)} en ${b.market.markets}. ${larger.name} tiene el mayor interés abierto. El interés abierto muestra el tamaño de un mercado, no sus costes de trading: no medimos los spreads ni la profundidad del libro de órdenes.`;
 }
 
 /** Products that `a` shows on its site and `b` does not, as one sentence ("" when there are none). */
@@ -215,19 +215,20 @@ function buildVersusFaqs(a: Exchange, b: Exchange, s: ScoreSummary, differing: C
 /* ------------------------------ comparison hub ------------------------------ */
 
 const hubAnswer = ({ lowF, hi, oi, mica }: HubFacts) =>
-  `${names(lowF)} ${verb(lowF, "tiene", "tienen")} las comisiones estándar de futuros más bajas (${feePair(lowF[0].futuresFees)} maker / taker), ${names(hi)} el mayor apalancamiento (${leverageOf(hi[0])}x) y ${names(oi)} el mercado de derivados más profundo (${formatBn(oi[0].market.openInterestBn)} de interés abierto). ${names(mica)} ${verb(mica, "nombra", "nombran")} una plataforma autorizada bajo MiCA para los residentes del EEE. Qué exchange te conviene más depende de la pareja entre la que estés decidiendo – elígela abajo.`;
+  `${names(lowF)} ${verb(lowF, "tiene", "tienen")} las comisiones estándar de futuros más bajas (${feePair(lowF[0].futuresFees)} maker / taker), ${names(hi)} el mayor apalancamiento (${leverageOf(hi[0])}x) y ${names(oi)} el mayor interés abierto en derivados (${formatBn(oi[0].market.openInterestBn)}). ${names(mica)} ${verb(mica, "nombra", "nombran")} una plataforma autorizada bajo MiCA para los residentes del EEE. Qué exchange te conviene más depende de la pareja entre la que estés decidiendo – elígela abajo.`;
 
 function hubFaqs({ all, ranked, lowF, lowS, hi, mica, date, marketDate }: HubFacts): Faq[] {
   const later = all.filter((e) => addLater(e) !== "no");
+  const multi = byAccountType(all);
   const signupOnly = all.filter((e) => addLater(e) === "no");
   const noMica = all.filter((e) => !altInfo(e).mica);
   return [
     {
       q: "¿Qué exchange de criptomonedas tiene las comisiones más bajas?",
-      a: `En el nivel estándar, ${names(lowF)} ${verb(lowF, "tiene", "tienen")} las comisiones de futuros más bajas, con ${feePair(lowF[0].futuresFees)} (maker / taker), y ${names(lowS)} las comisiones spot más bajas, con ${feePair(lowS[0].spotFees)}. Los demás exchanges: ${ranked
+      a: `En el nivel estándar, ${names(lowF)} ${verb(lowF, "tiene", "tienen")} las comisiones de futuros más bajas, con ${feePair(lowF[0].futuresFees)} (maker / taker), y ${names(lowS)} las comisiones spot más bajas, con ${spotPair(lowS[0])}. Los demás exchanges: ${ranked
         .filter((e) => !lowF.includes(e))
-        .map((e) => `${e.name} ${feePair(e.futuresFees)} en futuros y ${feePair(e.spotFees)} en spot`)
-        .join("; ")}. Los niveles VIP y los tokens de los exchanges reducen aún más estas tarifas.`,
+        .map((e) => `${e.name} ${feePair(e.futuresFees)} en futuros y ${spotPair(e)} en spot`)
+        .join("; ")}.${multi.length ? ` ${byAccount(multi)}` : ""} Los niveles VIP y los tokens de los exchanges reducen aún más estas tarifas.`,
     },
     {
       q: "¿Qué exchange de criptomonedas ofrece el mayor apalancamiento?",
@@ -237,8 +238,8 @@ function hubFaqs({ all, ranked, lowF, lowS, hi, mica, date, marketDate }: HubFac
         .join(", ")}. Un apalancamiento alto aumenta mucho el riesgo de liquidación.`,
     },
     {
-      q: "¿Qué exchange de criptomonedas tiene el mercado de futuros más profundo?",
-      a: `Por interés abierto en el ranking de derivados de CoinMarketCap (${marketDate}): ${ranked.map((e) => `${e.name} ${formatBn(e.market.openInterestBn)}`).join(", ")}. Un mercado más profundo suele traducirse en spreads más ajustados en órdenes grandes.`,
+      q: "¿Qué exchange de criptomonedas tiene el mayor mercado de futuros?",
+      a: `Por interés abierto en el ranking de derivados de CoinMarketCap (${marketDate}): ${ranked.map((e) => `${e.name} ${formatBn(e.market.openInterestBn)}`).join(", ")}. El interés abierto muestra el tamaño de un mercado, no sus costes de trading: no medimos los spreads ni la profundidad del libro de órdenes.`,
     },
     {
       q: "¿Qué exchanges tienen una plataforma autorizada bajo MiCA para el EEE?",
@@ -261,10 +262,8 @@ export const es: VersusText = {
   rows: {
     futuresFees: { label: "Comisiones de futuros (maker / taker)", topic: "comisiones de futuros" },
     spotFees: { label: "Comisiones spot (maker / taker)", topic: "comisiones spot" },
-    leverage: { label: "Apalancamiento máximo", topic: "apalancamiento máximo" },
-    openInterest: { label: "Interés abierto en derivados", topic: "interés abierto" },
-    volume: { label: "Volumen de derivados en 24 h", topic: "volumen de derivados en 24 horas" },
-    markets: { label: "Mercados de derivados", topic: "número de mercados de derivados" },
+    leverage: { label: "Apalancamiento máximo (no puntúa)", topic: "" },
+    marketSize: { label: "Mercado de derivados: interés abierto · volumen en 24 h · mercados", topic: "tamaño del mercado de derivados" },
     users: { label: "Usuarios (cifras propias)", topic: "número de usuarios" },
     assets: { label: "Activos listados (cifras propias)", topic: "" },
     founded: { label: "Año de fundación", topic: "" },
@@ -333,7 +332,7 @@ export const es: VersusText = {
       "at-a-glance": "De un vistazo",
       verdict: "Cuál elegir",
       fees: "Comisiones",
-      leverage: "Apalancamiento y profundidad",
+      leverage: "Apalancamiento y tamaño de mercado",
       products: "Productos",
       countries: "Países",
       kyc: "Verificación (KYC)",
@@ -346,13 +345,14 @@ export const es: VersusText = {
     onThisPage: "En esta página",
 
     /* Hero */
-    updated: (date) => `Comprobado y actualizado el ${date}`,
+    updated: (checked, updated) =>
+      checked === updated ? `Comprobado y actualizado el ${updated}` : `Datos comprobados el ${checked} · página actualizada el ${updated}`,
     h1: (a, b) => `${a.name} vs ${b.name}: comisiones, apalancamiento y seguridad comparados`,
     quickAnswer: "Respuesta rápida",
     keyFigures: "Cifras clave",
     chips: (a, b, oiA, oiB) => [
       `Futuros ${feePair(a.futuresFees)} vs ${feePair(b.futuresFees)}`,
-      `Spot ${feePair(a.spotFees)} vs ${feePair(b.spotFees)}`,
+      `Spot ${spotPair(a)} vs ${spotPair(b)}`,
       `Apalancamiento ${leverageOf(a)}x vs ${leverageOf(b)}x`,
       `Interés abierto ${oiA} vs ${oiB}`,
     ],
@@ -371,11 +371,13 @@ export const es: VersusText = {
     glanceText: (a, b, s) =>
       `Busques ${a.name} vs ${b.name} o ${b.name} vs ${a.name}, la comparación es la misma. De los ${s.measurable} puntos que se pueden decidir con las cifras, ${a.name} va por delante en ${s.a.length} y ${b.name} en ${s.b.length}${s.tie.length ? `; ${s.tie.length} ${tied(s.tie.length)}` : ""}. Los puntos no tienen la misma importancia – unas comisiones más bajas pesan más para un trader activo que una lista de monedas más larga –, así que lee la columna que encaje con tu forma de operar.`,
     glanceCaption: (a, b) => `${a.name} vs ${b.name}: comisiones, apalancamiento, tamaño de mercado, productos, países, verificación y reglas de referido`,
+    /** Read out before the small line under a fee, which names the platform and the pairs the rate applies to. */
+    appliesTo: "Se aplica a:",
     compared: "Comparado",
     ahead: "Por delante",
     level: "Empate",
     glanceNote: (marketDate, date) =>
-      `Comisiones: nivel estándar (no VIP). Interés abierto, volumen y mercados: ranking de derivados de CoinMarketCap, ${marketDate}. "–" significa que los dos valores no se pueden ordenar entre sí. Todo lo demás se leyó en los sitios de los propios exchanges el ${date}.`,
+      `Comisiones: nivel estándar (no VIP) de la plataforma indicada debajo de cada tarifa; una plataforma regional del mismo exchange puede cobrar otras tarifas. Un rango significa que la tarifa depende del tipo de cuenta. El apalancamiento máximo aparece en la tabla, pero no cuenta como punto. El interés abierto, el volumen en 24 horas y los mercados (ranking de derivados de CoinMarketCap, ${marketDate}) cuentan como un solo punto, y solo cuando los tres apuntan en la misma dirección. "–" significa que los dos valores no se pueden ordenar entre sí. Todo lo demás se leyó en los sitios de los propios exchanges el ${date}.`,
 
     /* Verdict */
     verdictTitle: (a, b) => `${a.name} o ${b.name}: ¿cuál deberías elegir?`,
@@ -405,7 +407,7 @@ export const es: VersusText = {
     noTokenDiscount: "No publica ningún descuento por pagar las comisiones con un token del exchange.",
 
     /* Leverage */
-    leverageTitle: "Apalancamiento y profundidad de mercado",
+    leverageTitle: "Apalancamiento y tamaño del mercado",
     leverageRisk: "Un apalancamiento alto aumenta mucho el riesgo de liquidación – el máximo es un límite, no una recomendación.",
     leverageCaption: (a, b) => `Apalancamiento y datos del mercado de derivados de ${a.name} y ${b.name}`,
     maxLeverage: "Apalancamiento máximo",
@@ -538,10 +540,11 @@ export const es: VersusText = {
     answer: hubAnswer,
     faqs: hubFaqs,
 
-    updated: (date) => `Comprobado y actualizado el ${date}`,
+    updated: (checked, updated) =>
+      checked === updated ? `Comprobado y actualizado el ${updated}` : `Datos comprobados el ${checked} · página actualizada el ${updated}`,
     h1: (pairs) => `Comparar exchanges de criptomonedas: ${pairs} comparaciones directas`,
     lead: (exchangeCount) =>
-      `${exchangeCount} exchanges, cada pareja comparada en los mismos puntos: comisiones, apalancamiento, profundidad de mercado, productos, disponibilidad por país, verificación de identidad, regulación y ofertas de referido. Cada comparación usa las cifras de los sitios de los propios exchanges.`,
+      `${exchangeCount} exchanges, cada pareja comparada en los mismos puntos: comisiones, apalancamiento, tamaño de mercado, productos, disponibilidad por país, verificación de identidad, regulación y ofertas de referido. Cada comparación usa las cifras de los sitios de los propios exchanges.`,
     quickAnswer: "Respuesta rápida",
 
     pickTitle: "Elige dos exchanges para comparar",
@@ -552,7 +555,7 @@ export const es: VersusText = {
 
     tableTitle: (exchangeCount) => `Los ${exchangeCount} exchanges lado a lado`,
     tableText:
-      "Ofertas para nuevos usuarios, comisiones estándar (no VIP), apalancamiento y profundidad de mercado de todos los exchanges en una sola tabla.",
+      "Ofertas para nuevos usuarios, comisiones estándar (no VIP), apalancamiento y tamaño de mercado de todos los exchanges en una sola tabla.",
     tableNote: (date, marketDate) =>
       `Comisiones: nivel estándar publicado por cada exchange, comprobado el ${date}. Interés abierto y mercados: CoinMarketCap, ${marketDate}.`,
 

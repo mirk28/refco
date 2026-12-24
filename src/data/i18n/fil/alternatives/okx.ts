@@ -1,12 +1,12 @@
 import type { AlternativesText } from "../../../types";
 
 export const okx: AlternativesText = {
-  role: "Mababang fees, options at MiCA",
-  pick: "Ang OKX ay nag-aalok ng mababang fees kasama ang options at isang platform na awtorisado sa ilalim ng MiCA para sa EEA",
+  role: "Mababang futures fees, options at MiCA",
+  pick: "Ang OKX ay nag-aalok ng mababang futures fees kasama ang options at isang platform na awtorisado sa ilalim ng MiCA para sa EEA",
   pitch:
-    "Naniningil ang OKX ng 0.08% maker / 0.10% taker sa spot at 0.02% / 0.05% sa futures at mga perpetual contract, may options sa 0.03%, at naglalabas ng proof of reserves bawat buwan. May platform na awtorisado sa ilalim ng MiCA ang mga residente ng EEA (European Economic Area), ang OKX Europe – pero limitado roon sa 10x ang mga perpetual contract.",
+    "Naniningil ang OKX ng 0.02% maker / 0.05% taker sa futures at mga perpetual contract at, sa OKX Europe, ng 0.08% / 0.10% o 0.10% / 0.20% sa spot depende sa uri ng account, may options sa 0.03%, at naglalabas ng proof of reserves bawat buwan. May platform na awtorisado sa ilalim ng MiCA ang mga residente ng EEA (European Economic Area), ang OKX Europe – pero limitado roon sa 10x ang mga perpetual contract.",
   chooseIf: [
-    "Gusto mo ng mababang standard fees sa spot, futures at options",
+    "Gusto mo ng mababang standard fees sa futures at options",
     "Nakatira ka sa EEA at gusto mo ng exchange na awtorisado sa ilalim ng MiCA",
     "Mahalaga sa iyo ang buwanang proof of reserves na puwede mong ikumpara sa sarili mong balance",
   ],
@@ -16,7 +16,7 @@ export const okx: AlternativesText = {
     "Posibleng makalimutan mo ang referral code – hindi ito idinadagdag ng OKX pagkatapos mag-sign up",
   ],
   intro:
-    "Isa ang OKX sa pinakamalalaking exchange para sa spot at derivatives, na may mababang standard fees at buwanang proof of reserves. Naghahanap ang mga tao ng alternatibo sa OKX pangunahin dahil nakadepende nang malaki sa kung saan ka nakatira ang puwede mong gamitin sa trading – limitado sa 10x ang mga perpetual sa OKX Europe –, dahil hanggang 100x lang ang global site, o dahil sarado ang OKX sa Canada, India, Japan at Hong Kong. Inihahambing ng page na ito ang anim na pinakamalapit na alternatibo sa OKX, gamit ang mga numero mula sa sariling website ng mga exchange.",
+    "Isa ang OKX sa pinakamalalaking exchange para sa spot at derivatives, na may mababang standard futures fees at buwanang proof of reserves. Naghahanap ang mga tao ng alternatibo sa OKX pangunahin dahil nakadepende nang malaki sa kung saan ka nakatira ang puwede mong gamitin sa trading – limitado sa 10x ang mga perpetual sa OKX Europe –, dahil hanggang 100x lang ang global site, o dahil sarado ang OKX sa Canada, India, Japan at Hong Kong. Inihahambing ng page na ito ang anim na pinakamalapit na alternatibo sa OKX, gamit ang mga numero mula sa sariling website ng mga exchange.",
   reasons: [
     {
       title: "Limitado ang leverage – lalo na sa Europa",
@@ -44,7 +44,7 @@ export const okx: AlternativesText = {
     },
   ],
   stayIf: [
-    "Maingat ka sa fees: mababang standard fees ang 0.08% / 0.10% sa spot at 0.02% / 0.05% sa futures",
+    "Maingat ka sa fees sa futures: mababang standard rate ang 0.02% maker / 0.05% taker",
     "Nagte-trade ka ng options o expiry futures bukod sa perpetual swap",
     "Residente ka ng EEA (European Economic Area) at gusto mong manatili sa platform na awtorisado sa ilalim ng MiCA",
   ],

@@ -20,18 +20,27 @@ import type { CountryKey, CountryStatus, FeatureKey } from "@/data/alternatives"
 import { getDictionary } from "@/i18n";
 import {
   addLater,
-  altInfo as altInfoIn,
   alternativesTo as alternativesIn,
+  altInfo as altInfoIn,
+  byAccountType,
+  byFees,
   cheaper,
+  cheaperOnSpot,
   countryGroups,
   feePair,
   highestLeverage,
+  largerMarket,
   largestOpenInterest,
   lcFirst,
   leverageOf,
   lowestFutures,
   lowestSpot,
   pct,
+  spotComparable,
+  spotEdge,
+  spotFee,
+  spotPair,
+  spotRivals,
   verb,
   withFeature,
   withMica,
@@ -155,8 +164,30 @@ const marketName = (market: "spot" | "futures") => (market === "spot" ? "spot" :
 
 /* ------------------------------ pair comparison ----------------------------- */
 
+/** Said wherever the range of an exchange with account-dependent spot rates is shown, or the exchange was left out of a ranking. One sentence per exchange. */
+const byAccount = (list: Exchange[]) => list.map((e) => `Tarif spot ${e.name} bergantung pada jenis akun: ${spotPair(e)} (maker / taker).`).join(" ");
+
+/** Who is cheapest on spot – or, when an exchange with account-dependent rates could undercut them (`rivals`), that no one is for everyone. */
+const spotLowest = (lowS: Exchange[], rivals: Exchange[]) =>
+  rivals.length
+    ? `Untuk spot, tidak ada exchange yang paling murah bagi semua orang: ${names(lowS)} mengenakan ${spotPair(lowS[0])}, sedangkan ${joinList(rivals.map((e) => `${e.name} (${spotPair(e)})`))} bisa lebih murah atau lebih mahal, bergantung pada jenis akun.`
+    : `Untuk spot, ${names(lowS)} paling murah dengan ${spotPair(lowS[0])}.`;
+
+/** The spot sentence of two exchanges when the rate of at least one depends on the account type. */
+function spotByAccount(a: Exchange, x: Exchange): string {
+  const edge = spotEdge(a, x);
+  const verdict =
+    edge === "a"
+      ? `${a.name} lebih murah apa pun jenis akunnya`
+      : edge === "b"
+        ? `${x.name} lebih murah apa pun jenis akunnya`
+        : "mana yang lebih murah di antara keduanya bergantung pada jenis akun";
+  return `Untuk spot, ${a.name} mengenakan ${spotPair(a)} dan ${x.name} ${spotPair(x)} (maker / taker) – ${verdict}.`;
+}
+
 /** One sentence comparing the standard fees of two exchanges on one market. */
 function feeSentence(a: Exchange, x: Exchange, market: "spot" | "futures"): string {
+  if (market === "spot" && byAccountType([a, x]).length) return spotByAccount(a, x);
   const fa = market === "spot" ? a.spotFees : a.futuresFees;
   const fx = market === "spot" ? x.spotFees : x.futuresFees;
   const label = marketName(market);
@@ -182,20 +213,23 @@ function feeSentence(a: Exchange, x: Exchange, market: "spot" | "futures"): stri
 
 /** Which alternatives are cheaper than, level with or more expensive than `x` on one market (standard tier). */
 function feeSummary(x: Exchange, alts: Exchange[], market: "spot" | "futures"): string {
-  const fee = (e: Exchange) => (market === "spot" ? e.spotFees : e.futuresFees);
-  const fx = fee(x);
-  const diff = (a: Exchange) => [Math.sign(pct(fee(a).maker) - pct(fx.maker)), Math.sign(pct(fee(a).taker) - pct(fx.taker))];
-  const same = alts.filter((a) => diff(a).every((d) => d === 0));
-  const lower = alts.filter((a) => !same.includes(a) && diff(a).every((d) => d <= 0));
-  const higher = alts.filter((a) => !same.includes(a) && diff(a).every((d) => d >= 0));
-  const mixed = alts.filter((a) => !same.includes(a) && !lower.includes(a) && !higher.includes(a));
-  const rates = (list: Exchange[]) => joinList(list.map((a) => `${a.name} (${feePair(fee(a))})`));
+  const pair = (e: Exchange) => (market === "spot" ? spotPair(e) : feePair(e.futuresFees));
+  // "a" – the alternative is cheaper, "b" – dearer, "tie" – same rates, null – no single answer.
+  const edge = (a: Exchange) => (market === "spot" ? spotEdge(a, x) : byFees(a.futuresFees, x.futuresFees));
+  const same = alts.filter((a) => edge(a) === "tie");
+  const lower = alts.filter((a) => edge(a) === "a");
+  const higher = alts.filter((a) => edge(a) === "b");
+  // No single answer: on spot the rate of one of the two depends on the account type (`open`), or one is cheaper for makers and the other for takers (`mixed`).
+  const open = alts.filter((a) => edge(a) === null && market === "spot" && byAccountType([a, x]).length > 0);
+  const mixed = alts.filter((a) => edge(a) === null && !open.includes(a));
+  const rates = (list: Exchange[]) => joinList(list.map((a) => `${a.name} (${pair(a)})`));
   return [
-    `Untuk ${marketName(market)}, ${x.name} mengenakan ${feePair(fx)} (maker / taker).`,
+    `Untuk ${marketName(market)}, ${x.name} mengenakan ${pair(x)} (maker / taker).`,
     lower.length ? `Lebih murah: ${rates(lower)}.` : `Tidak satu pun dari ke-${alts.length} alternatif ini lebih murah.`,
     same.length ? `Biaya sama: ${names(same)}.` : "",
     higher.length ? `Lebih mahal: ${rates(higher)}.` : "",
     mixed.length ? `Lebih murah hanya untuk maker atau hanya untuk taker: ${rates(mixed)}.` : "",
+    open.length ? `Bergantung pada jenis akun: ${rates(open)}.` : "",
   ]
     .filter(Boolean)
     .join(" ");
@@ -213,12 +247,11 @@ function advantages(a: Exchange, x: Exchange): string[] {
     else if (m < 0) out.push(`Biaya maker ${label} lebih rendah: ${fa.maker} dibanding ${fx.maker} (tetapi biaya taker lebih tinggi)`);
     else if (t < 0) out.push(`Biaya taker ${label} lebih rendah: ${fa.taker} dibanding ${fx.taker} (tetapi biaya maker lebih tinggi)`);
   };
-  fee("spot", a.spotFees, x.spotFees);
+  if (spotComparable(a, x)) fee("spot", spotFee(a), spotFee(x));
   fee("futures", a.futuresFees, x.futuresFees);
-  if (leverageOf(a) > leverageOf(x)) out.push(`Leverage maksimum lebih tinggi: ${leverageOf(a)}x dibanding ${leverageOf(x)}x`);
-  if (a.market.openInterestBn > x.market.openInterestBn)
+  // Market size is one point (open interest, volume and markets must agree); maximum leverage is no advantage.
+  if (largerMarket(a, x))
     out.push(`Open interest derivatif lebih besar: ${formatBn(a.market.openInterestBn)} dibanding ${formatBn(x.market.openInterestBn)}`);
-  if (a.market.markets > x.market.markets) out.push(`Jumlah pasar derivatif lebih banyak: ${count(a.market.markets)} dibanding ${count(x.market.markets)}`);
   if (addLater(a) === "yes" && addLater(x) !== "yes")
     out.push(`Kode referral yang terlupa masih bisa ditambahkan (${withoutYes(bare(a.referral.afterSignupShort))})`);
 
@@ -325,7 +358,7 @@ function buildAlternativesFaqs(x: Exchange, alts: Exchange[]): AltFaqGroup[] {
   const highest = highestLeverage(alts);
   const oi = largestOpenInterest(alts);
   const cheaperF = alts.filter((a) => cheaper(a.futuresFees, x.futuresFees));
-  const cheaperS = alts.filter((a) => cheaper(a.spotFees, x.spotFees));
+  const cheaperS = alts.filter((a) => cheaperOnSpot(a, x));
   const mica = withMica(alts);
   const noMica = alts.filter((a) => !altInfo(a).mica);
   const xInfo = altInfo(x);
@@ -348,14 +381,14 @@ function buildAlternativesFaqs(x: Exchange, alts: Exchange[]): AltFaqGroup[] {
   const fees: Faq[] = [
     {
       q: `Alternatif ${x.name} mana yang biayanya paling rendah?`,
-      a: `${names(lowF)} memiliki biaya standar terendah untuk futures di antara ke-${n} alternatif ini: ${feePair(lowF[0].futuresFees)} (maker / taker). Untuk spot, ${names(lowS)} paling murah dengan ${feePair(lowS[0].spotFees)}. ${x.name} mengenakan ${feePair(x.futuresFees)} untuk futures dan ${feePair(x.spotFees)} untuk spot.${lowF.length === 1 ? ` ${stop(lowF[0].feeNote)}` : ""} Angka ini berlaku untuk level standar; level VIP dan token milik exchange menurunkannya lebih jauh.`,
+      a: `${names(lowF)} memiliki biaya standar terendah untuk futures di antara ke-${n} alternatif ini: ${feePair(lowF[0].futuresFees)} (maker / taker). ${spotLowest(lowS, spotRivals(alts))} ${x.name} mengenakan ${feePair(x.futuresFees)} untuk futures dan ${spotPair(x)} untuk spot.${lowF.length === 1 ? ` ${stop(lowF[0].feeNote)}` : ""} Angka ini berlaku untuk level standar; level VIP dan token milik exchange menurunkannya lebih jauh.`,
     },
     {
       q: `Exchange apa saja yang lebih murah daripada ${x.name}?`,
       a:
         cheaperF.length || cheaperS.length
-          ? `${cheaperF.length ? `Untuk futures perpetual: ${joinList(cheaperF.map((a) => `${a.name} (${feePair(a.futuresFees)})`))}, dibanding ${feePair(x.futuresFees)} di ${x.name}.` : `Untuk futures perpetual, tidak satu pun dari ke-${n} alternatif ini lebih murah dari tarif ${x.name} sebesar ${feePair(x.futuresFees)}.`} ${cheaperS.length ? `Untuk spot: ${joinList(cheaperS.map((a) => `${a.name} (${feePair(a.spotFees)})`))}, dibanding ${feePair(x.spotFees)} di ${x.name}.` : `Untuk spot, tidak ada yang lebih murah dari tarif ${x.name} sebesar ${feePair(x.spotFees)}.`} Semua angka dalam format maker / taker untuk level standar.`
-          : `Di level standar, tidak satu pun dari ke-${n} alternatif ini lebih murah daripada ${x.name}: ${x.name} mengenakan ${feePair(x.futuresFees)} untuk futures dan ${feePair(x.spotFees)} untuk spot (maker / taker), tarif terendah dalam perbandingan ini. Alternatif ini tetap layak dipertimbangkan karena alasan lain – regulasi, produk, atau negara yang diterima.`,
+          ? `${cheaperF.length ? `Untuk futures perpetual: ${joinList(cheaperF.map((a) => `${a.name} (${feePair(a.futuresFees)})`))}, dibanding ${feePair(x.futuresFees)} di ${x.name}.` : `Untuk futures perpetual, tidak satu pun dari ke-${n} alternatif ini lebih murah dari tarif ${x.name} sebesar ${feePair(x.futuresFees)}.`} ${cheaperS.length ? `Untuk spot: ${joinList(cheaperS.map((a) => `${a.name} (${spotPair(a)})`))}, dibanding ${spotPair(x)} di ${x.name}.` : `Untuk spot, tidak ada yang lebih murah dari tarif ${x.name} sebesar ${spotPair(x)}.`} Semua angka dalam format maker / taker untuk level standar.`
+          : `Di level standar, tidak satu pun dari ke-${n} alternatif ini lebih murah daripada ${x.name}: ${x.name} mengenakan ${feePair(x.futuresFees)} untuk futures dan ${spotPair(x)} untuk spot (maker / taker), tarif terendah dalam perbandingan ini. Alternatif ini tetap layak dipertimbangkan karena alasan lain – regulasi, produk, atau negara yang diterima.`,
     },
     {
       q: `Alternatif ${x.name} mana yang menawarkan leverage tertinggi?`,
@@ -366,6 +399,10 @@ function buildAlternativesFaqs(x: Exchange, alts: Exchange[]): AltFaqGroup[] {
     },
   ];
 
+  // An exchange whose spot rate depends on the account type is named wherever its range is shown or it was left out of the comparison.
+  const accountNote = (list: Exchange[]) => (byAccountType(list).length ? ` ${byAccount(byAccountType(list))}` : "");
+  fees[0].a += accountNote([x]);
+  fees[1].a += accountNote([x, ...alts.filter((a) => cheaperS.includes(a) || !spotComparable(a, x))]);
   const restrictedAtHome = countries.filter((c) => xInfo.countries[c.key].status === "restricted" || xInfo.countries[c.key].status === "partial");
   const countryFaqs: Faq[] = [
     ...restrictedAtHome.slice(0, 4).map((c) => ({
@@ -468,6 +505,7 @@ export const id: CompareText = {
   statusLabel,
   mark: { yes: "Ya", no: "Tidak", notFound: "Tidak ditemukan di situs resmi" },
   names,
+  byAccount,
   feeSentence,
   feeSummary,
   advantages,

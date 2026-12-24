@@ -1,12 +1,12 @@
 import type { AlternativesText } from "../../../types";
 
 export const binance: AlternativesText = {
-  role: "Liquidité la plus profonde",
-  pick: "Binance a le marché de produits dérivés le plus profond et permet de lier un code de parrainage oublié dans les 30 jours",
+  role: "Plus grand marché de dérivés",
+  pick: "Binance a le plus grand marché de produits dérivés par l'open interest et permet de lier un code de parrainage oublié dans les 30 jours",
   pitch:
-    "Binance est la plus grande plateforme du classement des dérivés de CoinMarketCap et la référence en matière de liquidité : spreads serrés sur les contrats perpétuels BTC, ETH et grandes capitalisations, 0,02 % maker / 0,05 % taker sur les futures et un levier jusqu'à 150x sur BTCUSDT et ETHUSDT. Spot, marge, futures, options, bots et copy trading sont accessibles avec un seul identifiant.",
+    "Binance est la plus grande plateforme du classement des dérivés de CoinMarketCap, avec 0,02 % maker / 0,05 % taker sur les futures et un levier jusqu'à 150x sur BTCUSDT et ETHUSDT. Spot, marge, futures, options, bots et copy trading sont accessibles avec un seul identifiant.",
   chooseIf: [
-    "vous tradez de gros montants et avez besoin des spreads les plus serrés sur les contrats perpétuels BTC, ETH et grandes capitalisations",
+    "vous tradez de gros montants et voulez le plus grand marché de produits dérivés par l'open interest",
     "vous voulez le spot, la marge, les futures, les options, les bots et le copy trading avec un seul identifiant",
     "vous vous êtes inscrit sans code de parrainage – Binance permet d'en lier un dans les 30 jours si vous n'avez ni déposé ni tradé",
   ],
@@ -44,7 +44,7 @@ export const binance: AlternativesText = {
     },
   ],
   stayIf: [
-    "vous accordez la priorité à la liquidité – Binance a le plus gros open interest et le plus fort volume de futures de toutes les plateformes",
+    "vous accordez la priorité à la taille du marché – Binance a le plus gros open interest et le plus fort volume sur 24 heures des sept plateformes, selon le classement des dérivés de CoinMarketCap",
     "vous payez les frais en BNB : 25 % de réduction sur les frais spot et 10 % sur les frais des futures USDⓈ-M",
     "vous tenez à la régulation par la FSRA de l'ADGM, à une preuve de réserves publiée et au fonds SAFU d'environ 1 milliard de dollars",
   ],

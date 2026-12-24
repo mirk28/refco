@@ -6,12 +6,12 @@ import type { AlternativesInfo } from "../types";
  * other language versions of the global site and its public API. Everything else restates facts from `../exchanges/okx.ts`.
  */
 export const okx: AlternativesInfo = {
-  role: "Low fees, options and MiCA",
-  pick: "OKX combines low fees with options and a MiCA-authorised platform for the EEA",
+  role: "Low futures fees, options and MiCA",
+  pick: "OKX combines low futures fees with options and a MiCA-authorised platform for the EEA",
   pitch:
-    "OKX charges 0.08% maker / 0.10% taker on spot and 0.02% / 0.05% on futures and perpetuals, lists options at 0.03% and publishes a proof of reserves every month. EEA residents get a MiCA-authorised platform, OKX Europe – with perpetuals limited to 10x there.",
+    "OKX charges 0.02% maker / 0.05% taker on futures and perpetuals and, on OKX Europe, 0.08% / 0.10% or 0.10% / 0.20% on spot depending on the account type, lists options at 0.03% and publishes a proof of reserves every month. EEA residents get a MiCA-authorised platform, OKX Europe – with perpetuals limited to 10x there.",
   chooseIf: [
-    "You want low standard fees on spot, futures and options",
+    "You want low standard fees on futures and options",
     "You live in the EEA and want an exchange that is authorised under MiCA",
     "You value a monthly proof of reserves that you can check against your own balance",
   ],
@@ -21,7 +21,7 @@ export const okx: AlternativesInfo = {
     "You might forget the referral code – OKX does not add it after sign-up",
   ],
   intro:
-    "OKX is one of the largest exchanges for spot and derivatives, with low standard fees and a monthly proof of reserves. People look for an OKX alternative mainly because what you can trade depends heavily on where you live – perpetuals are limited to 10x on OKX Europe –, because the global site stops at 100x, or because OKX is closed to Canada, India, Japan and Hong Kong. This page compares the six closest alternatives with OKX, using figures from the exchanges' own sites.",
+    "OKX is one of the largest exchanges for spot and derivatives, with low standard futures fees and a monthly proof of reserves. People look for an OKX alternative mainly because what you can trade depends heavily on where you live – perpetuals are limited to 10x on OKX Europe –, because the global site stops at 100x, or because OKX is closed to Canada, India, Japan and Hong Kong. This page compares the six closest alternatives with OKX, using figures from the exchanges' own sites.",
   reasons: [
     {
       title: "Leverage is capped – especially in Europe",
@@ -49,7 +49,7 @@ export const okx: AlternativesInfo = {
     },
   ],
   stayIf: [
-    "You are fee-conscious: 0.08% / 0.10% on spot and 0.02% / 0.05% on futures are low standard rates",
+    "You are fee-conscious on futures: 0.02% maker / 0.05% taker is a low standard rate",
     "You trade options or expiry futures next to perpetual swaps",
     "You are an EEA resident and want to stay on a MiCA-authorised platform",
   ],

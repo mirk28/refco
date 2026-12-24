@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { site } from "@/config/site";
 import type { Exchange } from "@/data/types";
+import { spotFee, spotPair } from "@/lib/fees";
 import type { Dictionary } from "./en";
 import { DESC_MAX, TITLE_MAX, fit, variant, yearOf } from "@/lib/fit";
 import { arabicCount, arabicName, withArabic } from "./ar-names";
@@ -208,7 +209,7 @@ export const ar: Dictionary = {
     compareExchanges: "قارن المنصات",
 
     compareTitle: "مقارنة منصات العملات الرقمية: Spot وFutures",
-    compareLead: "عروض المستخدمين الجدد، والرسوم الأساسية (دون مستوى VIP) للتداول الفوري والعقود الآجلة، والرافعة المالية وعمق السوق في لمحة واحدة.",
+    compareLead: "عروض المستخدمين الجدد، والرسوم الأساسية (دون مستوى VIP) للتداول الفوري والعقود الآجلة، والرافعة المالية وحجم السوق في لمحة واحدة.",
     compareNote: (reviewed, market) =>
       `الرسوم: المستوى الأساسي كما تنشره كل منصة، تم التحقق منه في ${reviewed}. العقود المفتوحة والأسواق: CoinMarketCap، ${market}. الرسوم تتغير – تأكّد منها على المنصة قبل التداول.`,
     versusStrip: {
@@ -229,8 +230,8 @@ export const ar: Dictionary = {
     picksEyebrow: "الإجابة المختصرة",
     picksTitle: "ما المنصة الأنسب لك؟",
     picks: [
-      { label: "أعمق سيولة", slug: "binance", why: "أكبر حجم للعقود المفتوحة وأعلى حجم تداول للعقود الآجلة في العالم." },
-      { label: "رسوم منخفضة وخيارات", slug: "okx", why: "رسوم 0.08% / 0.10% على Spot، و0.03% على الخيارات، وإثبات احتياطيات كل شهر." },
+      { label: "أكبر سوق للمشتقات", slug: "binance", why: "المرتبة 1 من حيث العقود المفتوحة في تصنيف CoinMarketCap لمنصات المشتقات." },
+      { label: "رسوم منخفضة على العقود الآجلة وخيارات", slug: "okx", why: "رسوم 0.02% / 0.05% على Futures، و0.03% على الخيارات، وإثبات احتياطيات كل شهر." },
       { label: "تداول Futures النشط عبر الجوال", slug: "bybit", why: "محرك تداول سريع، وواحد من أفضل تطبيقات التداول." },
       { label: "التداول بالنسخ", slug: "bitget", why: "انسخ صفقات متداولي العقود الآجلة ذوي الخبرة تلقائيًا." },
       { label: "أكبر عدد من العملات البديلة", slug: "gate", why: "أكثر من 5,400 أصل، وعقود آجلة حتى على العملات الصغيرة والمتخصصة." },
@@ -256,7 +257,7 @@ export const ar: Dictionary = {
     trustTitle: "صُمّم لكسب الثقة، لا النقرات",
     trustCards: [
       { title: "عروض موثّقة", text: "نتحقق من عرض المستخدمين الجدد لدى كل منصة، ولا ندرج إلا ما يمكنك الحصول عليه فعلًا." },
-      { title: "حقائق حديثة ومؤرّخة", text: "نعيد التحقق من الرسوم والرافعة المالية والتراخيص بانتظام، وكل صفحة تعرض تاريخ مراجعتها." },
+      { title: "حقائق مؤرّخة", text: "تعرض صفحة كل منصة وكل مقارنة تاريخ آخر تحقق من الرسوم والرافعة المالية والتراخيص." },
       { title: "الخصوصية أولًا", text: "لا بكسلات إعلانية ولا ملفات تعريف ارتباط إعلانية. التحليلات لا تعمل إلا إذا سمحت بها." },
       { title: "سريع وواضح", text: "صفحات خفيفة تُفتح فورًا على أي هاتف – الإجابة أولًا، ثم التفاصيل." },
       { title: "مزايا وعيوب بصراحة", text: "نذكر نقاط الضعف والحوادث والقيود الإقليمية – لا الكلام التسويقي وحده." },
@@ -265,7 +266,7 @@ export const ar: Dictionary = {
 
     faqEyebrow: "الأسئلة الشائعة",
     faqTitle: "أكواد الإحالة – الأسئلة الشائعة",
-    faqs: (reviewed) => [
+    faqs: (reviewed, marketDate) => [
       {
         q: "ما هو كود الإحالة في منصات تداول العملات الرقمية؟",
         a: "كود الإحالة (ويُسمّى أيضًا كود الدعوة أو رمز الإحالة) معرّف قصير يربط الحساب الجديد على المنصة بالشخص أو الموقع الذي أوصى بها. تستخدمه المنصات لمكافأة الطرفين – فالمستخدم الجديد يحصل عادةً على مكافآت ترحيب أو خصم على رسوم التداول، ويحصل صاحب الإحالة على حصة من الرسوم.",
@@ -292,7 +293,7 @@ export const ar: Dictionary = {
       },
       {
         q: "ما أفضل منصة لتداول مشتقات العملات الرقمية؟",
-        a: "يعتمد ذلك على ما تتداوله. تقدّم Binance أعمق سيولة، وتجمع OKX بين الرسوم المنخفضة والخيارات، وصُمّمت Bybit للتداول السريع على العقود الدائمة، وBitget للتداول بالنسخ، وGate للعقود الآجلة على العملات البديلة، وKuCoin للروبوتات، وMEXC لأقل الرسوم.",
+        a: "يعتمد ذلك على ما تتداوله. تملك Binance أكبر سوق للمشتقات من حيث العقود المفتوحة، وتجمع OKX بين رسوم العقود الآجلة المنخفضة والخيارات، وصُمّمت Bybit للتداول السريع على العقود الدائمة، وBitget للتداول بالنسخ، وGate للعقود الآجلة على العملات البديلة، وKuCoin للروبوتات، وMEXC لأقل الرسوم.",
       },
       {
         q: "هل هذه المنصات متاحة في الولايات المتحدة؟",
@@ -300,7 +301,7 @@ export const ar: Dictionary = {
       },
       {
         q: "كم مرة تُحدَّث هذه المعلومات؟",
-        a: `نعيد التحقق من الرسوم والرافعة المالية والتراخيص وبيانات السوق بانتظام. تعرض كل صفحة تاريخ آخر مراجعة لها؛ وقد جرى التحقق من البيانات الحالية في ${reviewed}.`,
+        a: `لا يوجد جدول زمني ثابت. تعرض كل صفحة تاريخ مراجعتها هي: فآخر قراءة لمعلومات المنصات كانت في ${reviewed}، ما لم تذكر الصفحة تاريخًا أحدث لمنصة بعينها أو لرسومها، أما بيانات السوق فهي تصنيف CoinMarketCap لمنصات المشتقات بتاريخ ${marketDate}.`,
       },
     ],
 
@@ -388,7 +389,8 @@ export const ar: Dictionary = {
     howToDescription: (e) => `خطوات التسجيل في ${e.name} كما توثّقها المنصة، بما في ذلك موضع إدخال كود الإحالة ${e.referralCode}.`,
 
     /* Hero */
-    updated: (date) => `تم التحقق والتحديث في ${date}`,
+    updated: (checked, updated) =>
+      checked === updated ? `تم التحقق والتحديث في ${updated}` : `التحقق من المعلومات: ${checked} · تحديث الصفحة: ${updated}`,
     h1: (e) => `كود إحالة ${withArabic(e)}: ${e.referralCode}`,
     lead: (e) => (
       <>
@@ -399,7 +401,7 @@ export const ar: Dictionary = {
     quickAnswer: "الإجابة المختصرة",
     highlights: "أبرز النقاط",
     chips: (e) => [
-      `Spot ${e.spotFees.maker} / ${e.spotFees.taker}`,
+      `Spot ${spotPair(e)}`,
       `Futures ${e.futuresFees.maker} / ${e.futuresFees.taker}`,
       `رافعة مالية ${shortLeverage(e)}`,
       arabicCount(e.market.markets, { one: "سوق مشتقات واحد", two: "سوقان للمشتقات", few: "أسواق مشتقات", many: "سوقًا للمشتقات", hundred: "سوق للمشتقات" }),
@@ -528,6 +530,8 @@ export const ar: Dictionary = {
     taker: "آخذ",
     futuresRow: "Futures / العقود الدائمة",
     spotRow: "Spot",
+    /** Row labels of the fee table when the spot rate depends on the account type. */
+    spotRowFor: { spot_and_derivatives: "Spot – حساب مفعّلة فيه المشتقات", spot_only: "Spot – حساب للتداول الفوري فقط" },
     feesNote: (e, date) => `النسب الأساسية (دون مستوى VIP) كما تنشرها ${e.name}، تم التحقق منها في ${date}.`,
     funding: "رسوم التمويل (Funding) على العقود الدائمة يدفعها المتداولون بعضهم لبعض، لا للمنصة.",
     liveSchedule: (e) => `اطّلع على جدول رسوم ${e.name} الحالي`,
@@ -653,7 +657,7 @@ export const ar: Dictionary = {
         {
           topic: "fees",
           q: `ما رسوم التداول على ${e.name}؟`,
-          a: `في المستوى الأساسي تفرض ${e.name} رسوم ${e.spotFees.maker} للصانع / ${e.spotFees.taker} للآخذ على التداول الفوري، و${e.futuresFees.maker} للصانع / ${e.futuresFees.taker} للآخذ على العقود الدائمة.${e.tokenDiscount ? ` ${e.tokenDiscount}` : ""} ${e.feeNote}`,
+          a: `في المستوى الأساسي تفرض ${e.name} رسوم ${spotFee(e).maker} للصانع / ${spotFee(e).taker} للآخذ على التداول الفوري، و${e.futuresFees.maker} للصانع / ${e.futuresFees.taker} للآخذ على العقود الدائمة.${e.tokenDiscount ? ` ${e.tokenDiscount}` : ""} ${e.feeNote}`,
         },
         { topic: "safety", q: `في أي الدول لا تتوفر ${e.name}؟`, a: e.restricted },
       ];

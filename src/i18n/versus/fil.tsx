@@ -14,7 +14,7 @@ import type { Exchange, Faq } from "@/data/exchanges";
 import type { CountryKey, FeatureKey } from "@/data/alternatives";
 import { getDictionary } from "@/i18n";
 import { compareText } from "@/i18n/compare";
-import { addLater, altInfo as altInfoIn, feePair, leverageOf } from "@/lib/compare";
+import { addLater, altInfo as altInfoIn, byAccountType, feePair, leverageOf, spotPair } from "@/lib/compare";
 import { formatBn as formatBnIn, prettyDate as prettyDateIn } from "@/lib/seo";
 import type { ScoreRow, ScoreSummary } from "@/lib/versus";
 import { site } from "@/config/site";
@@ -27,7 +27,7 @@ const joinList = getDictionary(locale).list;
 const altInfo = (e: Exchange) => altInfoIn(e, locale);
 const formatBn = (n: number) => formatBnIn(n, locale);
 const prettyDate = (iso: string) => prettyDateIn(iso, locale);
-const { advantages, feeSentence, names } = ct;
+const { advantages, byAccount, feeSentence, names } = ct;
 const featureList = ct.features;
 const countryList = ct.countries;
 type Country = (typeof countryList)[number];
@@ -93,6 +93,8 @@ const has = (e: Exchange, key: FeatureKey) => altInfo(e).features[key].has === t
 const leverageRisk = "Lubhang pinapataas ng mataas na leverage ang panganib na ma-liquidate ka.";
 const regionalNote = "Karaniwang may sariling hanay ng produkto, fees at limit ang isang regional platform.";
 const cmc = "derivatives ranking ng CoinMarketCap";
+/** Said wherever open interest is compared: it measures size, and spreads and order-book depth were not measured. */
+const sizeNotCost = "Laki ng market ang ipinapakita ng open interest, hindi ang gastos sa trading dito: hindi namin sinukat ang spread o ang lalim ng order book.";
 
 /** The "answer first" paragraph of a head-to-head page. */
 function versusAnswer(a: Exchange, b: Exchange, s: ScoreSummary): string {
@@ -113,8 +115,8 @@ function leverageSentence(a: Exchange, b: Exchange): string {
 }
 
 function depthSentence(a: Exchange, b: Exchange): string {
-  const deeper = a.market.openInterestBn >= b.market.openInterestBn ? a : b;
-  return `Sa ${cmc} (${prettyDate(site.marketDataDate)}), ${formatBn(a.market.openInterestBn)} ang open interest ng ${a.name} sa ${a.market.markets} market, at ${formatBn(b.market.openInterestBn)} naman ang sa ${b.name} sa ${b.market.markets} market. Mas malalim ang market ng ${deeper.name}, at karaniwang nangangahulugan ito ng mas makitid na spread sa malalaking order.`;
+  const larger = a.market.openInterestBn >= b.market.openInterestBn ? a : b;
+  return `Sa ${cmc} (${prettyDate(site.marketDataDate)}), ${formatBn(a.market.openInterestBn)} ang open interest ng ${a.name} sa ${a.market.markets} market, at ${formatBn(b.market.openInterestBn)} naman ang sa ${b.name} sa ${b.market.markets} market. Mas malaki ang open interest ng ${larger.name}. ${sizeNotCost}`;
 }
 
 /** Products that `a` shows on its site and `b` does not, as one sentence ("" when there are none). */
@@ -270,19 +272,20 @@ function buildVersusFaqs(a: Exchange, b: Exchange, s: ScoreSummary, differing: C
 /* ------------------------------ comparison hub ------------------------------ */
 
 const hubAnswer = ({ lowF, hi, oi, mica }: HubFacts) =>
-  `${names(lowF)} ang may pinakamababang standard futures fees (${feePair(lowF[0].futuresFees)} maker / taker), ${names(hi)} ang may pinakamataas na leverage (${leverageOf(hi[0])}x) at ${names(oi)} ang may pinakamalalim na derivatives market (open interest na ${formatBn(oi[0].market.openInterestBn)}). ${names(mica)} ang may binabanggit na platform na awtorisado sa ilalim ng MiCA para sa mga residente ng EEA (European Economic Area). Nakadepende sa pares na pinagpipilian mo kung aling exchange ang mas bagay sa iyo – piliin ito sa ibaba.`;
+  `${names(lowF)} ang may pinakamababang standard futures fees (${feePair(lowF[0].futuresFees)} maker / taker), ${names(hi)} ang may pinakamataas na leverage (${leverageOf(hi[0])}x) at ${names(oi)} ang may pinakamalaking open interest sa derivatives (${formatBn(oi[0].market.openInterestBn)}). ${names(mica)} ang may binabanggit na platform na awtorisado sa ilalim ng MiCA para sa mga residente ng EEA (European Economic Area). Nakadepende sa pares na pinagpipilian mo kung aling exchange ang mas bagay sa iyo – piliin ito sa ibaba.`;
 
 function hubFaqs({ all, ranked, lowF, lowS, hi, mica, date, marketDate }: HubFacts): Faq[] {
   const later = all.filter((e) => addLater(e) !== "no");
+  const multi = byAccountType(all);
   const signupOnly = all.filter((e) => addLater(e) === "no");
   const noMica = all.filter((e) => !altInfo(e).mica);
   return [
     {
       q: "Aling crypto exchange ang may pinakamababang fees?",
-      a: `Sa standard tier, ${names(lowF)} ang may pinakamababang futures fees na ${feePair(lowF[0].futuresFees)} (maker / taker), at ${names(lowS)} ang may pinakamababang spot fees na ${feePair(lowS[0].spotFees)}. Ang iba pang exchange: ${ranked
+      a: `Sa standard tier, ${names(lowF)} ang may pinakamababang futures fees na ${feePair(lowF[0].futuresFees)} (maker / taker), at ${names(lowS)} ang may pinakamababang spot fees na ${spotPair(lowS[0])}. Ang iba pang exchange: ${ranked
         .filter((e) => !lowF.includes(e))
-        .map((e) => `${e.name} ${feePair(e.futuresFees)} sa futures at ${feePair(e.spotFees)} sa spot`)
-        .join("; ")}. Lalo pang ibinababa ng mga VIP level at ng mga token ng exchange ang mga rate na ito.`,
+        .map((e) => `${e.name} ${feePair(e.futuresFees)} sa futures at ${spotPair(e)} sa spot`)
+        .join("; ")}.${multi.length ? ` ${byAccount(multi)}` : ""} Lalo pang ibinababa ng mga VIP level at ng mga token ng exchange ang mga rate na ito.`,
     },
     {
       q: "Aling crypto exchange ang may pinakamataas na leverage?",
@@ -292,8 +295,8 @@ function hubFaqs({ all, ranked, lowF, lowS, hi, mica, date, marketDate }: HubFac
         .join(", ")}. ${leverageRisk}`,
     },
     {
-      q: "Aling crypto exchange ang may pinakamalalim na futures market?",
-      a: `Batay sa open interest sa ${cmc} (${marketDate}): ${ranked.map((e) => `${e.name} ${formatBn(e.market.openInterestBn)}`).join(", ")}. Karaniwang mas makitid ang spread sa malalaking order kapag mas malalim ang market.`,
+      q: "Aling crypto exchange ang may pinakamalaking futures market?",
+      a: `Batay sa open interest sa ${cmc} (${marketDate}): ${ranked.map((e) => `${e.name} ${formatBn(e.market.openInterestBn)}`).join(", ")}. ${sizeNotCost}`,
     },
     {
       q: "Aling mga exchange ang may platform na awtorisado sa ilalim ng MiCA para sa EEA?",
@@ -317,10 +320,8 @@ export const fil: VersusText = {
   rows: {
     futuresFees: { label: "Futures fees (maker / taker)", topic: "futures fees" },
     spotFees: { label: "Spot fees (maker / taker)", topic: "spot fees" },
-    leverage: { label: "Maximum leverage", topic: "maximum leverage" },
-    openInterest: { label: "Open interest sa derivatives", topic: "open interest" },
-    volume: { label: "Derivatives volume (24 oras)", topic: "derivatives volume sa loob ng 24 oras" },
-    markets: { label: "Bilang ng derivatives market", topic: "bilang ng derivatives market" },
+    leverage: { label: "Maximum leverage (hindi binibilang)", topic: "" },
+    marketSize: { label: "Derivatives market: open interest · 24-oras na volume · bilang ng market", topic: "laki ng derivatives market" },
     users: { label: "Mga user (ayon sa exchange)", topic: "bilang ng user" },
     assets: { label: "Nakalistang asset (ayon sa exchange)", topic: "" },
     founded: { label: "Itinatag", topic: "" },
@@ -393,7 +394,7 @@ export const fil: VersusText = {
       "at-a-glance": "Buod",
       verdict: "Alin ang pipiliin",
       fees: "Fees",
-      leverage: "Leverage & lalim ng market",
+      leverage: "Leverage & laki ng market",
       products: "Mga produkto",
       countries: "Mga bansa",
       kyc: "Verification (KYC)",
@@ -406,13 +407,14 @@ export const fil: VersusText = {
     onThisPage: "Sa pahinang ito",
 
     /* Hero */
-    updated: (date) => `Sinuri at na-update noong ${date}`,
+    updated: (checked, updated) =>
+      checked === updated ? `Sinuri at na-update noong ${updated}` : `Sinuri ang mga datos noong ${checked} · na-update ang pahina noong ${updated}`,
     h1: (a, b) => `${a.name} vs ${b.name}: Paghahambing ng Fees, Leverage at Kaligtasan`,
     quickAnswer: "Mabilis na sagot",
     keyFigures: "Mahahalagang numero",
     chips: (a, b, oiA, oiB) => [
       `Futures ${feePair(a.futuresFees)} vs ${feePair(b.futuresFees)}`,
-      `Spot ${feePair(a.spotFees)} vs ${feePair(b.spotFees)}`,
+      `Spot ${spotPair(a)} vs ${spotPair(b)}`,
       `Leverage ${leverageOf(a)}x vs ${leverageOf(b)}x`,
       `Open interest ${oiA} vs ${oiB}`,
     ],
@@ -431,11 +433,13 @@ export const fil: VersusText = {
     glanceText: (a, b, s) =>
       `Hanapin mo man ang “${a.name} vs ${b.name}” o “${b.name} vs ${a.name}”, iisa ang paghahambing. Sa ${s.measurable} punto na mapagpapasyahan ng mga numero, angat ang ${a.name} sa ${s.a.length} at ang ${b.name} sa ${s.b.length}${s.tie.length ? `; tabla sila sa ${s.tie.length}` : ""}. Hindi pare-pareho ang bigat ng mga punto – para sa aktibong trader, mas mahalaga ang mas mababang fees kaysa sa mas mahabang listahan ng coin – kaya tingnan ang column na bagay sa paraan mo ng pag-trade.`,
     glanceCaption: (a, b) => `${a.name} vs ${b.name}: fees, leverage, laki ng market, produkto, bansa, verification at mga patakaran sa referral`,
+    /** Read out before the small line under a fee, which names the platform and the pairs the rate applies to. */
+    appliesTo: "Umiiral sa:",
     compared: "Punto",
     ahead: "Angat",
     level: "Tabla",
     glanceNote: (marketDate, date) =>
-      `Fees: standard tier (non-VIP). Open interest, volume at market: ${cmc}, ${marketDate}. Ang ibig sabihin ng “–” ay hindi mairaranggo ang dalawang halaga laban sa isa’t isa. Binasa namin ang lahat ng iba pa sa sariling website ng mga exchange noong ${date}.`,
+      `Fees: standard tier (non-VIP) ng platform na nakasaad sa ilalim ng bawat rate; puwedeng iba ang sinisingil ng isang regional platform ng parehong exchange. Kapag range ang nakasulat, nakadepende ang rate sa uri ng account. Nakalista ang maximum leverage, pero hindi ito binibilang na punto. Iisang punto lang ang open interest, 24-oras na volume at bilang ng market (${cmc}, ${marketDate}), at binibilang lang ito kapag pare-pareho ang itinuturo ng tatlo. Ang ibig sabihin ng “–” ay hindi mairaranggo ang dalawang halaga laban sa isa’t isa. Binasa namin ang lahat ng iba pa sa sariling website ng mga exchange noong ${date}.`,
 
     /* Verdict */
     verdictTitle: (a, b) => `${a.name} o ${b.name}: alin ang dapat mong piliin?`,
@@ -465,7 +469,7 @@ export const fil: VersusText = {
     noTokenDiscount: "Walang inilathalang diskwento para sa pagbabayad ng fees gamit ang token ng exchange.",
 
     /* Leverage */
-    leverageTitle: "Leverage at lalim ng market",
+    leverageTitle: "Leverage at laki ng market",
     leverageRisk: "Lubhang pinapataas ng mataas na leverage ang panganib na ma-liquidate ka – limitasyon ang maximum, hindi rekomendasyon.",
     leverageCaption: (a, b) => `Leverage at derivatives market data ng ${a.name} at ${b.name}`,
     maxLeverage: "Maximum leverage",
@@ -602,10 +606,11 @@ export const fil: VersusText = {
     answer: hubAnswer,
     faqs: hubFaqs,
 
-    updated: (date) => `Sinuri at na-update noong ${date}`,
+    updated: (checked, updated) =>
+      checked === updated ? `Sinuri at na-update noong ${updated}` : `Sinuri ang mga datos noong ${checked} · na-update ang pahina noong ${updated}`,
     h1: (pairs) => `Paghahambing ng mga crypto exchange: ${pairs} head-to-head na paghahambing`,
     lead: (exchangeCount) =>
-      `${exchangeCount} exchange, at ikinumpara ang bawat pares sa parehong mga punto: fees, leverage, lalim ng market, produkto, availability sa bawat bansa, identity verification, regulasyon at referral offer. Ginagamit ng bawat paghahambing ang mga numero mula sa sariling website ng mga exchange.`,
+      `${exchangeCount} exchange, at ikinumpara ang bawat pares sa parehong mga punto: fees, leverage, laki ng market, produkto, availability sa bawat bansa, identity verification, regulasyon at referral offer. Ginagamit ng bawat paghahambing ang mga numero mula sa sariling website ng mga exchange.`,
     quickAnswer: "Mabilis na sagot",
 
     pickTitle: "Pumili ng dalawang exchange na ikukumpara",
@@ -615,7 +620,7 @@ export const fil: VersusText = {
     referralCodeOf: (e) => `${e.name} referral code`,
 
     tableTitle: (exchangeCount) => `Lahat ng ${exchangeCount} exchange, magkakatabi`,
-    tableText: "Mga offer para sa bagong user, standard (non-VIP) fees, leverage at lalim ng market ng bawat exchange sa iisang table.",
+    tableText: "Mga offer para sa bagong user, standard (non-VIP) fees, leverage at laki ng market ng bawat exchange sa iisang table.",
     tableNote: (date, marketDate) =>
       `Fees: standard tier ayon sa inilathala ng bawat exchange, sinuri noong ${date}. Open interest at market: CoinMarketCap, ${marketDate}.`,
 

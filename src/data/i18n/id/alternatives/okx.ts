@@ -1,12 +1,12 @@
 import type { AlternativesText } from "../../../types";
 
 export const okx: AlternativesText = {
-  role: "Biaya rendah, opsi, dan MiCA",
-  pick: "OKX menggabungkan biaya rendah dengan opsi dan platform berizin MiCA untuk Wilayah Ekonomi Eropa (EEA)",
+  role: "Biaya futures rendah, opsi, dan MiCA",
+  pick: "OKX menggabungkan biaya futures rendah dengan opsi dan platform berizin MiCA untuk Wilayah Ekonomi Eropa (EEA)",
   pitch:
-    "OKX mengenakan biaya maker 0,08% / taker 0,10% untuk spot dan 0,02% / 0,05% untuk futures dan kontrak perpetual, menawarkan opsi dengan biaya 0,03%, dan menerbitkan bukti cadangan (proof of reserves) setiap bulan. Penduduk Wilayah Ekonomi Eropa (EEA) mendapatkan platform berizin MiCA, yaitu OKX Europe – dengan kontrak perpetual yang di sana dibatasi hingga 10x.",
+    "OKX mengenakan biaya maker 0,02% / taker 0,05% untuk futures dan kontrak perpetual serta, di OKX Europe, 0,08% / 0,10% atau 0,10% / 0,20% untuk spot, bergantung pada jenis akun; OKX juga menawarkan opsi dengan biaya 0,03% dan menerbitkan bukti cadangan (proof of reserves) setiap bulan. Penduduk Wilayah Ekonomi Eropa (EEA) mendapatkan platform berizin MiCA, yaitu OKX Europe – dengan kontrak perpetual yang di sana dibatasi hingga 10x.",
   chooseIf: [
-    "Anda ingin biaya standar yang rendah untuk spot, futures, dan opsi",
+    "Anda ingin biaya standar yang rendah untuk futures dan opsi",
     "Anda tinggal di Wilayah Ekonomi Eropa (EEA) dan menginginkan exchange yang berizin MiCA",
     "Anda mementingkan bukti cadangan (proof of reserves) bulanan yang bisa dicocokkan dengan saldo sendiri",
   ],
@@ -16,7 +16,7 @@ export const okx: AlternativesText = {
     "Anda mungkin lupa memasukkan kode referral – OKX tidak menambahkannya setelah pendaftaran",
   ],
   intro:
-    "OKX adalah salah satu exchange terbesar untuk spot dan derivatif, dengan biaya standar rendah dan bukti cadangan (proof of reserves) bulanan. Orang mencari alternatif OKX terutama karena produk yang tersedia sangat bergantung pada tempat tinggal (kontrak perpetual dibatasi hingga 10x di OKX Europe), karena leverage di situs global berhenti di 100x, atau karena OKX tidak tersedia di Kanada, India, Jepang, dan Hong Kong. Halaman ini membandingkan enam alternatif terdekat dengan OKX, memakai angka dari situs resmi tiap exchange.",
+    "OKX adalah salah satu exchange terbesar untuk spot dan derivatif, dengan biaya standar futures yang rendah dan bukti cadangan (proof of reserves) bulanan. Orang mencari alternatif OKX terutama karena produk yang tersedia sangat bergantung pada tempat tinggal (kontrak perpetual dibatasi hingga 10x di OKX Europe), karena leverage di situs global berhenti di 100x, atau karena OKX tidak tersedia di Kanada, India, Jepang, dan Hong Kong. Halaman ini membandingkan enam alternatif terdekat dengan OKX, memakai angka dari situs resmi tiap exchange.",
   reasons: [
     {
       title: "Leverage dibatasi – terutama di Eropa",
@@ -44,7 +44,7 @@ export const okx: AlternativesText = {
     },
   ],
   stayIf: [
-    "Anda memperhatikan biaya: 0,08% / 0,10% untuk spot dan 0,02% / 0,05% untuk futures termasuk tarif standar yang rendah",
+    "Anda memperhatikan biaya futures: maker 0,02% / taker 0,05% termasuk tarif standar yang rendah",
     "Anda trading opsi atau futures dengan jatuh tempo selain swap perpetual",
     "Anda tinggal di Wilayah Ekonomi Eropa (EEA) dan ingin tetap memakai platform berizin MiCA",
   ],

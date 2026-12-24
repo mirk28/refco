@@ -20,18 +20,27 @@ import type { CountryKey, CountryStatus, FeatureKey } from "@/data/alternatives"
 import { getDictionary } from "@/i18n";
 import {
   addLater,
-  altInfo as altInfoIn,
   alternativesTo as alternativesIn,
+  altInfo as altInfoIn,
+  byAccountType,
+  byFees,
   cheaper,
+  cheaperOnSpot,
   countryGroups,
   feePair,
   highestLeverage,
+  largerMarket,
   largestOpenInterest,
   lcFirst,
   leverageOf,
   lowestFutures,
   lowestSpot,
   pct,
+  spotComparable,
+  spotEdge,
+  spotFee,
+  spotPair,
+  spotRivals,
   verb,
   withFeature,
   withMica,
@@ -116,8 +125,30 @@ const marketName = (market: "spot" | "futures") => (market === "spot" ? "spot" :
 
 /* ------------------------------ pair comparison ----------------------------- */
 
+/** Said wherever the range of an exchange with account-dependent spot rates is shown, or the exchange was left out of a ranking. One sentence per exchange. */
+const byAccount = (list: Exchange[]) => list.map((e) => `Ada za spot za ${e.name} zinategemea aina ya akaunti: ${spotPair(e)} (maker / taker).`).join(" ");
+
+/** Who is cheapest on spot – or, when an exchange with account-dependent rates could undercut them (`rivals`), that no one is for everyone. */
+const spotLowest = (lowS: Exchange[], rivals: Exchange[]) =>
+  rivals.length
+    ? `Kwenye spot, hakuna jukwaa lililo nafuu zaidi kwa kila mtu: ${names(lowS)} ${verb(lowS, "inatoza", "zinatoza")} ${spotPair(lowS[0])}, huku ${joinList(rivals.map((e) => `${e.name} (${spotPair(e)})`))} ${verb(rivals, "ikiweza", "zikiweza")} kuwa nafuu zaidi au ghali zaidi, kulingana na aina ya akaunti.`
+    : `Kwenye spot, ${names(lowS)} ${verb(lowS, "ndiyo nafuu zaidi", "ndizo nafuu zaidi")}: ${spotPair(lowS[0])}.`;
+
+/** The spot sentence of two exchanges when the rate of at least one depends on the account type. */
+function spotByAccount(a: Exchange, x: Exchange): string {
+  const edge = spotEdge(a, x);
+  const verdict =
+    edge === "a"
+      ? `${a.name} ni nafuu zaidi kwa aina yoyote ya akaunti`
+      : edge === "b"
+        ? `${x.name} ni nafuu zaidi kwa aina yoyote ya akaunti`
+        : "ipi kati ya hizi mbili ni nafuu zaidi hutegemea aina ya akaunti";
+  return `Kwenye spot, ${a.name} inatoza ${spotPair(a)} huku ${x.name} ikitoza ${spotPair(x)} (maker / taker) – ${verdict}.`;
+}
+
 /** One sentence comparing the standard fees of two exchanges on one market. */
 function feeSentence(a: Exchange, x: Exchange, market: "spot" | "futures"): string {
+  if (market === "spot" && byAccountType([a, x]).length) return spotByAccount(a, x);
   const fa = market === "spot" ? a.spotFees : a.futuresFees;
   const fx = market === "spot" ? x.spotFees : x.futuresFees;
   const label = marketName(market);
@@ -143,20 +174,23 @@ function feeSentence(a: Exchange, x: Exchange, market: "spot" | "futures"): stri
 
 /** Which alternatives are cheaper than, level with or more expensive than `x` on one market (standard tier). */
 function feeSummary(x: Exchange, alts: Exchange[], market: "spot" | "futures"): string {
-  const fee = (e: Exchange) => (market === "spot" ? e.spotFees : e.futuresFees);
-  const fx = fee(x);
-  const diff = (a: Exchange) => [Math.sign(pct(fee(a).maker) - pct(fx.maker)), Math.sign(pct(fee(a).taker) - pct(fx.taker))];
-  const same = alts.filter((a) => diff(a).every((d) => d === 0));
-  const lower = alts.filter((a) => !same.includes(a) && diff(a).every((d) => d <= 0));
-  const higher = alts.filter((a) => !same.includes(a) && diff(a).every((d) => d >= 0));
-  const mixed = alts.filter((a) => !same.includes(a) && !lower.includes(a) && !higher.includes(a));
-  const rates = (list: Exchange[]) => joinList(list.map((a) => `${a.name} (${feePair(fee(a))})`));
+  const pair = (e: Exchange) => (market === "spot" ? spotPair(e) : feePair(e.futuresFees));
+  // "a" – the alternative is cheaper, "b" – dearer, "tie" – same rates, null – no single answer.
+  const edge = (a: Exchange) => (market === "spot" ? spotEdge(a, x) : byFees(a.futuresFees, x.futuresFees));
+  const same = alts.filter((a) => edge(a) === "tie");
+  const lower = alts.filter((a) => edge(a) === "a");
+  const higher = alts.filter((a) => edge(a) === "b");
+  // No single answer: on spot the rate of one of the two depends on the account type (`open`), or one is cheaper for makers and the other for takers (`mixed`).
+  const open = alts.filter((a) => edge(a) === null && market === "spot" && byAccountType([a, x]).length > 0);
+  const mixed = alts.filter((a) => edge(a) === null && !open.includes(a));
+  const rates = (list: Exchange[]) => joinList(list.map((a) => `${a.name} (${pair(a)})`));
   return [
-    `Kwenye ${marketName(market)}, ${x.name} inatoza ${feePair(fx)} (maker / taker).`,
+    `Kwenye ${marketName(market)}, ${x.name} inatoza ${pair(x)} (maker / taker).`,
     lower.length ? `Nafuu zaidi: ${rates(lower)}.` : `Hakuna hata moja kati ya majukwaa mbadala ${alts.length} lililo nafuu zaidi.`,
     same.length ? `Ada sawa: ${names(same)}.` : "",
     higher.length ? `Ghali zaidi: ${rates(higher)}.` : "",
     mixed.length ? `Nafuu zaidi kwa maker pekee au kwa taker pekee: ${rates(mixed)}.` : "",
+    open.length ? `Inategemea aina ya akaunti: ${rates(open)}.` : "",
   ]
     .filter(Boolean)
     .join(" ");
@@ -176,12 +210,11 @@ function advantages(a: Exchange, x: Exchange): string[] {
     else if (t < 0)
       out.push(`Ada ya taker iliyo chini zaidi kwenye ${label}: ${fa.taker} badala ya ${fx.taker} (lakini ada ya maker iko juu zaidi)`);
   };
-  fee("spot", a.spotFees, x.spotFees);
+  if (spotComparable(a, x)) fee("spot", spotFee(a), spotFee(x));
   fee("futures", a.futuresFees, x.futuresFees);
-  if (leverageOf(a) > leverageOf(x)) out.push(`Kikomo cha leverage kilicho juu zaidi: ${leverageOf(a)}x badala ya ${leverageOf(x)}x`);
-  if (a.market.openInterestBn > x.market.openInterestBn)
+  // Market size is one point (open interest, volume and markets must agree); maximum leverage is no advantage.
+  if (largerMarket(a, x))
     out.push(`Open interest kubwa zaidi kwenye derivatives: ${formatBn(a.market.openInterestBn)} dhidi ya ${formatBn(x.market.openInterestBn)}`);
-  if (a.market.markets > x.market.markets) out.push(`Masoko mengi zaidi ya derivatives: ${count(a.market.markets)} dhidi ya ${count(x.market.markets)}`);
   if (addLater(a) === "yes" && addLater(x) !== "yes")
     out.push(`Bado unaweza kuongeza msimbo wa rufaa uliousahau (${lc(withoutYes(bare(a.referral.afterSignupShort)))})`);
 
@@ -290,7 +323,7 @@ function buildAlternativesFaqs(x: Exchange, alts: Exchange[]): AltFaqGroup[] {
   const hi = highestLeverage(alts);
   const oi = largestOpenInterest(alts);
   const cheaperF = alts.filter((a) => cheaper(a.futuresFees, x.futuresFees));
-  const cheaperS = alts.filter((a) => cheaper(a.spotFees, x.spotFees));
+  const cheaperS = alts.filter((a) => cheaperOnSpot(a, x));
   const mica = withMica(alts);
   const noMica = alts.filter((a) => !altInfo(a).mica);
   const xInfo = altInfo(x);
@@ -313,14 +346,14 @@ function buildAlternativesFaqs(x: Exchange, alts: Exchange[]): AltFaqGroup[] {
   const fees: Faq[] = [
     {
       q: `Mbadala wa ${x.name} wenye ada za chini zaidi ni upi?`,
-      a: `${names(lowF)} ${verb(lowF, "ina", "zina")} ada za futures zilizo chini zaidi kati ya majukwaa ${n} katika kiwango cha kawaida: ${feePair(lowF[0].futuresFees)} (maker / taker). Kwenye spot, ${names(lowS)} ${verb(lowS, "ndiyo nafuu zaidi", "ndizo nafuu zaidi")}: ${feePair(lowS[0].spotFees)}. ${x.name} inatoza ${feePair(x.futuresFees)} kwenye futures na ${feePair(x.spotFees)} kwenye spot.${lowF.length === 1 ? ` ${stop(lowF[0].feeNote)}` : ""} Hizi ni ada za kiwango cha kawaida; ngazi za VIP na tokeni za majukwaa yenyewe huzipunguza zaidi.`,
+      a: `${names(lowF)} ${verb(lowF, "ina", "zina")} ada za futures zilizo chini zaidi kati ya majukwaa ${n} katika kiwango cha kawaida: ${feePair(lowF[0].futuresFees)} (maker / taker). ${spotLowest(lowS, spotRivals(alts))} ${x.name} inatoza ${feePair(x.futuresFees)} kwenye futures na ${spotPair(x)} kwenye spot.${lowF.length === 1 ? ` ${stop(lowF[0].feeNote)}` : ""} Hizi ni ada za kiwango cha kawaida; ngazi za VIP na tokeni za majukwaa yenyewe huzipunguza zaidi.`,
     },
     {
       q: `Majukwaa yenye ada nafuu kuliko ${x.name} ni yapi?`,
       a:
         cheaperF.length || cheaperS.length
-          ? `${cheaperF.length ? `Kwenye mikataba ya perpetual: ${joinList(cheaperF.map((a) => `${a.name} (${feePair(a.futuresFees)})`))}, dhidi ya ${feePair(x.futuresFees)} kwenye ${x.name}.` : `Kwenye mikataba ya perpetual, hakuna hata moja kati ya majukwaa mbadala ${n} linalotoza chini ya ${x.name} (${feePair(x.futuresFees)}).`} ${cheaperS.length ? `Kwenye spot: ${joinList(cheaperS.map((a) => `${a.name} (${feePair(a.spotFees)})`))}, dhidi ya ${feePair(x.spotFees)} kwenye ${x.name}.` : `Kwenye spot, hakuna hata moja kati yao linalotoza chini ya ${x.name} (${feePair(x.spotFees)}).`} Takwimu zote ni maker / taker katika kiwango cha kawaida.`
-          : `Katika kiwango cha kawaida, hakuna hata moja kati ya majukwaa mbadala ${n} linalotoza chini ya ${x.name}: ${x.name} inatoza ${feePair(x.futuresFees)} kwenye futures na ${feePair(x.spotFees)} kwenye spot (maker / taker), viwango vya chini zaidi katika ulinganisho huu. Majukwaa mbadala yanastahili kuangaliwa kwa sababu nyingine – udhibiti, bidhaa au nchi yanazokubali.`,
+          ? `${cheaperF.length ? `Kwenye mikataba ya perpetual: ${joinList(cheaperF.map((a) => `${a.name} (${feePair(a.futuresFees)})`))}, dhidi ya ${feePair(x.futuresFees)} kwenye ${x.name}.` : `Kwenye mikataba ya perpetual, hakuna hata moja kati ya majukwaa mbadala ${n} linalotoza chini ya ${x.name} (${feePair(x.futuresFees)}).`} ${cheaperS.length ? `Kwenye spot: ${joinList(cheaperS.map((a) => `${a.name} (${spotPair(a)})`))}, dhidi ya ${spotPair(x)} kwenye ${x.name}.` : `Kwenye spot, hakuna hata moja kati yao linalotoza chini ya ${x.name} (${spotPair(x)}).`} Takwimu zote ni maker / taker katika kiwango cha kawaida.`
+          : `Katika kiwango cha kawaida, hakuna hata moja kati ya majukwaa mbadala ${n} linalotoza chini ya ${x.name}: ${x.name} inatoza ${feePair(x.futuresFees)} kwenye futures na ${spotPair(x)} kwenye spot (maker / taker), viwango vya chini zaidi katika ulinganisho huu. Majukwaa mbadala yanastahili kuangaliwa kwa sababu nyingine – udhibiti, bidhaa au nchi yanazokubali.`,
     },
     {
       q: `Mbadala wa ${x.name} wenye leverage ya juu zaidi ni upi?`,
@@ -331,6 +364,10 @@ function buildAlternativesFaqs(x: Exchange, alts: Exchange[]): AltFaqGroup[] {
     },
   ];
 
+  // An exchange whose spot rate depends on the account type is named wherever its range is shown or it was left out of the comparison.
+  const accountNote = (list: Exchange[]) => (byAccountType(list).length ? ` ${byAccount(byAccountType(list))}` : "");
+  fees[0].a += accountNote([x]);
+  fees[1].a += accountNote([x, ...alts.filter((a) => cheaperS.includes(a) || !spotComparable(a, x))]);
   const restrictedAtHome = countries.filter((c) => xInfo.countries[c.key].status === "restricted" || xInfo.countries[c.key].status === "partial");
   const countryFaqs: Faq[] = [
     ...restrictedAtHome.slice(0, 4).map((c) => ({
@@ -433,6 +470,7 @@ export const sw: CompareText = {
   statusLabel,
   mark: { yes: "Ndiyo", no: "Hapana", notFound: "Haikupatikana kwenye tovuti yake" },
   names,
+  byAccount,
   feeSentence,
   feeSummary,
   advantages,

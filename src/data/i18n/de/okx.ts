@@ -68,6 +68,7 @@ export const okx: ExchangeText = {
     "OKX: FAQ zum New User Bonus (EWR)",
     "OKX: Bedingungen des New User Bonus (global)",
     "OKX: Gebührenübersicht",
+    "OKX: Anpassung der Spot-Gebühren für EWR-Kunden ab dem 25. September 2026",
     "OKX: FAQ zu den Regeln für Handelsgebühren",
     "OKX: Hebel bei X-Perps im EWR",
     "Öffentliche API von OKX: Perpetual-Swap-Instrumente (maximaler Hebel)",
@@ -84,7 +85,7 @@ export const okx: ExchangeText = {
   bonusHeadline: "Willkommensbonus von bis zu 400 € oder 100 USDT",
   benefits: [
     "Welcome Rewards von OKX für Neukunden: bis zu 400 € auf OKX Europe und bis zu 100 USDT auf der globalen Website, freigeschaltet über Einzahlungs- und Trading-Aufgaben",
-    "Niedrige Standardgebühren: 0,08 % Maker / 0,10 % Taker im Spot-Handel und 0,02 % / 0,05 % bei Futures und Perpetuals",
+    "Standardgebühren von 0,02 % Maker / 0,05 % Taker bei Futures und Perpetuals; im Spot-Handel verlangt OKX Europe 0,08 % / 0,10 % bei einem Konto mit aktivierten Derivaten und 0,10 % / 0,20 % bei einem reinen Spot-Konto",
     "Ein per Link übernommener Code kann nicht falsch eingetippt werden – einen vorausgefüllten Code kann man bei OKX nicht mehr ändern",
     "Monatlicher Reservenachweis, den du mit deinem eigenen Guthaben abgleichen kannst",
   ],
@@ -96,23 +97,23 @@ export const okx: ExchangeText = {
   assets: "270+ Coins (laut OKX Europe)",
   maxLeverage: "Bis zu 100x (globale Website; bis zu 10x auf OKX Europe)",
   feeNote:
-    "Das sind die Sätze für Regular-Nutzer; die nächsthöhere Stufe beginnt bei 100.000 an Vermögenswerten oder bei 1.000.000 Spot-Volumen in 30 Tagen (5.000.000 bei Futures), gerechnet in EUR auf OKX Europe und in USD auf der globalen Website. Auf Futures mit Verfallstermin fällt eine Abwicklungsgebühr (Settlement Fee) von 0,01 % an.",
+    "Auf OKX Europe hängen die Spot-Gebühren vom Kontotyp ab: 0,08 % Maker / 0,10 % Taker bei einem “Spot & derivatives account”, also einem Konto mit aktivierten Derivaten, und 0,10 % / 0,20 % bei einem “Spot-only account” – einem reinen Spot-Konto ohne Derivate – seit dem 25. September 2026; Stablecoin-Paare kosten ein reines Spot-Konto 0 % / 0,05 %, gebührenfreie Paare nichts. Das sind die Sätze für Regular-Nutzer; die nächsthöhere Stufe beginnt bei 100.000 an Vermögenswerten oder bei 1.000.000 Spot-Volumen in 30 Tagen (5.000.000 bei Futures), gerechnet in EUR auf OKX Europe und in USD auf der globalen Website. Auf Futures mit Verfallstermin fällt eine Abwicklungsgebühr (Settlement Fee) von 0,01 % an.",
   products: ["Spot", "Perpetual Swaps", "Futures mit Verfallstermin", "Optionen", "Trading-Bots"],
-  tagline: "Spot und Derivate zu niedrigen Gebühren, mit monatlichem Reservenachweis",
+  tagline: "Spot und Derivate mit monatlichem Reservenachweis",
   quickAnswer:
     "Der OKX-Empfehlungscode lautet T7IRGAR3. Auf der Website gehört er im E-Mail-Schritt der Registrierung in das Feld “Referral code (optional)”; der Button auf dieser Seite überträgt ihn automatisch. Er funktioniert nur bei der Registrierung – OKX trägt Einladungscodes nicht rückwirkend nach. Neukunden erhalten die Welcome Rewards von OKX: bis zu 400 € auf OKX Europe oder bis zu 100 USDT auf der globalen Website, nach der Identitätsprüfung und nach Einzahlungs- und Trading-Aufgaben.",
   about: [
-    "OKX wurde 2017 gegründet und gehört zu den größten Kryptobörsen – sowohl für Spot als auch für Derivate. Auf den Seiten von OKX Europe ist von mehr als 120 Millionen Nutzern die Rede, gelistet sind dort über 270 Coins. Regular-Nutzer zahlen im Spot-Handel 0,08 % Maker und 0,10 % Taker, bei Futures und Perpetual Swaps 0,02 % / 0,05 % und bei Optionen 0,03 %.",
+    "OKX wurde 2017 gegründet und gehört zu den größten Kryptobörsen – sowohl für Spot als auch für Derivate. Auf den Seiten von OKX Europe ist von mehr als 120 Millionen Nutzern die Rede, gelistet sind dort über 270 Coins. Regular-Nutzer zahlen bei Futures und Perpetual Swaps 0,02 % Maker und 0,05 % Taker und bei Optionen 0,03 %; im Spot-Handel verlangt OKX Europe 0,08 % / 0,10 % bei einem Konto mit aktivierten Derivaten und 0,10 % / 0,20 % bei einem reinen Spot-Konto.",
     "Das Angebot umfasst Spot, Perpetual Swaps, Futures mit Verfallstermin, Optionen und Trading-Bots – was du davon nutzen kannst, hängt allerdings von deinem Wohnort ab. Auf der globalen Website liegt der höchste Hebel bei 100x, verfügbar für Perpetuals wie BTC-USDT, ETH-USDT, SOL-USDT und XRP-USDT. Auf OKX Europe heißt das Perpetual-Produkt X-Perps und ist auf 10x begrenzt, bei größeren Positionen auf weniger.",
     "OKX veröffentlicht jeden Monat einen Reservenachweis. Der 49. Bericht deckte 33,87 Mrd. US-Dollar in 21 Assets ab; die Prüfung vom 1. November 2026 ergab Reservequoten von 108 % für BTC, 101 % für ETH, 106 % für USDT und 100 % für USDC. Der Nachweis beruht auf zk-STARK und einem Merkle-Baum, sodass eingeloggte Nutzer prüfen können, ob ihr eigenes Guthaben enthalten ist. Die OKX Europe Limited ist von der Malta Financial Services Authority als Anbieter von Kryptowerte-Dienstleistungen nach MiCA zugelassen, und die OKX Middle East Fintech FZE besitzt eine Lizenz der VARA in Dubai.",
   ],
   highlights: [
-    { title: "Niedrige Standardgebühren", text: "0,08 % / 0,10 % im Spot-Handel und 0,02 % / 0,05 % bei Futures und Perpetuals." },
+    { title: "Standardgebühren", text: "0,02 % / 0,05 % bei Futures und Perpetuals; im Spot-Handel 0,08 % / 0,10 % oder 0,10 % / 0,20 %, je nach Kontotyp." },
     { title: "Monatlicher Reservenachweis", text: "Bisher 49 Berichte, überprüfbar mit zk-STARK und Merkle-Baum." },
     { title: "MiCA-Zulassung im EWR", text: "Die OKX Europe Limited ist von der maltesischen Aufsichtsbehörde MFSA zugelassen." },
   ],
   pros: [
-    "Niedrige Standardgebühren für Spot, Futures und Optionen",
+    "Niedrige Standardgebühren für Futures, Perpetuals und Optionen",
     "Monatlicher, selbst überprüfbarer Reservenachweis mit Quoten über 100 %",
     "MiCA-zugelassene Gesellschaft für Nutzer im EWR und VARA-Lizenz in Dubai",
     "Optionen und Futures mit Verfallstermin zusätzlich zu Perpetual Swaps",
@@ -123,7 +124,7 @@ export const okx: ExchangeText = {
     "Willkommensprämien bleiben auf OKX Europe bis zu 45 Tage gesperrt",
     "Nicht verfügbar in Kanada, Indien, Japan, Hongkong und Teilen der USA",
   ],
-  bestFor: ["Gebührenbewusste Spot- und Futures-Trader", "Optionstrader", "Nutzer im EWR, die eine MiCA-zugelassene Plattform suchen"],
+  bestFor: ["Gebührenbewusste Futures-Trader", "Optionstrader", "Nutzer im EWR, die eine MiCA-zugelassene Plattform suchen"],
   signupTip:
     "Gib auf dem Smartphone zuerst deine E-Mail-Adresse auf der Einladungsseite ein und installiere die App über diesen Link – lädst du die App separat herunter und registrierst dich dort, wird der Empfehlungscode unter Umständen nicht übernommen.",
   safety:

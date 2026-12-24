@@ -1,12 +1,12 @@
 import type { AlternativesText } from "../../../types";
 
 export const binance: AlternativesText = {
-  role: "Thanh khoản sâu nhất",
-  pick: "Binance có thị trường phái sinh sâu nhất và cho phép liên kết mã giới thiệu đã quên trong vòng 30 ngày",
+  role: "Thị trường phái sinh lớn nhất",
+  pick: "Binance có thị trường phái sinh lớn nhất xét theo hợp đồng mở và cho phép liên kết mã giới thiệu đã quên trong vòng 30 ngày",
   pitch:
-    "Binance là sàn lớn nhất trên bảng xếp hạng phái sinh của CoinMarketCap và là thước đo về thanh khoản: spread hẹp trên hợp đồng vĩnh cửu BTC, ETH và coin vốn hóa lớn, phí Futures maker 0,02% / taker 0,05% và đòn bẩy tối đa 150x với BTCUSDT và ETHUSDT. Spot, Margin, Futures, quyền chọn, bot và copy trading đều nằm trong một tài khoản.",
+    "Binance là sàn lớn nhất trên bảng xếp hạng phái sinh của CoinMarketCap, thu phí Futures maker 0,02% / taker 0,05% và cho phép đòn bẩy tối đa 150x với BTCUSDT và ETHUSDT. Spot, Margin, Futures, quyền chọn, bot và copy trading đều nằm trong một tài khoản.",
   chooseIf: [
-    "Bạn giao dịch khối lượng lớn và cần spread hẹp nhất trên hợp đồng vĩnh cửu BTC, ETH và coin vốn hóa lớn",
+    "Bạn giao dịch khối lượng lớn và muốn thị trường phái sinh lớn nhất xét theo hợp đồng mở",
     "Bạn muốn có Spot, Margin, Futures, quyền chọn, bot và copy trading trong một tài khoản",
     "Bạn đã đăng ký mà chưa nhập mã giới thiệu – Binance cho phép liên kết mã trong vòng 30 ngày nếu bạn chưa nạp tiền hoặc giao dịch",
   ],
@@ -44,7 +44,7 @@ export const binance: AlternativesText = {
     },
   ],
   stayIf: [
-    "Bạn coi trọng thanh khoản hơn cả – Binance có hợp đồng mở và khối lượng Futures lớn nhất trong số các sàn",
+    "Bạn coi trọng quy mô thị trường hơn cả – trong bảy sàn, Binance có hợp đồng mở và khối lượng 24 giờ lớn nhất trên bảng xếp hạng phái sinh của CoinMarketCap",
     "Bạn trả phí bằng BNB: giảm 25% phí Spot và 10% phí Futures USDⓈ-M",
     "Bạn coi trọng việc sàn chịu sự quản lý của ADGM FSRA, bằng chứng dự trữ được công bố và quỹ SAFU khoảng 1 tỷ USD",
   ],

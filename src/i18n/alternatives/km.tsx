@@ -81,7 +81,8 @@ export const km: AlternativesTexts = {
   noneOfThem: "គ្មានវេទិកាណាមួយ",
 
   /* ---------------------------------- hero ---------------------------------- */
-  updated: (date) => `បានពិនិត្យ និងធ្វើបច្ចុប្បន្នភាពថ្ងៃទី ${date}`,
+  updated: (checked, updated) =>
+    checked === updated ? `បានពិនិត្យ និងធ្វើបច្ចុប្បន្នភាពថ្ងៃទី ${updated}` : `ពិនិត្យព័ត៌មានថ្ងៃទី ${checked} · ធ្វើបច្ចុប្បន្នភាពទំព័រថ្ងៃទី ${updated}`,
   h1: (name, n) => `ជម្រើសជំនួស ${read(name)}៖ ប្រៀបធៀបវេទិកាជួញដូរ ${n}`,
   quickAnswer: "ចម្លើយខ្លី",
   chipsLabel: "ចំណុចដែលប្រៀបធៀប",
@@ -178,7 +179,7 @@ export const km: AlternativesTexts = {
   needLowestFutures: "កម្រៃ Futures ទាបបំផុត",
   needLowestSpot: "កម្រៃ Spot ទាបបំផុត",
   needHighestLeverage: "Leverage ខ្ពស់បំផុត",
-  needDeepest: "ទីផ្សារ Derivatives ធំបំផុត",
+  needDeepest: "Open Interest លើទីផ្សារ Derivatives ធំបំផុត",
   needMostMarkets: "ចំនួនទីផ្សារ Derivatives ច្រើនបំផុត",
   needMica: "វេទិកាដែលមានការអនុញ្ញាតតាម MiCA សម្រាប់តំបន់សេដ្ឋកិច្ចអឺរ៉ុប (EEA)",
   needAddLater: "ភ្ជាប់កូដណែនាំបានក្រោយចុះឈ្មោះ",

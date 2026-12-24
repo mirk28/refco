@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { site } from "@/config/site";
 import type { Exchange } from "@/data/types";
+import { spotFee, spotPair } from "@/lib/fees";
 import type { Dictionary } from "./en";
 import { DESC_MAX, TITLE_MAX, fit, variant, yearOf } from "@/lib/fit";
 
@@ -216,7 +217,7 @@ export const vi: Dictionary = {
     compareExchanges: "So sánh sàn giao dịch",
 
     compareTitle: "So sánh sàn giao dịch tiền mã hóa: Spot & Futures",
-    compareLead: "Ưu đãi cho người dùng mới, mức phí tiêu chuẩn (không VIP) cho Spot và Futures, đòn bẩy và độ sâu thị trường – xem nhanh trong một bảng.",
+    compareLead: "Ưu đãi cho người dùng mới, mức phí tiêu chuẩn (không VIP) cho Spot và Futures, đòn bẩy và quy mô thị trường – xem nhanh trong một bảng.",
     compareNote: (reviewed, market) =>
       `Phí: mức phí tiêu chuẩn do từng sàn công bố, kiểm tra ngày ${reviewed}. Hợp đồng mở và số thị trường: CoinMarketCap, ngày ${market}. Phí có thể thay đổi – hãy xác nhận lại trên sàn trước khi giao dịch.`,
     versusStrip: {
@@ -237,11 +238,11 @@ export const vi: Dictionary = {
     picksEyebrow: "Trả lời nhanh",
     picksTitle: "Sàn giao dịch nào phù hợp nhất với bạn?",
     picks: [
-      { label: "Thanh khoản sâu nhất", slug: "binance", why: "Hợp đồng mở và khối lượng Futures lớn nhất thế giới." },
+      { label: "Thị trường phái sinh lớn nhất", slug: "binance", why: "Đứng hạng 1 về hợp đồng mở trên bảng xếp hạng phái sinh của CoinMarketCap." },
       {
-        label: "Phí thấp và quyền chọn",
+        label: "Phí Futures thấp và quyền chọn",
         slug: "okx",
-        why: "0,08% / 0,10% cho Spot, 0,03% cho quyền chọn và bằng chứng dự trữ (Proof of Reserves) hằng tháng.",
+        why: "0,02% / 0,05% cho Futures, 0,03% cho quyền chọn và bằng chứng dự trữ (Proof of Reserves) hằng tháng.",
       },
       { label: "Giao dịch Futures trên di động", slug: "bybit", why: "Bộ máy khớp lệnh nhanh và một trong những ứng dụng giao dịch tốt nhất." },
       { label: "Copy trading", slug: "bitget", why: "Tự động sao chép lệnh của nhà giao dịch Futures giàu kinh nghiệm." },
@@ -268,7 +269,7 @@ export const vi: Dictionary = {
     trustTitle: "Xây dựng vì sự tin cậy, không vì lượt nhấp",
     trustCards: [
       { title: "Ưu đãi đã kiểm chứng", text: "Chúng tôi kiểm tra ưu đãi cho người dùng mới của từng sàn và chỉ đăng những gì bạn thực sự nhận được." },
-      { title: "Thông tin mới, có ghi ngày", text: "Chúng tôi thường xuyên kiểm tra lại phí, đòn bẩy và giấy phép; trang nào cũng ghi ngày kiểm tra." },
+      { title: "Thông tin có ghi ngày", text: "Trang của từng sàn và từng bài so sánh đều ghi ngày gần nhất chúng tôi kiểm tra phí, đòn bẩy và giấy phép." },
       { title: "Quyền riêng tư là trên hết", text: "Không pixel quảng cáo, không cookie quảng cáo. Công cụ phân tích chỉ chạy khi bạn cho phép." },
       { title: "Nhanh và rõ ràng", text: "Trang nhẹ, tải tức thì trên mọi điện thoại – câu trả lời trước, chi tiết sau." },
       { title: "Ưu, nhược điểm trung thực", text: "Chúng tôi nêu cả điểm yếu, sự cố và hạn chế theo khu vực – không chỉ lời quảng cáo." },
@@ -277,7 +278,7 @@ export const vi: Dictionary = {
 
     faqEyebrow: "Hỏi đáp",
     faqTitle: "Mã giới thiệu – câu hỏi thường gặp",
-    faqs: (reviewed) => [
+    faqs: (reviewed, marketDate) => [
       {
         q: "Mã giới thiệu sàn giao dịch tiền mã hóa là gì?",
         a: "Mã giới thiệu (còn gọi là mã mời hoặc ID giới thiệu) là một mã định danh ngắn, liên kết tài khoản mới trên sàn với người hoặc trang web đã giới thiệu sàn đó. Sàn dùng mã này để thưởng cho cả hai bên – người dùng mới thường nhận phần thưởng chào mừng hoặc được giảm phí giao dịch, còn người giới thiệu nhận một phần phí.",
@@ -304,7 +305,7 @@ export const vi: Dictionary = {
       },
       {
         q: "Sàn nào tốt nhất để giao dịch phái sinh tiền mã hóa?",
-        a: "Tùy vào việc bạn giao dịch gì. Binance có thanh khoản sâu nhất, OKX kết hợp phí thấp với quyền chọn, Bybit hướng đến giao dịch hợp đồng tương lai vĩnh cửu tốc độ cao, Bitget mạnh về copy trading, Gate về Futures altcoin, KuCoin về bot và MEXC về mức phí thấp nhất.",
+        a: "Tùy vào việc bạn giao dịch gì. Binance có thị trường phái sinh lớn nhất xét theo hợp đồng mở, OKX kết hợp phí Futures thấp với quyền chọn, Bybit hướng đến giao dịch hợp đồng tương lai vĩnh cửu tốc độ cao, Bitget mạnh về copy trading, Gate về Futures altcoin, KuCoin về bot và MEXC về mức phí thấp nhất.",
       },
       {
         q: "Các sàn này có dùng được ở Mỹ không?",
@@ -312,7 +313,7 @@ export const vi: Dictionary = {
       },
       {
         q: "Thông tin trên trang được cập nhật bao lâu một lần?",
-        a: `Chúng tôi thường xuyên kiểm tra lại phí, đòn bẩy, giấy phép và dữ liệu thị trường. Mỗi trang đều ghi ngày kiểm tra gần nhất; dữ liệu hiện tại được kiểm tra ngày ${reviewed}.`,
+        a: `Không có lịch cố định. Mỗi trang đều ghi ngày kiểm tra của riêng trang đó: lần gần nhất chúng tôi đọc thông tin về các sàn là ngày ${reviewed}, trừ khi một trang nêu ngày muộn hơn cho một sàn hoặc cho phí của sàn đó, còn dữ liệu thị trường là bảng xếp hạng phái sinh của CoinMarketCap ngày ${marketDate}.`,
       },
     ],
     countryFaq: null,
@@ -393,7 +394,8 @@ export const vi: Dictionary = {
     howToDescription: (e) => `Các bước đăng ký ${e.name} theo hướng dẫn của chính sàn, kèm vị trí nhập mã giới thiệu ${e.referralCode}.`,
 
     /* Hero */
-    updated: (date) => `Kiểm tra và cập nhật ngày ${date}`,
+    updated: (checked, updated) =>
+      checked === updated ? `Kiểm tra và cập nhật ngày ${updated}` : `Kiểm tra thông tin ngày ${checked} · cập nhật trang ngày ${updated}`,
     h1: (e) => `Mã giới thiệu ${e.name}: ${e.referralCode}`,
     lead: (e) => (
       <>
@@ -404,7 +406,7 @@ export const vi: Dictionary = {
     quickAnswer: "Trả lời nhanh",
     highlights: "Điểm nổi bật",
     chips: (e) => [
-      `Spot ${e.spotFees.maker} / ${e.spotFees.taker}`,
+      `Spot ${spotPair(e)}`,
       `Futures ${e.futuresFees.maker} / ${e.futuresFees.taker}`,
       `Đòn bẩy ${lcLeverage(shortLeverage(e))}`,
       `${e.market.markets} thị trường phái sinh`,
@@ -533,6 +535,8 @@ export const vi: Dictionary = {
     taker: "Taker",
     futuresRow: "Futures / hợp đồng vĩnh cửu",
     spotRow: "Spot",
+    /** Row labels of the fee table when the spot rate depends on the account type. */
+    spotRowFor: { spot_and_derivatives: "Spot – tài khoản đã bật phái sinh", spot_only: "Spot – tài khoản chỉ giao dịch Spot" },
     feesNote: (e, date) => `Mức phí tiêu chuẩn (không VIP) do ${e.name} công bố, kiểm tra ngày ${date}.`,
     funding: "Phí funding của hợp đồng vĩnh cửu do nhà giao dịch trả cho nhau, không trả cho sàn.",
     liveSchedule: (e) => `Xem biểu phí hiện hành của ${e.name}`,
@@ -654,7 +658,7 @@ export const vi: Dictionary = {
         {
           topic: "fees",
           q: `Phí giao dịch ${e.name} là bao nhiêu?`,
-          a: `Ở mức phí tiêu chuẩn, ${e.name} thu ${e.spotFees.maker} maker / ${e.spotFees.taker} taker cho Spot và ${e.futuresFees.maker} maker / ${e.futuresFees.taker} taker cho hợp đồng tương lai vĩnh cửu.${e.tokenDiscount ? ` ${e.tokenDiscount}` : ""} ${e.feeNote}`,
+          a: `Ở mức phí tiêu chuẩn, ${e.name} thu ${spotFee(e).maker} maker / ${spotFee(e).taker} taker cho Spot và ${e.futuresFees.maker} maker / ${e.futuresFees.taker} taker cho hợp đồng tương lai vĩnh cửu.${e.tokenDiscount ? ` ${e.tokenDiscount}` : ""} ${e.feeNote}`,
         },
         { topic: "safety", q: `${e.name} không phục vụ người dùng ở những quốc gia nào?`, a: e.restricted },
       ];

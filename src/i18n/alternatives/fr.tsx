@@ -96,7 +96,8 @@ export const fr: AlternativesTexts = {
   noneOfThem: "Aucune d'entre elles",
 
   /* ---------------------------------- hero ---------------------------------- */
-  updated: (date) => `Vérifié et mis à jour le ${date}`,
+  updated: (checked, updated) =>
+    checked === updated ? `Vérifié et mis à jour le ${updated}` : `Informations vérifiées le ${checked} · page mise à jour le ${updated}`,
   h1: (name, n) => `Alternatives à ${name} : ${n} ${pl(n, "plateforme comparée", "plateformes comparées")}`,
   quickAnswer: "En bref",
   chipsLabel: "Points comparés",
@@ -201,7 +202,7 @@ export const fr: AlternativesTexts = {
   needLowestFutures: "Les frais futures les plus bas",
   needLowestSpot: "Les frais spot les plus bas",
   needHighestLeverage: "Le levier le plus élevé",
-  needDeepest: "Le marché de dérivés le plus profond",
+  needDeepest: "L'open interest le plus élevé sur les dérivés",
   needMostMarkets: "Le plus grand nombre de marchés dérivés",
   needMica: "Une plateforme agréée MiCA pour l'EEE",
   needAddLater: "Pouvoir ajouter le code de parrainage après l'inscription",

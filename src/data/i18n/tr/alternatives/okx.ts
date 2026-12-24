@@ -1,12 +1,12 @@
 import type { AlternativesText } from "../../../types";
 
 export const okx: AlternativesText = {
-  role: "Düşük komisyon, opsiyon ve MiCA",
-  pick: "OKX, düşük komisyonu opsiyonlar ve AEA için MiCA yetkili bir platformla birleştiriyor",
+  role: "Düşük vadeli işlem komisyonu, opsiyon ve MiCA",
+  pick: "OKX, düşük vadeli işlem komisyonunu opsiyonlar ve AEA için MiCA yetkili bir platformla birleştiriyor",
   pitch:
-    "OKX, Spot'ta %0,08 maker / %0,10 taker, vadeli ve sürekli vadeli kontratlarda %0,02 / %0,05 komisyon alıyor, opsiyonları %0,03 ile sunuyor ve her ay rezerv kanıtı yayımlıyor. AEA'da yaşayanlar için MiCA yetkili bir platform var: OKX Europe – orada sürekli vadeli kontratlar 10x ile sınırlı.",
+    "OKX, vadeli ve sürekli vadeli kontratlarda %0,02 maker / %0,05 taker, OKX Europe platformunda Spot'ta ise hesap türüne göre %0,08 / %0,10 ya da %0,10 / %0,20 komisyon alıyor, opsiyonları %0,03 ile sunuyor ve her ay rezerv kanıtı yayımlıyor. AEA'da yaşayanlar için MiCA yetkili bir platform var: OKX Europe – orada sürekli vadeli kontratlar 10x ile sınırlı.",
   chooseIf: [
-    "Spot, vadeli işlem ve opsiyonda düşük standart komisyon istiyorsan",
+    "Vadeli işlem ve opsiyonda düşük standart komisyon istiyorsan",
     "AEA'da yaşıyorsan ve MiCA kapsamında yetkili bir borsa istiyorsan",
     "Kendi bakiyenle kontrol edebileceğin aylık bir rezerv kanıtı senin için önemliyse",
   ],
@@ -16,7 +16,7 @@ export const okx: AlternativesText = {
     "Referans kodunu girmeyi unutabilirsen – OKX kodu kayıttan sonra eklemiyor",
   ],
   intro:
-    "OKX, düşük standart komisyonları ve aylık rezerv kanıtıyla Spot ve türev işlemlerde en büyük borsalardan biri. İnsanlar OKX alternatifini çoğunlukla şu nedenlerle arıyor: işlem yapabileceğin ürünler büyük ölçüde nerede yaşadığına bağlı – OKX Europe platformunda sürekli vadeli kontratlarda kaldıraç 10x ile sınırlı –, global site 100x'te duruyor ya da OKX Kanada, Hindistan, Japonya ve Hong Kong'a kapalı. Bu sayfa en yakın altı alternatifi, borsaların kendi sitelerindeki rakamlarla OKX ile karşılaştırıyor.",
+    "OKX, düşük standart vadeli işlem komisyonları ve aylık rezerv kanıtıyla Spot ve türev işlemlerde en büyük borsalardan biri. İnsanlar OKX alternatifini çoğunlukla şu nedenlerle arıyor: işlem yapabileceğin ürünler büyük ölçüde nerede yaşadığına bağlı – OKX Europe platformunda sürekli vadeli kontratlarda kaldıraç 10x ile sınırlı –, global site 100x'te duruyor ya da OKX Kanada, Hindistan, Japonya ve Hong Kong'a kapalı. Bu sayfa en yakın altı alternatifi, borsaların kendi sitelerindeki rakamlarla OKX ile karşılaştırıyor.",
   reasons: [
     {
       title: "Kaldıraç sınırlı – özellikle Avrupa'da",
@@ -44,7 +44,7 @@ export const okx: AlternativesText = {
     },
   ],
   stayIf: [
-    "Komisyona dikkat ediyorsan: Spot'ta %0,08 / %0,10 ve vadeli işlemlerde %0,02 / %0,05, düşük standart oranlar",
+    "Vadeli işlemlerde komisyona dikkat ediyorsan: %0,02 maker / %0,05 taker, düşük bir standart oran",
     "Sürekli vadeli kontratların yanında opsiyon veya vade tarihli vadeli kontratlarla da işlem yapıyorsan",
     "AEA'da yaşıyorsan ve MiCA yetkili bir platformda kalmak istiyorsan",
   ],

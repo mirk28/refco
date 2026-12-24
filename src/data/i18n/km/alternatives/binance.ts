@@ -1,12 +1,12 @@
 import type { AlternativesText } from "../../../types";
 
 export const binance: AlternativesText = {
-  role: "Liquidity ខ្ពស់បំផុត",
-  pick: "Binance មានទីផ្សារ Derivatives ធំជាងគេ ហើយអនុញ្ញាតឱ្យភ្ជាប់កូដណែនាំដែលភ្លេច ក្នុងរយៈពេល 30 ថ្ងៃ",
+  role: "ទីផ្សារ Derivatives ធំជាងគេ",
+  pick: "Binance មានទីផ្សារ Derivatives ធំជាងគេ បើគិតតាម Open Interest ហើយអនុញ្ញាតឱ្យភ្ជាប់កូដណែនាំដែលភ្លេច ក្នុងរយៈពេល 30 ថ្ងៃ",
   pitch:
-    "Binance ជាវេទិកាជួញដូរធំជាងគេ ក្នុងចំណាត់ថ្នាក់ Derivatives របស់ CoinMarketCap ហើយជាគំរូសម្រាប់ Liquidity៖ Spread តូចលើ BTC, ETH និងកិច្ចសន្យា Perpetual នៃកាក់ទីផ្សារធំ, កម្រៃ Futures Maker 0.02% / Taker 0.05% និង Leverage រហូតដល់ 150x លើ BTCUSDT និង ETHUSDT។ Spot, Margin, Futures, Options, Bot និង Copy Trading ដំណើរការក្នុងគណនីតែមួយ។",
+    "Binance ជាវេទិកាជួញដូរធំជាងគេ ក្នុងចំណាត់ថ្នាក់ Derivatives របស់ CoinMarketCap ដោយមានកម្រៃ Futures Maker 0.02% / Taker 0.05% និង Leverage រហូតដល់ 150x លើ BTCUSDT និង ETHUSDT។ Spot, Margin, Futures, Options, Bot និង Copy Trading ដំណើរការក្នុងគណនីតែមួយ។",
   chooseIf: [
-    "អ្នកជួញដូរទំហំធំ ហើយត្រូវការ Spread តូចបំផុតលើ BTC, ETH និងកិច្ចសន្យា Perpetual នៃកាក់ទីផ្សារធំ",
+    "អ្នកជួញដូរទំហំធំ ហើយចង់បានទីផ្សារ Derivatives ធំជាងគេ បើគិតតាម Open Interest",
     "អ្នកចង់បាន Spot, Margin, Futures, Options, Bot និង Copy Trading ក្នុងគណនីតែមួយ",
     "អ្នកបានចុះឈ្មោះដោយគ្មានកូដណែនាំ – Binance អនុញ្ញាតឱ្យភ្ជាប់កូដក្នុងរយៈពេល 30 ថ្ងៃ ដរាបណាអ្នកមិនទាន់ដាក់ប្រាក់ ឬជួញដូរ",
   ],
@@ -44,7 +44,7 @@ export const binance: AlternativesText = {
     },
   ],
   stayIf: [
-    "អ្នកចាត់ទុក Liquidity ជារឿងសំខាន់បំផុត – Binance មាន Open Interest និងបរិមាណជួញដូរ Futures ធំជាងគ្រប់វេទិកាជួញដូរ",
+    "អ្នកចាត់ទុកទំហំទីផ្សារជារឿងសំខាន់បំផុត – Binance មាន Open Interest និងបរិមាណជួញដូរ 24 ម៉ោង ធំជាងគេ ក្នុងចំណោមវេទិកាជួញដូរទាំងប្រាំពីរ ក្នុងចំណាត់ថ្នាក់ Derivatives របស់ CoinMarketCap",
     "អ្នកបង់កម្រៃជា BNB៖ បញ្ចុះកម្រៃ Spot 25% និងកម្រៃ Futures USDⓈ-M 10%",
     "អ្នកឱ្យតម្លៃលើការគ្រប់គ្រងរបស់ ADGM FSRA, ភស្តុតាងទុនបម្រុងដែលបានចុះផ្សាយ និងមូលនិធិ SAFU ប្រមាណ 1 ពាន់លានដុល្លារ",
   ],

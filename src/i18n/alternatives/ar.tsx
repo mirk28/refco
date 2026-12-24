@@ -91,7 +91,8 @@ export const ar: AlternativesTexts = {
   noneOfThem: "ولا واحدة منها",
 
   /* ---------------------------------- hero ---------------------------------- */
-  updated: (date) => `آخر تحقق وتحديث: ${date}`,
+  updated: (checked, updated) =>
+    checked === updated ? `آخر تحقق وتحديث: ${updated}` : `التحقق من المعلومات: ${checked} · تحديث الصفحة: ${updated}`,
   h1: (name, n) => `بدائل ${withArabicName(name)}: مقارنة ${platforms(n, "منصتين")}`,
   quickAnswer: "الإجابة السريعة",
   chipsLabel: "ما الذي نقارنه",
@@ -195,7 +196,7 @@ export const ar: AlternativesTexts = {
   needLowestFutures: "أدنى رسوم على العقود الآجلة",
   needLowestSpot: "أدنى رسوم على التداول الفوري",
   needHighestLeverage: "أعلى رافعة مالية",
-  needDeepest: "أعمق سوق للمشتقات",
+  needDeepest: "أكبر حجم للعقود المفتوحة في المشتقات",
   needMostMarkets: "أكبر عدد من أسواق المشتقات",
   needMica: "منصة مرخّصة بموجب MiCA في المنطقة الاقتصادية الأوروبية (EEA)",
   needAddLater: "إمكانية إضافة كود الإحالة بعد التسجيل",

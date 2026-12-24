@@ -1,12 +1,12 @@
 import type { AlternativesText } from "../../../types";
 
 export const binance: AlternativesText = {
-  role: "Liquidity အကောင်းဆုံး",
-  pick: "Binance ၏ Derivatives ဈေးကွက်သည် Liquidity အကောင်းဆုံးဖြစ်ပြီး မေ့ကျန်ခဲ့သော Referral Code ကို ရက် 30 အတွင်း ချိတ်ဆက်ခွင့် ပေးထားပါသည်",
+  role: "Derivatives ဈေးကွက် အကြီးဆုံး",
+  pick: "Binance တွင် Open Interest အရ အကြီးဆုံး Derivatives ဈေးကွက် ရှိပြီး မေ့ကျန်ခဲ့သော Referral Code ကို ရက် 30 အတွင်း ချိတ်ဆက်ခွင့် ပေးထားပါသည်",
   pitch:
-    "Binance သည် CoinMarketCap ၏ Derivatives အဆင့်သတ်မှတ်ချက်တွင် အကြီးဆုံး Exchange ဖြစ်ပြီး Liquidity အတွက် စံနမူနာ ဖြစ်ပါသည်။ BTC၊ ETH နှင့် ဈေးကွက်တန်ဖိုး ကြီးမားသော Coin များ၏ Perpetual များတွင် Spread နည်းပြီး Futures အခကြေးငွေ Maker 0.02% / Taker 0.05% ဖြစ်ကာ BTCUSDT နှင့် ETHUSDT တွင် Leverage 150x အထိ ရပါသည်။ Spot၊ Margin၊ Futures၊ Options၊ ဘော့တ်များ နှင့် Copy Trading ကို အကောင့်ဝင်မှု တစ်ခုတည်းဖြင့် အသုံးပြုနိုင်ပါသည်။",
+    "Binance သည် CoinMarketCap ၏ Derivatives အဆင့်သတ်မှတ်ချက်တွင် အကြီးဆုံး Exchange ဖြစ်ပြီး Futures အခကြေးငွေ Maker 0.02% / Taker 0.05% ဖြစ်ကာ BTCUSDT နှင့် ETHUSDT တွင် Leverage 150x အထိ ရပါသည်။ Spot၊ Margin၊ Futures၊ Options၊ ဘော့တ်များ နှင့် Copy Trading ကို အကောင့်ဝင်မှု တစ်ခုတည်းဖြင့် အသုံးပြုနိုင်ပါသည်။",
   chooseIf: [
-    "ပမာဏကြီးကြီး အရောင်းအဝယ်လုပ်ပြီး BTC၊ ETH နှင့် ဈေးကွက်တန်ဖိုး ကြီးမားသော Coin များ၏ Perpetual များတွင် Spread အနည်းဆုံးကို လိုအပ်သည်",
+    "ပမာဏကြီးကြီး အရောင်းအဝယ်လုပ်ပြီး Open Interest အရ အကြီးဆုံး Derivatives ဈေးကွက်ကို လိုလားသည်",
     "Spot၊ Margin၊ Futures၊ Options၊ ဘော့တ်များ နှင့် Copy Trading ကို အကောင့်ဝင်မှု တစ်ခုတည်းဖြင့် သုံးလိုသည်",
     "Referral Code မပါဘဲ အကောင့်ဖွင့်ခဲ့သည် – ငွေမသွင်း၊ အရောင်းအဝယ် မလုပ်ရသေးလျှင် Binance က ရက် 30 အတွင်း ကုဒ် ချိတ်ဆက်ခွင့် ပေးသည်",
   ],
@@ -44,7 +44,7 @@ export const binance: AlternativesText = {
     },
   ],
   stayIf: [
-    "Liquidity ကို အရေးအကြီးဆုံးဟု သတ်မှတ်သည် – Binance သည် Exchange အားလုံးထဲတွင် Open Interest နှင့် Futures အရောင်းအဝယ်ပမာဏ အများဆုံး ရှိသည်",
+    "ဈေးကွက် အရွယ်အစားကို အရေးအကြီးဆုံးဟု သတ်မှတ်သည် – CoinMarketCap ၏ Derivatives အဆင့်သတ်မှတ်ချက်ရှိ Exchange ခုနစ်ခုအနက် Binance သည် Open Interest နှင့် 24 နာရီ အရောင်းအဝယ်ပမာဏ အများဆုံး ရှိသည်",
     "အခကြေးငွေကို BNB ဖြင့် ပေးချေသည် – Spot အခကြေးငွေ 25% နှင့် USDⓈ-M Futures အခကြေးငွေ 10% လျှော့သည်",
     "ADGM FSRA ၏ ကြီးကြပ်မှု၊ ထုတ်ပြန်ထားသော Proof of Reserves (အရန်ငွေ သက်သေပြချက်) နှင့် ဒေါ်လာ 1 ဘီလီယံခန့်ရှိ SAFU ရန်ပုံငွေကို တန်ဖိုးထားသည်",
   ],

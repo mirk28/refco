@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { site } from "@/config/site";
 import type { Exchange } from "@/data/types";
+import { spotFee, spotPair } from "@/lib/fees";
 import type { Dictionary } from "./en";
 import { DESC_MAX, TITLE_MAX, fit, variant, yearOf } from "@/lib/fit";
 
@@ -215,7 +216,7 @@ export const sw: Dictionary = {
     compareExchanges: "Linganisha majukwaa",
 
     compareTitle: "Ulinganisho wa majukwaa ya crypto: spot na futures",
-    compareLead: "Ofa za watumiaji wapya, ada za kawaida (bila VIP) za spot na futures, leverage na kina cha soko kwa mtazamo mmoja.",
+    compareLead: "Ofa za watumiaji wapya, ada za kawaida (bila VIP) za spot na futures, leverage na ukubwa wa soko kwa mtazamo mmoja.",
     compareNote: (reviewed, market) =>
       `Ada: kiwango cha kawaida kama kila jukwaa linavyokichapisha, zimekaguliwa ${reviewed}. Open interest na masoko: CoinMarketCap, ${market}. Ada hubadilika – zithibitishe kwenye jukwaa kabla ya kufanya biashara.`,
     versusStrip: {
@@ -236,11 +237,15 @@ export const sw: Dictionary = {
     picksEyebrow: "Jibu la haraka",
     picksTitle: "Jukwaa lipi linakufaa zaidi?",
     picks: [
-      { label: "Ukwasi (liquidity) mkubwa zaidi", slug: "binance", why: "Open interest kubwa zaidi na kiasi kikubwa zaidi cha biashara ya futures duniani." },
       {
-        label: "Ada za chini na options",
+        label: "Soko kubwa zaidi la derivatives",
+        slug: "binance",
+        why: "Nafasi ya 1 kwa open interest kwenye orodha ya viwango vya derivatives ya CoinMarketCap.",
+      },
+      {
+        label: "Ada za chini za futures na options",
         slug: "okx",
-        why: "0.08% / 0.10% kwenye spot, 0.03% kwenye options na uthibitisho wa akiba (proof of reserves) kila mwezi.",
+        why: "0.02% / 0.05% kwenye futures, 0.03% kwenye options na uthibitisho wa akiba (proof of reserves) kila mwezi.",
       },
       { label: "Biashara amilifu ya futures kwenye simu", slug: "bybit", why: "Injini ya biashara yenye kasi na mojawapo ya app bora zaidi za biashara." },
       { label: "Copy trading", slug: "bitget", why: "Nakili kiotomatiki nafasi za wafanyabiashara wazoefu wa futures." },
@@ -271,8 +276,8 @@ export const sw: Dictionary = {
     trustCards: [
       { title: "Ofa zilizothibitishwa", text: "Tunakagua ofa ya watumiaji wapya ya kila jukwaa na tunaorodhesha tu kile unachoweza kupata kweli." },
       {
-        title: "Taarifa mpya zenye tarehe",
-        text: "Tunakagua upya ada, leverage na leseni mara kwa mara na kila ukurasa unaonyesha tarehe ya ukaguzi wake.",
+        title: "Taarifa zenye tarehe",
+        text: "Ukurasa wa kila jukwaa na kila ulinganisho unaonyesha tarehe ambayo ada, leverage na leseni zilikaguliwa mara ya mwisho.",
       },
       { title: "Faragha kwanza", text: "Hakuna pixel za matangazo wala vidakuzi vya matangazo. Takwimu za matumizi hufanya kazi tu ukiziruhusu." },
       { title: "Haraka na wazi", text: "Kurasa nyepesi zinazofunguka papo hapo kwenye simu yoyote – jibu kwanza, maelezo baadaye." },
@@ -282,7 +287,7 @@ export const sw: Dictionary = {
 
     faqEyebrow: "Maswali",
     faqTitle: "Misimbo ya rufaa – maswali yanayoulizwa mara kwa mara",
-    faqs: (reviewed) => [
+    faqs: (reviewed, marketDate) => [
       {
         q: "Msimbo wa rufaa wa jukwaa la crypto ni nini?",
         a: "Msimbo wa rufaa (referral code; pia huitwa msimbo wa mwaliko au referral ID) ni kitambulisho kifupi kinachounganisha akaunti mpya kwenye jukwaa na mtu au tovuti iliyolipendekeza jukwaa hilo. Majukwaa huutumia kuzawadia pande zote mbili – kwa kawaida watumiaji wapya hupata zawadi za ukaribisho au punguzo la ada za biashara, huku mwalikaji akipata sehemu ya ada.",
@@ -309,7 +314,7 @@ export const sw: Dictionary = {
       },
       {
         q: "Jukwaa lipi ni bora kwa derivatives za crypto?",
-        a: "Inategemea unafanya biashara ya nini. Binance ina ukwasi mkubwa zaidi na OKX inachanganya ada za chini na options. Bybit imejengwa kwa ajili ya biashara ya haraka ya mikataba ya perpetual, Bitget inafaa kwa copy trading, Gate kwa futures za altcoin, KuCoin kwa roboti za biashara na MEXC kwa ada za chini zaidi.",
+        a: "Inategemea unafanya biashara ya nini. Binance ina soko kubwa zaidi la derivatives kwa open interest na OKX inachanganya ada za chini za futures na options. Bybit imejengwa kwa ajili ya biashara ya haraka ya mikataba ya perpetual, Bitget inafaa kwa copy trading, Gate kwa futures za altcoin, KuCoin kwa roboti za biashara na MEXC kwa ada za chini zaidi.",
       },
       {
         q: "Je, majukwaa haya yanapatikana Marekani?",
@@ -317,7 +322,7 @@ export const sw: Dictionary = {
       },
       {
         q: "Taarifa hizi husasishwa mara ngapi?",
-        a: `Tunakagua upya ada, leverage, leseni na takwimu za soko mara kwa mara. Kila ukurasa unaonyesha tarehe ya ukaguzi wake wa mwisho; data ya sasa ilikaguliwa ${reviewed}.`,
+        a: `Hakuna ratiba maalum. Kila ukurasa unaonyesha tarehe ya ukaguzi wake wenyewe: taarifa za majukwaa zilisomwa mara ya mwisho mnamo ${reviewed}, isipokuwa pale ukurasa unapotaja tarehe ya baadaye kwa jukwaa fulani au ada zake, na takwimu za soko ni za orodha ya viwango vya derivatives ya CoinMarketCap ya ${marketDate}.`,
       },
     ],
     countryFaq: null,
@@ -400,7 +405,8 @@ export const sw: Dictionary = {
       `Hatua za kujisajili kwenye ${e.name} kama jukwaa lenyewe linavyozieleza, ikiwemo mahali unapoweka msimbo wa rufaa ${e.referralCode}.`,
 
     /* Hero */
-    updated: (date) => `Imekaguliwa na kusasishwa ${date}`,
+    updated: (checked, updated) =>
+      checked === updated ? `Imekaguliwa na kusasishwa ${updated}` : `Taarifa zilikaguliwa ${checked} · ukurasa ulisasishwa ${updated}`,
     h1: (e) => `Msimbo wa Rufaa ${e.name}: ${e.referralCode}`,
     lead: (e) => (
       <>
@@ -411,7 +417,7 @@ export const sw: Dictionary = {
     quickAnswer: "Jibu la haraka",
     highlights: "Mambo muhimu",
     chips: (e) => [
-      `Spot ${e.spotFees.maker} / ${e.spotFees.taker}`,
+      `Spot ${spotPair(e)}`,
       `Futures ${e.futuresFees.maker} / ${e.futuresFees.taker}`,
       `Leverage ya ${lcLeverage(shortLeverage(e))}`,
       `Masoko ${e.market.markets} ya derivatives`,
@@ -543,6 +549,8 @@ export const sw: Dictionary = {
     taker: "Taker",
     futuresRow: "Futures / perpetual",
     spotRow: "Spot",
+    /** Row labels of the fee table when the spot rate depends on the account type. */
+    spotRowFor: { spot_and_derivatives: "Spot – akaunti yenye derivatives zilizowashwa", spot_only: "Spot – akaunti ya spot pekee" },
     feesNote: (e, date) => `Viwango vya kawaida (bila VIP) kama ${e.name} inavyovichapisha, vimekaguliwa ${date}.`,
     funding: "Funding rate za mikataba ya perpetual hulipwa kati ya wafanyabiashara wenyewe, si kwa jukwaa.",
     liveSchedule: (e) => `Tazama jedwali la sasa la ada za ${e.name}`,
@@ -664,7 +672,7 @@ export const sw: Dictionary = {
         {
           topic: "fees",
           q: `Ada za biashara za ${e.name} ni zipi?`,
-          a: `Katika kiwango cha kawaida, ${e.name} inatoza ${e.spotFees.maker} maker / ${e.spotFees.taker} taker kwenye spot na ${e.futuresFees.maker} maker / ${e.futuresFees.taker} taker kwenye mikataba ya perpetual.${e.tokenDiscount ? ` ${e.tokenDiscount}` : ""} ${e.feeNote}`,
+          a: `Katika kiwango cha kawaida, ${e.name} inatoza ${spotFee(e).maker} maker / ${spotFee(e).taker} taker kwenye spot na ${e.futuresFees.maker} maker / ${e.futuresFees.taker} taker kwenye mikataba ya perpetual.${e.tokenDiscount ? ` ${e.tokenDiscount}` : ""} ${e.feeNote}`,
         },
         { topic: "safety", q: `${e.name} haipatikani katika nchi zipi?`, a: e.restricted },
       ];

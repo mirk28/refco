@@ -17,7 +17,7 @@ import type { Exchange, Faq } from "@/data/exchanges";
 import type { CountryKey, FeatureKey } from "@/data/alternatives";
 import { getDictionary } from "@/i18n";
 import { compareText } from "@/i18n/compare";
-import { addLater, altInfo as altInfoIn, feePair, leverageOf, verb } from "@/lib/compare";
+import { addLater, altInfo as altInfoIn, byAccountType, feePair, leverageOf, spotPair, verb } from "@/lib/compare";
 import { formatBn as formatBnIn, prettyDate as prettyDateIn } from "@/lib/seo";
 import type { ScoreRow, ScoreSummary } from "@/lib/versus";
 import { site } from "@/config/site";
@@ -31,7 +31,7 @@ const joinList = getDictionary(locale).list;
 const altInfo = (e: Exchange) => altInfoIn(e, locale);
 const formatBn = (n: number) => formatBnIn(n, locale);
 const prettyDate = (iso: string) => prettyDateIn(iso, locale);
-const { advantages, feeSentence, names } = ct;
+const { advantages, byAccount, feeSentence, names } = ct;
 const featureList = ct.features;
 const countryList = ct.countries;
 type Country = (typeof countryList)[number];
@@ -100,8 +100,8 @@ function leverageSentence(a: Exchange, b: Exchange): string {
 }
 
 function depthSentence(a: Exchange, b: Exchange): string {
-  const deeper = a.market.openInterestBn >= b.market.openInterestBn ? a : b;
-  return `በ${cmc} (${prettyDate(site.marketDataDate)}) የ${a.name} ኦፕን ኢንተረስት (Open Interest) በ${a.market.markets} ${marketsWord(a.market.markets)} ${formatBn(a.market.openInterestBn)} ነበር፤ የ${b.name} ደግሞ በ${b.market.markets} ${marketsWord(b.market.markets)} ${formatBn(b.market.openInterestBn)}። ሊኩዊዲቲው ከፍ ያለው ገበያ የ${deeper.name} ነው፤ ይህ ደግሞ ብዙውን ጊዜ በትላልቅ ኦርደሮች ላይ ጠባብ ስፕሬድ ማለት ነው።`;
+  const larger = a.market.openInterestBn >= b.market.openInterestBn ? a : b;
+  return `በ${cmc} (${prettyDate(site.marketDataDate)}) የ${a.name} ኦፕን ኢንተረስት (Open Interest) በ${a.market.markets} ${marketsWord(a.market.markets)} ${formatBn(a.market.openInterestBn)} ነበር፤ የ${b.name} ደግሞ በ${b.market.markets} ${marketsWord(b.market.markets)} ${formatBn(b.market.openInterestBn)}። የበለጠ ኦፕን ኢንተረስት ያለው ${larger.name} ነው። ኦፕን ኢንተረስት የሚያሳየው የገበያን መጠን እንጂ የግብይት ወጪን አይደለም፦ ስፕሬድንም ሆነ የኦርደር ቡክ ጥልቀትን አልለካንም።`;
 }
 
 /** Products that `a` shows on its site and `b` does not, as one sentence ("" when there are none). */
@@ -256,19 +256,20 @@ function buildVersusFaqs(a: Exchange, b: Exchange, s: ScoreSummary, differing: C
 /* ------------------------------ comparison hub ------------------------------ */
 
 const hubAnswer = ({ lowF, hi: top, oi, mica }: HubFacts) =>
-  `ዝቅተኛው መደበኛ የፊውቸርስ ክፍያ የሚገኘው ${names(lowF)} ላይ ነው (${feePair(lowF[0].futuresFees)} ሜከር / ቴከር)፤ ከፍተኛው ሌቨሬጅ ${names(top)} ላይ (${leverageOf(top[0])}x)፣ ከፍተኛ ሊኩዊዲቲ ያለው የዴሪቬቲቭስ ገበያ ደግሞ ${names(oi)} ላይ ነው (${formatBn(oi[0].market.openInterestBn)} ኦፕን ኢንተረስት)። ${names(mica)} ለአውሮፓ ኢኮኖሚያዊ ቀጣና (EEA) ነዋሪዎች በMiCA ፈቃድ ያገኘ መድረክ ${verb(mica, "ይጠቅሳል", "ይጠቅሳሉ")}። የትኛው መድረክ እንደሚሻልዎት የሚወሰነው በየትኞቹ ሁለት መድረኮች መካከል እንደሚመርጡ ነው – ጥንዱን ከታች ይምረጡ።`;
+  `ዝቅተኛው መደበኛ የፊውቸርስ ክፍያ የሚገኘው ${names(lowF)} ላይ ነው (${feePair(lowF[0].futuresFees)} ሜከር / ቴከር)፤ ከፍተኛው ሌቨሬጅ ${names(top)} ላይ (${leverageOf(top[0])}x)፣ ትልቁ የዴሪቬቲቭስ ኦፕን ኢንተረስት ደግሞ ${names(oi)} ላይ ነው (${formatBn(oi[0].market.openInterestBn)})። ${names(mica)} ለአውሮፓ ኢኮኖሚያዊ ቀጣና (EEA) ነዋሪዎች በMiCA ፈቃድ ያገኘ መድረክ ${verb(mica, "ይጠቅሳል", "ይጠቅሳሉ")}። የትኛው መድረክ እንደሚሻልዎት የሚወሰነው በየትኞቹ ሁለት መድረኮች መካከል እንደሚመርጡ ነው – ጥንዱን ከታች ይምረጡ።`;
 
 function hubFaqs({ all, ranked, lowF, lowS, hi: top, mica, date, marketDate }: HubFacts): Faq[] {
   const later = all.filter((e) => addLater(e) !== "no");
+  const multi = byAccountType(all);
   const signupOnly = all.filter((e) => addLater(e) === "no");
   const noMica = all.filter((e) => !altInfo(e).mica);
   return [
     {
       q: "ዝቅተኛ ክፍያ ያለው የክሪፕቶ ግብይት መድረክ የትኛው ነው?",
-      a: `በመደበኛ ደረጃ ዝቅተኛው የፊውቸርስ ክፍያ የሚገኘው ${names(lowF)} ላይ ነው፦ ${feePair(lowF[0].futuresFees)} (ሜከር / ቴከር)፤ ዝቅተኛው የስፖት ክፍያ ደግሞ ${names(lowS)} ላይ፦ ${feePair(lowS[0].spotFees)}። ሌሎቹ መድረኮች፦ ${ranked
+      a: `በመደበኛ ደረጃ ዝቅተኛው የፊውቸርስ ክፍያ የሚገኘው ${names(lowF)} ላይ ነው፦ ${feePair(lowF[0].futuresFees)} (ሜከር / ቴከር)፤ ዝቅተኛው የስፖት ክፍያ ደግሞ ${names(lowS)} ላይ፦ ${spotPair(lowS[0])}። ሌሎቹ መድረኮች፦ ${ranked
         .filter((e) => !lowF.includes(e))
-        .map((e) => `${e.name} – ፊውቸርስ ላይ ${feePair(e.futuresFees)}፣ ስፖት ላይ ${feePair(e.spotFees)}`)
-        .join("፤ ")}። የVIP ደረጃዎች እና የመድረኮቹ ቶከኖች እነዚህን ክፍያዎች የበለጠ ይቀንሳሉ።`,
+        .map((e) => `${e.name} – ፊውቸርስ ላይ ${feePair(e.futuresFees)}፣ ስፖት ላይ ${spotPair(e)}`)
+        .join("፤ ")}።${multi.length ? ` ${byAccount(multi)}` : ""} የVIP ደረጃዎች እና የመድረኮቹ ቶከኖች እነዚህን ክፍያዎች የበለጠ ይቀንሳሉ።`,
     },
     {
       q: "ከፍተኛ ሌቨሬጅ የሚሰጠው የክሪፕቶ ግብይት መድረክ የትኛው ነው?",
@@ -278,8 +279,8 @@ function hubFaqs({ all, ranked, lowF, lowS, hi: top, mica, date, marketDate }: H
         .join("፣ ")}። ${leverageRisk}`,
     },
     {
-      q: "የፊውቸርስ ገበያው ከፍተኛ ሊኩዊዲቲ ያለው የክሪፕቶ ግብይት መድረክ የትኛው ነው?",
-      a: `በ${cmc} (${marketDate}) ላይ ባለው ኦፕን ኢንተረስት (Open Interest) ሲለካ፦ ${ranked.map((e) => `${e.name} ${formatBn(e.market.openInterestBn)}`).join("፣ ")}። ሊኩዊዲቲው ከፍ ያለ ገበያ ብዙውን ጊዜ በትላልቅ ኦርደሮች ላይ ጠባብ ስፕሬድ ማለት ነው።`,
+      q: "ትልቁ የፊውቸርስ ገበያ ያለው የክሪፕቶ ግብይት መድረክ የትኛው ነው?",
+      a: `በ${cmc} (${marketDate}) ላይ ባለው ኦፕን ኢንተረስት (Open Interest) ሲለካ፦ ${ranked.map((e) => `${e.name} ${formatBn(e.market.openInterestBn)}`).join("፣ ")}። ኦፕን ኢንተረስት የሚያሳየው የገበያን መጠን እንጂ የግብይት ወጪን አይደለም፦ ስፕሬድንም ሆነ የኦርደር ቡክ ጥልቀትን አልለካንም።`,
     },
     {
       q: "ለአውሮፓ ኢኮኖሚያዊ ቀጣና (EEA) በMiCA ፈቃድ ያገኘ መድረክ ያላቸው የትኞቹ ናቸው?",
@@ -303,10 +304,8 @@ export const am: VersusText = {
   rows: {
     futuresFees: { label: "የፊውቸርስ ክፍያ (ሜከር / ቴከር)", topic: "የፊውቸርስ ክፍያ" },
     spotFees: { label: "የስፖት ክፍያ (ሜከር / ቴከር)", topic: "የስፖት ክፍያ" },
-    leverage: { label: "ከፍተኛ ሌቨሬጅ", topic: "ከፍተኛ ሌቨሬጅ" },
-    openInterest: { label: "የዴሪቬቲቭስ ኦፕን ኢንተረስት", topic: "ኦፕን ኢንተረስት" },
-    volume: { label: "የ24 ሰዓት የዴሪቬቲቭስ የግብይት መጠን", topic: "የ24 ሰዓት የዴሪቬቲቭስ የግብይት መጠን" },
-    markets: { label: "የዴሪቬቲቭስ ገበያዎች", topic: "የዴሪቬቲቭስ ገበያዎች ብዛት" },
+    leverage: { label: "ከፍተኛ ሌቨሬጅ (አይቆጠርም)", topic: "" },
+    marketSize: { label: "የዴሪቬቲቭስ ገበያ፦ ኦፕን ኢንተረስት · የ24 ሰዓት የግብይት መጠን · ገበያዎች", topic: "የዴሪቬቲቭስ ገበያ መጠን" },
     users: { label: "ተጠቃሚዎች (የመድረኩ የራሱ አሃዝ)", topic: "የተጠቃሚዎች ብዛት" },
     assets: { label: "የተዘረዘሩ ንብረቶች (የመድረኩ የራሱ አሃዝ)", topic: "" },
     founded: { label: "የተመሠረተበት ዓመት (እ.ኤ.አ.)", topic: "" },
@@ -389,7 +388,7 @@ export const am: VersusText = {
       "at-a-glance": "በጨረፍታ",
       verdict: "የትኛውን መምረጥ ይሻላል",
       fees: "ክፍያ",
-      leverage: "ሌቨሬጅ እና የገበያ ሊኩዊዲቲ",
+      leverage: "ሌቨሬጅ እና የገበያ መጠን",
       products: "ምርቶች",
       countries: "አገሮች",
       kyc: "የማንነት ማረጋገጫ (KYC)",
@@ -402,13 +401,14 @@ export const am: VersusText = {
     onThisPage: "በዚህ ገጽ",
 
     /* Hero */
-    updated: (date) => `የተረጋገጠው እና የተሻሻለው፦ ${date}`,
+    updated: (checked, updated) =>
+      checked === updated ? `የተረጋገጠው እና የተሻሻለው፦ ${updated}` : `መረጃው የተረጋገጠው፦ ${checked} · ገጹ የተሻሻለው፦ ${updated}`,
     h1: (a, b) => `${named(a)} vs ${named(b)}፦ የክፍያ፣ የሌቨሬጅ እና የደህንነት ንጽጽር`,
     quickAnswer: "አጭር መልስ",
     keyFigures: "ዋና አሃዞች",
     chips: (a, b, oiA, oiB) => [
       `ፊውቸርስ ${feePair(a.futuresFees)} vs ${feePair(b.futuresFees)}`,
-      `ስፖት ${feePair(a.spotFees)} vs ${feePair(b.spotFees)}`,
+      `ስፖት ${spotPair(a)} vs ${spotPair(b)}`,
       `ሌቨሬጅ ${leverageOf(a)}x vs ${leverageOf(b)}x`,
       `ኦፕን ኢንተረስት ${oiA} vs ${oiB}`,
     ],
@@ -426,11 +426,13 @@ export const am: VersusText = {
     glanceText: (a, b, s) =>
       `«${a.name} vs ${b.name}» ብለው ቢፈልጉም «${b.name} vs ${a.name}» ብለው ቢፈልጉም ንጽጽሩ ያው ነው። በአሃዝ ሊወሰኑ ከሚችሉት ${s.measurable} ነጥቦች ውስጥ ${a.name} በ${s.a.length} ${points(s.a.length)}፣ ${b.name} ደግሞ በ${s.b.length} ${points(s.b.length)} ብልጫ አላቸው${s.tie.length ? `፤ ${s.tie.length === 1 ? "በቀሪው 1 ነጥብ" : `በቀሪዎቹ ${s.tie.length} ነጥቦች`} እኩል ናቸው` : ""}። ነጥቦቹ እኩል ክብደት የላቸውም – ለንቁ ትሬደር ረጅም የኮይን ዝርዝር ከመኖሩ ይልቅ ዝቅተኛ ክፍያ ይበልጥ ይጠቅማል – ስለዚህ ከሚገበያዩበት መንገድ ጋር የሚስማማውን ዓምድ ይመልከቱ።`,
     glanceCaption: (a, b) => `${a.name} vs ${b.name}፦ ክፍያ፣ ሌቨሬጅ፣ የገበያ መጠን፣ ምርቶች፣ አገሮች፣ የማንነት ማረጋገጫ እና የሪፈራል ደንቦች`,
+    /** Read out before the small line under a fee, which names the platform and the pairs the rate applies to. */
+    appliesTo: "የሚመለከተው፦",
     compared: "የንጽጽር ነጥብ",
     ahead: "ብልጫ ያለው",
     level: "እኩል",
     glanceNote: (marketDate, date) =>
-      `ክፍያ፦ መደበኛ (VIP ያልሆነ) ደረጃ። ኦፕን ኢንተረስት፣ የግብይት መጠን እና ገበያዎች፦ የ${cmc}፣ ${marketDate}። «–» ማለት ሁለቱን እሴቶች አንዱን ከሌላው በላይ ማስቀመጥ አይቻልም ማለት ነው። ሌሎቹ መረጃዎች በሙሉ በ${date} ከመድረኮቹ የራሳቸው ድረ-ገጾች የተወሰዱ ናቸው።`,
+      `ክፍያ፦ ከእያንዳንዱ ተመን በታች የተጠቀሰው መድረክ መደበኛ (VIP ያልሆነ) ደረጃ፤ የዚያው የግብይት መድረክ አካባቢያዊ መድረክ የተለየ ክፍያ ሊያስከፍል ይችላል። አንድ ተመን ከዝቅተኛው እስከ ከፍተኛው ተብሎ ሲጻፍ፣ ክፍያው በአካውንቱ ዓይነት ይወሰናል ማለት ነው። ከፍተኛ ሌቨሬጅ ተዘርዝሯል፤ እንደ ነጥብ ግን አይቆጠርም። ኦፕን ኢንተረስት፣ የ24 ሰዓት የግብይት መጠን እና ገበያዎች (${cmc}፣ ${marketDate}) እንደ አንድ ነጥብ ይቆጠራሉ፤ ይህም ሦስቱም ወደ አንድ አቅጣጫ ሲያመለክቱ ብቻ ነው። «–» ማለት ሁለቱን እሴቶች አንዱን ከሌላው በላይ ማስቀመጥ አይቻልም ማለት ነው። ሌሎቹ መረጃዎች በሙሉ በ${date} ከመድረኮቹ የራሳቸው ድረ-ገጾች የተወሰዱ ናቸው።`,
 
     /* Verdict */
     verdictTitle: (a, b) => `${a.name} ወይስ ${b.name}፦ የትኛውን መምረጥ ይሻላል?`,
@@ -459,7 +461,7 @@ export const am: VersusText = {
     noTokenDiscount: "ክፍያን በመድረኩ ቶከን ሲከፍሉ የሚሰጥ ቅናሽ አልተገለጸም።",
 
     /* Leverage */
-    leverageTitle: "ሌቨሬጅ እና የገበያ ሊኩዊዲቲ",
+    leverageTitle: "ሌቨሬጅ እና የገበያ መጠን",
     leverageRisk: "ከፍተኛ ሌቨሬጅ የሊኩዊዴሽን ስጋትን በእጅጉ ይጨምራል – ከፍተኛው ሌቨሬጅ ገደብ እንጂ ምክር አይደለም።",
     leverageCaption: (a, b) => `የ${a.name} እና የ${b.name} ሌቨሬጅ እና የዴሪቬቲቭስ ገበያ መረጃ`,
     maxLeverage: "ከፍተኛ ሌቨሬጅ",
@@ -585,10 +587,11 @@ export const am: VersusText = {
     answer: hubAnswer,
     faqs: hubFaqs,
 
-    updated: (date) => `የተረጋገጠው እና የተሻሻለው፦ ${date}`,
+    updated: (checked, updated) =>
+      checked === updated ? `የተረጋገጠው እና የተሻሻለው፦ ${updated}` : `መረጃው የተረጋገጠው፦ ${checked} · ገጹ የተሻሻለው፦ ${updated}`,
     h1: (pairs) => `የክሪፕቶ መድረኮች ንጽጽር፦ ${pairs} አንድ ለአንድ ንጽጽሮች`,
     lead: (exchangeCount) =>
-      `${exchangeCount} መድረኮች፣ እያንዳንዱ ጥንድ በተመሳሳይ ነጥቦች የተነጻጸረ፦ ክፍያ፣ ሌቨሬጅ፣ የገበያ ሊኩዊዲቲ፣ ምርቶች፣ የሚገኙባቸው አገሮች፣ የማንነት ማረጋገጫ፣ ቁጥጥር እና የሪፈራል ማበረታቻዎች። እያንዳንዱ ንጽጽር ከመድረኮቹ የራሳቸው ድረ-ገጾች የተወሰዱ አሃዞችን ይጠቀማል።`,
+      `${exchangeCount} መድረኮች፣ እያንዳንዱ ጥንድ በተመሳሳይ ነጥቦች የተነጻጸረ፦ ክፍያ፣ ሌቨሬጅ፣ የገበያ መጠን፣ ምርቶች፣ የሚገኙባቸው አገሮች፣ የማንነት ማረጋገጫ፣ ቁጥጥር እና የሪፈራል ማበረታቻዎች። እያንዳንዱ ንጽጽር ከመድረኮቹ የራሳቸው ድረ-ገጾች የተወሰዱ አሃዞችን ይጠቀማል።`,
     quickAnswer: "አጭር መልስ",
 
     pickTitle: "ለማነጻጸር ሁለት መድረኮችን ይምረጡ",
@@ -598,7 +601,7 @@ export const am: VersusText = {
     referralCodeOf: (e) => `${e.name} ሪፈራል ኮድ`,
 
     tableTitle: (exchangeCount) => `ሁሉም ${exchangeCount} መድረኮች ጎን ለጎን`,
-    tableText: "የእያንዳንዱ መድረክ የአዲስ ተጠቃሚ ማበረታቻ፣ መደበኛ (VIP ያልሆነ) ክፍያ፣ ሌቨሬጅ እና የገበያ ሊኩዊዲቲ በአንድ ሰንጠረዥ።",
+    tableText: "የእያንዳንዱ መድረክ የአዲስ ተጠቃሚ ማበረታቻ፣ መደበኛ (VIP ያልሆነ) ክፍያ፣ ሌቨሬጅ እና የገበያ መጠን በአንድ ሰንጠረዥ።",
     tableNote: (date, marketDate) => `ክፍያ፦ እያንዳንዱ መድረክ ያወጣው መደበኛ ደረጃ፣ በ${date} የተረጋገጠ። ኦፕን ኢንተረስት እና ገበያዎች፦ CoinMarketCap፣ ${marketDate}።`,
 
     alternativesTitle: "አንድ መድረክ ከሌሎቹ ሁሉ ጋር",

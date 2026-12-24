@@ -85,7 +85,8 @@ export const de: AlternativesTexts = {
   noneOfThem: "Keine davon",
 
   /* ---------------------------------- hero ---------------------------------- */
-  updated: (date) => `Geprüft und aktualisiert am ${date}`,
+  updated: (checked, updated) =>
+    checked === updated ? `Geprüft und aktualisiert am ${updated}` : `Fakten geprüft am ${checked} · Seite aktualisiert am ${updated}`,
   h1: (name, n) => `${name}-Alternativen: ${n} Börsen im Vergleich`,
   quickAnswer: "Kurz gesagt",
   chipsLabel: "Was verglichen wird",
@@ -183,7 +184,7 @@ export const de: AlternativesTexts = {
   needLowestFutures: "Niedrigste Futures-Gebühren",
   needLowestSpot: "Niedrigste Spot-Gebühren",
   needHighestLeverage: "Höchster Hebel",
-  needDeepest: "Größte Markttiefe bei Derivaten",
+  needDeepest: "Größtes Open Interest bei Derivaten",
   needMostMarkets: "Die meisten Derivatemärkte",
   needMica: "MiCA-zugelassene Plattform für den EWR",
   needAddLater: "Empfehlungscode auch nach der Registrierung eintragbar",

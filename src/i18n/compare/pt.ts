@@ -15,17 +15,26 @@ import type { CountryKey, CountryStatus, FeatureKey } from "@/data/alternatives"
 import { getDictionary } from "@/i18n";
 import {
   addLater,
-  altInfo as altInfoIn,
   alternativesTo as alternativesIn,
+  altInfo as altInfoIn,
+  byAccountType,
+  byFees,
   cheaper,
+  cheaperOnSpot,
   countryGroups,
   feePair,
   highestLeverage,
+  largerMarket,
   largestOpenInterest,
   leverageOf,
   lowestFutures,
   lowestSpot,
   pct,
+  spotComparable,
+  spotEdge,
+  spotFee,
+  spotPair,
+  spotRivals,
   verb,
   withFeature,
   withMica,
@@ -108,8 +117,30 @@ const inMarket = (market: "spot" | "futures") => (market === "spot" ? "no Spot" 
 
 /* ------------------------------ pair comparison ----------------------------- */
 
+/** Said wherever the range of an exchange with account-dependent spot rates is shown, or the exchange was left out of a ranking. One sentence per exchange. */
+const byAccount = (list: Exchange[]) => list.map((e) => `A taxa de Spot ${ofThe(e)} depende do tipo de conta: ${spotPair(e)} (maker / taker).`).join(" ");
+
+/** Who is cheapest on spot – or, when an exchange with account-dependent rates could undercut them (`rivals`), that no one is for everyone. */
+const spotLowest = (lowS: Exchange[], rivals: Exchange[]) =>
+  rivals.length
+    ? `No Spot, nenhuma corretora é a mais barata para todos: ${theNames(lowS)} ${verb(lowS, "cobra", "cobram")} ${spotPair(lowS[0])}, enquanto ${joinList(rivals.map((e) => `${the(e)} (${spotPair(e)})`))} ${verb(rivals, "pode sair mais barata ou mais cara", "podem sair mais baratas ou mais caras")}, conforme o tipo de conta.`
+    : `No Spot, ${theNames(lowS)} ${verb(lowS, "é a mais barata", "são as mais baratas")}, com ${spotPair(lowS[0])}.`;
+
+/** The spot sentence of two exchanges when the rate of at least one depends on the account type. */
+function spotByAccount(a: Exchange, x: Exchange): string {
+  const edge = spotEdge(a, x);
+  const verdict =
+    edge === "a"
+      ? `${the(a)} é mais barata seja qual for o tipo de conta`
+      : edge === "b"
+        ? `${the(x)} é mais barata seja qual for o tipo de conta`
+        : "qual das duas é mais barata depende do tipo de conta";
+  return `No Spot, ${the(a)} cobra ${spotPair(a)} e ${the(x)}, ${spotPair(x)} (maker / taker) – ${verdict}.`;
+}
+
 /** One sentence comparing the standard fees of two exchanges on one market. */
 function feeSentence(a: Exchange, x: Exchange, market: "spot" | "futures"): string {
+  if (market === "spot" && byAccountType([a, x]).length) return spotByAccount(a, x);
   const fa = market === "spot" ? a.spotFees : a.futuresFees;
   const fx = market === "spot" ? x.spotFees : x.futuresFees;
   const where = inMarket(market);
@@ -135,20 +166,23 @@ function feeSentence(a: Exchange, x: Exchange, market: "spot" | "futures"): stri
 
 /** Which alternatives are cheaper than, level with or more expensive than `x` on one market (standard tier). */
 function feeSummary(x: Exchange, alts: Exchange[], market: "spot" | "futures"): string {
-  const fee = (e: Exchange) => (market === "spot" ? e.spotFees : e.futuresFees);
-  const fx = fee(x);
-  const diff = (a: Exchange) => [Math.sign(pct(fee(a).maker) - pct(fx.maker)), Math.sign(pct(fee(a).taker) - pct(fx.taker))];
-  const same = alts.filter((a) => diff(a).every((d) => d === 0));
-  const lower = alts.filter((a) => !same.includes(a) && diff(a).every((d) => d <= 0));
-  const higher = alts.filter((a) => !same.includes(a) && diff(a).every((d) => d >= 0));
-  const mixed = alts.filter((a) => !same.includes(a) && !lower.includes(a) && !higher.includes(a));
-  const rates = (list: Exchange[]) => joinList(list.map((a) => `${a.name} (${feePair(fee(a))})`));
+  const pair = (e: Exchange) => (market === "spot" ? spotPair(e) : feePair(e.futuresFees));
+  // "a" – the alternative is cheaper, "b" – dearer, "tie" – same rates, null – no single answer.
+  const edge = (a: Exchange) => (market === "spot" ? spotEdge(a, x) : byFees(a.futuresFees, x.futuresFees));
+  const same = alts.filter((a) => edge(a) === "tie");
+  const lower = alts.filter((a) => edge(a) === "a");
+  const higher = alts.filter((a) => edge(a) === "b");
+  // No single answer: on spot the rate of one of the two depends on the account type (`open`), or one is cheaper for makers and the other for takers (`mixed`).
+  const open = alts.filter((a) => edge(a) === null && market === "spot" && byAccountType([a, x]).length > 0);
+  const mixed = alts.filter((a) => edge(a) === null && !open.includes(a));
+  const rates = (list: Exchange[]) => joinList(list.map((a) => `${a.name} (${pair(a)})`));
   return [
-    `${market === "spot" ? "No mercado à vista (Spot)" : "Nos contratos perpétuos"}, ${the(x)} cobra ${feePair(fx)} (maker / taker).`,
+    `${market === "spot" ? "No mercado à vista (Spot)" : "Nos contratos perpétuos"}, ${the(x)} cobra ${pair(x)} (maker / taker).`,
     lower.length ? `${verb(lower, "Mais barata", "Mais baratas")}: ${rates(lower)}.` : `Nenhuma das ${alts.length} alternativas é mais barata.`,
     same.length ? `Mesmas taxas: ${names(same)}.` : "",
     higher.length ? `${verb(higher, "Mais cara", "Mais caras")}: ${rates(higher)}.` : "",
     mixed.length ? `${verb(mixed, "Mais barata", "Mais baratas")} em apenas uma das taxas: ${rates(mixed)}.` : "",
+    open.length ? `Depende do tipo de conta: ${rates(open)}.` : "",
   ]
     .filter(Boolean)
     .join(" ");
@@ -167,12 +201,11 @@ function advantages(a: Exchange, x: Exchange): string[] {
     else if (m < 0) out.push(`Taxa maker mais baixa ${where}: ${fa.maker} em vez de ${fx.maker} (mas taxa taker mais alta)`);
     else if (t < 0) out.push(`Taxa taker mais baixa ${where}: ${fa.taker} em vez de ${fx.taker} (mas taxa maker mais alta)`);
   };
-  fee("spot", a.spotFees, x.spotFees);
+  if (spotComparable(a, x)) fee("spot", spotFee(a), spotFee(x));
   fee("futures", a.futuresFees, x.futuresFees);
-  if (leverageOf(a) > leverageOf(x)) out.push(`Alavancagem máxima maior: ${leverageOf(a)}x em vez de ${leverageOf(x)}x`);
-  if (a.market.openInterestBn > x.market.openInterestBn)
+  // Market size is one point (open interest, volume and markets must agree); maximum leverage is no advantage.
+  if (largerMarket(a, x))
     out.push(`Maior open interest em derivativos: ${formatBn(a.market.openInterestBn)} contra ${formatBn(x.market.openInterestBn)}`);
-  if (a.market.markets > x.market.markets) out.push(`Mais mercados de derivativos: ${count(a.market.markets)} contra ${count(x.market.markets)}`);
   if (addLater(a) === "yes" && addLater(x) !== "yes")
     out.push(`Um código de indicação esquecido ainda pode ser adicionado (${lcFirst(a.referral.afterSignupShort.replace(/^Sim – /, ""))})`);
 
@@ -281,7 +314,7 @@ function buildAlternativesFaqs(x: Exchange, alts: Exchange[]): AltFaqGroup[] {
   const hi = highestLeverage(alts);
   const oi = largestOpenInterest(alts);
   const cheaperF = alts.filter((a) => cheaper(a.futuresFees, x.futuresFees));
-  const cheaperS = alts.filter((a) => cheaper(a.spotFees, x.spotFees));
+  const cheaperS = alts.filter((a) => cheaperOnSpot(a, x));
   const mica = withMica(alts);
   const noMica = alts.filter((a) => !altInfo(a).mica);
   const xInfo = altInfo(x);
@@ -305,14 +338,14 @@ function buildAlternativesFaqs(x: Exchange, alts: Exchange[]): AltFaqGroup[] {
   const fees: Faq[] = [
     {
       q: `Qual alternativa ${toThe(x)} tem as menores taxas?`,
-      a: `${cap(theNames(lowF))} ${verb(lowF, "tem", "têm")} as menores taxas padrão de Futuros entre as ${n}: ${feePair(lowF[0].futuresFees)} (maker / taker). No Spot, ${theNames(lowS)} ${verb(lowS, "é a mais barata", "são as mais baratas")}, com ${feePair(lowS[0].spotFees)}. ${cap(the(x))} cobra ${feePair(x.futuresFees)} em Futuros e ${feePair(x.spotFees)} no Spot.${lowF.length === 1 ? ` ${lowF[0].feeNote}` : ""} Essas são as taxas do nível padrão; níveis VIP e os tokens das corretoras reduzem os valores ainda mais.`,
+      a: `${cap(theNames(lowF))} ${verb(lowF, "tem", "têm")} as menores taxas padrão de Futuros entre as ${n}: ${feePair(lowF[0].futuresFees)} (maker / taker). ${spotLowest(lowS, spotRivals(alts))} ${cap(the(x))} cobra ${feePair(x.futuresFees)} em Futuros e ${spotPair(x)} no Spot.${lowF.length === 1 ? ` ${lowF[0].feeNote}` : ""} Essas são as taxas do nível padrão; níveis VIP e os tokens das corretoras reduzem os valores ainda mais.`,
     },
     {
       q: `Quais corretoras são mais baratas que ${the(x)}?`,
       a:
         cheaperF.length || cheaperS.length
-          ? `${cheaperF.length ? `Nos contratos perpétuos: ${joinList(cheaperF.map((a) => `${a.name} (${feePair(a.futuresFees)})`))}, contra ${feePair(x.futuresFees)} ${onThe(x)}.` : `Nos contratos perpétuos, nenhuma das ${n} alternativas fica abaixo dos ${feePair(x.futuresFees)} ${ofThe(x)}.`} ${cheaperS.length ? `No Spot: ${joinList(cheaperS.map((a) => `${a.name} (${feePair(a.spotFees)})`))}, contra ${feePair(x.spotFees)} ${onThe(x)}.` : `No Spot, nenhuma delas fica abaixo dos ${feePair(x.spotFees)} ${ofThe(x)}.`} Todos os valores são maker / taker no nível padrão.`
-          : `Nenhuma das ${n} alternativas cobra menos que ${the(x)} no nível padrão: ${the(x)} cobra ${feePair(x.futuresFees)} em Futuros e ${feePair(x.spotFees)} no Spot (maker / taker), as menores taxas desta comparação. As alternativas merecem atenção por outros motivos – regulação, produtos ou os países que aceitam.`,
+          ? `${cheaperF.length ? `Nos contratos perpétuos: ${joinList(cheaperF.map((a) => `${a.name} (${feePair(a.futuresFees)})`))}, contra ${feePair(x.futuresFees)} ${onThe(x)}.` : `Nos contratos perpétuos, nenhuma das ${n} alternativas fica abaixo dos ${feePair(x.futuresFees)} ${ofThe(x)}.`} ${cheaperS.length ? `No Spot: ${joinList(cheaperS.map((a) => `${a.name} (${spotPair(a)})`))}, contra ${spotPair(x)} ${onThe(x)}.` : `No Spot, nenhuma delas fica abaixo dos ${spotPair(x)} ${ofThe(x)}.`} Todos os valores são maker / taker no nível padrão.`
+          : `Nenhuma das ${n} alternativas cobra menos que ${the(x)} no nível padrão: ${the(x)} cobra ${feePair(x.futuresFees)} em Futuros e ${spotPair(x)} no Spot (maker / taker), as menores taxas desta comparação. As alternativas merecem atenção por outros motivos – regulação, produtos ou os países que aceitam.`,
     },
     {
       q: `Qual alternativa ${toThe(x)} oferece a maior alavancagem?`,
@@ -323,6 +356,10 @@ function buildAlternativesFaqs(x: Exchange, alts: Exchange[]): AltFaqGroup[] {
     },
   ];
 
+  // An exchange whose spot rate depends on the account type is named wherever its range is shown or it was left out of the comparison.
+  const accountNote = (list: Exchange[]) => (byAccountType(list).length ? ` ${byAccount(byAccountType(list))}` : "");
+  fees[0].a += accountNote([x]);
+  fees[1].a += accountNote([x, ...alts.filter((a) => cheaperS.includes(a) || !spotComparable(a, x))]);
   const restrictedAtHome = countries.filter((c) => xInfo.countries[c.key].status === "restricted" || xInfo.countries[c.key].status === "partial");
   const countryFaqs: Faq[] = [
     ...restrictedAtHome.slice(0, 4).map((c) => ({
@@ -425,6 +462,7 @@ export const pt: CompareText = {
   statusLabel,
   mark: { yes: "Sim", no: "Não", notFound: "Não encontrado no site da corretora" },
   names,
+  byAccount,
   feeSentence,
   feeSummary,
   advantages,

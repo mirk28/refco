@@ -13,7 +13,7 @@ import type { Exchange, Faq } from "@/data/exchanges";
 import type { CountryKey, FeatureKey } from "@/data/alternatives";
 import { getDictionary } from "@/i18n";
 import { compareText } from "@/i18n/compare";
-import { addLater, altInfo as altInfoIn, feePair, leverageOf, verb } from "@/lib/compare";
+import { addLater, altInfo as altInfoIn, byAccountType, feePair, leverageOf, spotPair, verb } from "@/lib/compare";
 import { formatBn as formatBnIn, prettyDate as prettyDateIn } from "@/lib/seo";
 import type { ScoreRow, ScoreSummary } from "@/lib/versus";
 import { site } from "@/config/site";
@@ -25,7 +25,7 @@ const joinList = getDictionary(locale).list;
 const altInfo = (e: Exchange) => altInfoIn(e, locale);
 const formatBn = (n: number) => formatBnIn(n, locale);
 const prettyDate = (iso: string) => prettyDateIn(iso, locale);
-const { advantages, feeSentence, names } = ct;
+const { advantages, byAccount, feeSentence, names } = ct;
 /** The first words of the points built by `advantages` in `../compare/de.ts` – none of them is a noun. */
 const pointStarters = new Set(["Niedrigere", "Höherer", "Mehr", "Ein", "Eine", "Bietet", "Keine", "Bedient"]);
 /** A point of `advantages` inside a sentence: "niedrigere Spot-Gebühren …". Anything else keeps its capital. */
@@ -93,8 +93,8 @@ function leverageSentence(a: Exchange, b: Exchange): string {
 }
 
 function depthSentence(a: Exchange, b: Exchange): string {
-  const deeper = a.market.openInterestBn >= b.market.openInterestBn ? a : b;
-  return `Im Derivate-Ranking von CoinMarketCap (${prettyDate(site.marketDataDate)}) kam ${a.name} auf ${formatBn(a.market.openInterestBn)} Open Interest in ${a.market.markets} Märkten, ${b.name} auf ${formatBn(b.market.openInterestBn)} in ${b.market.markets}. ${deeper.name} hat den tieferen Markt – das bedeutet meist engere Spreads bei großen Orders.`;
+  const larger = a.market.openInterestBn >= b.market.openInterestBn ? a : b;
+  return `Im Derivate-Ranking von CoinMarketCap (${prettyDate(site.marketDataDate)}) kam ${a.name} auf ${formatBn(a.market.openInterestBn)} Open Interest in ${a.market.markets} Märkten, ${b.name} auf ${formatBn(b.market.openInterestBn)} in ${b.market.markets}. ${larger.name} hat das größere Open Interest. Das Open Interest zeigt die Größe eines Marktes, nicht seine Handelskosten: Spreads und Orderbuchtiefe haben wir nicht gemessen.`;
 }
 
 /** Products that `a` shows on its site and `b` does not, as one sentence ("" when there are none). */
@@ -246,19 +246,20 @@ function buildVersusFaqs(a: Exchange, b: Exchange, s: ScoreSummary, differing: C
 /* ------------------------------ comparison hub ------------------------------ */
 
 const hubAnswer = ({ lowF, hi, oi, mica }: HubFacts) =>
-  `${names(lowF)} ${verb(lowF, "hat", "haben")} die niedrigsten Standardgebühren für Futures (${feePair(lowF[0].futuresFees)} Maker / Taker), ${names(hi)} den höchsten Hebel (${leverageOf(hi[0])}x) und ${names(oi)} den tiefsten Derivatemarkt (${formatBn(oi[0].market.openInterestBn)} Open Interest). ${names(mica)} ${verb(mica, "nennt", "nennen")} eine nach MiCA zugelassene Plattform für Nutzer mit Wohnsitz im EWR. Welche Börse für dich besser ist, hängt davon ab, zwischen welchen beiden du dich entscheidest – wähle das Paar unten aus.`;
+  `${names(lowF)} ${verb(lowF, "hat", "haben")} die niedrigsten Standardgebühren für Futures (${feePair(lowF[0].futuresFees)} Maker / Taker), ${names(hi)} den höchsten Hebel (${leverageOf(hi[0])}x) und ${names(oi)} das größte Open Interest bei Derivaten (${formatBn(oi[0].market.openInterestBn)}). ${names(mica)} ${verb(mica, "nennt", "nennen")} eine nach MiCA zugelassene Plattform für Nutzer mit Wohnsitz im EWR. Welche Börse für dich besser ist, hängt davon ab, zwischen welchen beiden du dich entscheidest – wähle das Paar unten aus.`;
 
 function hubFaqs({ all, ranked, lowF, lowS, hi, mica, date, marketDate }: HubFacts): Faq[] {
   const later = all.filter((e) => addLater(e) !== "no");
+  const multi = byAccountType(all);
   const signupOnly = all.filter((e) => addLater(e) === "no");
   const noMica = all.filter((e) => !altInfo(e).mica);
   return [
     {
       q: "Welche Kryptobörse hat die niedrigsten Gebühren?",
-      a: `Auf der Standardstufe ${verb(lowF, "hat", "haben")} ${names(lowF)} mit ${feePair(lowF[0].futuresFees)} (Maker / Taker) die niedrigsten Futures-Gebühren und ${names(lowS)} mit ${feePair(lowS[0].spotFees)} die niedrigsten Spot-Gebühren. Die übrigen Börsen: ${ranked
+      a: `Auf der Standardstufe ${verb(lowF, "hat", "haben")} ${names(lowF)} mit ${feePair(lowF[0].futuresFees)} (Maker / Taker) die niedrigsten Futures-Gebühren und ${names(lowS)} mit ${spotPair(lowS[0])} die niedrigsten Spot-Gebühren. Die übrigen Börsen: ${ranked
         .filter((e) => !lowF.includes(e))
-        .map((e) => `${e.name} ${feePair(e.futuresFees)} bei Futures und ${feePair(e.spotFees)} bei Spot`)
-        .join("; ")}. VIP-Stufen und börseneigene Token senken diese Sätze weiter.`,
+        .map((e) => `${e.name} ${feePair(e.futuresFees)} bei Futures und ${spotPair(e)} bei Spot`)
+        .join("; ")}.${multi.length ? ` ${byAccount(multi)}` : ""} VIP-Stufen und börseneigene Token senken diese Sätze weiter.`,
     },
     {
       q: "Welche Kryptobörse bietet den höchsten Hebel?",
@@ -268,8 +269,8 @@ function hubFaqs({ all, ranked, lowF, lowS, hi, mica, date, marketDate }: HubFac
         .join(", ")}. ${leverageRisk}`,
     },
     {
-      q: "Welche Kryptobörse hat den tiefsten Futures-Markt?",
-      a: `Gemessen am Open Interest im Derivate-Ranking von CoinMarketCap (${marketDate}): ${ranked.map((e) => `${e.name} ${formatBn(e.market.openInterestBn)}`).join(", ")}. Ein tieferer Markt bedeutet meist engere Spreads bei großen Orders.`,
+      q: "Welche Kryptobörse hat den größten Futures-Markt?",
+      a: `Gemessen am Open Interest im Derivate-Ranking von CoinMarketCap (${marketDate}): ${ranked.map((e) => `${e.name} ${formatBn(e.market.openInterestBn)}`).join(", ")}. Das Open Interest zeigt die Größe eines Marktes, nicht seine Handelskosten: Spreads und Orderbuchtiefe haben wir nicht gemessen.`,
     },
     {
       q: "Welche Börsen haben eine nach MiCA zugelassene Plattform für den EWR?",
@@ -293,10 +294,8 @@ export const de: VersusText = {
   rows: {
     futuresFees: { label: "Futures-Gebühren (Maker / Taker)", topic: "den Futures-Gebühren" },
     spotFees: { label: "Spot-Gebühren (Maker / Taker)", topic: "den Spot-Gebühren" },
-    leverage: { label: "Maximaler Hebel", topic: "dem maximalen Hebel" },
-    openInterest: { label: "Open Interest (Derivate)", topic: "dem Open Interest" },
-    volume: { label: "Derivatevolumen (24 h)", topic: "dem 24-Stunden-Volumen bei Derivaten" },
-    markets: { label: "Derivatemärkte", topic: "der Zahl der Derivatemärkte" },
+    leverage: { label: "Maximaler Hebel (nicht gewertet)", topic: "" },
+    marketSize: { label: "Derivatemarkt: Open Interest · 24h-Volumen · Märkte", topic: "der Größe des Derivatemarkts" },
     users: { label: "Nutzer (eigene Angaben)", topic: "den Nutzerzahlen" },
     assets: { label: "Gelistete Kryptowerte (eigene Angaben)", topic: "" },
     founded: { label: "Gegründet", topic: "" },
@@ -364,7 +363,7 @@ export const de: VersusText = {
       "at-a-glance": "Auf einen Blick",
       verdict: "Welche Börse wählen",
       fees: "Gebühren",
-      leverage: "Hebel & Markttiefe",
+      leverage: "Hebel & Marktgröße",
       products: "Produkte",
       countries: "Länder",
       kyc: "Verifizierung (KYC)",
@@ -377,13 +376,14 @@ export const de: VersusText = {
     onThisPage: "Auf dieser Seite",
 
     /* Hero */
-    updated: (date) => `Geprüft und aktualisiert am ${date}`,
+    updated: (checked, updated) =>
+      checked === updated ? `Geprüft und aktualisiert am ${updated}` : `Fakten geprüft am ${checked} · Seite aktualisiert am ${updated}`,
     h1: (a, b) => `${a.name} vs ${b.name}: Gebühren, Hebel und Sicherheit im Vergleich`,
     quickAnswer: "Kurz gesagt",
     keyFigures: "Kennzahlen",
     chips: (a, b, oiA, oiB) => [
       `Futures ${feePair(a.futuresFees)} vs ${feePair(b.futuresFees)}`,
-      `Spot ${feePair(a.spotFees)} vs ${feePair(b.spotFees)}`,
+      `Spot ${spotPair(a)} vs ${spotPair(b)}`,
       `Hebel ${leverageOf(a)}x vs ${leverageOf(b)}x`,
       `Open Interest ${oiA} vs ${oiB}`,
     ],
@@ -401,11 +401,13 @@ export const de: VersusText = {
     glanceText: (a, b, s) =>
       `Ob du nach ${a.name} vs ${b.name} oder nach ${b.name} vs ${a.name} suchst – der Vergleich ist derselbe. Von den ${s.measurable} Punkten, die sich anhand der Zahlen entscheiden lassen, liegt ${a.name} bei ${s.a.length} vorn und ${b.name} bei ${s.b.length}${s.tie.length ? `; bei ${s.tie.length} herrscht Gleichstand` : ""}. Die Punkte sind nicht gleich wichtig – für aktive Trader zählen niedrigere Gebühren mehr als eine längere Coin-Liste –, also achte auf die Zeilen, die zu deiner Art zu handeln passen.`,
     glanceCaption: (a, b) => `${a.name} vs ${b.name}: Gebühren, Hebel, Marktgröße, Produkte, Länder, Verifizierung und Empfehlungsregeln`,
+    /** Read out before the small line under a fee, which names the platform and the pairs the rate applies to. */
+    appliesTo: "Gilt für:",
     compared: "Kriterium",
     ahead: "Vorn",
     level: "Gleichstand",
     glanceNote: (marketDate, date) =>
-      `Gebühren: Standardstufe (ohne VIP). Open Interest, Volumen und Märkte: Derivate-Ranking von CoinMarketCap, ${marketDate}. „–“ heißt, dass sich die beiden Werte nicht gegeneinander abwägen lassen. Alles andere stammt von den eigenen Websites der Börsen, abgerufen am ${date}.`,
+      `Gebühren: Standardstufe (ohne VIP) der Plattform, die unter dem jeweiligen Satz steht; eine regionale Plattform derselben Börse kann andere Gebühren verlangen. Eine Spanne bedeutet, dass der Satz vom Kontotyp abhängt. Der maximale Hebel ist aufgeführt, zählt aber nicht als Punkt. Open Interest, 24-Stunden-Volumen und Märkte (Derivate-Ranking von CoinMarketCap, ${marketDate}) zählen zusammen als ein Punkt, und nur dann, wenn alle drei in dieselbe Richtung zeigen. „–“ heißt, dass sich die beiden Werte nicht gegeneinander abwägen lassen. Alles andere stammt von den eigenen Websites der Börsen, abgerufen am ${date}.`,
 
     /* Verdict */
     verdictTitle: (a, b) => `${a.name} oder ${b.name}: Welche Börse solltest du wählen?`,
@@ -434,7 +436,7 @@ export const de: VersusText = {
     noTokenDiscount: "Ein Rabatt für die Zahlung von Gebühren mit einem börseneigenen Token wird nicht angegeben.",
 
     /* Leverage */
-    leverageTitle: "Hebel und Markttiefe",
+    leverageTitle: "Hebel und Marktgröße",
     leverageRisk: "Ein hoher Hebel erhöht das Liquidationsrisiko stark – das Maximum ist eine Grenze, keine Empfehlung.",
     leverageCaption: (a, b) => `Hebel und Daten zum Derivatemarkt von ${a.name} und ${b.name}`,
     maxLeverage: "Maximaler Hebel",
@@ -566,10 +568,11 @@ export const de: VersusText = {
     answer: hubAnswer,
     faqs: hubFaqs,
 
-    updated: (date) => `Geprüft und aktualisiert am ${date}`,
+    updated: (checked, updated) =>
+      checked === updated ? `Geprüft und aktualisiert am ${updated}` : `Fakten geprüft am ${checked} · Seite aktualisiert am ${updated}`,
     h1: (pairs) => `Krypto-Börsenvergleich: ${pairs} Direktvergleiche`,
     lead: (exchangeCount) =>
-      `${exchangeCount} Börsen, jedes Paar nach denselben Punkten verglichen: Gebühren, Hebel, Markttiefe, Produkte, Verfügbarkeit nach Ländern, Identitätsprüfung, Regulierung und Empfehlungsangebote. Jeder Vergleich nutzt die Zahlen von den eigenen Websites der Börsen.`,
+      `${exchangeCount} Börsen, jedes Paar nach denselben Punkten verglichen: Gebühren, Hebel, Marktgröße, Produkte, Verfügbarkeit nach Ländern, Identitätsprüfung, Regulierung und Empfehlungsangebote. Jeder Vergleich nutzt die Zahlen von den eigenen Websites der Börsen.`,
     quickAnswer: "Kurz gesagt",
 
     pickTitle: "Wähle zwei Börsen für den Vergleich",
@@ -579,7 +582,7 @@ export const de: VersusText = {
     referralCodeOf: (e) => `${e.name} Empfehlungscode`,
 
     tableTitle: (exchangeCount) => `Alle ${exchangeCount} Börsen nebeneinander`,
-    tableText: "Neukundenangebote, Standardgebühren (ohne VIP), Hebel und Markttiefe aller Börsen in einer Tabelle.",
+    tableText: "Neukundenangebote, Standardgebühren (ohne VIP), Hebel und Marktgröße aller Börsen in einer Tabelle.",
     tableNote: (date, marketDate) =>
       `Gebühren: Standardstufe, wie von den Börsen veröffentlicht, geprüft am ${date}. Open Interest und Märkte: CoinMarketCap, ${marketDate}.`,
 

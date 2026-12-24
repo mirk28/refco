@@ -1,12 +1,12 @@
 import type { AlternativesText } from "../../../types";
 
 export const okx: AlternativesText = {
-  role: "Frais bas, options et MiCA",
-  pick: "OKX combine des frais bas avec des options et une plateforme agréée MiCA pour l'EEE",
+  role: "Frais futures bas, options et MiCA",
+  pick: "OKX combine des frais futures bas avec des options et une plateforme agréée MiCA pour l'EEE",
   pitch:
-    "OKX facture 0,08 % maker / 0,10 % taker sur le spot et 0,02 % / 0,05 % sur les futures et les contrats perpétuels, propose des options à 0,03 % et publie chaque mois une preuve de réserves. Les résidents de l'EEE disposent d'une plateforme agréée MiCA, OKX Europe, où les contrats perpétuels sont toutefois limités à 10x.",
+    "OKX facture 0,02 % maker / 0,05 % taker sur les futures et les contrats perpétuels et, sur OKX Europe, 0,08 % / 0,10 % ou 0,10 % / 0,20 % sur le spot selon le type de compte, propose des options à 0,03 % et publie chaque mois une preuve de réserves. Les résidents de l'EEE disposent d'une plateforme agréée MiCA, OKX Europe, où les contrats perpétuels sont toutefois limités à 10x.",
   chooseIf: [
-    "vous voulez des frais standard bas sur le spot, les futures et les options",
+    "vous voulez des frais standard bas sur les futures et les options",
     "vous vivez dans l'EEE et voulez une plateforme agréée au titre de MiCA",
     "vous tenez à une preuve de réserves mensuelle que vous pouvez vérifier avec votre propre solde",
   ],
@@ -16,7 +16,7 @@ export const okx: AlternativesText = {
     "vous risquez d'oublier le code de parrainage – OKX ne l'ajoute pas après l'inscription",
   ],
   intro:
-    "OKX est l'une des plus grandes plateformes d'échange de cryptomonnaies pour le spot et les produits dérivés, avec des frais standard bas et une preuve de réserves mensuelle. Si l'on cherche une alternative à OKX, c'est surtout parce que ce que l'on peut trader dépend fortement du lieu de résidence (les contrats perpétuels sont limités à 10x sur OKX Europe), parce que le site mondial s'arrête à 100x, ou parce qu'OKX reste fermée au Canada, en Inde, au Japon et à Hong Kong. Cette page compare OKX aux six alternatives les plus proches, avec des chiffres tirés des sites des plateformes elles-mêmes.",
+    "OKX est l'une des plus grandes plateformes d'échange de cryptomonnaies pour le spot et les produits dérivés, avec des frais standard bas sur les futures et une preuve de réserves mensuelle. Si l'on cherche une alternative à OKX, c'est surtout parce que ce que l'on peut trader dépend fortement du lieu de résidence (les contrats perpétuels sont limités à 10x sur OKX Europe), parce que le site mondial s'arrête à 100x, ou parce qu'OKX reste fermée au Canada, en Inde, au Japon et à Hong Kong. Cette page compare OKX aux six alternatives les plus proches, avec des chiffres tirés des sites des plateformes elles-mêmes.",
   reasons: [
     {
       title: "Le levier est plafonné, surtout en Europe",
@@ -44,7 +44,7 @@ export const okx: AlternativesText = {
     },
   ],
   stayIf: [
-    "vous êtes attentif aux frais : 0,08 % / 0,10 % sur le spot et 0,02 % / 0,05 % sur les futures sont des taux standard bas",
+    "vous êtes attentif aux frais sur les futures : 0,02 % maker / 0,05 % taker est un taux standard bas",
     "vous tradez des options ou des futures à échéance en plus des contrats perpétuels",
     "vous résidez dans l'EEE et voulez rester sur une plateforme agréée MiCA",
   ],

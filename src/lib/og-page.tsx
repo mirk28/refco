@@ -1,3 +1,4 @@
+import type { Exchange } from "@/data/types";
 import { exchangesFor } from "@/data/i18n";
 import { getDictionary } from "@/i18n";
 import { alternativesTexts } from "@/i18n/alternatives";
@@ -5,7 +6,7 @@ import type { Locale } from "@/i18n/config";
 import { alternativesTo, feePair, leverageOf } from "./compare";
 import { renderCard } from "./og";
 import { findPage } from "./pages";
-import { monthYearFor } from "./seo";
+import { factsDate, monthYearFor, monthYearOf, oldest } from "./seo";
 
 /**
  * Share card of the page behind `/<locale>/<segment>` – used by `src/app/<locale>/[page]/opengraph-image.tsx`
@@ -13,7 +14,8 @@ import { monthYearFor } from "./seo";
  */
 export async function renderPageOg(segment: string, locale: Locale) {
   const t = getDictionary(locale).og;
-  const kicker = t.exchangeKicker(monthYearFor(locale));
+  // "Checked <month>": the month of the oldest fact check among the exchanges on the page.
+  const checked = (list: Exchange[]) => t.exchangeKicker(monthYearOf(oldest(list.map(factsDate)), locale));
   const page = findPage(segment, locale);
 
   if (page?.type === "alternatives") {
@@ -23,7 +25,7 @@ export async function renderPageOg(segment: string, locale: Locale) {
       badge: x.name,
       badgeColor: x.brandColor,
       badgeInk: x.brandInk,
-      kicker,
+      kicker: checked([x, ...alternativesTo(x, locale)]),
       title: texts.ogTitle(x.name),
       subtitle: texts.ogSubtitle(alternativesTo(x, locale).map((a) => a.name).join(" · ")),
       footer: t.footer,
@@ -33,7 +35,7 @@ export async function renderPageOg(segment: string, locale: Locale) {
     const { a, b } = page.pair;
     return renderCard(locale, {
       badge: t.versusBadge,
-      kicker,
+      kicker: checked([a, b]),
       title: `${a.name} vs ${b.name}`,
       subtitle: t.versusSubtitle(feePair(a.futuresFees), feePair(b.futuresFees), leverageOf(a), leverageOf(b)),
       footer: t.footer,
@@ -45,7 +47,7 @@ export async function renderPageOg(segment: string, locale: Locale) {
       badge: e.name,
       badgeColor: e.brandColor,
       badgeInk: e.brandInk,
-      kicker,
+      kicker: checked([e]),
       title: t.exchangeTitle(e),
       subtitle: t.exchangeSubtitle(e),
       footer: t.footer,

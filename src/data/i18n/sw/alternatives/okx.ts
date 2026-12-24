@@ -1,12 +1,12 @@
 import type { AlternativesText } from "../../../types";
 
 export const okx: AlternativesText = {
-  role: "Ada za chini, options na MiCA",
-  pick: "OKX inachanganya ada za chini na options pamoja na jukwaa lililoidhinishwa chini ya MiCA kwa ajili ya EEA",
+  role: "Ada za chini za futures, options na MiCA",
+  pick: "OKX inachanganya ada za chini za futures na options pamoja na jukwaa lililoidhinishwa chini ya MiCA kwa ajili ya EEA",
   pitch:
-    "OKX inatoza 0.08% maker / 0.10% taker kwenye spot na 0.02% / 0.05% kwenye futures na mikataba ya perpetual, ina options kwa 0.03% na huchapisha uthibitisho wa akiba (proof of reserves) kila mwezi. Wakazi wa Eneo la Kiuchumi la Ulaya (EEA) wanapata jukwaa lililoidhinishwa chini ya MiCA, OKX Europe – ingawa huko mikataba ya perpetual ina kikomo cha 10x.",
+    "OKX inatoza 0.02% maker / 0.05% taker kwenye futures na mikataba ya perpetual na, kwenye OKX Europe, 0.08% / 0.10% au 0.10% / 0.20% kwenye spot kulingana na aina ya akaunti; ina options kwa 0.03% na huchapisha uthibitisho wa akiba (proof of reserves) kila mwezi. Wakazi wa Eneo la Kiuchumi la Ulaya (EEA) wanapata jukwaa lililoidhinishwa chini ya MiCA, OKX Europe – ingawa huko mikataba ya perpetual ina kikomo cha 10x.",
   chooseIf: [
-    "Unataka ada za kawaida za chini kwenye spot, futures na options",
+    "Unataka ada za kawaida za chini kwenye futures na options",
     "Unaishi katika EEA na unataka jukwaa lililoidhinishwa chini ya MiCA",
     "Unathamini uthibitisho wa akiba wa kila mwezi unaoweza kuulinganisha na salio lako mwenyewe",
   ],
@@ -16,7 +16,7 @@ export const okx: AlternativesText = {
     "Unaweza kusahau msimbo wa rufaa – OKX haiuongezi baada ya kujisajili",
   ],
   intro:
-    "OKX ni mojawapo ya majukwaa (exchange) makubwa zaidi ya spot na derivatives, yenye ada za kawaida za chini na uthibitisho wa akiba (proof of reserves) kila mwezi. Watu hutafuta mbadala wa OKX hasa kwa sababu unachoweza kufanyia biashara kinategemea sana mahali unapoishi (kwenye OKX Europe mikataba ya perpetual ina kikomo cha 10x), kwa sababu tovuti ya kimataifa inaishia 100x, au kwa sababu OKX imefungwa kwa Kanada, India, Japani na Hong Kong. Ukurasa huu unalinganisha OKX na majukwaa mbadala sita yaliyo karibu zaidi nayo, kwa kutumia takwimu kutoka tovuti za majukwaa yenyewe.",
+    "OKX ni mojawapo ya majukwaa (exchange) makubwa zaidi ya spot na derivatives, yenye ada za kawaida za chini kwenye futures na uthibitisho wa akiba (proof of reserves) kila mwezi. Watu hutafuta mbadala wa OKX hasa kwa sababu unachoweza kufanyia biashara kinategemea sana mahali unapoishi (kwenye OKX Europe mikataba ya perpetual ina kikomo cha 10x), kwa sababu tovuti ya kimataifa inaishia 100x, au kwa sababu OKX imefungwa kwa Kanada, India, Japani na Hong Kong. Ukurasa huu unalinganisha OKX na majukwaa mbadala sita yaliyo karibu zaidi nayo, kwa kutumia takwimu kutoka tovuti za majukwaa yenyewe.",
   reasons: [
     {
       title: "Leverage ina kikomo – hasa barani Ulaya",
@@ -44,7 +44,7 @@ export const okx: AlternativesText = {
     },
   ],
   stayIf: [
-    "Unajali ada: 0.08% / 0.10% kwenye spot na 0.02% / 0.05% kwenye futures ni viwango vya kawaida vya chini",
+    "Unajali ada kwenye futures: 0.02% maker / 0.05% taker ni kiwango cha kawaida cha chini",
     "Unafanya biashara ya options au futures zenye tarehe ya kuisha pamoja na mikataba ya perpetual",
     "Unaishi katika EEA na unataka kubaki kwenye jukwaa lililoidhinishwa chini ya MiCA",
   ],

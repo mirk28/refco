@@ -1,12 +1,12 @@
 import type { AlternativesText } from "../../../types";
 
 export const okx: AlternativesText = {
-  role: "Comisiones bajas, opciones y MiCA",
-  pick: "OKX combina comisiones bajas con opciones y una plataforma autorizada bajo MiCA para el EEE",
+  role: "Comisiones de futuros bajas, opciones y MiCA",
+  pick: "OKX combina comisiones de futuros bajas con opciones y una plataforma autorizada bajo MiCA para el EEE",
   pitch:
-    "OKX cobra 0.08% maker / 0.10% taker en spot y 0.02% / 0.05% en futuros y perpetuos, lista opciones al 0.03% y publica una prueba de reservas cada mes. Los residentes del EEE tienen una plataforma autorizada bajo MiCA, OKX Europe – con los perpetuos limitados a 10x allí.",
+    "OKX cobra 0.02% maker / 0.05% taker en futuros y perpetuos y, en OKX Europe, 0.08% / 0.10% o 0.10% / 0.20% en spot según el tipo de cuenta, lista opciones al 0.03% y publica una prueba de reservas cada mes. Los residentes del EEE tienen una plataforma autorizada bajo MiCA, OKX Europe – con los perpetuos limitados a 10x allí.",
   chooseIf: [
-    "Quieres comisiones estándar bajas en spot, futuros y opciones",
+    "Quieres comisiones estándar bajas en futuros y opciones",
     "Vives en el EEE y quieres un exchange que esté autorizado bajo MiCA",
     "Valoras una prueba de reservas mensual que puedes comprobar con tu propio saldo",
   ],
@@ -16,7 +16,7 @@ export const okx: AlternativesText = {
     "Podrías olvidar el código de referido – OKX no lo añade después del registro",
   ],
   intro:
-    "OKX es uno de los mayores exchanges de spot y derivados, con comisiones estándar bajas y una prueba de reservas mensual. La gente busca una alternativa a OKX sobre todo porque lo que puedes operar depende mucho de dónde vivas – los perpetuos están limitados a 10x en OKX Europe –, porque el sitio global no pasa de 100x o porque OKX está cerrado para Canadá, India, Japón y Hong Kong. Esta página compara las seis alternativas más cercanas con OKX, con cifras de los sitios de los propios exchanges.",
+    "OKX es uno de los mayores exchanges de spot y derivados, con comisiones estándar de futuros bajas y una prueba de reservas mensual. La gente busca una alternativa a OKX sobre todo porque lo que puedes operar depende mucho de dónde vivas – los perpetuos están limitados a 10x en OKX Europe –, porque el sitio global no pasa de 100x o porque OKX está cerrado para Canadá, India, Japón y Hong Kong. Esta página compara las seis alternativas más cercanas con OKX, con cifras de los sitios de los propios exchanges.",
   reasons: [
     {
       title: "El apalancamiento está limitado – sobre todo en Europa",
@@ -44,7 +44,7 @@ export const okx: AlternativesText = {
     },
   ],
   stayIf: [
-    "Estás atento a las comisiones: 0.08% / 0.10% en spot y 0.02% / 0.05% en futuros son tarifas estándar bajas",
+    "Estás atento a las comisiones de futuros: 0.02% maker / 0.05% taker es una tarifa estándar baja",
     "Operas con opciones o futuros con vencimiento además de swaps perpetuos",
     "Eres residente del EEE y quieres seguir en una plataforma autorizada bajo MiCA",
   ],

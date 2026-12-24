@@ -28,7 +28,7 @@ export const kucoin: AlternativesText = {
     },
     {
       title: "Ein kleinerer Futures-Markt",
-      text: "Das Futures-Volumen von KuCoin liegt unter dem der fünf führenden Börsen im Derivate-Ranking von CoinMarketCap. Größere Orderbücher bedeuten bei großen Orders meist engere Spreads.",
+      text: "Das Futures-Volumen von KuCoin liegt unter dem der fünf führenden Börsen im Derivate-Ranking von CoinMarketCap. Spreads und Orderbuchtiefe haben wir nicht gemessen.",
     },
     {
       title: "Höhere Gebühren für kleinere Token",

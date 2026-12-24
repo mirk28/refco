@@ -1,12 +1,12 @@
 import type { AlternativesText } from "../../../types";
 
 export const binance: AlternativesText = {
-  role: "En derin likidite",
-  pick: "Binance en derin türev piyasasına sahip ve unutulan bir referans kodunu 30 gün içinde sonradan bağlamana izin veriyor",
+  role: "En büyük türev piyasası",
+  pick: "Binance açık pozisyona göre en büyük türev piyasasına sahip ve unutulan bir referans kodunu 30 gün içinde sonradan bağlamana izin veriyor",
   pitch:
-    "Binance, CoinMarketCap türev sıralamasının en büyük borsası ve likiditede referans noktası: BTC, ETH ve büyük piyasa değerli coinlerin sürekli vadeli kontratlarında dar spread, vadeli işlemlerde %0,02 maker / %0,05 taker ve BTCUSDT ile ETHUSDT kontratlarında 150x'e kadar kaldıraç. Spot, marjin, vadeli işlemler, opsiyonlar, botlar ve kopya işlem tek bir girişle kullanılabiliyor.",
+    "Binance, CoinMarketCap türev sıralamasının en büyük borsası: vadeli işlemlerde %0,02 maker / %0,05 taker komisyon ve BTCUSDT ile ETHUSDT kontratlarında 150x'e kadar kaldıraç. Spot, marjin, vadeli işlemler, opsiyonlar, botlar ve kopya işlem tek bir girişle kullanılabiliyor.",
   chooseIf: [
-    "Büyük hacimlerle işlem yapıp BTC, ETH ve büyük piyasa değerli coinlerin sürekli vadeli kontratlarında en dar spread'i arıyorsan",
+    "Büyük hacimlerle işlem yapıp açık pozisyona göre en büyük türev piyasasını istiyorsan",
     "Spot, marjin, vadeli işlemler, opsiyonlar, botlar ve kopya işlemi tek bir girişle kullanmak istiyorsan",
     "Referans kodu olmadan kayıt olduysan – Binance, para yatırmadıysan ve işlem yapmadıysan 30 gün içinde kod bağlamana izin veriyor",
   ],
@@ -44,7 +44,7 @@ export const binance: AlternativesText = {
     },
   ],
   stayIf: [
-    "Senin için en önemli şey likiditeyse – Binance, tüm borsalar arasında en büyük açık pozisyona ve vadeli işlem hacmine sahip",
+    "Senin için en önemli şey piyasa büyüklüğüyse – Binance, CoinMarketCap türev sıralamasındaki yedi borsa arasında en yüksek açık pozisyona ve 24 saatlik hacme sahip",
     "Komisyonları BNB ile ödüyorsan: Spot komisyonlarında %25, USDⓈ-M vadeli işlem komisyonlarında %10 indirim",
     "ADGM FSRA denetimine, yayımlanmış bir rezerv kanıtına ve yaklaşık 1 milyar ABD dolarlık SAFU fonuna önem veriyorsan",
   ],

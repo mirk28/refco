@@ -110,8 +110,8 @@ export const mexc: Exchange = {
   users: "40M+ users (per MEXC)",
   assets: "1,384 spot pairs and 1,152 futures contracts (per MEXC)",
   maxLeverage: "Up to 500x (BTCUSDT and ETHUSDT futures)",
-  spotFees: { maker: "0.00%", taker: "0.05%" },
-  futuresFees: { maker: "0.00%", taker: "0.02%" },
+  spotFees: { maker: "0.00%", taker: "0.05%", entity: "mexc.com" },
+  futuresFees: { maker: "0.00%", taker: "0.02%", entity: "mexc.com", pairGroup: "BTCUSDT, ETHUSDT" },
   feeNote:
     "The futures rate shown is MEXC's rate for BTCUSDT and ETHUSDT; across all contracts its fee page gives a range of 0% to 0.04% for makers and 0% to 0.1% for takers, and some pairs trade at zero fees. MEXC notes that maker rates may vary with platform events or your region.",
   products: ["USDT-M & Coin-M futures", "Spot", "Copy trading", "Launchpad", "Earn"],

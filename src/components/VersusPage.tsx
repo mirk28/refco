@@ -17,7 +17,8 @@ import { CopyCode } from "./CopyCode";
 import { JsonLd } from "./JsonLd";
 import { ArrowIcon, CheckIcon, MinusIcon } from "./Icons";
 import { Mark, StatusPill } from "./AlternativesPage";
-import { breadcrumbLd, faqLd, formatBn, graph, monthYearFor, prettyDate, shareImages, shortMonthYearFor, versusPageLd } from "@/lib/seo";
+import { breadcrumbLd, factsDate, faqLd, feesDate, formatBn, graph, monthYearFor, monthYearOf, oldest, prettyDate, shareImages, shortMonthYearFor, versusPageLd } from "@/lib/seo";
+import { spotFee } from "@/lib/fees";
 import { altInfo } from "@/lib/compare";
 import { buildVersusFaqs, countryDifferences, scoreRows, scoreSummary, versusAnswer } from "@/lib/versus";
 
@@ -29,7 +30,7 @@ import { buildVersusFaqs, countryDifferences, scoreRows, scoreSummary, versusAns
  */
 
 const titleFor = (a: Exchange, b: Exchange, locale: Locale) => versusText(locale).page.title(a, b, shortMonthYearFor(locale));
-const descFor = (a: Exchange, b: Exchange, locale: Locale) => versusText(locale).page.description(a, b, monthYearFor(locale));
+const descFor = (a: Exchange, b: Exchange, locale: Locale) => versusText(locale).page.description(a, b, monthYearOf(oldest([factsDate(a), factsDate(b)]), locale));
 
 export function versusMetadata({ a, b }: Pair, locale: Locale): Metadata {
   const title = titleFor(a, b, locale);
@@ -68,7 +69,9 @@ export function VersusPage({ pair, locale }: { pair: Pair; locale: Locale }) {
   const title = titleFor(a, b, locale);
   const description = descFor(a, b, locale);
   const monthYear = monthYearFor(locale);
-  const date = prettyDate(site.lastReviewed, locale);
+  // A pair is as fresh as the older of its two fact checks; fees carry their own date.
+  const date = prettyDate(oldest([factsDate(a), factsDate(b)]), locale);
+  const feeDate = prettyDate(oldest([feesDate(a), feesDate(b)]), locale);
   const marketDate = prettyDate(site.marketDataDate, locale);
   const crumbs = [
     { name: t.crumbHome, path: homePath(locale) },
@@ -77,6 +80,14 @@ export function VersusPage({ pair, locale }: { pair: Pair; locale: Locale }) {
   ];
 
   const rows = scoreRows(a, b, locale);
+  // Under a value: the platform and contracts it was read for.
+  const scope = (note?: string) =>
+    note ? (
+      <span className="small muted" style={{ display: "block" }}>
+        <span className="sr-only">{t.appliesTo} </span>
+        {note}
+      </span>
+    ) : null;
   const score = scoreSummary(a, b, locale);
   const answer = versusAnswer(a, b, locale);
   const faqGroups = buildVersusFaqs(a, b, locale);
@@ -126,7 +137,7 @@ export function VersusPage({ pair, locale }: { pair: Pair; locale: Locale }) {
           <div className="lp-hero-inner">
             <div>
               <span className="updated">
-                <span className="dot" aria-hidden="true" /> {t.updated(prettyDate(site.allPagesUpdated, locale))}
+                <span className="dot" aria-hidden="true" /> {t.updated(date, prettyDate(site.allPagesUpdated, locale))}
               </span>
               <div className="lp-title-row">
                 <span className="vs-logos">
@@ -219,8 +230,14 @@ export function VersusPage({ pair, locale }: { pair: Pair; locale: Locale }) {
                     {rows.map((r) => (
                       <tr key={r.label}>
                         <th scope="row">{r.label}</th>
-                        <td className={r.edge === "a" ? "win" : undefined}>{r.a}</td>
-                        <td className={r.edge === "b" ? "win" : undefined}>{r.b}</td>
+                        <td className={r.edge === "a" ? "win" : undefined}>
+                          {r.a}
+                          {scope(r.noteA)}
+                        </td>
+                        <td className={r.edge === "b" ? "win" : undefined}>
+                          {r.b}
+                          {scope(r.noteB)}
+                        </td>
                         <td>
                           <span className={`edge${r.edge === "a" || r.edge === "b" ? " edge-win" : ""}`}>{edgeLabel(r.edge)}</span>
                         </td>
@@ -320,8 +337,8 @@ export function VersusPage({ pair, locale }: { pair: Pair; locale: Locale }) {
                         </th>
                         <td className="num">{e.futuresFees.maker}</td>
                         <td className="num">{e.futuresFees.taker}</td>
-                        <td className="num">{e.spotFees.maker}</td>
-                        <td className="num">{e.spotFees.taker}</td>
+                        <td className="num">{spotFee(e).maker}</td>
+                        <td className="num">{spotFee(e).taker}</td>
                         <td className="wrap small">{e.extraFees.map((f) => `${f.market}: ${f.maker} / ${f.taker}`).join(" · ") || "–"}</td>
                       </tr>
                     ))}
@@ -329,7 +346,7 @@ export function VersusPage({ pair, locale }: { pair: Pair; locale: Locale }) {
                 </table>
               </div>
               <p className="small muted" style={{ marginTop: 10 }}>
-                {t.feesNote(date)}
+                {t.feesNote(feeDate)}
               </p>
               <h3 style={{ marginTop: 26 }}>{t.tokenTitle}</h3>
               <ul className="deflist">

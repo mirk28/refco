@@ -104,7 +104,8 @@ export const bn: AlternativesTexts = {
   noneOfThem: "কোনোটিই নয়",
 
   /* ---------------------------------- hero ---------------------------------- */
-  updated: (date) => `যাচাই ও হালনাগাদ: ${date}`,
+  updated: (checked, updated) =>
+    checked === updated ? `যাচাই ও হালনাগাদ: ${updated}` : `তথ্য যাচাই: ${checked} · পেজ হালনাগাদ: ${updated}`,
   h1: (name, n) => `${read(name)} বিকল্প: ${n}টি এক্সচেঞ্জের তুলনা`,
   quickAnswer: "সংক্ষেপে উত্তর",
   chipsLabel: "কী কী তুলনা করা হয়েছে",
@@ -203,7 +204,7 @@ export const bn: AlternativesTexts = {
   needLowestFutures: "সবচেয়ে কম ফিউচার্স ফি",
   needLowestSpot: "সবচেয়ে কম স্পট ফি",
   needHighestLeverage: "সবচেয়ে বেশি লিভারেজ",
-  needDeepest: "সবচেয়ে গভীর ডেরিভেটিভস মার্কেট",
+  needDeepest: "ডেরিভেটিভসে সবচেয়ে বেশি ওপেন ইন্টারেস্ট",
   needMostMarkets: "সবচেয়ে বেশি ডেরিভেটিভস মার্কেট",
   needMica: "ইউরোপীয় অর্থনৈতিক অঞ্চলের (EEA) জন্য MiCA অনুমোদিত প্ল্যাটফর্ম",
   needAddLater: "রেজিস্ট্রেশনের পরেও রেফারেল কোড যোগ করা যায়",

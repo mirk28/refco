@@ -13,9 +13,9 @@ import { exchanges, exchangePath, outboundUrl } from "@/data/exchanges";
 import { alternativesPath, countryList, countryStatusLabel, featureList } from "@/data/alternatives";
 import { comparePath, versusLabel, versusPairs, versusPath } from "@/data/versus";
 import { buildFaqs } from "./faqs";
-import { absoluteUrl, formatBn, prettyDate } from "./seo";
+import { absoluteUrl, factsDate, feesDate, formatBn, prettyDate } from "./seo";
 import { compareText } from "@/i18n/compare";
-import { alternativesTo as alternativesIn, altInfo as altInfoIn, feePair } from "./compare";
+import { alternativesTo as alternativesIn, altInfo as altInfoIn, feePair, spotPair, spotRates } from "./compare";
 import { scoreRows, versusAnswer } from "./versus";
 
 // This file is English only: the comparison sentences and the alternatives entries are the English ones.
@@ -32,9 +32,12 @@ const table = (head: string[], rows: (string | number)[][]) => [
 const bullets = (items: readonly string[]) => items.map((i) => `- ${i}`);
 const offer = (e: Exchange) => e.feeDiscount || e.bonusHeadline;
 const mark = (has: boolean | null) => (has === true ? "yes" : has === false ? "no" : "not found");
-/** " (Binance: 19 December 2026)" for exchanges whose facts were checked after site.lastReviewed; "" if none. */
+/** " (Binance: 19 December 2026, OKX fees: 24 December 2026)" for facts and fees that were checked after site.lastReviewed; "" if none. */
 export const laterChecks = () => {
-  const later = exchanges.filter((e) => e.factsChecked).map((e) => `${e.name}: ${prettyDate(e.factsChecked!)}`);
+  const later = exchanges.flatMap((e) => [
+    ...(e.factsChecked ? [`${e.name}: ${prettyDate(e.factsChecked)}`] : []),
+    ...(feesDate(e) > factsDate(e) ? [`${e.name} fees: ${prettyDate(feesDate(e))}`] : []),
+  ]);
   return later.length ? ` (${later.join(", ")})` : "";
 };
 
@@ -92,7 +95,7 @@ function profile(e: Exchange): string[] {
     "",
     ...table(
       ["Market", "Maker", "Taker"],
-      [["Futures / perpetuals", e.futuresFees.maker, e.futuresFees.taker], ["Spot", e.spotFees.maker, e.spotFees.taker], ...e.extraFees.map((f) => [f.market, f.maker, f.taker])],
+      [["Futures / perpetuals", e.futuresFees.maker, e.futuresFees.taker], ...spotRates(e).map((f, _i, all) => [all.length > 1 && f.account ? `Spot (${f.account === "spot_only" ? "spot-only account" : "account with derivatives enabled"})` : "Spot", f.maker, f.taker]), ...e.extraFees.map((f) => [f.market, f.maker, f.taker])],
     ),
     "",
     ...(e.tokenDiscount ? [e.tokenDiscount, ""] : []),
@@ -217,7 +220,7 @@ export function buildLlmsFull(): string {
       ranked.map((e) => [
         e.name,
         feePair(e.futuresFees),
-        feePair(e.spotFees),
+        spotPair(e),
         e.extraFees.map((f) => `${f.market}: ${f.maker} / ${f.taker}`).join("; ") || "–",
         e.maxLeverage,
         formatBn(e.market.openInterestBn),

@@ -66,7 +66,8 @@ export const vi: AlternativesTexts = {
   noneOfThem: "Không sàn nào",
 
   /* ---------------------------------- hero ---------------------------------- */
-  updated: (date) => `Kiểm tra và cập nhật ngày ${date}`,
+  updated: (checked, updated) =>
+    checked === updated ? `Kiểm tra và cập nhật ngày ${updated}` : `Kiểm tra thông tin ngày ${checked} · cập nhật trang ngày ${updated}`,
   h1: (name, n) => `Sàn thay thế ${name}: So sánh ${n} sàn giao dịch`,
   quickAnswer: "Trả lời nhanh",
   chipsLabel: "Nội dung so sánh",
@@ -165,7 +166,7 @@ export const vi: AlternativesTexts = {
   needLowestFutures: "Phí Futures thấp nhất",
   needLowestSpot: "Phí Spot thấp nhất",
   needHighestLeverage: "Đòn bẩy cao nhất",
-  needDeepest: "Thị trường phái sinh sâu nhất",
+  needDeepest: "Hợp đồng mở phái sinh lớn nhất",
   needMostMarkets: "Nhiều thị trường phái sinh nhất",
   needMica: "Nền tảng được cấp phép theo MiCA cho Khu vực Kinh tế châu Âu (EEA)",
   needAddLater: "Có thể liên kết mã giới thiệu sau khi đăng ký",

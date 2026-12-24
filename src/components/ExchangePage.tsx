@@ -17,7 +17,8 @@ import { Breadcrumbs, CtaLink, ExchangeCard, FaqList, codePageOf, featuredGuideO
 import { CopyCode } from "@/components/CopyCode";
 import { JsonLd } from "@/components/JsonLd";
 import { CheckIcon, MinusIcon } from "@/components/Icons";
-import { breadcrumbLd, exchangePageLd, faqLd, graph, howToLd, videoLd, monthYearFor, prettyDate, shareImages, shortMonthYearFor } from "@/lib/seo";
+import { breadcrumbLd, exchangePageLd, factsDate, faqLd, feesDate, graph, howToLd, videoLd, monthYearFor, monthYearOf, prettyDate, shareImages, shortMonthYearFor } from "@/lib/seo";
+import { spotPair, spotRates } from "@/lib/fees";
 import { buildFaqs, groupFaqs } from "@/lib/faqs";
 import { alternativesTo, altInfo } from "@/lib/compare";
 import { compareText } from "@/i18n/compare";
@@ -33,7 +34,7 @@ import { compareText } from "@/i18n/compare";
 
 const mainBenefit = (e: Exchange) => e.feeDiscount || e.bonusHeadline;
 const titleFor = (e: Exchange, locale: Locale) => getDictionary(locale).exchange.title(e, shortMonthYearFor(locale));
-const descFor = (e: Exchange, locale: Locale) => getDictionary(locale).exchange.description(e, monthYearFor(locale));
+const descFor = (e: Exchange, locale: Locale) => getDictionary(locale).exchange.description(e, monthYearOf(factsDate(e), locale));
 
 export function exchangeMetadata(e: Exchange, locale: Locale): Metadata {
   const title = titleFor(e, locale);
@@ -78,7 +79,7 @@ export function ExchangePage({ exchange: e, locale = "en" }: { exchange: Exchang
   const t = dict.exchange;
   const list = dict.list;
   const monthYear = monthYearFor(locale);
-  const reviewed = prettyDate(e.factsChecked ?? site.lastReviewed, locale);
+  const reviewed = prettyDate(factsDate(e), locale);
 
   const title = titleFor(e, locale);
   const description = descFor(e, locale);
@@ -108,7 +109,7 @@ export function ExchangePage({ exchange: e, locale = "en" }: { exchange: Exchang
   // The exchange's own page for our code: under the quick answer, and once more in "Use the code".
   const codePage = codePageOf(e, locale);
   const codePageLink = (text: string) => (
-    <a href={codePage!.url} hrefLang={codePage!.hreflang} target="_blank" rel="noopener" data-exchange={e.slug} data-kind="page">
+    <a href={codePage!.url} hrefLang={codePage!.hreflang} target="_blank" rel="sponsored noopener" data-exchange={e.slug} data-kind="page">
       {text}
     </a>
   );
@@ -143,7 +144,7 @@ export function ExchangePage({ exchange: e, locale = "en" }: { exchange: Exchang
           <div className="lp-hero-inner">
             <div>
               <span className="updated">
-                <span className="dot" aria-hidden="true" /> {t.updated(prettyDate(e.pageUpdated ?? site.pagesUpdated, locale))}
+                <span className="dot" aria-hidden="true" /> {t.updated(reviewed, prettyDate(e.pageUpdated ?? site.pagesUpdated, locale))}
               </span>
               <div className="lp-title-row">
                 <ExchangeLogo exchange={e} size={60} />
@@ -440,9 +441,7 @@ export function ExchangePage({ exchange: e, locale = "en" }: { exchange: Exchang
                 </div>
                 <div>
                   <dt>{t.spotFees}</dt>
-                  <dd className="num">
-                    {e.spotFees.maker} / {e.spotFees.taker}
-                  </dd>
+                  <dd className="num">{spotPair(e)}</dd>
                 </div>
                 <div>
                   <dt>{t.maxLeverage}</dt>
@@ -492,11 +491,13 @@ export function ExchangePage({ exchange: e, locale = "en" }: { exchange: Exchang
                       <td className="num">{e.futuresFees.maker}</td>
                       <td className="num">{e.futuresFees.taker}</td>
                     </tr>
-                    <tr>
-                      <th scope="row">{t.spotRow}</th>
-                      <td className="num">{e.spotFees.maker}</td>
-                      <td className="num">{e.spotFees.taker}</td>
-                    </tr>
+                    {spotRates(e).map((f, i, all) => (
+                      <tr key={`spot-${i}`}>
+                        <th scope="row">{all.length > 1 && f.account ? t.spotRowFor[f.account] : t.spotRow}</th>
+                        <td className="num">{f.maker}</td>
+                        <td className="num">{f.taker}</td>
+                      </tr>
+                    ))}
                     {e.extraFees.map((f) => (
                       <tr key={f.market}>
                         <th scope="row">{f.market}</th>
@@ -508,7 +509,7 @@ export function ExchangePage({ exchange: e, locale = "en" }: { exchange: Exchang
                 </table>
               </div>
               <p className="small muted" style={{ marginTop: 10 }}>
-                {t.feesNote(e, reviewed)}
+                {t.feesNote(e, prettyDate(feesDate(e), locale))}
               </p>
               {e.tokenDiscount ? <p style={{ marginTop: 14 }}>{e.tokenDiscount}</p> : null}
               <p style={{ marginTop: 14 }}>

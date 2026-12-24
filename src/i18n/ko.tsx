@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { site } from "@/config/site";
 import type { Exchange } from "@/data/types";
+import { spotFee, spotPair } from "@/lib/fees";
 import type { Dictionary } from "./en";
 import { hangulName, josa, withHangul } from "./ko-josa";
 import { fit, variant, yearOf } from "@/lib/fit";
@@ -240,8 +241,8 @@ export const ko: Dictionary = {
     picksEyebrow: "핵심 요약",
     picksTitle: "나에게 맞는 거래소는 어디일까요?",
     picks: [
-      { label: "가장 깊은 유동성", slug: "binance", why: "전 세계에서 미결제약정과 선물 거래량이 가장 큽니다." },
-      { label: "낮은 수수료·옵션", slug: "okx", why: "현물 0.08% / 0.10%, 옵션 0.03%의 수수료에 매월 준비금 증명을 공개합니다." },
+      { label: "가장 큰 파생상품 시장", slug: "binance", why: "CoinMarketCap 파생상품 순위에서 미결제약정 기준 1위입니다." },
+      { label: "낮은 선물 수수료·옵션", slug: "okx", why: "선물 0.02% / 0.05%, 옵션 0.03%의 수수료에 매월 준비금 증명을 공개합니다." },
       { label: "모바일 선물 거래", slug: "bybit", why: "빠른 매칭 엔진과 손꼽히는 트레이딩 앱을 갖췄습니다." },
       { label: "카피 트레이딩", slug: "bitget", why: "경험 많은 선물 트레이더의 거래를 자동으로 따라 할 수 있습니다." },
       { label: "가장 많은 알트코인", slug: "gate", why: "5,400개 이상의 자산을 상장하고, 틈새 토큰의 선물도 제공합니다." },
@@ -267,7 +268,7 @@ export const ko: Dictionary = {
     trustTitle: "클릭이 아니라 신뢰를 위해 만들었습니다",
     trustCards: [
       { title: "검증된 혜택", text: "거래소마다 신규 가입 혜택을 확인하고, 실제로 받을 수 있는 것만 소개합니다." },
-      { title: "날짜가 표시된 최신 정보", text: "수수료, 레버리지, 라이선스를 정기적으로 다시 확인하며, 모든 페이지에 검토 날짜를 표시합니다." },
+      { title: "날짜가 표시된 정보", text: "모든 거래소 페이지와 비교 페이지에 수수료, 레버리지, 라이선스를 마지막으로 확인한 날짜를 표시합니다." },
       { title: "개인정보 보호 우선", text: "광고 픽셀도, 광고 쿠키도 없습니다. 애널리틱스는 허용한 경우에만 작동합니다." },
       { title: "빠르고 명확하게", text: "어떤 휴대폰에서도 바로 열리는 가벼운 페이지입니다. 답을 먼저 보여 드리고, 자세한 내용은 그다음에 설명합니다." },
       { title: "솔직한 장단점", text: "마케팅 문구만 옮기지 않습니다. 약점, 사고, 지역별 제한도 함께 적습니다." },
@@ -276,7 +277,7 @@ export const ko: Dictionary = {
 
     faqEyebrow: "자주 묻는 질문",
     faqTitle: "레퍼럴 코드 – 자주 묻는 질문",
-    faqs: (reviewed) => [
+    faqs: (reviewed, marketDate) => [
       {
         q: "암호화폐 거래소 레퍼럴 코드란 무엇인가요?",
         a: "레퍼럴 코드(추천인 코드, 초대 코드 또는 레퍼럴 ID라고도 합니다)는 새로 만든 거래소 계정을 그 거래소를 추천한 사람이나 웹사이트와 연결해 주는 짧은 식별 코드입니다. 거래소는 이 코드로 양쪽 모두에게 보상을 줍니다. 신규 사용자는 보통 웰컴 보상이나 거래 수수료 할인을 받고, 추천인은 수수료의 일부를 받습니다.",
@@ -303,7 +304,7 @@ export const ko: Dictionary = {
       },
       {
         q: "암호화폐 파생상품 거래에는 어느 거래소가 가장 좋나요?",
-        a: "무엇을 거래하느냐에 따라 다릅니다. Binance는 유동성이 가장 깊고, OKX는 낮은 수수료에 옵션까지 갖췄으며, Bybit는 빠른 무기한 선물 거래에 맞춰져 있습니다. 카피 트레이딩은 Bitget, 알트코인 선물은 Gate, 봇은 KuCoin, 최저 수수료는 MEXC가 강점입니다.",
+        a: "무엇을 거래하느냐에 따라 다릅니다. Binance는 미결제약정 기준으로 파생상품 시장이 가장 크고, OKX는 낮은 선물 수수료에 옵션까지 갖췄으며, Bybit는 빠른 무기한 선물 거래에 맞춰져 있습니다. 카피 트레이딩은 Bitget, 알트코인 선물은 Gate, 봇은 KuCoin, 최저 수수료는 MEXC가 강점입니다.",
       },
       {
         q: "이 거래소들을 미국에서 이용할 수 있나요?",
@@ -311,7 +312,7 @@ export const ko: Dictionary = {
       },
       {
         q: "이 정보는 얼마나 자주 업데이트되나요?",
-        a: `수수료, 레버리지, 라이선스, 시장 데이터를 정기적으로 다시 확인합니다. 모든 페이지에 마지막 검토 날짜를 표시하며, 현재 데이터는 ${reviewed}에 확인했습니다.`,
+        a: `정해진 업데이트 주기는 없습니다. 모든 페이지에는 그 페이지를 확인한 날짜가 표시됩니다. 거래소 정보는 ${reviewed}에 마지막으로 확인했으며, 페이지에서 특정 거래소나 그 수수료에 대해 더 늦은 날짜를 밝힌 경우는 예외입니다. 시장 데이터는 ${marketDate} 기준 CoinMarketCap 파생상품 순위입니다.`,
       },
     ],
     countryFaq: null,
@@ -392,7 +393,8 @@ export const ko: Dictionary = {
       `거래소가 직접 안내하는 ${e.name} 가입 절차로, 레퍼럴 코드 ${josa(e.referralCode, "을/를")} 입력하는 위치도 함께 담았습니다.`,
 
     /* Hero */
-    updated: (date) => `확인 및 업데이트: ${date}`,
+    updated: (checked, updated) =>
+      checked === updated ? `확인 및 업데이트: ${updated}` : `정보 확인: ${checked} · 페이지 업데이트: ${updated}`,
     h1: (e) => `${withHangul(e)} 레퍼럴 코드: ${e.referralCode}`,
     lead: (e) => (
       <>
@@ -403,7 +405,7 @@ export const ko: Dictionary = {
     quickAnswer: "핵심 요약",
     highlights: "주요 특징",
     chips: (e) => [
-      `현물 ${e.spotFees.maker} / ${e.spotFees.taker}`,
+      `현물 ${spotPair(e)}`,
       `선물 ${e.futuresFees.maker} / ${e.futuresFees.taker}`,
       `레버리지 ${shortLeverage(e)}`,
       `파생상품 마켓 ${e.market.markets}개`,
@@ -534,6 +536,8 @@ export const ko: Dictionary = {
     taker: "테이커",
     futuresRow: "선물 / 무기한 선물",
     spotRow: "현물",
+    /** Row labels of the fee table when the spot rate depends on the account type. */
+    spotRowFor: { spot_and_derivatives: "현물 – 파생상품을 활성화한 계정", spot_only: "현물 – 현물 전용 계정" },
     feesNote: (e, date) => `${josa(e.name, "이/가")} 공개한 기본(VIP 미적용) 요율, ${date} 확인.`,
     funding: "무기한 계약의 펀딩비는 거래소가 아니라 트레이더끼리 주고받습니다.",
     liveSchedule: (e) => `${e.name} 최신 수수료표 보기`,
@@ -655,7 +659,7 @@ export const ko: Dictionary = {
         {
           topic: "fees",
           q: `${e.name} 거래 수수료는 얼마인가요?`,
-          a: `기본 등급 기준으로 ${josa(e.name, "은/는")} 현물에서 메이커 ${e.spotFees.maker} / 테이커 ${e.spotFees.taker}, 무기한 선물에서 메이커 ${e.futuresFees.maker} / 테이커 ${e.futuresFees.taker}의 수수료를 받습니다.${e.tokenDiscount ? ` ${e.tokenDiscount}` : ""} ${e.feeNote}`,
+          a: `기본 등급 기준으로 ${josa(e.name, "은/는")} 현물에서 메이커 ${spotFee(e).maker} / 테이커 ${spotFee(e).taker}, 무기한 선물에서 메이커 ${e.futuresFees.maker} / 테이커 ${e.futuresFees.taker}의 수수료를 받습니다.${e.tokenDiscount ? ` ${e.tokenDiscount}` : ""} ${e.feeNote}`,
         },
         { topic: "safety", q: `${josa(e.name, "을/를")} 이용할 수 없는 국가는 어디인가요?`, a: e.restricted },
       ];

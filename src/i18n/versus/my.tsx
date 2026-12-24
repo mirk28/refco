@@ -19,7 +19,7 @@ import type { Exchange, Faq } from "@/data/exchanges";
 import type { CountryKey, FeatureKey } from "@/data/alternatives";
 import { getDictionary } from "@/i18n";
 import { compareText } from "@/i18n/compare";
-import { addLater, altInfo as altInfoIn, feePair, leverageOf } from "@/lib/compare";
+import { addLater, altInfo as altInfoIn, byAccountType, feePair, leverageOf, spotPair } from "@/lib/compare";
 import { formatBn as formatBnIn, prettyDate as prettyDateIn } from "@/lib/seo";
 import type { ScoreRow, ScoreSummary } from "@/lib/versus";
 import { site } from "@/config/site";
@@ -32,7 +32,7 @@ const joinList = getDictionary(locale).list;
 const altInfo = (e: Exchange) => altInfoIn(e, locale);
 const formatBn = (n: number) => formatBnIn(n, locale);
 const prettyDate = (iso: string) => prettyDateIn(iso, locale);
-const { advantages, feeSentence, names } = ct;
+const { advantages, byAccount, feeSentence, names } = ct;
 const featureList = ct.features;
 const countryList = ct.countries;
 type Country = (typeof countryList)[number];
@@ -69,6 +69,9 @@ const leverageRisk = "Leverage မြင့်လျှင် Liquidation (Posit
 const regionalNote = "ဒေသဆိုင်ရာ ပလက်ဖောင်းတွင် များသောအားဖြင့် ကိုယ်ပိုင် ထုတ်ကုန်များ၊ အခကြေးငွေနှင့် ကန့်သတ်ချက်များ ရှိပါသည်။";
 const safeWay = "စိတ်ချရသော နည်းလမ်းသည် Referral Link ဖြင့် အကောင့်ဖွင့်ခြင်း ဖြစ်ပါသည်။";
 const countBy = "Exchange များ ကိုယ်တိုင် ထုတ်ပြန်ထားသော ကိန်းဂဏန်းများအရ";
+/** Open interest is the size of a market, not its trading costs; spreads and order-book depth were not measured. */
+const sizeNotCost =
+  "Open Interest သည် ဈေးကွက်၏ အရွယ်အစားကို ပြခြင်းသာ ဖြစ်ပြီး အရောင်းအဝယ် ကုန်ကျစရိတ်ကို မပြပါ။ Spread နှင့် Order Book အတိမ်အနက်ကို ကျွန်ုပ်တို့ မတိုင်းတာခဲ့ပါ။";
 
 /** "Binance က အချက် 6 ချက်တွင်၊ OKX က အချက် 5 ချက်တွင် ပိုသာပြီး အချက် 3 ချက်တွင် တူညီပါသည်" */
 const tally = (a: Exchange, b: Exchange, s: ScoreSummary) =>
@@ -95,8 +98,8 @@ function leverageSentence(a: Exchange, b: Exchange): string {
 }
 
 function depthSentence(a: Exchange, b: Exchange): string {
-  const deeper = a.market.openInterestBn >= b.market.openInterestBn ? a : b;
-  return `${cmcRanking} (${prettyDate(site.marketDataDate)} ရက်) အရ ${a.name} တွင် Derivatives ဈေးကွက် ${a.market.markets} ခုအနှံ့ ${oiGloss} ${formatBn(a.market.openInterestBn)} ရှိခဲ့ပြီး ${b.name} တွင် ဈေးကွက် ${b.market.markets} ခုအနှံ့ ${formatBn(b.market.openInterestBn)} ရှိခဲ့ပါသည်။ ${deeper.name} ၏ ဈေးကွက်က ပိုနက်ပါသည်၊ ထို့ကြောင့် Order ပမာဏကြီးများတွင် Spread များသောအားဖြင့် ပိုကျဉ်းပါသည်။`;
+  const larger = a.market.openInterestBn >= b.market.openInterestBn ? a : b;
+  return `${cmcRanking} (${prettyDate(site.marketDataDate)} ရက်) အရ ${a.name} တွင် Derivatives ဈေးကွက် ${a.market.markets} ခုအနှံ့ ${oiGloss} ${formatBn(a.market.openInterestBn)} ရှိခဲ့ပြီး ${b.name} တွင် ဈေးကွက် ${b.market.markets} ခုအနှံ့ ${formatBn(b.market.openInterestBn)} ရှိခဲ့ပါသည်။ ${larger.name} ၏ Open Interest က ပိုများပါသည်။ ${sizeNotCost}`;
 }
 
 /** Products that `a` shows on its site and `b` does not, as one sentence ("" when there are none). */
@@ -254,26 +257,27 @@ function buildVersusFaqs(a: Exchange, b: Exchange, s: ScoreSummary, differing: C
 /* ------------------------------ comparison hub ------------------------------ */
 
 const hubAnswer = ({ lowF, hi, oi, mica }: HubFacts) =>
-  `${names(lowF)} က ပုံမှန် Futures အခကြေးငွေ အနည်းဆုံး (${feePair(lowF[0].futuresFees)} Maker / Taker)၊ ${names(hi)} က Leverage အမြင့်ဆုံး (${leverageOf(hi[0])}x) ဖြစ်ပြီး ${names(oi)} က ${oiGloss} ${formatBn(oi[0].market.openInterestBn)} ဖြင့် Derivatives ဈေးကွက် အနက်ဆုံး ဖြစ်ပါသည်။ ${names(mica)} သည် ဥရောပ စီးပွားရေးဒေသ (EEA) တွင် နေထိုင်သူများအတွက် MiCA ခွင့်ပြုချက်ရ ပလက်ဖောင်းကို ဖော်ပြထားပါသည်။ သင့်အတွက် မည်သည့် Exchange က ပိုကောင်းသည်ဆိုသည်မှာ သင် ချင့်ချိန်နေသော Exchange အတွဲပေါ် မူတည်ပါသည်။ အောက်တွင် ထိုအတွဲကို ရွေးပါ။`;
+  `${names(lowF)} က ပုံမှန် Futures အခကြေးငွေ အနည်းဆုံး (${feePair(lowF[0].futuresFees)} Maker / Taker)၊ ${names(hi)} က Leverage အမြင့်ဆုံး (${leverageOf(hi[0])}x) ဖြစ်ပြီး ${names(oi)} က ${attach(formatBn(oi[0].market.openInterestBn), "ဖြင့်")} Derivatives ${oiGloss} အများဆုံး ဖြစ်ပါသည်။ ${names(mica)} သည် ဥရောပ စီးပွားရေးဒေသ (EEA) တွင် နေထိုင်သူများအတွက် MiCA ခွင့်ပြုချက်ရ ပလက်ဖောင်းကို ဖော်ပြထားပါသည်။ သင့်အတွက် မည်သည့် Exchange က ပိုကောင်းသည်ဆိုသည်မှာ သင် ချင့်ချိန်နေသော Exchange အတွဲပေါ် မူတည်ပါသည်။ အောက်တွင် ထိုအတွဲကို ရွေးပါ။`;
 
 function hubFaqs({ all, ranked, lowF, lowS, hi, mica, date, marketDate }: HubFacts): Faq[] {
   const later = all.filter((e) => addLater(e) !== "no");
+  const multi = byAccountType(all);
   const signupOnly = all.filter((e) => addLater(e) === "no");
   const noMica = all.filter((e) => !altInfo(e).mica);
   return [
     {
       q: "ဘယ် ခရစ်တို Exchange က အခကြေးငွေ အနည်းဆုံးလဲ?",
-      a: `ပုံမှန်အဆင့်တွင် ${names(lowF)} ၏ Futures အခကြေးငွေသည် ${feePair(lowF[0].futuresFees)} (Maker / Taker) ဖြင့် အနည်းဆုံး ဖြစ်ပြီး ${names(lowS)} ၏ Spot အခကြေးငွေသည် ${feePair(lowS[0].spotFees)} ဖြင့် အနည်းဆုံး ဖြစ်ပါသည်။ ကျန် Exchange များ: ${joinList(
-        ranked.filter((e) => !lowF.includes(e)).map((e) => `${e.name} (Futures ${feePair(e.futuresFees)}၊ Spot ${feePair(e.spotFees)})`),
-      )}။ VIP အဆင့်များနှင့် Exchange Token များဖြင့် ဤနှုန်းများကို ထပ်မံ လျှော့ချနိုင်ပါသည်။`,
+      a: `ပုံမှန်အဆင့်တွင် ${names(lowF)} ၏ Futures အခကြေးငွေသည် ${feePair(lowF[0].futuresFees)} (Maker / Taker) ဖြင့် အနည်းဆုံး ဖြစ်ပြီး ${names(lowS)} ၏ Spot အခကြေးငွေသည် ${spotPair(lowS[0])} ဖြင့် အနည်းဆုံး ဖြစ်ပါသည်။ ကျန် Exchange များ: ${joinList(
+        ranked.filter((e) => !lowF.includes(e)).map((e) => `${e.name} (Futures ${feePair(e.futuresFees)}၊ Spot ${spotPair(e)})`),
+      )}။${multi.length ? ` ${byAccount(multi)}` : ""} VIP အဆင့်များနှင့် Exchange Token များဖြင့် ဤနှုန်းများကို ထပ်မံ လျှော့ချနိုင်ပါသည်။`,
     },
     {
       q: "ဘယ် ခရစ်တို Exchange က Leverage အမြင့်ဆုံး ပေးလဲ?",
       a: `${names(hi)}: ${bare(hi[0].maxLeverage)}။ ကျန် Exchange များ: ${joinList(ranked.filter((e) => !hi.includes(e)).map((e) => `${e.name} ${leverageOf(e)}x`))}။ ${leverageRisk}`,
     },
     {
-      q: "ဘယ် ခရစ်တို Exchange က Futures ဈေးကွက် အနက်ဆုံးလဲ?",
-      a: `${cmcRanking} (${marketDate} ရက်) ရှိ ${oiGloss} ဖြင့် တိုင်းတာထားပါသည်: ${joinList(ranked.map((e) => `${e.name} ${formatBn(e.market.openInterestBn)}`))}။ ဈေးကွက် ပိုနက်လျှင် Order ပမာဏကြီးများတွင် Spread များသောအားဖြင့် ပိုကျဉ်းပါသည်။`,
+      q: "ဘယ် ခရစ်တို Exchange က Futures ဈေးကွက် အကြီးဆုံးလဲ?",
+      a: `${cmcRanking} (${marketDate} ရက်) ရှိ ${oiGloss} ဖြင့် တိုင်းတာထားပါသည်: ${joinList(ranked.map((e) => `${e.name} ${formatBn(e.market.openInterestBn)}`))}။ ${sizeNotCost}`,
     },
     {
       q: "EEA အတွက် MiCA ခွင့်ပြုချက်ရ ပလက်ဖောင်း ရှိတဲ့ Exchange တွေက ဘယ်ဟာတွေလဲ?",
@@ -297,10 +301,8 @@ export const my: VersusText = {
   rows: {
     futuresFees: { label: "Futures အခကြေးငွေ (Maker / Taker)", topic: "Futures အခကြေးငွေ" },
     spotFees: { label: "Spot အခကြေးငွေ (Maker / Taker)", topic: "Spot အခကြေးငွေ" },
-    leverage: { label: "အများဆုံး Leverage", topic: "အများဆုံး Leverage" },
-    openInterest: { label: "Derivatives Open Interest", topic: "Open Interest" },
-    volume: { label: "24 နာရီ Derivatives အရောင်းအဝယ်ပမာဏ", topic: "24 နာရီ Derivatives အရောင်းအဝယ်ပမာဏ" },
-    markets: { label: "Derivatives ဈေးကွက်", topic: "Derivatives ဈေးကွက် အရေအတွက်" },
+    leverage: { label: "အများဆုံး Leverage (ထည့်မတွက်ပါ)", topic: "" },
+    marketSize: { label: "Derivatives ဈေးကွက်: Open Interest · 24 နာရီ အရောင်းအဝယ်ပမာဏ · ဈေးကွက် အရေအတွက်", topic: "Derivatives ဈေးကွက် အရွယ်အစား" },
     users: { label: "အသုံးပြုသူ (Exchange ၏ ကိုယ်ပိုင် ကိန်းဂဏန်း)", topic: "အသုံးပြုသူ အရေအတွက်" },
     assets: { label: "စာရင်းဝင် ပိုင်ဆိုင်မှုများ (Exchange ၏ ကိုယ်ပိုင် ကိန်းဂဏန်း)", topic: "" },
     founded: { label: "တည်ထောင်ခဲ့သည့် နှစ်", topic: "" },
@@ -380,7 +382,7 @@ export const my: VersusText = {
       "at-a-glance": "အကျဉ်းချုပ်",
       verdict: "ရွေးချယ်သင့်သည့် Exchange",
       fees: "အခကြေးငွေ",
-      leverage: "Leverage နှင့် ဈေးကွက် အနက်",
+      leverage: "Leverage နှင့် ဈေးကွက် အရွယ်အစား",
       products: "ထုတ်ကုန်များ",
       countries: "နိုင်ငံများ",
       kyc: "အထောက်အထား အတည်ပြုခြင်း (KYC)",
@@ -393,13 +395,14 @@ export const my: VersusText = {
     onThisPage: "ဤစာမျက်နှာတွင်",
 
     /* Hero */
-    updated: (date) => `${date} ရက်တွင် စစ်ဆေးပြီး အပ်ဒိတ်လုပ်ထားသည်`,
+    updated: (checked, updated) =>
+      checked === updated ? `${updated} ရက်တွင် စစ်ဆေးပြီး အပ်ဒိတ်လုပ်ထားသည်` : `အချက်အလက် စစ်ဆေးသည့်ရက်: ${checked} · စာမျက်နှာ အပ်ဒိတ်လုပ်သည့်ရက်: ${updated}`,
     h1: (a, b) => `${a.name} vs ${b.name}: အခကြေးငွေ၊ Leverage နှင့် လုံခြုံရေး နှိုင်းယှဉ်ချက်`,
     quickAnswer: "အတိုချုပ် အဖြေ",
     keyFigures: "အဓိက ကိန်းဂဏန်းများ",
     chips: (a, b, oiA, oiB) => [
       `Futures ${feePair(a.futuresFees)} vs ${feePair(b.futuresFees)}`,
-      `Spot ${feePair(a.spotFees)} vs ${feePair(b.spotFees)}`,
+      `Spot ${spotPair(a)} vs ${spotPair(b)}`,
       `Leverage ${leverageOf(a)}x vs ${leverageOf(b)}x`,
       `Open Interest ${oiA} vs ${oiB}`,
     ],
@@ -419,11 +422,13 @@ export const my: VersusText = {
       `“${a.name} vs ${b.name}” ဟု ရှာသည်ဖြစ်စေ “${b.name} vs ${a.name}” ဟု ရှာသည်ဖြစ်စေ နှိုင်းယှဉ်ချက် အတူတူပင် ဖြစ်ပါသည်။ ကိန်းဂဏန်းဖြင့် ဆုံးဖြတ်နိုင်သော အချက် ${s.measurable} ချက်အနက် ${tally(a, b, s)}။ အချက်တိုင်း အရေးပါပုံ မတူပါ၊ အရောင်းအဝယ် မကြာခဏ လုပ်သော Trader အတွက် Coin စာရင်း ပိုရှည်ခြင်းထက် အခကြေးငွေ ပိုနည်းခြင်းက ပိုအရေးကြီးပါသည်။ ထို့ကြောင့် သင် အရောင်းအဝယ်လုပ်ပုံနှင့် ကိုက်ညီသော ကော်လံကို ဖတ်ပါ။`,
     glanceCaption: (a, b) =>
       `${a.name} vs ${b.name}: အခကြေးငွေ၊ Leverage၊ ဈေးကွက် အရွယ်အစား၊ ထုတ်ကုန်များ၊ နိုင်ငံများ၊ အထောက်အထား အတည်ပြုခြင်းနှင့် Referral စည်းမျဉ်းများ`,
+    /** Read out before the small line under a fee, which names the platform and the pairs the rate applies to. */
+    appliesTo: "သက်ဆိုင်သည့် နေရာ:",
     compared: "အချက်",
     ahead: "ပိုသာ",
     level: "တူညီ",
     glanceNote: (marketDate, date) =>
-      `အခကြေးငွေ: ပုံမှန်အဆင့် (VIP မဟုတ်)။ Open Interest၊ အရောင်းအဝယ်ပမာဏနှင့် ဈေးကွက်များ: ${cmcRanking}၊ ${marketDate} ရက်။ “–” သည် တန်ဖိုး နှစ်ခုကို အဆင့်ခွဲ၍ မရကြောင်း ဆိုလိုပါသည်။ ကျန်အချက်အားလုံးကို Exchange များ၏ ကိုယ်ပိုင် ဝက်ဘ်ဆိုက်များမှ ${date} ရက်တွင် ဖတ်ယူထားပါသည်။`,
+      `အခကြေးငွေ: နှုန်းတစ်ခုစီ၏ အောက်တွင် ဖော်ပြထားသော ပလက်ဖောင်း၏ ပုံမှန်အဆင့် (VIP မဟုတ်) ဖြစ်ပြီး Exchange တစ်ခုတည်း၏ ဒေသဆိုင်ရာ ပလက်ဖောင်းတွင် နှုန်း ကွာခြားနိုင်ပါသည်။ နှုန်းကို အပိုင်းအခြားဖြင့် ပြထားလျှင် ထိုနှုန်းသည် အကောင့်အမျိုးအစားပေါ် မူတည်ကြောင်း ဆိုလိုပါသည်။ အများဆုံး Leverage ကို ဖော်ပြထားသော်လည်း အမှတ်အဖြစ် ထည့်မတွက်ပါ။ Open Interest၊ 24 နာရီ အရောင်းအဝယ်ပမာဏနှင့် ဈေးကွက် အရေအတွက် (${cmcRanking}၊ ${marketDate} ရက်) ကို တစ်မှတ်အဖြစ်သာ တွက်ပြီး သုံးခုလုံးတွင် Exchange တစ်ခုတည်းက ပိုများမှသာ တွက်ပါသည်။ “–” သည် တန်ဖိုး နှစ်ခုကို အဆင့်ခွဲ၍ မရကြောင်း ဆိုလိုပါသည်။ ကျန်အချက်အားလုံးကို Exchange များ၏ ကိုယ်ပိုင် ဝက်ဘ်ဆိုက်များမှ ${date} ရက်တွင် ဖတ်ယူထားပါသည်။`,
 
     /* Verdict */
     verdictTitle: (a, b) => `${a.name} သို့မဟုတ် ${b.name}: ဘယ်ဟာကို ရွေးသင့်လဲ?`,
@@ -453,7 +458,7 @@ export const my: VersusText = {
     noTokenDiscount: "Exchange Token ဖြင့် အခကြေးငွေ ပေးချေလျှင် ရသော လျှော့ဈေးကို ထုတ်ပြန်မထားပါ။",
 
     /* Leverage */
-    leverageTitle: "Leverage နှင့် ဈေးကွက် အနက်",
+    leverageTitle: "Leverage နှင့် ဈေးကွက် အရွယ်အစား",
     leverageRisk: `${leverageRisk} အများဆုံး Leverage သည် ကန့်သတ်ချက်သာ ဖြစ်ပြီး အကြံပြုချက် မဟုတ်ပါ။`,
     leverageCaption: (a, b) => `${a.name} နှင့် ${b.name} ၏ Leverage နှင့် Derivatives ဈေးကွက် ဒေတာ`,
     maxLeverage: "အများဆုံး Leverage",
@@ -594,10 +599,11 @@ export const my: VersusText = {
     answer: hubAnswer,
     faqs: hubFaqs,
 
-    updated: (date) => `${date} ရက်တွင် စစ်ဆေးပြီး အပ်ဒိတ်လုပ်ထားသည်`,
+    updated: (checked, updated) =>
+      checked === updated ? `${updated} ရက်တွင် စစ်ဆေးပြီး အပ်ဒိတ်လုပ်ထားသည်` : `အချက်အလက် စစ်ဆေးသည့်ရက်: ${checked} · စာမျက်နှာ အပ်ဒိတ်လုပ်သည့်ရက်: ${updated}`,
     h1: (pairs) => `ခရစ်တို Exchange နှိုင်းယှဉ်ချက်: ထိပ်တိုက် နှိုင်းယှဉ်ချက် အတွဲ ${pairs} တွဲ`,
     lead: (exchangeCount) =>
-      `Exchange ${exchangeCount} ခု၏ အတွဲတိုင်းကို တူညီသော အချက်များဖြင့် နှိုင်းယှဉ်ထားပါသည်: အခကြေးငွေ၊ Leverage၊ ဈေးကွက် အနက်၊ ထုတ်ကုန်များ၊ ဝန်ဆောင်မှုပေးသော နိုင်ငံများ၊ အထောက်အထား အတည်ပြုခြင်း၊ ကြီးကြပ်မှုနှင့် Referral ကမ်းလှမ်းချက်များ။ နှိုင်းယှဉ်ချက်တိုင်းတွင် Exchange များ၏ ကိုယ်ပိုင် ဝက်ဘ်ဆိုက်များမှ ကိန်းဂဏန်းများကို အသုံးပြုထားပါသည်။`,
+      `Exchange ${exchangeCount} ခု၏ အတွဲတိုင်းကို တူညီသော အချက်များဖြင့် နှိုင်းယှဉ်ထားပါသည်: အခကြေးငွေ၊ Leverage၊ ဈေးကွက် အရွယ်အစား၊ ထုတ်ကုန်များ၊ ဝန်ဆောင်မှုပေးသော နိုင်ငံများ၊ အထောက်အထား အတည်ပြုခြင်း၊ ကြီးကြပ်မှုနှင့် Referral ကမ်းလှမ်းချက်များ။ နှိုင်းယှဉ်ချက်တိုင်းတွင် Exchange များ၏ ကိုယ်ပိုင် ဝက်ဘ်ဆိုက်များမှ ကိန်းဂဏန်းများကို အသုံးပြုထားပါသည်။`,
     quickAnswer: "အတိုချုပ် အဖြေ",
 
     pickTitle: "နှိုင်းယှဉ်ရန် Exchange နှစ်ခု ရွေးပါ",
@@ -607,7 +613,7 @@ export const my: VersusText = {
     referralCodeOf: (e) => `${e.name} Referral Code`,
 
     tableTitle: (exchangeCount) => `Exchange ${exchangeCount} ခုလုံး ဘေးချင်းယှဉ်`,
-    tableText: "Exchange တိုင်း၏ အသုံးပြုသူအသစ် ကမ်းလှမ်းချက်၊ ပုံမှန် (VIP မဟုတ်) အခကြေးငွေ၊ Leverage နှင့် ဈေးကွက် အနက်ကို ဇယားတစ်ခုတည်းတွင် ဖော်ပြထားပါသည်။",
+    tableText: "Exchange တိုင်း၏ အသုံးပြုသူအသစ် ကမ်းလှမ်းချက်၊ ပုံမှန် (VIP မဟုတ်) အခကြေးငွေ၊ Leverage နှင့် ဈေးကွက် အရွယ်အစားကို ဇယားတစ်ခုတည်းတွင် ဖော်ပြထားပါသည်။",
     tableNote: (date, marketDate) =>
       `အခကြေးငွေ: Exchange တစ်ခုစီ ထုတ်ပြန်ထားသော ပုံမှန်အဆင့်၊ ${date} ရက်တွင် စစ်ဆေးထားသည်။ Open Interest နှင့် ဈေးကွက်များ: CoinMarketCap၊ ${marketDate} ရက်။`,
 

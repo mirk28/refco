@@ -1,12 +1,12 @@
 import type { AlternativesText } from "../../../types";
 
 export const binance: AlternativesText = {
-  role: "Tiefste Liquidität",
-  pick: "Binance hat den tiefsten Derivatemarkt und lässt dich einen vergessenen Empfehlungscode innerhalb von 30 Tagen nachtragen",
+  role: "Größter Derivatemarkt",
+  pick: "Binance hat gemessen am Open Interest den größten Derivatemarkt und lässt dich einen vergessenen Empfehlungscode innerhalb von 30 Tagen nachtragen",
   pitch:
-    "Binance ist die größte Börse im Derivate-Ranking von CoinMarketCap und der Maßstab für Liquidität: enge Spreads bei Perpetuals auf BTC, ETH und Large Caps, 0,02 % Maker / 0,05 % Taker bei Futures und bis zu 150x auf BTCUSDT und ETHUSDT. Spot, Margin, Futures, Optionen, Bots und Copy Trading laufen über einen einzigen Login.",
+    "Binance ist die größte Börse im Derivate-Ranking von CoinMarketCap, mit 0,02 % Maker / 0,05 % Taker bei Futures und bis zu 150x auf BTCUSDT und ETHUSDT. Spot, Margin, Futures, Optionen, Bots und Copy Trading laufen über einen einzigen Login.",
   chooseIf: [
-    "du mit großen Summen handelst und die engsten Spreads bei Perpetuals auf BTC, ETH und Large Caps brauchst",
+    "du mit großen Summen handelst und den nach Open Interest größten Derivatemarkt suchst",
     "du Spot, Margin, Futures, Optionen, Bots und Copy Trading unter einem Login haben willst",
     "du dich ohne Empfehlungscode registriert hast – Binance lässt dich innerhalb von 30 Tagen einen nachtragen, solange du weder eingezahlt noch gehandelt hast",
   ],
@@ -44,7 +44,7 @@ export const binance: AlternativesText = {
     },
   ],
   stayIf: [
-    "du vor allem Wert auf Liquidität legst – Binance hat das größte Open Interest und das höchste Futures-Volumen aller Börsen",
+    "du vor allem Wert auf die Marktgröße legst – Binance hat unter den sieben Börsen im Derivate-Ranking von CoinMarketCap das größte Open Interest und das höchste 24-Stunden-Volumen",
     "du die Gebühren in BNB zahlst: 25 % Rabatt auf Spot-Gebühren und 10 % auf Gebühren für USDⓈ-M-Futures",
     "du Wert auf die Regulierung durch die ADGM FSRA, einen veröffentlichten Reservenachweis und den SAFU-Fonds mit rund 1 Mrd. US-Dollar legst",
   ],

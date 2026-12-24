@@ -1,12 +1,12 @@
 import type { AlternativesText } from "../../../types";
 
 export const binance: AlternativesText = {
-  role: "La liquidez más profunda",
-  pick: "Binance tiene el mercado de derivados más profundo y te permite vincular un código de referido olvidado en un plazo de 30 días",
+  role: "El mayor mercado de derivados",
+  pick: "Binance tiene el mayor mercado de derivados por interés abierto y te permite vincular un código de referido olvidado en un plazo de 30 días",
   pitch:
-    "Binance es el mayor exchange del ranking de derivados de CoinMarketCap y la referencia en liquidez: spreads ajustados en los perpetuos de BTC, de ETH y de monedas de gran capitalización, 0.02% maker / 0.05% taker en futuros y hasta 150x en BTCUSDT y ETHUSDT. Spot, margen, futuros, opciones, bots y copy trading funcionan con un solo inicio de sesión.",
+    "Binance es el mayor exchange del ranking de derivados de CoinMarketCap, con 0.02% maker / 0.05% taker en futuros y hasta 150x en BTCUSDT y ETHUSDT. Spot, margen, futuros, opciones, bots y copy trading funcionan con un solo inicio de sesión.",
   chooseIf: [
-    "Operas con grandes volúmenes y necesitas los spreads más ajustados en los perpetuos de BTC, de ETH y de monedas de gran capitalización",
+    "Operas con grandes volúmenes y quieres el mayor mercado de derivados por interés abierto",
     "Quieres spot, margen, futuros, opciones, bots y copy trading con un solo inicio de sesión",
     "Te registraste sin un código de referido – Binance te permite vincular uno en un plazo de 30 días si no has depositado ni operado",
   ],
@@ -44,7 +44,7 @@ export const binance: AlternativesText = {
     },
   ],
   stayIf: [
-    "La liquidez es lo que más te importa – Binance tiene el mayor interés abierto y el mayor volumen de futuros de todos los exchanges",
+    "El tamaño del mercado es lo que más te importa – Binance tiene el mayor interés abierto y el mayor volumen en 24 horas de los siete exchanges en el ranking de derivados de CoinMarketCap",
     "Pagas las comisiones en BNB: 25% de descuento en las comisiones spot y 10% en las comisiones de futuros USDⓈ-M",
     "Valoras la regulación de la FSRA del ADGM, una prueba de reservas publicada y el fondo SAFU, de aproximadamente 1,000 millones de dólares",
   ],

@@ -2,6 +2,7 @@ import { DESC_MAX, TITLE_MAX, fit, variant, yearOf } from "@/lib/fit";
 import Link from "next/link";
 import { site } from "@/config/site";
 import type { Exchange } from "@/data/types";
+import { spotFee, spotPair } from "@/lib/fees";
 import type { Dictionary } from "./en";
 
 /**
@@ -208,7 +209,7 @@ export const pt: Dictionary = {
 
     compareTitle: "Comparativo de corretoras cripto: Spot e Futuros",
     compareLead:
-      "Veja de relance as ofertas para novos usuários, as taxas padrão (sem nível VIP) de Spot e Futuros, a alavancagem e a profundidade de mercado.",
+      "Veja de relance as ofertas para novos usuários, as taxas padrão (sem nível VIP) de Spot e Futuros, a alavancagem e o tamanho do mercado.",
     compareNote: (reviewed, market) =>
       `Taxas: nível padrão publicado por cada corretora, verificado em ${reviewed}. Open interest e mercados: CoinMarketCap, ${market}. As taxas mudam – confirme na corretora antes de operar.`,
     versusStrip: {
@@ -229,8 +230,8 @@ export const pt: Dictionary = {
     picksEyebrow: "Resposta rápida",
     picksTitle: "Qual corretora é a melhor para você?",
     picks: [
-      { label: "Maior liquidez", slug: "binance", why: "Maior open interest e maior volume de Futuros do mundo." },
-      { label: "Taxas baixas e opções", slug: "okx", why: "0,08% / 0,10% no Spot, 0,03% em opções e prova de reservas mensal." },
+      { label: "Maior mercado de derivativos", slug: "binance", why: "1º lugar em open interest no ranking de derivativos do CoinMarketCap." },
+      { label: "Taxas de Futuros baixas e opções", slug: "okx", why: "0,02% / 0,05% em Futuros, 0,03% em opções e prova de reservas mensal." },
       { label: "Futuros ativos no celular", slug: "bybit", why: "Motor de negociação rápido e um dos melhores apps de trading." },
       { label: "Copy trading", slug: "bitget", why: "Copie automaticamente traders de Futuros experientes." },
       { label: "Mais altcoins", slug: "gate", why: "5.400+ ativos e Futuros de tokens de nicho." },
@@ -260,8 +261,8 @@ export const pt: Dictionary = {
     trustCards: [
       { title: "Ofertas verificadas", text: "Conferimos a oferta para novos usuários de cada corretora e só listamos o que você realmente pode resgatar." },
       {
-        title: "Dados atualizados e com data",
-        text: "Taxas, alavancagem e licenças são revisadas com regularidade, e cada página mostra a data da sua revisão.",
+        title: "Dados com data",
+        text: "A página de cada corretora e cada comparação mostram a data em que taxas, alavancagem e licenças foram verificadas pela última vez.",
       },
       {
         title: "Privacidade em primeiro lugar",
@@ -274,7 +275,7 @@ export const pt: Dictionary = {
 
     faqEyebrow: "Perguntas frequentes",
     faqTitle: "Códigos de indicação – perguntas frequentes",
-    faqs: (reviewed) => [
+    faqs: (reviewed, marketDate) => [
       {
         q: "O que é um código de indicação de corretora cripto?",
         a: "Um código de indicação (também chamado de código de convite ou referral ID) é um identificador curto que vincula uma nova conta na corretora à pessoa ou ao site que a recomendou. As corretoras o usam para recompensar os dois lados – quem chega costuma receber recompensas de boas-vindas ou desconto nas taxas de negociação, e quem indica fica com uma parte das taxas.",
@@ -301,7 +302,7 @@ export const pt: Dictionary = {
       },
       {
         q: "Qual é a melhor corretora para derivativos de cripto?",
-        a: "Depende do que você negocia. A Binance oferece a maior liquidez, a OKX combina taxas baixas com opções, a Bybit foi feita para negociar contratos perpétuos com agilidade, a Bitget para copy trading, a Gate para Futuros de altcoins, a KuCoin para robôs e a MEXC para as taxas mais baixas.",
+        a: "Depende do que você negocia. A Binance tem o maior mercado de derivativos em open interest, a OKX combina taxas de Futuros baixas com opções, a Bybit foi feita para negociar contratos perpétuos com agilidade, a Bitget para copy trading, a Gate para Futuros de altcoins, a KuCoin para robôs e a MEXC para as taxas mais baixas.",
       },
       {
         q: "Essas corretoras funcionam nos Estados Unidos?",
@@ -309,7 +310,7 @@ export const pt: Dictionary = {
       },
       {
         q: "Com que frequência essas informações são atualizadas?",
-        a: `Revisamos regularmente taxas, alavancagem, licenças e dados de mercado. Cada página mostra a data da sua última revisão; os dados atuais foram verificados em ${reviewed}.`,
+        a: `Não há um calendário fixo. Cada página mostra a data da própria verificação: os dados das corretoras foram lidos pela última vez em ${reviewed}, a não ser que uma página indique uma data posterior para uma corretora ou para as taxas dela, e os dados de mercado são os do ranking de derivativos do CoinMarketCap de ${marketDate}.`,
       },
     ],
     countryFaq: null,
@@ -380,7 +381,8 @@ export const pt: Dictionary = {
       `Passo a passo do cadastro na ${e.name}, conforme documentado pela corretora, incluindo onde inserir o código de indicação ${e.referralCode}.`,
 
     /* Hero */
-    updated: (date) => `Verificado e atualizado em ${date}`,
+    updated: (checked, updated) =>
+      checked === updated ? `Verificado e atualizado em ${updated}` : `Dados verificados em ${checked} · página atualizada em ${updated}`,
     h1: (e) => `Código de indicação ${e.name}: ${e.referralCode}`,
     lead: (e) => (
       <>
@@ -391,7 +393,7 @@ export const pt: Dictionary = {
     quickAnswer: "Resposta rápida",
     highlights: "Destaques",
     chips: (e) => [
-      `Spot ${e.spotFees.maker} / ${e.spotFees.taker}`,
+      `Spot ${spotPair(e)}`,
       `Futuros ${e.futuresFees.maker} / ${e.futuresFees.taker}`,
       `Alavancagem ${lcFirst(shortLeverage(e))}`,
       `${e.market.markets} mercados de derivativos`,
@@ -521,6 +523,8 @@ export const pt: Dictionary = {
     taker: "Taker",
     futuresRow: "Futuros / perpétuos",
     spotRow: "Spot",
+    /** Row labels of the fee table when the spot rate depends on the account type. */
+    spotRowFor: { spot_and_derivatives: "Spot – conta com derivativos habilitados", spot_only: "Spot – conta só de Spot" },
     feesNote: (e, date) => `Taxas padrão (sem nível VIP) publicadas pela ${e.name}, verificadas em ${date}.`,
     funding: "As taxas de financiamento (funding) dos contratos perpétuos são pagas entre os traders, não à corretora.",
     liveSchedule: (e) => `Veja a tabela de taxas atual da ${e.name}`,
@@ -643,7 +647,7 @@ export const pt: Dictionary = {
         {
           topic: "fees",
           q: `Quais são as taxas de negociação da ${e.name}?`,
-          a: `No nível padrão, a ${e.name} cobra ${e.spotFees.maker} maker / ${e.spotFees.taker} taker no Spot e ${e.futuresFees.maker} maker / ${e.futuresFees.taker} taker nos Futuros perpétuos.${e.tokenDiscount ? ` ${e.tokenDiscount}` : ""} ${e.feeNote}`,
+          a: `No nível padrão, a ${e.name} cobra ${spotFee(e).maker} maker / ${spotFee(e).taker} taker no Spot e ${e.futuresFees.maker} maker / ${e.futuresFees.taker} taker nos Futuros perpétuos.${e.tokenDiscount ? ` ${e.tokenDiscount}` : ""} ${e.feeNote}`,
         },
         { topic: "safety", q: `Em quais países a ${e.name} não está disponível?`, a: e.restricted },
       ];

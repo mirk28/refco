@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { site } from "@/config/site";
 import type { Exchange } from "@/data/types";
+import { spotFee, spotPair } from "@/lib/fees";
 import type { Dictionary } from "./en";
 import { DESC_MAX, TITLE_MAX, fit, variant, yearOf } from "@/lib/fit";
 
@@ -236,7 +237,7 @@ export const my: Dictionary = {
 
     compareTitle: "ခရစ်တို Exchange နှိုင်းယှဉ်ချက်: Spot နှင့် Futures",
     compareLead:
-      "အသုံးပြုသူအသစ် ကမ်းလှမ်းချက်၊ ပုံမှန်အဆင့် (VIP မဟုတ်) Spot နှင့် Futures အခကြေးငွေ၊ Leverage နှင့် ဈေးကွက် အတိမ်အနက်ကို တစ်ချက်တည်းဖြင့် ကြည့်ရှုနိုင်ပါသည်။",
+      "အသုံးပြုသူအသစ် ကမ်းလှမ်းချက်၊ ပုံမှန်အဆင့် (VIP မဟုတ်) Spot နှင့် Futures အခကြေးငွေ၊ Leverage နှင့် ဈေးကွက် အရွယ်အစားကို တစ်ချက်တည်းဖြင့် ကြည့်ရှုနိုင်ပါသည်။",
     compareNote: (reviewed, market) =>
       `အခကြေးငွေ: Exchange တစ်ခုချင်းစီ ထုတ်ပြန်ထားသော ပုံမှန်အဆင့်၊ ${reviewed} ရက်တွင် စစ်ဆေးထားသည်။ Open Interest နှင့် ဈေးကွက်များ: CoinMarketCap၊ ${market} ရက်။ အခကြေးငွေ ပြောင်းလဲနိုင်သဖြင့် အရောင်းအဝယ် မလုပ်မီ Exchange တွင် ပြန်စစ်ပါ။`,
     versusStrip: {
@@ -257,11 +258,11 @@ export const my: Dictionary = {
     picksEyebrow: "အတိုချုပ် အဖြေ",
     picksTitle: "မည်သည့် Exchange က သင့်အတွက် အသင့်တော်ဆုံးနည်း?",
     picks: [
-      { label: "Liquidity အကောင်းဆုံး", slug: "binance", why: "Open Interest နှင့် Futures အရောင်းအဝယ်ပမာဏ ကမ္ဘာတွင် အများဆုံး ဖြစ်ပါသည်။" },
+      { label: "Derivatives ဈေးကွက် အကြီးဆုံး", slug: "binance", why: "CoinMarketCap ၏ Derivatives အဆင့်စာရင်းတွင် Open Interest အရ နံပါတ် 1 ဖြစ်ပါသည်။" },
       {
-        label: "အခကြေးငွေ နည်းပြီး Options ရှိ",
+        label: "Futures အခကြေးငွေ နည်းပြီး Options ရှိ",
         slug: "okx",
-        why: "Spot အခကြေးငွေ 0.08% / 0.10%၊ Options 0.03% ဖြစ်ပြီး Proof of Reserves (အရန်ငွေ သက်သေပြချက်) ကို လစဉ် ထုတ်ပြန်ပါသည်။",
+        why: "Futures အခကြေးငွေ 0.02% / 0.05%၊ Options 0.03% ဖြစ်ပြီး Proof of Reserves (အရန်ငွေ သက်သေပြချက်) ကို လစဉ် ထုတ်ပြန်ပါသည်။",
       },
       { label: "ဖုန်းဖြင့် Futures အရောင်းအဝယ်", slug: "bybit", why: "Matching Engine မြန်ဆန်ပြီး အကောင်းဆုံး အရောင်းအဝယ် အက်ပ်များထဲမှ တစ်ခု ဖြစ်ပါသည်။" },
       { label: "Copy Trading", slug: "bitget", why: "အတွေ့အကြုံရှိသော Futures Trader များ၏ အရောင်းအဝယ်ကို အလိုအလျောက် လိုက်လုပ်နိုင်ပါသည်။" },
@@ -295,8 +296,8 @@ export const my: Dictionary = {
         text: "Exchange တစ်ခုချင်းစီ၏ အသုံးပြုသူအသစ် ကမ်းလှမ်းချက်ကို စစ်ဆေးပြီး တကယ် ရယူနိုင်သည်များကိုသာ ဖော်ပြပါသည်။",
       },
       {
-        title: "နောက်ဆုံးရ၊ ရက်စွဲပါ အချက်အလက်",
-        text: "အခကြေးငွေ၊ Leverage နှင့် လိုင်စင်များကို ပုံမှန် ပြန်စစ်ပြီး စာမျက်နှာတိုင်းတွင် စစ်ဆေးသည့် ရက်စွဲကို ဖော်ပြထားပါသည်။",
+        title: "ရက်စွဲပါ အချက်အလက်",
+        text: "Exchange စာမျက်နှာတိုင်းနှင့် နှိုင်းယှဉ်ချက်တိုင်းတွင် အခကြေးငွေ၊ Leverage နှင့် လိုင်စင်များကို နောက်ဆုံး စစ်ဆေးခဲ့သည့် ရက်စွဲကို ဖော်ပြထားပါသည်။",
       },
       { title: "ကိုယ်ရေးအချက်အလက်ကို ဦးစားပေး", text: "ကြော်ငြာ Pixel မရှိ၊ ကြော်ငြာ Cookie မရှိပါ။ Analytics ကို သင် ခွင့်ပြုမှသာ အသုံးပြုပါသည်။" },
       {
@@ -315,7 +316,7 @@ export const my: Dictionary = {
 
     faqEyebrow: "မေးလေ့ရှိသော မေးခွန်းများ",
     faqTitle: "Referral Code – မေးလေ့ရှိသော မေးခွန်းများ",
-    faqs: (reviewed) => [
+    faqs: (reviewed, marketDate) => [
       {
         q: "ခရစ်တို Exchange Referral Code ဆိုတာ ဘာလဲ?",
         a: "Referral Code (ဖိတ်ခေါ်ကုဒ် သို့မဟုတ် Referral ID ဟုလည်း ခေါ်သည်) သည် Exchange အကောင့်အသစ်ကို ထို Exchange ကို အကြံပြုခဲ့သော လူ သို့မဟုတ် ဝက်ဘ်ဆိုက်နှင့် ချိတ်ဆက်ပေးသော တိုတောင်းသည့် သတ်မှတ်ကုဒ် ဖြစ်ပါသည်။ Exchange များက ဤကုဒ်ဖြင့် နှစ်ဖက်စလုံးကို ဆုချပါသည်။ အသုံးပြုသူအသစ်များက ပုံမှန်အားဖြင့် ကြိုဆိုဆုလက်ဆောင် သို့မဟုတ် အရောင်းအဝယ်အခကြေးငွေ လျှော့ဈေး ရရှိပြီး ဖိတ်ခေါ်သူက အခကြေးငွေ၏ တစ်စိတ်တစ်ပိုင်းကို ရရှိပါသည်။",
@@ -342,7 +343,7 @@ export const my: Dictionary = {
       },
       {
         q: "ခရစ်တို Derivatives အတွက် ဘယ် Exchange က အကောင်းဆုံးလဲ?",
-        a: "သင် အရောင်းအဝယ်လုပ်မည့် ထုတ်ကုန်ပေါ် မူတည်ပါသည်။ Binance တွင် Liquidity အကောင်းဆုံး ရှိပြီး OKX က အခကြေးငွေ နည်းခြင်းနှင့် Options ကို ပေါင်းစပ်ထားပါသည်။ Bybit သည် မြန်ဆန်သော Perpetual အရောင်းအဝယ်အတွက် တည်ဆောက်ထားပြီး Bitget သည် Copy Trading၊ Gate သည် Altcoin Futures၊ KuCoin သည် ဘော့တ်များ၊ MEXC သည် အခကြေးငွေ အနည်းဆုံးအတွက် သင့်တော်ပါသည်။",
+        a: "သင် အရောင်းအဝယ်လုပ်မည့် ထုတ်ကုန်ပေါ် မူတည်ပါသည်။ Binance တွင် Open Interest အရ အကြီးဆုံး Derivatives ဈေးကွက် ရှိပြီး OKX က Futures အခကြေးငွေ နည်းခြင်းနှင့် Options ကို ပေါင်းစပ်ထားပါသည်။ Bybit သည် မြန်ဆန်သော Perpetual အရောင်းအဝယ်အတွက် တည်ဆောက်ထားပြီး Bitget သည် Copy Trading၊ Gate သည် Altcoin Futures၊ KuCoin သည် ဘော့တ်များ၊ MEXC သည် အခကြေးငွေ အနည်းဆုံးအတွက် သင့်တော်ပါသည်။",
       },
       {
         q: "ဒီ Exchange တွေကို အမေရိကန်မှာ သုံးလို့ ရလား?",
@@ -350,7 +351,7 @@ export const my: Dictionary = {
       },
       {
         q: "ဒီ အချက်အလက်တွေကို ဘယ်လောက် ခဏခဏ အပ်ဒိတ်လုပ်လဲ?",
-        a: `အခကြေးငွေ၊ Leverage၊ လိုင်စင်နှင့် ဈေးကွက် ဒေတာကို ပုံမှန် ပြန်စစ်ပါသည်။ စာမျက်နှာတိုင်းတွင် နောက်ဆုံး စစ်ဆေးသည့် ရက်စွဲကို ဖော်ပြထားပြီး လက်ရှိ ဒေတာကို ${reviewed} ရက်တွင် စစ်ဆေးထားပါသည်။`,
+        a: `သတ်မှတ်ထားသော အချိန်ဇယား မရှိပါ။ စာမျက်နှာတိုင်းတွင် ထိုစာမျက်နှာကို စစ်ဆေးခဲ့သည့် ရက်စွဲကို ဖော်ပြထားပါသည်။ Exchange ဆိုင်ရာ အချက်အလက်များကို ${reviewed} ရက်တွင် နောက်ဆုံး ဖတ်ယူထားပြီး စာမျက်နှာ တစ်ခုက Exchange တစ်ခု သို့မဟုတ် ထို Exchange ၏ အခကြေးငွေအတွက် ပိုနောက်ကျသော ရက်စွဲကို ဖော်ပြထားလျှင် ထိုရက်စွဲက အတည်ဖြစ်ပါသည်။ ဈေးကွက် ဒေတာမှာ CoinMarketCap ၏ Derivatives အဆင့်စာရင်း (${marketDate} ရက်နေ့ ဒေတာ) ဖြစ်ပါသည်။`,
       },
     ],
     countryFaq: null,
@@ -435,7 +436,8 @@ export const my: Dictionary = {
       `${e.name} ဖော်ပြထားသည့်အတိုင်း အကောင့်ဖွင့် အဆင့်များ ဖြစ်ပြီး Referral Code ${e.referralCode} ထည့်ရမည့်နေရာလည်း ပါဝင်ပါသည်။`,
 
     /* Hero */
-    updated: (date) => `${date} ရက်တွင် စစ်ဆေးပြီး အပ်ဒိတ်လုပ်ထားသည်`,
+    updated: (checked, updated) =>
+      checked === updated ? `${updated} ရက်တွင် စစ်ဆေးပြီး အပ်ဒိတ်လုပ်ထားသည်` : `အချက်အလက် စစ်ဆေးသည့်ရက်: ${checked} · စာမျက်နှာ အပ်ဒိတ်လုပ်သည့်ရက်: ${updated}`,
     h1: (e) => `${e.name} Referral Code: ${e.referralCode}`,
     lead: (e) => (
       <>
@@ -446,7 +448,7 @@ export const my: Dictionary = {
     quickAnswer: "အတိုချုပ် အဖြေ",
     highlights: "ထူးခြားချက်များ",
     chips: (e) => [
-      `Spot ${e.spotFees.maker} / ${e.spotFees.taker}`,
+      `Spot ${spotPair(e)}`,
       `Futures ${e.futuresFees.maker} / ${e.futuresFees.taker}`,
       `Leverage ${shortLeverage(e)}`,
       `Derivatives ဈေးကွက် ${e.market.markets} ခု`,
@@ -578,6 +580,8 @@ export const my: Dictionary = {
     taker: "Taker",
     futuresRow: "Futures / Perpetual",
     spotRow: "Spot",
+    /** Row labels of the fee table when the spot rate depends on the account type. */
+    spotRowFor: { spot_and_derivatives: "Spot – Derivatives ဖွင့်ထားသော အကောင့်", spot_only: "Spot – Spot သီးသန့် အကောင့်" },
     feesNote: (e, date) => `${e.name} ထုတ်ပြန်ထားသော ပုံမှန် (VIP မဟုတ်) နှုန်းများ၊ ${date} ရက်တွင် စစ်ဆေးထားသည်။`,
     funding: "Perpetual Contract များ၏ Funding Rate ကို Trader များ အချင်းချင်း ပေးချေကြပြီး Exchange သို့ မပေးရပါ။",
     liveSchedule: (e) => `${e.name} ၏ လက်ရှိ အခကြေးငွေ ဇယားကို ကြည့်ပါ`,
@@ -703,7 +707,7 @@ export const my: Dictionary = {
         {
           topic: "fees",
           q: `${e.name} အရောင်းအဝယ်အခကြေးငွေ ဘယ်လောက်လဲ?`,
-          a: `ပုံမှန်အဆင့်တွင် ${e.name} သည် Spot တွင် Maker ${e.spotFees.maker} / Taker ${e.spotFees.taker} နှင့် Perpetual Futures တွင် Maker ${e.futuresFees.maker} / Taker ${e.futuresFees.taker} ကောက်ခံပါသည်။${e.tokenDiscount ? ` ${e.tokenDiscount}` : ""} ${e.feeNote}`,
+          a: `ပုံမှန်အဆင့်တွင် ${e.name} သည် Spot တွင် Maker ${spotFee(e).maker} / Taker ${spotFee(e).taker} နှင့် Perpetual Futures တွင် Maker ${e.futuresFees.maker} / Taker ${e.futuresFees.taker} ကောက်ခံပါသည်။${e.tokenDiscount ? ` ${e.tokenDiscount}` : ""} ${e.feeNote}`,
         },
         { topic: "safety", q: `${e.name} ကို ဘယ်နိုင်ငံတွေမှာ သုံးလို့ မရလဲ?`, a: e.restricted },
       ];

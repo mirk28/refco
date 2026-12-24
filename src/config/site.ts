@@ -15,7 +15,11 @@ export const site = {
   lastReviewed: "2026-11-16",
   /** Date the privacy policy text was last changed (ISO): "Last updated" on the privacy page only. 2026-12-22: click count described. Set it to the day the change goes live. */
   privacyUpdated: "2026-12-22",
-  /** Month shown in titles, H1s and "updated" lines (ISO date in that month). Kept apart from lastReviewed, which stays the fact-check date. */
+  /**
+   * Month shown in titles, H1s and "updated" lines (ISO date in that month). Kept apart from lastReviewed, which stays the fact-check date.
+   * Texts that say "checked" do not use it: descriptions, share cards and the lines under the tables name the month or day of the
+   * page's own fact check (factsDate and feesDate in src/lib/seo.ts). So a title can name a later month than the check it sits on.
+   */
   titleMonth: "2026-12-02",
   /** Date the exchange pages were last edited (ISO): visible "updated" line, dateModified, sitemap lastmod. Facts keep lastReviewed. 2026-12-17: Binance code NAKAMOTOS, URLs without trailing slash. */
   pagesUpdated: "2026-12-17",

@@ -10,7 +10,7 @@ export const binance: ExchangeText = {
       "Trên cả trang web lẫn ứng dụng, Binance hỏi mã giới thiệu ở bước cuối cùng của quá trình đăng ký – sau khi bạn đã xác nhận email hoặc số điện thoại và đặt mật khẩu. Nếu bạn vào qua liên kết giới thiệu, Binance tự điền mã cho bạn và hiện dấu tích xanh kèm chữ “Linked” (đã liên kết) bên cạnh. Nếu không, nhập NAKAMOTOS vào ô “Referral ID (Optional)” (ID giới thiệu, không bắt buộc). Bước này không bắt buộc, bạn có thể bỏ qua.",
     afterSignupShort: "Có – trong vòng 30 ngày, trước khi nạp tiền hoặc giao dịch",
     afterSignup:
-      "Có, nhưng kèm điều kiện. Binance cho phép liên kết mã giới thiệu còn thiếu trên trang liên kết mã giới thiệu (binance.com/en/activity/referral/bind-ref) nếu tài khoản mở chưa đủ 30 ngày, chưa nạp tiền hay giao dịch, chưa có người giới thiệu và là tài khoản chính, nếu thông tin xác minh danh tính chưa được dùng cho tài khoản nào khác trong 180 ngày qua, và nếu tài khoản không bị gắn cờ wash trading. Theo Binance, mã giới thiệu đã liên kết thì không thể thay đổi hay gỡ bỏ.",
+      "Có, nhưng kèm điều kiện. Với hình thức liên kết tiêu chuẩn của Binance, bạn liên kết mã giới thiệu còn thiếu trên trang liên kết mã giới thiệu (binance.com/en/activity/referral/bind-ref) nếu tài khoản mở chưa đủ 30 ngày, chưa nạp tiền hay giao dịch, chưa có người giới thiệu và là tài khoản chính, nếu thông tin xác minh danh tính chưa được dùng cho tài khoản nào khác trong 180 ngày qua, và nếu tài khoản không bị gắn cờ wash trading. Theo Binance, mã giới thiệu đã liên kết thì không thể thay đổi hay gỡ bỏ. Với một số tài khoản hiện có nhưng chưa có người giới thiệu, Binance mô tả một yêu cầu riêng mang tên Affiliate Rebind (liên kết lại qua đối tác affiliate): đối tác affiliate là bên khởi tạo yêu cầu, Binance đặt điều kiện riêng – trong đó có khối lượng giao dịch dưới 5.000 USD trong 90 ngày qua và khối lượng 150.000 USD trong vòng 30 ngày kể từ khi gửi yêu cầu – và không đảm bảo sẽ chấp thuận. Giao dịch nhiều đến mức đó tốn phí và kèm rủi ro thua lỗ thực sự, vì vậy đây không bao giờ là lý do để giao dịch nhiều hơn.",
     inviteeReward:
       "NAKAMOTOS hoàn lại cho bạn lên đến 20% phí giao dịch: ngày 17 tháng 12 năm 2026, trang đăng ký Binance dành cho mã này hiển thị “Son of Nakamoto (Code: NAKAMOTOS)” cùng dòng “Up to 20% trade rebates” (hoàn phí giao dịch lên đến 20%). Binance cộng dồn khoản hoàn phí mỗi giờ và chuyển vào tài khoản Spot của bạn trong vòng khoảng sáu giờ sau mỗi giao dịch có tính phí. Ngoài ra, NAKAMOTOS là mã affiliate (đối tác) nên đi kèm Affiliate-Boosted Welcome Bonus của Binance: nhiệm vụ trị giá lên đến 100 USD ngay sau khi đăng ký và, khi bạn xác minh danh tính trong vòng 30 ngày, thêm bảy cấp nạp tiền và giao dịch trị giá lên đến 19.700 USD – tổng cộng lên đến 19.800 USD bằng voucher.",
     guide: [
@@ -70,6 +70,7 @@ export const binance: ExchangeText = {
     "Binance: Cách đăng ký trên trang web (bước nhập mã giới thiệu)",
     "Binance: Cách đăng ký trên ứng dụng",
     "Binance: Liên kết mã giới thiệu sau khi đăng ký",
+    "Binance: Tính năng Affiliates Rebind (yêu cầu riêng cho tài khoản hiện có)",
     "Binance: Hai chế độ Referral Pro và Referral Lite",
     "Binance: Referral Program Additional Notes (hạn chế theo khu vực)",
     "Binance: Phần thưởng chào mừng cho người dùng mới (voucher hoàn phí giao dịch)",
@@ -100,7 +101,7 @@ export const binance: ExchangeText = {
     "Thưởng chào mừng affiliate: nhiệm vụ trị giá lên đến 100 USD sau khi đăng ký, rồi thêm lên đến 19.700 USD qua bảy cấp sau khi xác minh danh tính trong vòng 30 ngày",
     "Một mã giới thiệu dùng cho cả Spot, Margin và Futures – không cần mã thứ hai",
     "Giảm 25% phí Spot và 10% phí Futures USDⓈ-M khi trả phí bằng BNB",
-    "Vẫn liên kết được mã trong vòng 30 ngày sau khi đăng ký nếu bạn chưa nạp tiền hay giao dịch",
+    "Hình thức liên kết tiêu chuẩn của Binance vẫn nhận mã trong vòng 30 ngày sau khi đăng ký nếu bạn chưa nạp tiền hay giao dịch",
   ],
   benefitNote:
     "Thưởng chào mừng ở đây là Affiliate-Boosted Welcome Bonus của Binance. Chương trình chỉ áp dụng cho tài khoản đăng ký qua liên kết của một affiliate được Binance duyệt, như NAKAMOTOS (kiểm tra ngày 19 tháng 12 năm 2026; ngày 17 tháng 12 năm 2026, trang đăng ký của NAKAMOTOS hiển thị dòng “Up to $19,800 new user bonus”). Binance trả phần thưởng bằng voucher trong Rewards Hub. Các nhiệm vụ trị giá lên đến 19.700 USD được giao trong vòng 2 giờ sau khi xác minh danh tính, và chỉ khi bạn xác minh trong vòng 30 ngày kể từ khi đăng ký. Mỗi cấp yêu cầu một khoản nạp ròng và một khối lượng giao dịch trong 7 đến 30 ngày: cấp đầu là 100 USD và 3.000 USD, cấp cuối – cấp phải đạt để nhận toàn bộ số tiền – là 20.000 USD và 50.000.000 USD. Binance chỉ giao các nhiệm vụ này cho 1.000 người dùng mới đầu tiên của mỗi affiliate trong mỗi chu kỳ 30 ngày tính cuốn chiếu, có thể hiển thị nhiệm vụ khác nhau tùy người dùng và khu vực, và có thể thay đổi chương trình mà không báo trước. Ở nơi chương trình giới thiệu không áp dụng, ví dụ EEA, thưởng này cũng không áp dụng.",
@@ -112,24 +113,24 @@ export const binance: ExchangeText = {
   maxLeverage: "Tối đa 150x (hợp đồng vĩnh cửu BTCUSDT và ETHUSDT)",
   feeNote: "Ở cấp VIP cao hơn, mức phí còn thấp hơn nữa.",
   products: ["Spot", "Margin", "Futures USDⓈ-M & COIN-M", "Quyền chọn", "Copy trading", "Bot giao dịch", "Earn & Launchpool"],
-  tagline: "Thanh khoản sâu nhất thị trường phái sinh tiền mã hóa",
+  tagline: "Thị trường phái sinh lớn nhất xét theo hợp đồng mở",
   quickAnswer:
-    "Mã giới thiệu Binance là NAKAMOTOS. Mã này hoàn lại cho bạn lên đến 20% phí giao dịch và mở khóa thưởng chào mừng của Binance lên đến 19.800 USD bằng voucher: lên đến 100 USD sau khi đăng ký, phần còn lại qua các nhiệm vụ nạp tiền và giao dịch sau khi xác minh danh tính. Nhập mã vào ô “Referral ID (Optional)” (ID giới thiệu, không bắt buộc) ở bước cuối cùng khi đăng ký; nút trên trang này sẽ tự điền mã cho bạn. Quên nhập mã? Bạn vẫn có thể liên kết mã trong vòng 30 ngày, trước khi nạp tiền hoặc giao dịch. Người cư trú tại EEA bị loại khỏi chương trình giới thiệu từ ngày 1 tháng 7 năm 2026. Mã được kiểm tra ngày 17 tháng 12 năm 2026. NAKAMOTOS là mã của chúng tôi: Binance trả hoa hồng cho chúng tôi, còn bạn không mất thêm chi phí nào.",
+    "Mã giới thiệu Binance là NAKAMOTOS. Mã này hoàn lại cho bạn lên đến 20% phí giao dịch và mở khóa thưởng chào mừng của Binance lên đến 19.800 USD bằng voucher: lên đến 100 USD sau khi đăng ký, phần còn lại qua các nhiệm vụ nạp tiền và giao dịch sau khi xác minh danh tính. Nhập mã vào ô “Referral ID (Optional)” (ID giới thiệu, không bắt buộc) ở bước cuối cùng khi đăng ký; nút trên trang này sẽ tự điền mã cho bạn. Quên nhập mã? Hình thức liên kết tiêu chuẩn của Binance vẫn nhận mã trong vòng 30 ngày, trước khi bạn nạp tiền hoặc giao dịch. Người cư trú tại EEA bị loại khỏi chương trình giới thiệu từ ngày 1 tháng 7 năm 2026. Mã được kiểm tra ngày 17 tháng 12 năm 2026. NAKAMOTOS là mã của chúng tôi: Binance trả hoa hồng cho chúng tôi, còn bạn không mất thêm chi phí nào.",
   about: [
-    "Binance ra mắt vào tháng 7 năm 2017 và, theo chính sàn cho biết, đã trở thành sàn giao dịch tiền mã hóa lớn nhất thế giới chỉ trong vòng 180 ngày. Hiện Binance công bố hơn 320 triệu người dùng đã đăng ký tại hơn 180 quốc gia và niêm yết hơn 600 loại tiền mã hóa. Ở mảng phái sinh, Binance dẫn đầu rõ rệt: vào ngày chúng tôi lấy dữ liệu thị trường, hợp đồng mở (Open Interest) trên Binance còn lớn hơn tổng của ba sàn xếp ngay sau trên bảng xếp hạng phái sinh của CoinMarketCap. Với nhà giao dịch, đây là yếu tố quan trọng: sổ lệnh sâu đồng nghĩa với spread hẹp hơn và ít trượt giá hơn khi đặt lệnh lớn.",
+    "Binance ra mắt vào tháng 7 năm 2017 và, theo chính sàn cho biết, đã trở thành sàn giao dịch tiền mã hóa lớn nhất thế giới chỉ trong vòng 180 ngày. Hiện Binance công bố hơn 320 triệu người dùng đã đăng ký tại hơn 180 quốc gia và niêm yết hơn 600 loại tiền mã hóa. Ở mảng phái sinh, Binance là sàn lớn nhất trong bảy sàn được so sánh ở đây: vào ngày chúng tôi lấy dữ liệu thị trường, hợp đồng mở (Open Interest) trên Binance còn lớn hơn tổng của ba sàn xếp ngay sau trên bảng xếp hạng phái sinh của CoinMarketCap. Hợp đồng mở cho thấy quy mô, không cho thấy chi phí giao dịch – chúng tôi không đo chênh lệch giá (spread) hay mức trượt giá.",
     "Chỉ với một tài khoản, bạn có thể giao dịch Spot và Margin, Futures ký quỹ bằng USDⓈ và ký quỹ bằng coin, quyền chọn (Options), dùng bot giao dịch và giao dịch sao chép (copy trading), cùng Earn và Launchpool. Với Futures USDⓈ-M, đòn bẩy tối đa là 150x trên hợp đồng tương lai vĩnh cửu BTCUSDT và ETHUSDT cho vị thế tối đa 300.000 USDT; hợp đồng ký quỹ bằng coin có đòn bẩy tối đa 125x. Tài khoản Futures mới không được dùng quá 20x trong 30 ngày đầu tiên.",
     "Binance.com chịu sự quản lý của Financial Services Regulatory Authority (FSRA) thuộc Abu Dhabi Global Market (ADGM) thông qua ba pháp nhân được cấp phép. Binance còn liệt kê giấy phép và đăng ký tại Dubai (VARA), Bahrain, Kazakhstan, Úc (AUSTRAC), Ấn Độ, Indonesia, Nhật Bản, New Zealand, Thái Lan, Mexico, El Salvador, Argentina, Brazil và Nam Phi. Binance công bố bằng chứng dự trữ (Proof of Reserves) và cho phép người dùng đã đăng nhập kiểm tra số dư của mình có nằm trong đó hay không, còn quỹ khẩn cấp SAFU có khoảng 1 tỷ USD tính đến tháng 2 năm 2026.",
   ],
   highlights: [
-    { title: "Thanh khoản số 1", text: "Hợp đồng mở và khối lượng Futures lớn nhất trong số các sàn." },
+    { title: "Thị trường phái sinh lớn nhất", text: "Đứng hạng 1 về hợp đồng mở trên bảng xếp hạng phái sinh của CoinMarketCap." },
     { title: "Phí Futures thấp", text: "Maker 0,02% / taker 0,05% ở mức phí tiêu chuẩn, giảm thêm 10% khi trả bằng BNB." },
     { title: "Mọi thứ trong một ứng dụng", text: "Futures, quyền chọn, bot, copy trading và Earn trong cùng một tài khoản." },
   ],
   pros: [
-    "Thanh khoản không sàn nào sánh bằng trên hợp đồng vĩnh cửu BTC, ETH và altcoin lớn",
+    "Hợp đồng mở lớn nhất trên bảng xếp hạng phái sinh của CoinMarketCap",
     "Mức phí tiêu chuẩn cạnh tranh, giảm thêm khi trả phí bằng BNB",
     "Bằng chứng dự trữ được công bố và quỹ SAFU khoảng 1 tỷ USD",
-    "Vẫn liên kết được mã giới thiệu còn thiếu trong vòng 30 ngày",
+    "Vẫn liên kết được mã giới thiệu còn thiếu trong vòng 30 ngày bằng hình thức liên kết tiêu chuẩn, trước khi nạp tiền hoặc giao dịch",
   ],
   cons: [
     "Không phục vụ người dùng tại Mỹ, Canada và Hà Lan",
@@ -138,7 +139,7 @@ export const binance: ExchangeText = {
     "Người cư trú tại EEA bị loại khỏi chương trình giới thiệu từ tháng 7 năm 2026",
   ],
   bestFor: [
-    "Nhà giao dịch Futures năng động cần thanh khoản sâu",
+    "Nhà giao dịch Futures năng động muốn giao dịch trên thị trường phái sinh lớn nhất",
     "Nhà giao dịch muốn làm mọi thứ trên một nền tảng",
     "Người dùng có khối lượng giao dịch lớn, được hưởng lợi từ cấp VIP",
   ],
@@ -180,7 +181,7 @@ export const binance: ExchangeText = {
     {
       topic: "referral",
       q: "Có thể đổi mã giới thiệu Binance sau này không?",
-      a: "Không. Theo Binance, khi quan hệ giới thiệu đã được thiết lập thì không thể thay đổi hay gỡ bỏ. Chỉ tài khoản chưa có người giới thiệu mới liên kết được mã, trong vòng 30 ngày sau khi đăng ký và trước lần nạp tiền hoặc giao dịch đầu tiên.",
+      a: "Không. Theo Binance, khi quan hệ giới thiệu đã được thiết lập thì không thể thay đổi hay gỡ bỏ. Chỉ tài khoản chưa có người giới thiệu mới liên kết được mã: bằng hình thức liên kết tiêu chuẩn trong vòng 30 ngày sau khi đăng ký và trước lần nạp tiền hoặc giao dịch đầu tiên, hoặc – với một số tài khoản hiện có – qua yêu cầu riêng Affiliate Rebind, vốn có điều kiện riêng và không được đảm bảo chấp thuận.",
     },
     {
       topic: "referral",

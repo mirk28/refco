@@ -28,7 +28,7 @@ export const kucoin: AlternativesText = {
     },
     {
       title: "Daha küçük bir vadeli işlem piyasası",
-      text: "KuCoin'in vadeli işlem hacmi, CoinMarketCap türev sıralamasındaki ilk beş borsanın gerisinde. Daha büyük emir defterleri, büyük emirlerde genellikle daha dar spread anlamına gelir.",
+      text: "KuCoin'in vadeli işlem hacmi, CoinMarketCap türev sıralamasındaki ilk beş borsanın gerisinde. Alış-satış makasını (spread) ve emir defteri derinliğini ölçmedik.",
     },
     {
       title: "Küçük tokenlarda daha yüksek komisyon",

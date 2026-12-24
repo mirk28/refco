@@ -10,7 +10,7 @@ export const binance: ExchangeText = {
       "Binance fragt den Empfehlungscode im letzten Schritt der Registrierung ab – nachdem du deine E-Mail-Adresse oder Telefonnummer bestätigt und ein Passwort festgelegt hast –, und zwar auf der Website ebenso wie in der App. Kommst du über einen Empfehlungslink, trägt Binance den Code selbst ein und zeigt daneben einen grünen Haken mit “Linked” an. Andernfalls gibst du NAKAMOTOS in das Feld “Referral ID (Optional)” ein. Der Schritt ist optional und lässt sich überspringen.",
     afterSignupShort: "Ja – innerhalb von 30 Tagen, vor der ersten Einzahlung oder dem ersten Trade",
     afterSignup:
-      "Ja, unter bestimmten Voraussetzungen. Auf der Binance-Seite zum Verknüpfen von Empfehlungen (binance.com/en/activity/referral/bind-ref) kannst du einen fehlenden Empfehlungscode nachtragen, wenn dein Konto jünger als 30 Tage ist, weder Einzahlungen noch Handelsaktivität aufweist, noch keine Empfehlung hat und ein Hauptkonto ist, wenn deine Identitätsprüfung in den letzten 180 Tagen nicht für ein anderes Konto verwendet wurde und wenn das Konto nicht wegen Wash Trading markiert ist. Ist eine Empfehlung einmal verknüpft, lässt sie sich laut Binance weder ändern noch entfernen.",
+      "Ja, unter bestimmten Voraussetzungen. Bei der Standardverknüpfung von Binance trägst du einen fehlenden Empfehlungscode auf der Seite zum Verknüpfen von Empfehlungen (binance.com/en/activity/referral/bind-ref) nach, wenn dein Konto jünger als 30 Tage ist, weder Einzahlungen noch Handelsaktivität aufweist, noch keine Empfehlung hat und ein Hauptkonto ist, wenn deine Identitätsprüfung in den letzten 180 Tagen nicht für ein anderes Konto verwendet wurde und wenn das Konto nicht wegen Wash Trading markiert ist. Ist eine Empfehlung einmal verknüpft, lässt sie sich laut Binance weder ändern noch entfernen. Für einige bestehende Konten ohne Werber beschreibt Binance daneben einen gesonderten Antrag, Affiliate Rebind: Der Affiliate stößt ihn an, Binance legt eigene Bedingungen fest – darunter weniger als 5.000 USD Handelsvolumen in den letzten 90 Tagen und 150.000 USD Volumen innerhalb von 30 Tagen nach dem Antrag – und garantiert keine Genehmigung. So viel zu handeln kostet Gebühren und birgt ein echtes Verlustrisiko – ein Grund, mehr zu handeln, ist das also nie.",
     inviteeReward:
       "Mit NAKAMOTOS bekommst du bis zu 20 % deiner Handelsgebühren zurück: Am 17. Dezember 2026 zeigte die Registrierungsseite von Binance für den Code “Son of Nakamoto (Code: NAKAMOTOS)” zusammen mit “Up to 20% trade rebates”. Binance rechnet die Rückvergütung stündlich zusammen und zahlt sie innerhalb von etwa sechs Stunden nach jedem Trade, für den eine Gebühr angefallen ist, auf dein Spot-Konto aus. Dazu kommt: NAKAMOTOS ist ein Affiliate-Code mit dem Affiliate-Boosted Welcome Bonus von Binance – Aufgaben im Wert von bis zu 100 USD direkt nach der Registrierung und, sobald deine Identität innerhalb von 30 Tagen verifiziert ist, sieben Einzahlungs- und Handelsstufen im Wert von bis zu weiteren 19.700 USD, insgesamt also bis zu 19.800 USD in Gutscheinen.",
     guide: [
@@ -70,6 +70,7 @@ export const binance: ExchangeText = {
     "Binance: Registrierung auf der Website (Schritt mit dem Empfehlungscode)",
     "Binance: Registrierung in der App",
     "Binance: Empfehlungscode nach der Registrierung verknüpfen",
+    "Binance: Funktion Affiliates Rebind (gesonderter Antrag für bestehende Konten)",
     "Binance: Die Modi Referral Pro und Referral Lite",
     "Binance: Referral Program Additional Notes (regionale Einschränkungen)",
     "Binance: Willkommensprämien für Neukunden (Rabattgutscheine für Gebühren)",
@@ -100,7 +101,7 @@ export const binance: ExchangeText = {
     "Affiliate-Willkommensbonus: Aufgaben im Wert von bis zu 100 USD nach der Registrierung, danach bis zu 19.700 USD mehr in sieben Stufen nach der Identitätsprüfung innerhalb von 30 Tagen",
     "Eine Empfehlung gilt für Spot, Margin und Futures – ein zweiter Code ist nicht nötig",
     "25 % Rabatt auf Spot-Gebühren und 10 % auf Gebühren für USDⓈ-M-Futures, wenn du die Gebühren in BNB zahlst",
-    "Der Code lässt sich bis zu 30 Tage nach der Registrierung noch verknüpfen, solange du weder eingezahlt noch gehandelt hast",
+    "Über die Standardverknüpfung von Binance lässt sich der Code bis zu 30 Tage nach der Registrierung noch nachtragen, solange du weder eingezahlt noch gehandelt hast",
   ],
   benefitNote:
     "Der Willkommensbonus ist der Affiliate-Boosted Welcome Bonus von Binance. Er gilt nur für Registrierungen über den Link eines zugelassenen Affiliates wie NAKAMOTOS (geprüft am 19. Dezember 2026; am 17. Dezember 2026 zeigte die Registrierungsseite für NAKAMOTOS “Up to $19,800 new user bonus”). Binance zahlt die Prämien als Gutscheine im Rewards Hub aus. Die Aufgaben im Wert von bis zu 19.700 USD werden innerhalb von 2 Stunden nach der Identitätsprüfung zugewiesen – und nur, wenn du dich innerhalb von 30 Tagen nach der Registrierung verifizierst. Jede Stufe verlangt eine Nettoeinzahlung und ein Handelsvolumen innerhalb von 7 bis 30 Tagen: in der ersten Stufe 100 USD und 3.000 USD, in der letzten, die für den vollen Betrag nötig ist, 20.000 USD und 50.000.000 USD. Binance vergibt diese Aufgaben an die ersten 1.000 Neukunden pro Affiliate in jedem gleitenden Zeitraum von 30 Tagen, kann je nach Nutzer und Region andere Aufgaben anzeigen und das Programm ohne Vorankündigung ändern. Wo das Empfehlungsprogramm nicht gilt, etwa im EWR, gilt auch der Bonus nicht.",
@@ -112,24 +113,24 @@ export const binance: ExchangeText = {
   maxLeverage: "Bis zu 150x (BTCUSDT- und ETHUSDT-Perpetuals)",
   feeNote: "Höhere VIP-Stufen senken die Sätze weiter.",
   products: ["Spot", "Margin", "USDⓈ-M- und COIN-M-Futures", "Optionen", "Copy Trading", "Trading-Bots", "Earn & Launchpool"],
-  tagline: "Die tiefste Liquidität bei Krypto-Derivaten",
+  tagline: "Der größte Derivatemarkt nach Open Interest",
   quickAnswer:
-    "Der Binance Empfehlungscode lautet NAKAMOTOS. Er bringt dir bis zu 20 % deiner Handelsgebühren zurück und schaltet den Willkommensbonus von Binance von bis zu 19.800 USD in Gutscheinen frei: bis zu 100 USD nach der Registrierung, den Rest über Einzahlungs- und Handelsaufgaben nach der Identitätsprüfung. Gib ihn im letzten Schritt der Registrierung in das Feld “Referral ID (Optional)” ein; der Button auf dieser Seite trägt ihn automatisch für dich ein. Vergessen? Du kannst ihn innerhalb von 30 Tagen nachträglich verknüpfen, vor der ersten Einzahlung oder dem ersten Trade. Einwohner des EWR sind seit dem 1. Juli 2026 ausgeschlossen. Code geprüft am 17. Dezember 2026. NAKAMOTOS ist unser Code: Binance zahlt uns eine Provision, für dich ohne Mehrkosten.",
+    "Der Binance Empfehlungscode lautet NAKAMOTOS. Er bringt dir bis zu 20 % deiner Handelsgebühren zurück und schaltet den Willkommensbonus von Binance von bis zu 19.800 USD in Gutscheinen frei: bis zu 100 USD nach der Registrierung, den Rest über Einzahlungs- und Handelsaufgaben nach der Identitätsprüfung. Gib ihn im letzten Schritt der Registrierung in das Feld “Referral ID (Optional)” ein; der Button auf dieser Seite trägt ihn automatisch für dich ein. Vergessen? Über die Standardverknüpfung von Binance kannst du ihn innerhalb von 30 Tagen nachtragen, vor der ersten Einzahlung oder dem ersten Trade. Einwohner des EWR sind seit dem 1. Juli 2026 ausgeschlossen. Code geprüft am 17. Dezember 2026. NAKAMOTOS ist unser Code: Binance zahlt uns eine Provision, für dich ohne Mehrkosten.",
   about: [
-    "Binance ging im Juli 2017 an den Start und wurde nach eigenen Angaben innerhalb von 180 Tagen zur größten Kryptobörse der Welt. Heute meldet die Börse mehr als 320 Millionen registrierte Nutzer in über 180 Ländern und listet mehr als 600 Kryptowährungen. Bei Derivaten ist sie die klare Nummer eins: Zum Stichtag unserer Marktdaten hatte Binance mehr Open Interest als die drei nächstplatzierten Börsen im Derivate-Ranking von CoinMarketCap zusammen. Für Trader zählt das, denn tiefe Orderbücher bedeuten engere Spreads und weniger Slippage bei großen Orders.",
+    "Binance ging im Juli 2017 an den Start und wurde nach eigenen Angaben innerhalb von 180 Tagen zur größten Kryptobörse der Welt. Heute meldet die Börse mehr als 320 Millionen registrierte Nutzer in über 180 Ländern und listet mehr als 600 Kryptowährungen. Bei Derivaten ist sie die größte der sieben hier verglichenen Börsen: Zum Stichtag unserer Marktdaten hatte Binance mehr Open Interest als die drei nächstplatzierten Börsen im Derivate-Ranking von CoinMarketCap zusammen. Das Open Interest zeigt die Größe, nicht die Handelskosten – Spreads und Slippage haben wir nicht gemessen.",
     "Mit einem Login hast du Zugriff auf Spot- und Margin-Handel, Futures mit USDⓈ-Margin und mit Coin-Margin, Optionen, Trading-Bots und Copy Trading sowie auf Earn und Launchpool. Der Hebel bei USDⓈ-M-Futures reicht bei den Perpetuals BTCUSDT und ETHUSDT bis 150x für Positionen bis 300.000 USDT; Kontrakte mit Coin-Margin gehen bis 125x. Neue Futures-Konten können in den ersten 30 Tagen höchstens 20x nutzen.",
     "Binance.com wird über drei lizenzierte Gesellschaften von der Financial Services Regulatory Authority des Abu Dhabi Global Market (ADGM) reguliert. Daneben nennt Binance Lizenzen und Registrierungen in Dubai (VARA), Bahrain, Kasachstan, Australien (AUSTRAC), Indien, Indonesien, Japan, Neuseeland, Thailand, Mexiko, El Salvador, Argentinien, Brasilien und Südafrika. Binance veröffentlicht einen Reservenachweis und lässt eingeloggte Nutzer prüfen, ob ihr eigenes Guthaben enthalten ist, und der Notfallfonds SAFU verfügte im Februar 2026 über rund 1 Mrd. US-Dollar.",
   ],
   highlights: [
-    { title: "Liquidität Nr. 1", text: "Das größte Open Interest und das höchste Futures-Volumen aller Börsen." },
+    { title: "Größter Derivatemarkt", text: "Platz 1 nach Open Interest im Derivate-Ranking von CoinMarketCap." },
     { title: "Niedrige Futures-Gebühren", text: "0,02 % Maker / 0,05 % Taker im Standardtarif, mit BNB 10 % weniger." },
     { title: "Alles in einer App", text: "Futures, Optionen, Bots, Copy Trading und Earn unter einem Konto." },
   ],
   pros: [
-    "Unerreichte Liquidität bei Perpetuals auf BTC, ETH und große Altcoins",
+    "Das größte Open Interest im Derivate-Ranking von CoinMarketCap",
     "Wettbewerbsfähige Standardgebühren plus zusätzlicher BNB-Rabatt",
     "Ein veröffentlichter Reservenachweis und der SAFU-Fonds mit rund 1 Mrd. US-Dollar",
-    "Ein fehlender Empfehlungscode lässt sich innerhalb von 30 Tagen noch verknüpfen",
+    "Ein fehlender Empfehlungscode lässt sich per Standardverknüpfung innerhalb von 30 Tagen noch nachtragen, vor der ersten Einzahlung oder dem ersten Trade",
   ],
   cons: [
     "Nicht verfügbar in den USA, in Kanada und in den Niederlanden",
@@ -138,7 +139,7 @@ export const binance: ExchangeText = {
     "Einwohner des EWR sind seit Juli 2026 vom Empfehlungsprogramm ausgeschlossen",
   ],
   bestFor: [
-    "Aktive Futures-Trader, die tiefe Liquidität brauchen",
+    "Aktive Futures-Trader, die den größten Derivatemarkt suchen",
     "Trader, die eine Plattform für alles wollen",
     "Nutzer mit hohem Handelsvolumen, die von VIP-Stufen profitieren",
   ],
@@ -180,7 +181,7 @@ export const binance: ExchangeText = {
     {
       topic: "referral",
       q: "Kann ich meinen Binance Empfehlungscode später ändern?",
-      a: "Nein. Laut Binance lässt sich eine einmal hergestellte Empfehlungsbeziehung weder ändern noch entfernen. Nur ein Konto ganz ohne Empfehlung kann noch eine verknüpfen – innerhalb von 30 Tagen nach der Registrierung und vor der ersten Einzahlung oder dem ersten Trade.",
+      a: "Nein. Laut Binance lässt sich eine einmal hergestellte Empfehlungsbeziehung weder ändern noch entfernen. Nur ein Konto ganz ohne Empfehlung kann noch eine verknüpfen: per Standardverknüpfung innerhalb von 30 Tagen nach der Registrierung und vor der ersten Einzahlung oder dem ersten Trade oder – bei einigen bestehenden Konten – über den gesonderten Antrag Affiliate Rebind, für den eigene Bedingungen gelten und dessen Genehmigung nicht garantiert ist.",
     },
     {
       topic: "referral",

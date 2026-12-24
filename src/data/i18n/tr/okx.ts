@@ -68,6 +68,7 @@ export const okx: ExchangeText = {
     "OKX: New User Bonus SSS (AEA)",
     "OKX: New User Bonus şartları ve koşulları (global)",
     "OKX: Komisyon tablosu",
+    "OKX: AEA müşterileri için 25 Eylül 2026'dan itibaren Spot komisyon düzenlemesi",
     "OKX: İşlem ücreti kuralları SSS",
     "OKX: AEA'da X-Perps kaldıracı",
     "OKX herkese açık API: sürekli vadeli swap enstrümanları (maksimum kaldıraç)",
@@ -84,7 +85,7 @@ export const okx: ExchangeText = {
   bonusHeadline: "400 €'ya veya 100 USDT'ye kadar hoş geldin ödülü",
   benefits: [
     "Yeni kullanıcılar için OKX hoş geldin ödülleri: OKX Europe platformunda 400 €'ya, global sitede 100 USDT'ye kadar; para yatırma ve işlem görevleriyle açılır",
-    "Düşük standart komisyon: Spot'ta %0,08 maker / %0,10 taker, vadeli ve sürekli vadeli kontratlarda %0,02 / %0,05",
+    "Vadeli ve sürekli vadeli kontratlarda %0,02 maker / %0,05 taker standart komisyon; Spot'ta OKX Europe, türev işlemleri açık hesapta %0,08 / %0,10, yalnızca Spot hesabında %0,10 / %0,20 alıyor",
     "Bağlantıyla gelen kod yanlış yazılamaz – OKX önceden doldurulan kodu kilitler",
     "Kendi bakiyenle karşılaştırabileceğin aylık rezerv kanıtı",
   ],
@@ -96,23 +97,23 @@ export const okx: ExchangeText = {
   assets: "270+ coin (OKX Europe verilerine göre)",
   maxLeverage: "100x'e kadar (global site; OKX Europe platformunda 10x'e kadar)",
   feeNote:
-    "Bunlar Regular kullanıcı oranları; bir üst seviye 100.000 varlıkta ya da 30 günlük 1.000.000 Spot hacminde (vadelide 5.000.000) başlar ve OKX Europe platformunda EUR, global sitede USD ile hesaplanır. Vade tarihli vadeli kontratlarda %0,01 uzlaşma (settlement) ücreti alınır.",
+    "OKX Europe platformunda Spot oranı hesap türüne bağlı: “Spot & derivatives account” (türev işlemleri açık hesap) için %0,08 maker / %0,10 taker, “Spot-only account” (yalnızca Spot hesabı, yani türev işlemleri olmayan hesap) için ise 25 Eylül 2026'dan bu yana %0,10 / %0,20; yalnızca Spot hesabında stablecoin pariteleri %0 / %0,05, komisyonsuz pariteler ise ücretsiz. Bunlar Regular kullanıcı oranları; bir üst seviye 100.000 varlıkta ya da 30 günlük 1.000.000 Spot hacminde (vadelide 5.000.000) başlar ve OKX Europe platformunda EUR, global sitede USD ile hesaplanır. Vade tarihli vadeli kontratlarda %0,01 uzlaşma (settlement) ücreti alınır.",
   products: ["Spot", "Sürekli vadeli kontratlar", "Vade tarihli vadeli kontratlar", "Opsiyon", "Trading botları"],
-  tagline: "Düşük komisyonlu Spot ve türev işlemler, aylık rezerv kanıtı",
+  tagline: "Aylık rezerv kanıtıyla Spot ve türev işlemler",
   quickAnswer:
     "OKX referans kodu T7IRGAR3. Web sitesinde kod, kaydın e-posta adımındaki “Referral code (optional)” alanına girilir; bu sayfadaki buton kodu senin yerine otomatik ekler. Kod yalnızca kayıt sırasında işe yarar – OKX davet kodlarını sonradan eklemiyor. Yeni kullanıcılar OKX'in hoş geldin ödüllerini alır: kimlik doğrulaması ile para yatırma ve işlem görevlerinin ardından OKX Europe platformunda 400 €'ya, global sitede 100 USDT'ye kadar.",
   about: [
-    "OKX 2017'de kuruldu ve hem Spot hem de türev işlemlerde en büyük kripto para borsalarından biri. OKX Europe sayfaları 120 milyondan fazla kullanıcıdan söz ediyor ve 270'ten fazla coin listeliyor. Regular kullanıcılar Spot'ta %0,08 maker ve %0,10 taker, vadeli işlemlerde ve sürekli vadeli kontratlarda %0,02 / %0,05, opsiyonlarda ise %0,03 komisyon öder.",
+    "OKX 2017'de kuruldu ve hem Spot hem de türev işlemlerde en büyük kripto para borsalarından biri. OKX Europe sayfaları 120 milyondan fazla kullanıcıdan söz ediyor ve 270'ten fazla coin listeliyor. Regular kullanıcılar vadeli işlemlerde ve sürekli vadeli kontratlarda %0,02 maker ve %0,05 taker, opsiyonlarda ise %0,03 komisyon öder; Spot'ta OKX Europe, türev işlemleri açık hesapta %0,08 / %0,10, yalnızca Spot hesabında ise %0,10 / %0,20 alır.",
     "Ürün yelpazesi Spot, sürekli vadeli kontratlar, vade tarihli vadeli kontratlar, opsiyon ve trading botlarını kapsıyor; ancak bunlardan hangisini kullanabileceğin nerede yaşadığına bağlı. Global sitede en yüksek kaldıraç 100x ve BTC-USDT, ETH-USDT, SOL-USDT ve XRP-USDT gibi sürekli vadeli kontratlarda sunuluyor. OKX Europe platformunda sürekli vadeli ürünün adı X-Perps; kaldıraç 10x ile sınırlı, büyük pozisyonlarda daha da düşük.",
     "OKX her ay rezerv kanıtı yayımlıyor. 49. rapor 21 varlıkta toplam 33,87 milyar ABD dolarını kapsıyordu; 1 Kasım 2026 tarihli doğrulama BTC için %108, ETH için %101, USDT için %106 ve USDC için %100 rezerv oranı gösterdi. Sistem zk-STARK ve Merkle ağacı üzerine kurulu; böylece giriş yapmış kullanıcılar kendi bakiyelerinin hesaba katıldığını kontrol edebiliyor. OKX Europe Limited, Malta Financial Services Authority tarafından MiCA kapsamında kripto varlık hizmet sağlayıcısı olarak yetkilendirilmiş; OKX Middle East Fintech FZE ise Dubai'nin düzenleyici kurumu VARA'dan lisans almış durumda.",
   ],
   highlights: [
-    { title: "Düşük standart komisyon", text: "Spot'ta %0,08 / %0,10, vadeli ve sürekli vadeli kontratlarda %0,02 / %0,05." },
+    { title: "Standart komisyonlar", text: "Vadeli ve sürekli vadeli kontratlarda %0,02 / %0,05; Spot'ta hesap türüne göre %0,08 / %0,10 ya da %0,10 / %0,20." },
     { title: "Aylık rezerv kanıtı", text: "Şimdiye kadar 49 rapor; zk-STARK ve Merkle ağacıyla doğrulanabiliyor." },
     { title: "AEA'da MiCA yetkili", text: "OKX Europe Limited, Malta düzenleyicisi MFSA'dan yetki almış." },
   ],
   pros: [
-    "Spot, vadeli işlem ve opsiyonda düşük standart komisyon",
+    "Vadeli işlem, sürekli vadeli kontrat ve opsiyonda düşük standart komisyon",
     "Oranları %100'ün üzerinde olan, kendin doğrulayabileceğin aylık rezerv kanıtı",
     "AEA kullanıcıları için MiCA yetkili şirket ve Dubai'de VARA lisansı",
     "Sürekli vadeli kontratların yanında opsiyon ve vade tarihli vadeli kontratlar",
@@ -123,7 +124,7 @@ export const okx: ExchangeText = {
     "OKX Europe platformunda hoş geldin ödülleri 45 güne kadar kilitli kalıyor",
     "Kanada, Hindistan, Japonya, Hong Kong ve ABD'nin bazı bölgelerinde kullanılamıyor",
   ],
-  bestFor: ["Komisyona dikkat eden Spot ve vadeli işlem trader'ları", "Opsiyon trader'ları", "MiCA yetkili bir platform isteyen AEA kullanıcıları"],
+  bestFor: ["Komisyona dikkat eden vadeli işlem trader'ları", "Opsiyon trader'ları", "MiCA yetkili bir platform isteyen AEA kullanıcıları"],
   signupTip:
     "Telefonda önce davet sayfasında e-posta adresini gir ve uygulamayı o bağlantı üzerinden yükle – uygulamayı ayrıca indirip orada kaydolursan referans kodu aktarılmayabilir.",
   safety:

@@ -28,7 +28,7 @@ export const kucoin: AlternativesText = {
     },
     {
       title: "Un marché des futures plus petit",
-      text: "Le volume de futures de KuCoin est inférieur à celui des cinq premières plateformes du classement des produits dérivés de CoinMarketCap. Des carnets d'ordres plus fournis signifient en général des spreads plus serrés sur les gros ordres.",
+      text: "Le volume de futures de KuCoin est inférieur à celui des cinq premières plateformes du classement des produits dérivés de CoinMarketCap. Nous n'avons mesuré ni les spreads ni la profondeur des carnets d'ordres.",
     },
     {
       title: "Des frais plus élevés sur les petits tokens",

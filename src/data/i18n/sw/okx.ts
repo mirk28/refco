@@ -68,6 +68,7 @@ export const okx: ExchangeText = {
     "OKX: Maswali kuhusu New User Bonus (EEA)",
     "OKX: Masharti ya New User Bonus (kimataifa)",
     "OKX: Jedwali la ada",
+    "OKX: Marekebisho ya ada za spot kwa wateja wa EEA kuanzia 25 Septemba 2026",
     "OKX: Maswali kuhusu kanuni za ada za biashara",
     "OKX: Leverage ya X-Perps katika EEA",
     "API ya umma ya OKX: mikataba ya perpetual swap (leverage ya juu zaidi)",
@@ -84,7 +85,7 @@ export const okx: ExchangeText = {
   bonusHeadline: "Zawadi ya ukaribisho ya hadi euro 400 au 100 USDT",
   benefits: [
     "Welcome Rewards za OKX kwa watumiaji wapya: hadi euro 400 kwenye OKX Europe na hadi 100 USDT kwenye tovuti ya kimataifa, zinazofunguliwa kwa kukamilisha kazi za kuweka pesa na za biashara",
-    "Ada za kawaida za chini: 0.08% maker / 0.10% taker kwenye spot na 0.02% / 0.05% kwenye futures na mikataba ya perpetual",
+    "Ada za kawaida za 0.02% maker / 0.05% taker kwenye futures na mikataba ya perpetual; kwenye spot, OKX Europe inatoza 0.08% / 0.10% kwa akaunti yenye derivatives zilizowashwa na 0.10% / 0.20% kwa akaunti ya spot pekee",
     "Msimbo unaokuja na kiungo hauwezi kukosewa – OKX hairuhusu msimbo uliojazwa tayari ubadilishwe",
     "Uthibitisho wa akiba (proof of reserves) kila mwezi, unaoweza kuulinganisha na salio lako mwenyewe",
   ],
@@ -96,23 +97,23 @@ export const okx: ExchangeText = {
   assets: "Sarafu 270+ (kwa mujibu wa OKX Europe)",
   maxLeverage: "Hadi 100x (tovuti ya kimataifa; hadi 10x kwenye OKX Europe)",
   feeNote:
-    "Hivi ni viwango vya watumiaji wa ngazi ya Regular; ngazi inayofuata inaanzia kwenye mali zenye thamani ya 100,000 au kiasi cha biashara ya spot cha 1,000,000 ndani ya siku 30 (5,000,000 kwa futures), kikihesabiwa kwa EUR kwenye OKX Europe na kwa USD kwenye tovuti ya kimataifa. Futures zenye tarehe ya kuisha hutozwa ada ya settlement ya 0.01%.",
+    "Kwenye OKX Europe, ada za spot zinategemea aina ya akaunti: 0.08% maker / 0.10% taker kwa “Spot & derivatives account” (akaunti yenye derivatives zilizowashwa), na 0.10% / 0.20% kwa “Spot-only account” – akaunti ya spot pekee, isiyo na derivatives – tangu 25 Septemba 2026; kwa akaunti ya spot pekee, jozi za stablecoin zinagharimu 0% / 0.05%, na jozi zisizo na ada hazitozwi chochote. Hivi ni viwango vya watumiaji wa ngazi ya Regular; ngazi inayofuata inaanzia kwenye mali zenye thamani ya 100,000 au kiasi cha biashara ya spot cha 1,000,000 ndani ya siku 30 (5,000,000 kwa futures), kikihesabiwa kwa EUR kwenye OKX Europe na kwa USD kwenye tovuti ya kimataifa. Futures zenye tarehe ya kuisha hutozwa ada ya settlement ya 0.01%.",
   products: ["Spot", "Mikataba ya perpetual (perpetual swaps)", "Futures zenye tarehe ya kuisha", "Options", "Roboti za biashara (trading bots)"],
-  tagline: "Spot na derivatives kwa ada za chini, na uthibitisho wa akiba kila mwezi",
+  tagline: "Spot na derivatives, pamoja na uthibitisho wa akiba kila mwezi",
   quickAnswer:
     "Msimbo wa rufaa wa OKX ni T7IRGAR3. Kwenye tovuti, unauweka kwenye sehemu ya “Referral code (optional)” katika hatua ya barua pepe wakati wa kujisajili; kitufe kilicho kwenye ukurasa huu kinakuwekea msimbo moja kwa moja. Msimbo unafanya kazi wakati wa usajili pekee – OKX haiongezi misimbo ya mwaliko baadaye. Watumiaji wapya hupata Welcome Rewards za OKX: hadi euro 400 kwenye OKX Europe au hadi 100 USDT kwenye tovuti ya kimataifa, baada ya uthibitishaji wa utambulisho na kukamilisha kazi za kuweka pesa na za biashara.",
   about: [
-    "OKX ilianzishwa mwaka 2017 na ni mojawapo ya majukwaa (exchange) makubwa zaidi ya crypto, kwa spot na kwa derivatives pia. Kurasa za OKX Europe zinataja watumiaji zaidi ya milioni 120 na zinaorodhesha sarafu zaidi ya 270. Watumiaji wa ngazi ya Regular hulipa 0.08% maker na 0.10% taker kwenye spot, 0.02% / 0.05% kwenye futures na mikataba ya perpetual, na 0.03% kwenye options.",
+    "OKX ilianzishwa mwaka 2017 na ni mojawapo ya majukwaa (exchange) makubwa zaidi ya crypto, kwa spot na kwa derivatives pia. Kurasa za OKX Europe zinataja watumiaji zaidi ya milioni 120 na zinaorodhesha sarafu zaidi ya 270. Watumiaji wa ngazi ya Regular hulipa 0.02% maker na 0.05% taker kwenye futures na mikataba ya perpetual, na 0.03% kwenye options; kwenye spot, OKX Europe inatoza 0.08% / 0.10% kwa akaunti yenye derivatives zilizowashwa na 0.10% / 0.20% kwa akaunti ya spot pekee.",
     "Bidhaa zake ni spot, mikataba ya perpetual, futures zenye tarehe ya kuisha, options na roboti za biashara (trading bots), lakini unachoweza kutumia kinategemea mahali unapoishi. Kwenye tovuti ya kimataifa, leverage ya juu zaidi ni 100x, inayopatikana kwenye mikataba ya perpetual kama BTC-USDT, ETH-USDT, SOL-USDT na XRP-USDT. Kwenye OKX Europe, bidhaa ya perpetual inaitwa X-Perps na ina kikomo cha 10x, na chini ya hapo kwa nafasi kubwa zaidi.",
     "OKX huchapisha uthibitisho wa akiba (proof of reserves) kila mwezi. Ripoti ya 49 ilihusu dola bilioni 33.87 za Marekani kwa aina 21 za mali; uthibitishaji wa 1 Novemba 2026 ulionyesha uwiano wa akiba wa 108% kwa BTC, 101% kwa ETH, 106% kwa USDT na 100% kwa USDC. Mfumo huu umejengwa juu ya zk-STARK na mti wa Merkle (Merkle tree), hivyo watumiaji walioingia kwenye akaunti zao wanaweza kuhakikisha kwamba salio lao wenyewe limejumuishwa. OKX Europe Limited imeidhinishwa na Malta Financial Services Authority kama mtoa huduma za mali za kidijitali (crypto-asset service provider) chini ya MiCA, na OKX Middle East Fintech FZE ina leseni kutoka VARA ya Dubai.",
   ],
   highlights: [
-    { title: "Ada za kawaida za chini", text: "0.08% / 0.10% kwenye spot na 0.02% / 0.05% kwenye futures na mikataba ya perpetual." },
+    { title: "Ada za kawaida", text: "0.02% / 0.05% kwenye futures na mikataba ya perpetual; kwenye spot 0.08% / 0.10% au 0.10% / 0.20%, kulingana na aina ya akaunti." },
     { title: "Uthibitisho wa akiba kila mwezi", text: "Ripoti 49 hadi sasa, zinazoweza kuthibitishwa kwa zk-STARK na mti wa Merkle." },
     { title: "Imeidhinishwa chini ya MiCA katika EEA", text: "OKX Europe Limited imeidhinishwa na MFSA, mdhibiti wa Malta." },
   ],
   pros: [
-    "Ada za kawaida za chini kwenye spot, futures na options",
+    "Ada za kawaida za chini kwenye futures, mikataba ya perpetual na options",
     "Uthibitisho wa akiba kila mwezi, unaoweza kuukagua mwenyewe, wenye uwiano wa zaidi ya 100%",
     "Kampuni iliyoidhinishwa chini ya MiCA kwa watumiaji wa EEA na leseni ya VARA huko Dubai",
     "Options na futures zenye tarehe ya kuisha pamoja na mikataba ya perpetual",
@@ -124,7 +125,7 @@ export const okx: ExchangeText = {
     "Haipatikani Kanada, India, Japani, Hong Kong na sehemu za Marekani",
   ],
   bestFor: [
-    "Wafanyabiashara wa spot na futures wanaojali ada",
+    "Wafanyabiashara wa futures wanaojali ada",
     "Wafanyabiashara wa options",
     "Watumiaji wa EEA wanaotaka jukwaa lililoidhinishwa chini ya MiCA",
   ],

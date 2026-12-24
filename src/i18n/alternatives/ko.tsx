@@ -80,7 +80,8 @@ export const ko: AlternativesTexts = {
   noneOfThem: "해당 거래소 없음",
 
   /* ---------------------------------- hero ---------------------------------- */
-  updated: (date) => `확인 및 업데이트: ${date}`,
+  updated: (checked, updated) =>
+    checked === updated ? `확인 및 업데이트: ${updated}` : `정보 확인: ${checked} · 페이지 업데이트: ${updated}`,
   h1: (name, n) => `${withReading(name)} 대안 거래소 ${n}곳 비교`,
   quickAnswer: "핵심 요약",
   chipsLabel: "비교 항목",
@@ -179,7 +180,7 @@ export const ko: AlternativesTexts = {
   needLowestFutures: "가장 낮은 선물 수수료",
   needLowestSpot: "가장 낮은 현물 수수료",
   needHighestLeverage: "가장 높은 레버리지",
-  needDeepest: "가장 깊은 파생상품 시장",
+  needDeepest: "가장 큰 파생상품 미결제약정",
   needMostMarkets: "가장 많은 파생상품 마켓",
   needMica: "EEA(유럽경제지역)용 MiCA 인가 플랫폼",
   needAddLater: "가입 후에도 레퍼럴 코드 추가 가능",

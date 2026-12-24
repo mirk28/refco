@@ -5,12 +5,12 @@ import type { AlternativesInfo } from "../types";
  * Everything else restates facts from `../exchanges/binance.ts`.
  */
 export const binance: AlternativesInfo = {
-  role: "Deepest liquidity",
-  pick: "Binance has the deepest derivatives market and lets you bind a forgotten referral code within 30 days",
+  role: "Largest derivatives market",
+  pick: "Binance has the largest derivatives market by open interest and lets you bind a forgotten referral code within 30 days",
   pitch:
-    "Binance is the largest exchange on CoinMarketCap's derivatives ranking and the reference for liquidity: tight spreads on BTC, ETH and large-cap perpetuals, 0.02% maker / 0.05% taker on futures and up to 150x on BTCUSDT and ETHUSDT. Spot, margin, futures, options, bots and copy trading run under one login.",
+    "Binance is the largest exchange on CoinMarketCap's derivatives ranking, with 0.02% maker / 0.05% taker on futures and up to 150x on BTCUSDT and ETHUSDT. Spot, margin, futures, options, bots and copy trading run under one login.",
   chooseIf: [
-    "You trade size and need the tightest spreads on BTC, ETH and large-cap perpetuals",
+    "You trade size and want the largest derivatives market by open interest",
     "You want spot, margin, futures, options, bots and copy trading under one login",
     "You registered without a referral code – Binance lets you bind one within 30 days if you have not deposited or traded",
   ],
@@ -48,7 +48,7 @@ export const binance: AlternativesInfo = {
     },
   ],
   stayIf: [
-    "Liquidity matters most to you – Binance has the largest open interest and futures volume of any exchange",
+    "Market size matters most to you – Binance has the largest open interest and 24-hour volume of the seven exchanges on CoinMarketCap's derivatives ranking",
     "You pay fees in BNB: 25% off spot fees and 10% off USDⓈ-M futures fees",
     "You value regulation by the ADGM FSRA, a published proof of reserves and the SAFU fund of about US$1 billion",
   ],

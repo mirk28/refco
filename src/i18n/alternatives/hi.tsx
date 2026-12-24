@@ -57,7 +57,8 @@ export const hi: AlternativesTexts = {
   noneOfThem: "इनमें से कोई नहीं",
 
   /* ---------------------------------- hero ---------------------------------- */
-  updated: (date) => `${date} को जाँचा और अपडेट किया गया`,
+  updated: (checked, updated) =>
+    checked === updated ? `${updated} को जाँचा और अपडेट किया गया` : `तथ्य ${checked} को जाँचे गए · पेज ${updated} को अपडेट हुआ`,
   h1: (name, n) => `${name} के विकल्प: ${n} एक्सचेंजों की तुलना`,
   quickAnswer: "सीधा जवाब",
   chipsLabel: "किन बातों की तुलना की गई है",
@@ -156,7 +157,7 @@ export const hi: AlternativesTexts = {
   needLowestFutures: "सबसे कम Futures फीस",
   needLowestSpot: "सबसे कम Spot फीस",
   needHighestLeverage: "सबसे ज़्यादा लीवरेज",
-  needDeepest: "सबसे गहरा डेरिवेटिव्स मार्केट",
+  needDeepest: "सबसे बड़ा डेरिवेटिव्स ओपन इंटरेस्ट",
   needMostMarkets: "सबसे ज़्यादा डेरिवेटिव्स मार्केट",
   needMica: "EEA (यूरोपीय आर्थिक क्षेत्र) के लिए MiCA के तहत अधिकृत प्लेटफ़ॉर्म",
   needAddLater: "साइन-अप के बाद भी रेफरल कोड जोड़ा जा सकता है",

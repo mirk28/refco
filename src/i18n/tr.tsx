@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { site } from "@/config/site";
 import type { Exchange } from "@/data/types";
+import { spotFee, spotPair } from "@/lib/fees";
 import type { Dictionary } from "./en";
 import { DESC_MAX, TITLE_MAX, fit, variant, yearOf } from "@/lib/fit";
 
@@ -235,7 +236,7 @@ export const tr: Dictionary = {
     compareExchanges: "Borsaları karşılaştır",
 
     compareTitle: "Kripto borsaları karşılaştırması: Spot ve vadeli işlemler",
-    compareLead: "Yeni kullanıcı ödülleri, standart (VIP olmayan) Spot ve vadeli işlem komisyonları, kaldıraç ve piyasa derinliği bir bakışta.",
+    compareLead: "Yeni kullanıcı ödülleri, standart (VIP olmayan) Spot ve vadeli işlem komisyonları, kaldıraç ve piyasa büyüklüğü bir bakışta.",
     compareNote: (reviewed, market) =>
       `Komisyonlar: her borsanın yayımladığı standart seviye, kontrol tarihi: ${reviewed}. Açık pozisyon ve piyasalar: CoinMarketCap, ${market}. Komisyonlar değişir – işlem yapmadan önce borsada teyit et.`,
     versusStrip: {
@@ -256,8 +257,8 @@ export const tr: Dictionary = {
     picksEyebrow: "Kısa cevap",
     picksTitle: "Sana en uygun borsa hangisi?",
     picks: [
-      { label: "En derin likidite", slug: "binance", why: "Dünya genelinde en yüksek açık pozisyon ve vadeli işlem hacmi." },
-      { label: "Düşük komisyon ve opsiyonlar", slug: "okx", why: "Spot piyasada %0,08 / %0,10, opsiyonlarda %0,03 ve aylık rezerv kanıtı." },
+      { label: "En büyük türev piyasası", slug: "binance", why: "CoinMarketCap türev sıralamasında açık pozisyona göre 1. sırada." },
+      { label: "Düşük vadeli işlem komisyonu ve opsiyonlar", slug: "okx", why: "Vadeli işlemlerde %0,02 / %0,05, opsiyonlarda %0,03 ve aylık rezerv kanıtı." },
       { label: "Mobilde aktif vadeli işlem", slug: "bybit", why: "Hızlı eşleştirme motoru ve en iyi trading uygulamalarından biri." },
       { label: "Kopya işlem", slug: "bitget", why: "Deneyimli vadeli işlem trader'larını otomatik olarak kopyala." },
       { label: "En fazla altcoin", slug: "gate", why: "5.400+ varlık ve niş token vadeli işlemleri." },
@@ -283,7 +284,7 @@ export const tr: Dictionary = {
     trustTitle: "Tıklama için değil, güven için tasarlandı",
     trustCards: [
       { title: "Doğrulanmış kampanyalar", text: "Her borsanın yeni kullanıcı kampanyasını kontrol eder, yalnızca gerçekten alabileceğin ödülleri listeleriz." },
-      { title: "Güncel ve tarihli bilgiler", text: "Komisyonlar, kaldıraç ve lisanslar düzenli olarak yeniden kontrol edilir; her sayfada inceleme tarihi yazar." },
+      { title: "Tarihli bilgiler", text: "Her borsa sayfasında ve her karşılaştırmada komisyonların, kaldıracın ve lisansların en son hangi tarihte kontrol edildiği yazar." },
       { title: "Önce gizlilik", text: "Reklam pikseli yok, reklam çerezi yok. Analitik yalnızca sen izin verirsen çalışır." },
       { title: "Hızlı ve net", text: "Her telefonda anında açılan hafif sayfalar – önce cevap, sonra ayrıntılar." },
       { title: "Dürüst artılar ve eksiler", text: "Yalnızca pazarlama vaatlerini değil; zayıf yönleri, yaşanan olayları ve bölgesel kısıtlamaları da yazıyoruz." },
@@ -292,7 +293,7 @@ export const tr: Dictionary = {
 
     faqEyebrow: "SSS",
     faqTitle: "Referans kodları – sıkça sorulan sorular",
-    faqs: (reviewed) => [
+    faqs: (reviewed, marketDate) => [
       {
         q: "Kripto borsası referans kodu nedir?",
         a: "Referans kodu (davet kodu ya da referral ID olarak da geçer), yeni açılan bir borsa hesabını o borsayı öneren kişiye veya web sitesine bağlayan kısa bir tanımlayıcıdır. Borsalar bu kodla iki tarafı da ödüllendirir: yeni kullanıcılar genellikle hoş geldin ödülü ya da işlem ücreti indirimi alır, davet eden ise komisyonlardan pay kazanır.",
@@ -319,7 +320,7 @@ export const tr: Dictionary = {
       },
       {
         q: "Kripto türev işlemleri için en iyi borsa hangisi?",
-        a: "Ne tür işlem yaptığına bağlı. Binance en derin likiditeyi sunar, OKX düşük komisyonları opsiyonlarla birleştirir, Bybit hızlı sürekli vadeli (perpetual) işlemler için tasarlanmıştır; Bitget kopya işlemde, Gate altcoin vadeli işlemlerinde, KuCoin botlarda, MEXC ise en düşük komisyonlarda öne çıkar.",
+        a: "Ne tür işlem yaptığına bağlı. Binance açık pozisyona göre en büyük türev piyasasına sahiptir, OKX düşük vadeli işlem komisyonlarını opsiyonlarla birleştirir, Bybit hızlı sürekli vadeli (perpetual) işlemler için tasarlanmıştır; Bitget kopya işlemde, Gate altcoin vadeli işlemlerinde, KuCoin botlarda, MEXC ise en düşük komisyonlarda öne çıkar.",
       },
       {
         q: "Bu borsalar ABD'de kullanılabilir mi?",
@@ -327,7 +328,7 @@ export const tr: Dictionary = {
       },
       {
         q: "Bu bilgiler ne sıklıkla güncelleniyor?",
-        a: `Komisyonları, kaldıraç oranlarını, lisansları ve piyasa verilerini düzenli olarak yeniden kontrol ediyoruz. Her sayfa son inceleme tarihini gösterir; mevcut veriler ${reviewed} tarihinde kontrol edildi.`,
+        a: `Sabit bir güncelleme takvimi yok. Her sayfa kendi kontrol tarihini gösterir: bir sayfa bir borsa ya da o borsanın komisyonları için daha yeni bir tarih belirtmediği sürece borsa bilgileri en son ${reviewed} tarihinde okundu; piyasa verileri ise CoinMarketCap'in ${marketDate} tarihli türev sıralamasıdır.`,
       },
     ],
     // No researched country data for Turkey, so there is no extra question about it.
@@ -401,7 +402,8 @@ export const tr: Dictionary = {
       `Borsanın belgelediği haliyle ${e.name} kayıt adımları; ${e.referralCode} referans kodunun girildiği yer de dahil.`,
 
     /* Hero */
-    updated: (date) => `Kontrol edildi ve güncellendi: ${date}`,
+    updated: (checked, updated) =>
+      checked === updated ? `Kontrol edildi ve güncellendi: ${updated}` : `Bilgi kontrolü: ${checked} · sayfa güncellemesi: ${updated}`,
     h1: (e) => `${e.name} Referans Kodu: ${e.referralCode}`,
     lead: (e) => (
       <>
@@ -412,7 +414,7 @@ export const tr: Dictionary = {
     quickAnswer: "Kısa cevap",
     highlights: "Öne çıkanlar",
     chips: (e) => [
-      `Spot ${e.spotFees.maker} / ${e.spotFees.taker}`,
+      `Spot ${spotPair(e)}`,
       `Vadeli ${e.futuresFees.maker} / ${e.futuresFees.taker}`,
       `${shortLeverage(e)} kaldıraç`,
       `${e.market.markets} türev piyasası`,
@@ -543,6 +545,8 @@ export const tr: Dictionary = {
     taker: "Taker",
     futuresRow: "Vadeli / perpetual",
     spotRow: "Spot",
+    /** Row labels of the fee table when the spot rate depends on the account type. */
+    spotRowFor: { spot_and_derivatives: "Spot – türev işlemleri açık hesap", spot_only: "Spot – yalnızca Spot hesabı" },
     feesNote: (e, date) => `${gen(e.name)} yayımladığı standart (VIP olmayan) oranlar, ${date} tarihinde kontrol edildi.`,
     funding: "Sürekli vadeli kontratlardaki fonlama ücretleri borsaya değil, trader'lar arasında ödenir.",
     liveSchedule: (e) => `${gen(e.name)} güncel komisyon tablosuna göz at`,
@@ -663,7 +667,7 @@ export const tr: Dictionary = {
         {
           topic: "fees",
           q: `${e.name} komisyon oranları ne kadar?`,
-          a: `Standart seviyede ${e.name}, Spot piyasada ${e.spotFees.maker} maker / ${e.spotFees.taker} taker, sürekli vadeli kontratlarda ise ${e.futuresFees.maker} maker / ${e.futuresFees.taker} taker komisyon alır.${e.tokenDiscount ? ` ${e.tokenDiscount}` : ""} ${e.feeNote}`,
+          a: `Standart seviyede ${e.name}, Spot piyasada ${spotFee(e).maker} maker / ${spotFee(e).taker} taker, sürekli vadeli kontratlarda ise ${e.futuresFees.maker} maker / ${e.futuresFees.taker} taker komisyon alır.${e.tokenDiscount ? ` ${e.tokenDiscount}` : ""} ${e.feeNote}`,
         },
         { topic: "safety", q: `${e.name} hangi ülkelerde kullanılamıyor?`, a: e.restricted },
       ];

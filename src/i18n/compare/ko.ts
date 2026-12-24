@@ -19,17 +19,26 @@ import type { CountryKey, CountryStatus, FeatureKey } from "@/data/alternatives"
 import { getDictionary } from "@/i18n";
 import {
   addLater,
-  altInfo as altInfoIn,
   alternativesTo as alternativesIn,
+  altInfo as altInfoIn,
+  byAccountType,
+  byFees,
   cheaper,
+  cheaperOnSpot,
   countryGroups,
   feePair,
   highestLeverage,
+  largerMarket,
   largestOpenInterest,
   leverageOf,
   lowestFutures,
   lowestSpot,
   pct,
+  spotComparable,
+  spotEdge,
+  spotFee,
+  spotPair,
+  spotRivals,
   withFeature,
   withMica,
 } from "@/lib/compare";
@@ -112,8 +121,31 @@ const marketName = (market: "spot" | "futures") => (market === "spot" ? "현물"
 
 /* ------------------------------ pair comparison ----------------------------- */
 
+/** Said wherever the range of an exchange with account-dependent spot rates is shown, or the exchange was left out of a ranking. One sentence per exchange. */
+const byAccount = (list: Exchange[]) =>
+  list.map((e) => `${e.name}의 현물 수수료는 계정 유형에 따라 달라지며, 범위는 ${spotPair(e)} (메이커 / 테이커)입니다.`).join(" ");
+
+/** Who is cheapest on spot – or, when an exchange with account-dependent rates could undercut them (`rivals`), that no one is for everyone. */
+const spotLowest = (lowS: Exchange[], rivals: Exchange[]) =>
+  rivals.length
+    ? `현물에서는 누구에게나 가장 저렴한 거래소가 따로 없습니다. ${namesJosa(lowS, "은/는")} ${josa(spotPair(lowS[0]), "을/를")} 받지만, ${withNoteJosa(rivals.map((e) => `${e.name} (${spotPair(e)})`), rivals, "은/는")} 계정 유형에 따라 그보다 저렴할 수도, 비쌀 수도 있습니다.`
+    : `현물에서는 ${namesJosa(lowS, "이/가")} ${josa(spotPair(lowS[0]), "으로/로")} 가장 저렴합니다.`;
+
+/** The spot sentence of two exchanges when the rate of at least one depends on the account type. */
+function spotByAccount(a: Exchange, x: Exchange): string {
+  const edge = spotEdge(a, x);
+  const verdict =
+    edge === "a"
+      ? `어떤 계정 유형이든 ${josa(a.name, "이/가")} 더 저렴합니다`
+      : edge === "b"
+        ? `어떤 계정 유형이든 ${josa(x.name, "이/가")} 더 저렴합니다`
+        : "둘 중 어느 쪽이 더 저렴한지는 계정 유형에 따라 다릅니다";
+  return `현물 수수료는 ${josa(a.name, "이/가")} ${spotPair(a)}, ${josa(x.name, "이/가")} ${spotPair(x)} (메이커 / 테이커)이며, ${verdict}.`;
+}
+
 /** One sentence comparing the standard fees of two exchanges on one market. */
 function feeSentence(a: Exchange, x: Exchange, market: "spot" | "futures"): string {
+  if (market === "spot" && byAccountType([a, x]).length) return spotByAccount(a, x);
   const fa = market === "spot" ? a.spotFees : a.futuresFees;
   const fx = market === "spot" ? x.spotFees : x.futuresFees;
   const label = marketName(market);
@@ -140,20 +172,23 @@ function feeSentence(a: Exchange, x: Exchange, market: "spot" | "futures"): stri
 
 /** Which alternatives are cheaper than, level with or more expensive than `x` on one market (standard tier). */
 function feeSummary(x: Exchange, alts: Exchange[], market: "spot" | "futures"): string {
-  const fee = (e: Exchange) => (market === "spot" ? e.spotFees : e.futuresFees);
-  const fx = fee(x);
-  const diff = (a: Exchange) => [Math.sign(pct(fee(a).maker) - pct(fx.maker)), Math.sign(pct(fee(a).taker) - pct(fx.taker))];
-  const same = alts.filter((a) => diff(a).every((d) => d === 0));
-  const lower = alts.filter((a) => !same.includes(a) && diff(a).every((d) => d <= 0));
-  const higher = alts.filter((a) => !same.includes(a) && diff(a).every((d) => d >= 0));
-  const mixed = alts.filter((a) => !same.includes(a) && !lower.includes(a) && !higher.includes(a));
-  const rates = (list: Exchange[]) => joinList(list.map((a) => `${a.name} (${feePair(fee(a))})`));
+  const pair = (e: Exchange) => (market === "spot" ? spotPair(e) : feePair(e.futuresFees));
+  // "a" – the alternative is cheaper, "b" – dearer, "tie" – same rates, null – no single answer.
+  const edge = (a: Exchange) => (market === "spot" ? spotEdge(a, x) : byFees(a.futuresFees, x.futuresFees));
+  const same = alts.filter((a) => edge(a) === "tie");
+  const lower = alts.filter((a) => edge(a) === "a");
+  const higher = alts.filter((a) => edge(a) === "b");
+  // No single answer: on spot the rate of one of the two depends on the account type (`open`), or one is cheaper for makers and the other for takers (`mixed`).
+  const open = alts.filter((a) => edge(a) === null && market === "spot" && byAccountType([a, x]).length > 0);
+  const mixed = alts.filter((a) => edge(a) === null && !open.includes(a));
+  const rates = (list: Exchange[]) => joinList(list.map((a) => `${a.name} (${pair(a)})`));
   return [
-    `${marketName(market)}에서 ${x.name}의 수수료는 ${feePair(fx)} (메이커 / 테이커)입니다.`,
+    `${marketName(market)}에서 ${x.name}의 수수료는 ${pair(x)} (메이커 / 테이커)입니다.`,
     lower.length ? `더 저렴한 곳: ${rates(lower)}.` : `대안 거래소 ${alts.length}곳 가운데 더 저렴한 곳은 없습니다.`,
     same.length ? `수수료가 같은 곳: ${names(same)}.` : "",
     higher.length ? `더 비싼 곳: ${rates(higher)}.` : "",
     mixed.length ? `메이커나 테이커 한쪽만 더 저렴한 곳: ${rates(mixed)}.` : "",
+    open.length ? `계정 유형에 따라 비교 결과가 달라지는 곳: ${rates(open)}.` : "",
   ]
     .filter(Boolean)
     .join(" ");
@@ -171,12 +206,11 @@ function advantages(a: Exchange, x: Exchange): string[] {
     else if (m < 0) out.push(`더 낮은 ${label} 메이커 수수료: ${fx.maker} 대신 ${fa.maker} (테이커 수수료는 더 높음)`);
     else if (t < 0) out.push(`더 낮은 ${label} 테이커 수수료: ${fx.taker} 대신 ${fa.taker} (메이커 수수료는 더 높음)`);
   };
-  fee("현물", a.spotFees, x.spotFees);
+  if (spotComparable(a, x)) fee("현물", spotFee(a), spotFee(x));
   fee("선물", a.futuresFees, x.futuresFees);
-  if (leverageOf(a) > leverageOf(x)) out.push(`더 높은 최대 레버리지: ${leverageOf(x)}배 대신 ${leverageOf(a)}배`);
-  if (a.market.openInterestBn > x.market.openInterestBn)
+  // Market size is one point (open interest, volume and markets must agree); maximum leverage is no advantage.
+  if (largerMarket(a, x))
     out.push(`더 큰 파생상품 미결제약정: ${formatBn(a.market.openInterestBn)} 대 ${formatBn(x.market.openInterestBn)}`);
-  if (a.market.markets > x.market.markets) out.push(`더 많은 파생상품 마켓: ${count(a.market.markets)}개 대 ${count(x.market.markets)}개`);
   if (addLater(a) === "yes" && addLater(x) !== "yes")
     out.push(`빠뜨린 레퍼럴 코드도 나중에 추가 가능 (${withoutYes(a.referral.afterSignupShort)})`);
 
@@ -282,7 +316,7 @@ function buildAlternativesFaqs(x: Exchange, alts: Exchange[]): AltFaqGroup[] {
   const highest = highestLeverage(alts);
   const oi = largestOpenInterest(alts);
   const cheaperF = alts.filter((a) => cheaper(a.futuresFees, x.futuresFees));
-  const cheaperS = alts.filter((a) => cheaper(a.spotFees, x.spotFees));
+  const cheaperS = alts.filter((a) => cheaperOnSpot(a, x));
   const mica = withMica(alts);
   const noMica = alts.filter((a) => !altInfo(a).mica);
   const xInfo = altInfo(x);
@@ -305,14 +339,14 @@ function buildAlternativesFaqs(x: Exchange, alts: Exchange[]): AltFaqGroup[] {
   const fees: Faq[] = [
     {
       q: `수수료가 가장 낮은 ${x.name} 대안 거래소는 어디인가요?`,
-      a: `${n}곳 가운데 선물 기본 수수료가 가장 낮은 곳은 ${namesJosa(lowF, "으로/로")}, ${feePair(lowF[0].futuresFees)} (메이커 / 테이커)입니다. 현물에서는 ${namesJosa(lowS, "이/가")} ${josa(feePair(lowS[0].spotFees), "으로/로")} 가장 저렴합니다. ${x.name}의 수수료는 선물 ${feePair(x.futuresFees)}, 현물 ${feePair(x.spotFees)}입니다.${lowF.length === 1 ? ` ${stop(lowF[0].feeNote)}` : ""} 모두 기본 등급 요율이며, VIP 등급과 거래소 자체 토큰을 이용하면 더 낮아집니다.`,
+      a: `${n}곳 가운데 선물 기본 수수료가 가장 낮은 곳은 ${namesJosa(lowF, "으로/로")}, ${feePair(lowF[0].futuresFees)} (메이커 / 테이커)입니다. ${spotLowest(lowS, spotRivals(alts))} ${x.name}의 수수료는 선물 ${feePair(x.futuresFees)}, 현물 ${spotPair(x)}입니다.${lowF.length === 1 ? ` ${stop(lowF[0].feeNote)}` : ""} 모두 기본 등급 요율이며, VIP 등급과 거래소 자체 토큰을 이용하면 더 낮아집니다.`,
     },
     {
       q: `${x.name}보다 수수료가 저렴한 거래소는 어디인가요?`,
       a:
         cheaperF.length || cheaperS.length
-          ? `${cheaperF.length ? `무기한 선물에서는 ${withNoteJosa(cheaperF.map((a) => `${a.name} (${feePair(a.futuresFees)})`), cheaperF, "이/가")} ${x.name}의 ${feePair(x.futuresFees)}보다 저렴합니다.` : `무기한 선물에서는 대안 거래소 ${n}곳 가운데 ${x.name}의 ${feePair(x.futuresFees)}보다 저렴한 곳이 없습니다.`} ${cheaperS.length ? `현물에서는 ${withNoteJosa(cheaperS.map((a) => `${a.name} (${feePair(a.spotFees)})`), cheaperS, "이/가")} ${x.name}의 ${feePair(x.spotFees)}보다 저렴합니다.` : `현물에서는 ${x.name}의 ${feePair(x.spotFees)}보다 저렴한 곳이 없습니다.`} 모든 수치는 기본 등급의 메이커 / 테이커 수수료입니다.`
-          : `기본 등급에서 ${x.name}보다 저렴한 곳은 대안 거래소 ${n}곳 가운데 없습니다. ${x.name}의 수수료는 선물 ${feePair(x.futuresFees)}, 현물 ${josa(`${feePair(x.spotFees)} (메이커 / 테이커)`, "으로/로")} 이 비교에서 가장 낮습니다. 그래도 규제, 상품, 가입을 받는 국가처럼 다른 이유로 대안 거래소를 살펴볼 만합니다.`,
+          ? `${cheaperF.length ? `무기한 선물에서는 ${withNoteJosa(cheaperF.map((a) => `${a.name} (${feePair(a.futuresFees)})`), cheaperF, "이/가")} ${x.name}의 ${feePair(x.futuresFees)}보다 저렴합니다.` : `무기한 선물에서는 대안 거래소 ${n}곳 가운데 ${x.name}의 ${feePair(x.futuresFees)}보다 저렴한 곳이 없습니다.`} ${cheaperS.length ? `현물에서는 ${withNoteJosa(cheaperS.map((a) => `${a.name} (${spotPair(a)})`), cheaperS, "이/가")} ${x.name}의 ${spotPair(x)}보다 저렴합니다.` : `현물에서는 ${x.name}의 ${spotPair(x)}보다 저렴한 곳이 없습니다.`} 모든 수치는 기본 등급의 메이커 / 테이커 수수료입니다.`
+          : `기본 등급에서 ${x.name}보다 저렴한 곳은 대안 거래소 ${n}곳 가운데 없습니다. ${x.name}의 수수료는 선물 ${feePair(x.futuresFees)}, 현물 ${josa(`${spotPair(x)} (메이커 / 테이커)`, "으로/로")} 이 비교에서 가장 낮습니다. 그래도 규제, 상품, 가입을 받는 국가처럼 다른 이유로 대안 거래소를 살펴볼 만합니다.`,
     },
     {
       q: `레버리지가 가장 높은 ${x.name} 대안 거래소는 어디인가요?`,
@@ -323,6 +357,10 @@ function buildAlternativesFaqs(x: Exchange, alts: Exchange[]): AltFaqGroup[] {
     },
   ];
 
+  // An exchange whose spot rate depends on the account type is named wherever its range is shown or it was left out of the comparison.
+  const accountNote = (list: Exchange[]) => (byAccountType(list).length ? ` ${byAccount(byAccountType(list))}` : "");
+  fees[0].a += accountNote([x]);
+  fees[1].a += accountNote([x, ...alts.filter((a) => cheaperS.includes(a) || !spotComparable(a, x))]);
   const restrictedAtHome = countries.filter((c) => xInfo.countries[c.key].status === "restricted" || xInfo.countries[c.key].status === "partial");
   const countryFaqs: Faq[] = [
     ...restrictedAtHome.slice(0, 4).map((c) => ({
@@ -425,6 +463,7 @@ export const ko: CompareText = {
   statusLabel,
   mark: { yes: "예", no: "아니요", notFound: "거래소 사이트에서 찾지 못함" },
   names,
+  byAccount,
   feeSentence,
   feeSummary,
   advantages,

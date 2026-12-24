@@ -19,6 +19,25 @@ export const shortMonthYear = shortMonthYearFor("en");
 export const prettyDate = (iso: string, locale: Locale = "en") =>
   new Date(`${iso}T00:00:00Z`).toLocaleDateString(localeInfo[locale].dateLocale, { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
 
+const monthOf = (iso: string, locale: Locale, month: "long" | "short") =>
+  new Date(`${iso}T00:00:00Z`).toLocaleDateString(localeInfo[locale].dateLocale, { month, year: "numeric", timeZone: "UTC" });
+/**
+ * The month of an ISO date ("November 2026"): for every "checked …" line. A fact check or a data snapshot keeps
+ * its own month – the title month above (`site.titleMonth`) says when the pages were last edited, not when a
+ * figure was read.
+ */
+export const monthYearOf = (iso: string, locale: Locale = "en") => monthOf(iso, locale, "long");
+export const shortMonthYearOf = (iso: string, locale: Locale = "en") => monthOf(iso, locale, "short");
+/** ISO date the facts of an exchange were last read on its own site. */
+export const factsDate = (e: Exchange) => e.factsChecked ?? site.lastReviewed;
+/** ISO date the entry-tier fees of an exchange were last read: the oldest of its fee records (a record read after the fact check carries its own date). */
+export const feesDate = (e: Exchange) =>
+  oldest([e.spotFees, ...(e.spotFeesOther ?? []), e.futuresFees].map((f) => (f.verifiedAt && f.verifiedAt > factsDate(e) ? f.verifiedAt : factsDate(e))));
+/** The oldest of several ISO dates: a page about more than one exchange is only as fresh as its oldest part. */
+export function oldest(dates: string[]) {
+  return [...dates].sort()[0];
+}
+
 export const formatBn = (n: number, locale: Locale = "en") => getDictionary(locale).format.billions(n);
 
 /**

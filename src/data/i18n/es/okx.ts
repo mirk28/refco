@@ -68,6 +68,7 @@ export const okx: ExchangeText = {
     "OKX: Preguntas frecuentes sobre el New User Bonus (EEE)",
     "OKX: Términos y condiciones del New User Bonus (global)",
     "OKX: Tabla de comisiones",
+    "OKX: Ajuste de las comisiones spot para clientes del EEE desde el 25 de septiembre de 2026",
     "OKX: Preguntas frecuentes sobre las reglas de comisiones de trading",
     "OKX: Apalancamiento de X-Perps en el EEE",
     "API pública de OKX: instrumentos de swaps perpetuos (apalancamiento máximo)",
@@ -84,7 +85,7 @@ export const okx: ExchangeText = {
   bonusHeadline: "Recompensa de bienvenida de hasta 400 € o 100 USDT",
   benefits: [
     "Recompensas de bienvenida de OKX para nuevos usuarios: hasta 400 € en OKX Europe y hasta 100 USDT en el sitio global, que se desbloquean con tareas de depósito y de trading",
-    "Comisiones estándar bajas: 0.08% maker / 0.10% taker en spot y 0.02% / 0.05% en futuros y perpetuos",
+    "Comisiones estándar de 0.02% maker / 0.05% taker en futuros y perpetuos; en spot, OKX Europe cobra 0.08% / 0.10% en una cuenta con derivados activados y 0.10% / 0.20% en una cuenta solo spot",
     "Un código que va en el enlace no se puede escribir mal – OKX bloquea el código precargado",
     "Prueba de reservas mensual que puedes comprobar con tu propio saldo",
   ],
@@ -96,23 +97,23 @@ export const okx: ExchangeText = {
   assets: "270+ criptomonedas (según OKX Europe)",
   maxLeverage: "Hasta 100x (sitio global; hasta 10x en OKX Europe)",
   feeNote:
-    "Estas son las comisiones para usuarios Regular; el nivel siguiente empieza en 100,000 en activos o en 1,000,000 de volumen spot de 30 días (5,000,000 para futuros), contados en EUR en OKX Europe y en USD en el sitio global. Los futuros con vencimiento tienen una comisión de liquidación (settlement) del 0.01%.",
+    "En OKX Europe la comisión spot depende del tipo de cuenta: 0.08% maker / 0.10% taker en una “Spot & derivatives account” (cuenta con derivados activados) y 0.10% / 0.20% en una “Spot-only account” – una cuenta sin derivados – desde el 25 de septiembre de 2026; a una cuenta solo spot, los pares de stablecoins le cuestan 0% / 0.05% y los pares sin comisiones, nada. Estas son las comisiones para usuarios Regular; el nivel siguiente empieza en 100,000 en activos o en 1,000,000 de volumen spot de 30 días (5,000,000 para futuros), contados en EUR en OKX Europe y en USD en el sitio global. Los futuros con vencimiento tienen una comisión de liquidación (settlement) del 0.01%.",
   products: ["Spot", "Swaps perpetuos", "Futuros con vencimiento", "Opciones", "Bots de trading"],
-  tagline: "Spot y derivados con comisiones bajas y prueba de reservas mensual",
+  tagline: "Spot y derivados con prueba de reservas mensual",
   quickAnswer:
     "El código de referido de OKX es T7IRGAR3. En el sitio web va en el campo “Referral code (optional)”, en el paso del correo electrónico del registro; el botón de esta página ya lo lleva por ti. Solo funciona durante el registro – OKX no añade códigos de invitación de forma retroactiva. Los nuevos usuarios reciben las recompensas de bienvenida de OKX: hasta 400 € en OKX Europe o hasta 100 USDT en el sitio global, tras la verificación de identidad y las tareas de depósito y de trading.",
   about: [
-    "OKX se fundó en 2017 y es uno de los mayores exchanges de criptomonedas tanto en spot como en derivados. Las páginas de OKX Europe hablan de más de 120 millones de usuarios y listan más de 270 criptomonedas. Los usuarios Regular pagan 0.08% maker y 0.10% taker en spot, 0.02% / 0.05% en futuros y swaps perpetuos y 0.03% en opciones.",
+    "OKX se fundó en 2017 y es uno de los mayores exchanges de criptomonedas tanto en spot como en derivados. Las páginas de OKX Europe hablan de más de 120 millones de usuarios y listan más de 270 criptomonedas. Los usuarios Regular pagan 0.02% maker y 0.05% taker en futuros y swaps perpetuos y 0.03% en opciones; en spot, OKX Europe cobra 0.08% / 0.10% si la cuenta tiene los derivados activados y 0.10% / 0.20% en una cuenta solo spot.",
     "La gama de productos abarca spot, swaps perpetuos, futuros con vencimiento, opciones y bots de trading, pero lo que puedes usar depende de dónde vivas. En el sitio global el apalancamiento más alto es de 100x, disponible en perpetuos como BTC-USDT, ETH-USDT, SOL-USDT y XRP-USDT. En OKX Europe el producto perpetuo se llama X-Perps y está limitado a 10x, menos para posiciones más grandes.",
     "OKX publica una prueba de reservas cada mes. El informe número 49 cubrió 33.87 mil millones de dólares en 21 activos; la verificación del 1 de noviembre de 2026 mostró ratios de reserva del 108% para BTC, 101% para ETH, 106% para USDT y 100% para USDC. Se basa en zk-STARK y un árbol de Merkle, de modo que los usuarios que han iniciado sesión pueden comprobar que su propio saldo está incluido. OKX Europe Limited está autorizada por la Malta Financial Services Authority como proveedor de servicios de criptoactivos bajo MiCA, y OKX Middle East Fintech FZE tiene una licencia de la VARA de Dubái.",
   ],
   highlights: [
-    { title: "Comisiones estándar bajas", text: "0.08% / 0.10% en spot y 0.02% / 0.05% en futuros y perpetuos." },
+    { title: "Comisiones estándar", text: "0.02% / 0.05% en futuros y perpetuos; en spot, 0.08% / 0.10% o 0.10% / 0.20%, según el tipo de cuenta." },
     { title: "Prueba de reservas mensual", text: "49 informes hasta ahora, verificables con zk-STARK y un árbol de Merkle." },
     { title: "Autorizado bajo MiCA en el EEE", text: "OKX Europe Limited está autorizada por el regulador maltés MFSA." },
   ],
   pros: [
-    "Comisiones estándar bajas en spot, futuros y opciones",
+    "Comisiones estándar bajas en futuros, perpetuos y opciones",
     "Prueba de reservas mensual que puedes verificar tú mismo, con ratios superiores al 100%",
     "Entidad autorizada bajo MiCA para usuarios del EEE y licencia VARA en Dubái",
     "Opciones y futuros con vencimiento además de swaps perpetuos",
@@ -123,7 +124,7 @@ export const okx: ExchangeText = {
     "Las recompensas de bienvenida en OKX Europe permanecen bloqueadas hasta 45 días",
     "No disponible en Canadá, India, Japón, Hong Kong ni en partes de Estados Unidos",
   ],
-  bestFor: ["Traders de spot y futuros atentos a las comisiones", "Traders de opciones", "Usuarios del EEE que quieren una plataforma autorizada bajo MiCA"],
+  bestFor: ["Traders de futuros atentos a las comisiones", "Traders de opciones", "Usuarios del EEE que quieren una plataforma autorizada bajo MiCA"],
   signupTip:
     "En el teléfono, introduce primero tu correo electrónico en la página de invitación e instala la app a través de ese enlace – si descargas la app por separado y te registras allí, es posible que el código de referido no se transfiera.",
   safety:

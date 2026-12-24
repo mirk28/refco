@@ -13,7 +13,7 @@ import type { Exchange, Faq } from "@/data/exchanges";
 import type { CountryKey, FeatureKey } from "@/data/alternatives";
 import { getDictionary } from "@/i18n";
 import { compareText } from "@/i18n/compare";
-import { addLater, altInfo as altInfoIn, feePair, leverageOf } from "@/lib/compare";
+import { addLater, altInfo as altInfoIn, byAccountType, feePair, leverageOf, spotPair } from "@/lib/compare";
 import { formatBn as formatBnIn, prettyDate as prettyDateIn } from "@/lib/seo";
 import type { ScoreRow, ScoreSummary } from "@/lib/versus";
 import { site } from "@/config/site";
@@ -26,7 +26,7 @@ const joinList = getDictionary(locale).list;
 const altInfo = (e: Exchange) => altInfoIn(e, locale);
 const formatBn = (n: number) => formatBnIn(n, locale);
 const prettyDate = (iso: string) => prettyDateIn(iso, locale);
-const { advantages, feeSentence, names } = ct;
+const { advantages, byAccount, feeSentence, names } = ct;
 const featureList = ct.features;
 const countryList = ct.countries;
 type Country = (typeof countryList)[number];
@@ -81,8 +81,8 @@ function leverageSentence(a: Exchange, b: Exchange): string {
 }
 
 function depthSentence(a: Exchange, b: Exchange): string {
-  const deeper = a.market.openInterestBn >= b.market.openInterestBn ? a : b;
-  return `Trên bảng xếp hạng phái sinh của CoinMarketCap (ngày ${prettyDate(site.marketDataDate)}), ${a.name} có ${formatBn(a.market.openInterestBn)} hợp đồng mở trên ${count(a.market.markets)} thị trường, ${b.name} có ${formatBn(b.market.openInterestBn)} trên ${count(b.market.markets)} thị trường. ${deeper.name} có thị trường sâu hơn, nghĩa là spread khi đặt lệnh lớn thường hẹp hơn.`;
+  const larger = a.market.openInterestBn >= b.market.openInterestBn ? a : b;
+  return `Trên bảng xếp hạng phái sinh của CoinMarketCap (ngày ${prettyDate(site.marketDataDate)}), ${a.name} có ${formatBn(a.market.openInterestBn)} hợp đồng mở trên ${count(a.market.markets)} thị trường, ${b.name} có ${formatBn(b.market.openInterestBn)} trên ${count(b.market.markets)} thị trường. ${larger.name} có hợp đồng mở lớn hơn. Hợp đồng mở cho thấy quy mô của thị trường, không cho thấy chi phí giao dịch: chúng tôi không đo chênh lệch giá (spread) hay độ sâu sổ lệnh.`;
 }
 
 /** Products that `a` shows on its site and `b` does not, as one sentence ("" when there are none). */
@@ -236,19 +236,20 @@ function buildVersusFaqs(a: Exchange, b: Exchange, s: ScoreSummary, differing: C
 /* ------------------------------ comparison hub ------------------------------ */
 
 const hubAnswer = ({ lowF, hi, oi, mica }: HubFacts) =>
-  `${names(lowF)} có mức phí Futures tiêu chuẩn thấp nhất (${feePair(lowF[0].futuresFees)} maker / taker), ${names(hi)} có đòn bẩy cao nhất (${leverageOf(hi[0])}x) và ${names(oi)} có thị trường phái sinh sâu nhất với ${formatBn(oi[0].market.openInterestBn)} hợp đồng mở (Open Interest). ${names(mica)} công bố nền tảng được cấp phép theo MiCA cho người cư trú tại Khu vực Kinh tế châu Âu (EEA). Sàn nào tốt hơn với bạn còn tùy vào cặp sàn bạn đang cân nhắc – chọn cặp đó ở bên dưới.`;
+  `${names(lowF)} có mức phí Futures tiêu chuẩn thấp nhất (${feePair(lowF[0].futuresFees)} maker / taker), ${names(hi)} có đòn bẩy cao nhất (${leverageOf(hi[0])}x) và ${names(oi)} có hợp đồng mở (Open Interest) phái sinh lớn nhất (${formatBn(oi[0].market.openInterestBn)}). ${names(mica)} công bố nền tảng được cấp phép theo MiCA cho người cư trú tại Khu vực Kinh tế châu Âu (EEA). Sàn nào tốt hơn với bạn còn tùy vào cặp sàn bạn đang cân nhắc – chọn cặp đó ở bên dưới.`;
 
 function hubFaqs({ all, ranked, lowF, lowS, hi, mica, date, marketDate }: HubFacts): Faq[] {
   const later = all.filter((e) => addLater(e) !== "no");
+  const multi = byAccountType(all);
   const signupOnly = all.filter((e) => addLater(e) === "no");
   const noMica = all.filter((e) => !altInfo(e).mica);
   return [
     {
       q: "Sàn giao dịch tiền mã hóa nào có phí thấp nhất?",
-      a: `Ở mức phí tiêu chuẩn, ${names(lowF)} có phí Futures thấp nhất với ${feePair(lowF[0].futuresFees)} (maker / taker), còn ${names(lowS)} có phí Spot thấp nhất với ${feePair(lowS[0].spotFees)}. Các sàn còn lại: ${ranked
+      a: `Ở mức phí tiêu chuẩn, ${names(lowF)} có phí Futures thấp nhất với ${feePair(lowF[0].futuresFees)} (maker / taker), còn ${names(lowS)} có phí Spot thấp nhất với ${spotPair(lowS[0])}. Các sàn còn lại: ${ranked
         .filter((e) => !lowF.includes(e))
-        .map((e) => `${e.name} ${feePair(e.futuresFees)} cho Futures và ${feePair(e.spotFees)} cho Spot`)
-        .join("; ")}. Cấp VIP và token của sàn giúp giảm các mức phí này thêm nữa.`,
+        .map((e) => `${e.name} ${feePair(e.futuresFees)} cho Futures và ${spotPair(e)} cho Spot`)
+        .join("; ")}.${multi.length ? ` ${byAccount(multi)}` : ""} Cấp VIP và token của sàn giúp giảm các mức phí này thêm nữa.`,
     },
     {
       q: "Sàn giao dịch tiền mã hóa nào có đòn bẩy cao nhất?",
@@ -258,8 +259,8 @@ function hubFaqs({ all, ranked, lowF, lowS, hi, mica, date, marketDate }: HubFac
         .join(", ")}. ${leverageRisk}`,
     },
     {
-      q: "Sàn giao dịch tiền mã hóa nào có thị trường Futures sâu nhất?",
-      a: `Tính theo hợp đồng mở (Open Interest) trên bảng xếp hạng phái sinh của CoinMarketCap (ngày ${marketDate}): ${ranked.map((e) => `${e.name} ${formatBn(e.market.openInterestBn)}`).join(", ")}. Thị trường càng sâu thì spread khi đặt lệnh lớn thường càng hẹp.`,
+      q: "Sàn giao dịch tiền mã hóa nào có thị trường Futures lớn nhất?",
+      a: `Tính theo hợp đồng mở (Open Interest) trên bảng xếp hạng phái sinh của CoinMarketCap (ngày ${marketDate}): ${ranked.map((e) => `${e.name} ${formatBn(e.market.openInterestBn)}`).join(", ")}. Hợp đồng mở cho thấy quy mô của thị trường, không cho thấy chi phí giao dịch: chúng tôi không đo chênh lệch giá (spread) hay độ sâu sổ lệnh.`,
     },
     {
       q: "Sàn nào có nền tảng được cấp phép theo MiCA cho EEA?",
@@ -283,10 +284,8 @@ export const vi: VersusText = {
   rows: {
     futuresFees: { label: "Phí Futures (maker / taker)", topic: "phí Futures" },
     spotFees: { label: "Phí Spot (maker / taker)", topic: "phí Spot" },
-    leverage: { label: "Đòn bẩy tối đa", topic: "đòn bẩy tối đa" },
-    openInterest: { label: "Hợp đồng mở phái sinh", topic: "hợp đồng mở (Open Interest)" },
-    volume: { label: "Khối lượng phái sinh 24 giờ", topic: "khối lượng phái sinh 24 giờ" },
-    markets: { label: "Thị trường phái sinh", topic: "số thị trường phái sinh" },
+    leverage: { label: "Đòn bẩy tối đa (không tính điểm)", topic: "" },
+    marketSize: { label: "Thị trường phái sinh: hợp đồng mở · khối lượng 24 giờ · số thị trường", topic: "quy mô thị trường phái sinh" },
     users: { label: "Người dùng (số liệu của sàn)", topic: "số người dùng" },
     assets: { label: "Tài sản niêm yết (số liệu của sàn)", topic: "" },
     founded: { label: "Năm thành lập", topic: "" },
@@ -357,7 +356,7 @@ export const vi: VersusText = {
       "at-a-glance": "Tổng quan",
       verdict: "Nên chọn sàn nào",
       fees: "Phí",
-      leverage: "Đòn bẩy và độ sâu thị trường",
+      leverage: "Đòn bẩy và quy mô thị trường",
       products: "Sản phẩm",
       countries: "Quốc gia",
       kyc: "Xác minh danh tính (KYC)",
@@ -370,13 +369,14 @@ export const vi: VersusText = {
     onThisPage: "Trên trang này",
 
     /* Hero */
-    updated: (date) => `Kiểm tra và cập nhật ngày ${date}`,
+    updated: (checked, updated) =>
+      checked === updated ? `Kiểm tra và cập nhật ngày ${updated}` : `Kiểm tra thông tin ngày ${checked} · cập nhật trang ngày ${updated}`,
     h1: (a, b) => `${a.name} vs ${b.name}: So sánh phí, đòn bẩy và độ an toàn`,
     quickAnswer: "Trả lời nhanh",
     keyFigures: "Số liệu chính",
     chips: (a, b, oiA, oiB) => [
       `Futures ${feePair(a.futuresFees)} vs ${feePair(b.futuresFees)}`,
-      `Spot ${feePair(a.spotFees)} vs ${feePair(b.spotFees)}`,
+      `Spot ${spotPair(a)} vs ${spotPair(b)}`,
       `Đòn bẩy ${leverageOf(a)}x vs ${leverageOf(b)}x`,
       `Hợp đồng mở ${oiA} vs ${oiB}`,
     ],
@@ -394,11 +394,13 @@ export const vi: VersusText = {
     glanceText: (a, b, s) =>
       `Dù bạn tìm "${a.name} vs ${b.name}" hay "${b.name} vs ${a.name}", bài so sánh vẫn là một. Trong ${s.measurable} tiêu chí có thể phân định bằng số liệu, ${a.name} có ưu thế ở ${s.a.length} tiêu chí, ${b.name} ở ${s.b.length} tiêu chí${s.tie.length ? `; ${s.tie.length} tiêu chí ngang nhau` : ""}. Không phải tiêu chí nào cũng quan trọng như nhau – với nhà giao dịch năng động, phí thấp quan trọng hơn danh sách coin dài – vì vậy hãy tập trung vào những tiêu chí hợp với cách bạn giao dịch.`,
     glanceCaption: (a, b) => `${a.name} vs ${b.name}: phí, đòn bẩy, quy mô thị trường, sản phẩm, quốc gia, xác minh danh tính và quy định về mã giới thiệu`,
+    /** Read out before the small line under a fee, which names the platform and the pairs the rate applies to. */
+    appliesTo: "Áp dụng cho:",
     compared: "Tiêu chí",
     ahead: "Ưu thế",
     level: "Ngang nhau",
     glanceNote: (marketDate, date) =>
-      `Phí: mức phí tiêu chuẩn (không VIP). Hợp đồng mở, khối lượng và số thị trường: bảng xếp hạng phái sinh của CoinMarketCap, ngày ${marketDate}. "–" nghĩa là không thể xếp hạng hai giá trị với nhau. Mọi thông tin khác lấy từ trang web của chính các sàn vào ngày ${date}.`,
+      `Phí: mức phí tiêu chuẩn (không VIP) của nền tảng ghi dưới mỗi mức phí; nền tảng khu vực của cùng một sàn có thể thu mức khác. Một khoảng phí nghĩa là mức phí tùy theo loại tài khoản. Đòn bẩy tối đa được liệt kê nhưng không tính điểm. Hợp đồng mở, khối lượng 24 giờ và số thị trường (bảng xếp hạng phái sinh của CoinMarketCap, ngày ${marketDate}) gộp thành một tiêu chí, và chỉ được tính điểm khi cả ba cùng nghiêng về một sàn. "–" nghĩa là không thể xếp hạng hai giá trị với nhau. Mọi thông tin khác lấy từ trang web của chính các sàn vào ngày ${date}.`,
 
     /* Verdict */
     verdictTitle: (a, b) => `${a.name} hay ${b.name}: nên chọn sàn nào?`,
@@ -426,7 +428,7 @@ export const vi: VersusText = {
     noTokenDiscount: "Sàn không công bố mức giảm phí khi trả phí bằng token của sàn.",
 
     /* Leverage */
-    leverageTitle: "Đòn bẩy và độ sâu thị trường",
+    leverageTitle: "Đòn bẩy và quy mô thị trường",
     leverageRisk: "Đòn bẩy cao làm tăng mạnh rủi ro bị thanh lý – mức tối đa là giới hạn, không phải khuyến nghị.",
     leverageCaption: (a, b) => `Đòn bẩy và dữ liệu thị trường phái sinh của ${a.name} và ${b.name}`,
     maxLeverage: "Đòn bẩy tối đa",
@@ -558,10 +560,11 @@ export const vi: VersusText = {
     answer: hubAnswer,
     faqs: hubFaqs,
 
-    updated: (date) => `Kiểm tra và cập nhật ngày ${date}`,
+    updated: (checked, updated) =>
+      checked === updated ? `Kiểm tra và cập nhật ngày ${updated}` : `Kiểm tra thông tin ngày ${checked} · cập nhật trang ngày ${updated}`,
     h1: (pairs) => `So sánh sàn giao dịch tiền mã hóa: ${pairs} cặp so sánh trực tiếp`,
     lead: (exchangeCount) =>
-      `${exchangeCount} sàn, mọi cặp đều được so sánh theo cùng tiêu chí: phí, đòn bẩy, độ sâu thị trường, sản phẩm, phạm vi quốc gia, xác minh danh tính, pháp lý và ưu đãi mã giới thiệu. Mỗi bài so sánh đều dùng số liệu từ trang web của chính các sàn.`,
+      `${exchangeCount} sàn, mọi cặp đều được so sánh theo cùng tiêu chí: phí, đòn bẩy, quy mô thị trường, sản phẩm, phạm vi quốc gia, xác minh danh tính, pháp lý và ưu đãi mã giới thiệu. Mỗi bài so sánh đều dùng số liệu từ trang web của chính các sàn.`,
     quickAnswer: "Trả lời nhanh",
 
     pickTitle: "Chọn hai sàn để so sánh",
@@ -571,7 +574,7 @@ export const vi: VersusText = {
     referralCodeOf: (e) => `Mã giới thiệu ${e.name}`,
 
     tableTitle: (exchangeCount) => `Cả ${exchangeCount} sàn đặt cạnh nhau`,
-    tableText: "Ưu đãi cho người dùng mới, mức phí tiêu chuẩn (không VIP), đòn bẩy và độ sâu thị trường của từng sàn trong một bảng.",
+    tableText: "Ưu đãi cho người dùng mới, mức phí tiêu chuẩn (không VIP), đòn bẩy và quy mô thị trường của từng sàn trong một bảng.",
     tableNote: (date, marketDate) =>
       `Phí: mức phí tiêu chuẩn theo công bố của từng sàn, kiểm tra ngày ${date}. Hợp đồng mở và số thị trường: CoinMarketCap, ngày ${marketDate}.`,
 

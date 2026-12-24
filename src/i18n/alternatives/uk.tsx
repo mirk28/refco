@@ -101,7 +101,8 @@ export const uk: AlternativesTexts = {
   noneOfThem: "Жодна з них",
 
   /* ---------------------------------- hero ---------------------------------- */
-  updated: (date) => `Перевірено й оновлено ${date}`,
+  updated: (checked, updated) =>
+    checked === updated ? `Перевірено й оновлено ${updated}` : `Факти перевірено ${checked} · сторінку оновлено ${updated}`,
   h1: (name, n) => `Альтернативи ${read(name)}: порівняння ${n} ${slavicForm(n, exchangesGen)}`,
   quickAnswer: "Коротка відповідь",
   chipsLabel: "Що порівнюємо",
@@ -207,7 +208,7 @@ export const uk: AlternativesTexts = {
   needLowestFutures: "Найнижчі комісії на ф'ючерсах",
   needLowestSpot: "Найнижчі комісії на споті",
   needHighestLeverage: "Найбільше кредитне плече",
-  needDeepest: "Найглибший ринок деривативів",
+  needDeepest: "Найбільший відкритий інтерес за деривативами",
   needMostMarkets: "Найбільше ринків деривативів",
   needMica: "Платформа з дозволом за MiCA для Європейської економічної зони (ЄЕЗ)",
   needAddLater: "Реферальний код можна прив'язати після реєстрації",

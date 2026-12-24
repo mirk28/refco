@@ -16,7 +16,7 @@ import type { Exchange, Faq } from "@/data/exchanges";
 import type { CountryKey, FeatureKey } from "@/data/alternatives";
 import { getDictionary } from "@/i18n";
 import { compareText } from "@/i18n/compare";
-import { addLater, altInfo as altInfoIn, feePair, leverageOf, verb } from "@/lib/compare";
+import { addLater, altInfo as altInfoIn, byAccountType, feePair, leverageOf, spotPair, verb } from "@/lib/compare";
 import { formatBn as formatBnIn, prettyDate as prettyDateIn } from "@/lib/seo";
 import type { ScoreRow, ScoreSummary } from "@/lib/versus";
 import { site } from "@/config/site";
@@ -32,7 +32,7 @@ const joinList = getDictionary(locale).list;
 const altInfo = (e: Exchange) => altInfoIn(e, locale);
 const formatBn = (n: number) => formatBnIn(n, locale);
 const prettyDate = (iso: string) => prettyDateIn(iso, locale);
-const { advantages, feeSentence, names } = ct;
+const { advantages, byAccount, feeSentence, names } = ct;
 const featureList = ct.features;
 const countryList = ct.countries;
 type Country = (typeof countryList)[number];
@@ -133,9 +133,9 @@ function leverageSentence(a: Exchange, b: Exchange): string {
 }
 
 function depthSentence(a: Exchange, b: Exchange): string {
-  const deeper = a.market.openInterestBn >= b.market.openInterestBn ? a : b;
+  const larger = a.market.openInterestBn >= b.market.openInterestBn ? a : b;
   const markets: SlavicForms = ["рынке", "рынках", "рынках"];
-  return `В ${cmcIn} (${prettyDate(site.marketDataDate)}) открытый интерес ${a.name} составлял ${formatBn(a.market.openInterestBn)} на ${countNoun(a.market.markets, markets)}, а ${b.name} — ${formatBn(b.market.openInterestBn)} на ${countNoun(b.market.markets, markets)}. Рынок глубже у ${deeper.name}, а это обычно означает более узкие спреды на крупных ордерах.`;
+  return `В ${cmcIn} (${prettyDate(site.marketDataDate)}) открытый интерес ${a.name} составлял ${formatBn(a.market.openInterestBn)} на ${countNoun(a.market.markets, markets)}, а ${b.name} — ${formatBn(b.market.openInterestBn)} на ${countNoun(b.market.markets, markets)}. Открытый интерес больше у ${larger.name}. Он показывает размер рынка, а не торговые издержки: спреды и глубину книги ордеров мы не измеряли.`;
 }
 
 /** Products that `a` shows on its site and `b` does not, as one sentence ("" when there are none). */
@@ -290,22 +290,23 @@ const hubAnswer = ({ lowF, hi, oi, mica }: HubFacts) => {
   const first = firstMentions();
   const lowest = first(lowF);
   const highest = first(hi);
-  const deepest = first(oi);
+  const largest = first(oi);
   const micaNames = first(mica);
-  return `У ${lowest} самые низкие стандартные комиссии на фьючерсах (${feePair(lowF[0].futuresFees)}, мейкер / тейкер), у ${highest} — самое высокое кредитное плечо (${leverageOf(hi[0])}x), а у ${deepest} — самый глубокий рынок деривативов (открытый интерес ${formatBn(oi[0].market.openInterestBn)}). Платформа с разрешением по MiCA для жителей Европейской экономической зоны (ЕЭЗ) есть у ${micaNames}. Какая биржа лучше именно для вас, зависит от того, из каких двух вы выбираете: выберите пару ниже.`;
+  return `У ${lowest} самые низкие стандартные комиссии на фьючерсах (${feePair(lowF[0].futuresFees)}, мейкер / тейкер), у ${highest} — самое высокое кредитное плечо (${leverageOf(hi[0])}x), а у ${largest} — самый большой открытый интерес по деривативам (${formatBn(oi[0].market.openInterestBn)}). Платформа с разрешением по MiCA для жителей Европейской экономической зоны (ЕЭЗ) есть у ${micaNames}. Какая биржа лучше именно для вас, зависит от того, из каких двух вы выбираете: выберите пару ниже.`;
 };
 
 function hubFaqs({ all, ranked, lowF, lowS, hi, mica, date, marketDate }: HubFacts): Faq[] {
   const later = all.filter((e) => addLater(e) !== "no");
+  const multi = byAccountType(all);
   const signupOnly = all.filter((e) => addLater(e) === "no");
   const noMica = all.filter((e) => !altInfo(e).mica);
   return [
     {
       q: "У какой криптобиржи самые низкие комиссии?",
-      a: `На стандартном уровне самые низкие комиссии на фьючерсах у ${names(lowF)} — ${feePair(lowF[0].futuresFees)} (мейкер / тейкер), а самые низкие комиссии на споте у ${names(lowS)} — ${feePair(lowS[0].spotFees)}. Остальные биржи: ${ranked
+      a: `На стандартном уровне самые низкие комиссии на фьючерсах у ${names(lowF)} — ${feePair(lowF[0].futuresFees)} (мейкер / тейкер), а самые низкие комиссии на споте у ${names(lowS)} — ${spotPair(lowS[0])}. Остальные биржи: ${ranked
         .filter((e) => !lowF.includes(e))
-        .map((e) => `${e.name} — ${feePair(e.futuresFees)} на фьючерсах и ${feePair(e.spotFees)} на споте`)
-        .join("; ")}. VIP-уровни и собственные токены бирж снижают эти ставки еще больше.`,
+        .map((e) => `${e.name} — ${feePair(e.futuresFees)} на фьючерсах и ${spotPair(e)} на споте`)
+        .join("; ")}.${multi.length ? ` ${byAccount(multi)}` : ""} VIP-уровни и собственные токены бирж снижают эти ставки еще больше.`,
     },
     {
       q: "На какой криптобирже самое высокое кредитное плечо?",
@@ -315,8 +316,8 @@ function hubFaqs({ all, ranked, lowF, lowS, hi, mica, date, marketDate }: HubFac
         .join(", ")}. ${leverageRisk}`,
     },
     {
-      q: "На какой криптобирже самый глубокий рынок фьючерсов?",
-      a: `Открытый интерес в ${cmcIn} (${marketDate}): ${ranked.map((e) => `${e.name} — ${formatBn(e.market.openInterestBn)}`).join(", ")}. Более глубокий рынок обычно означает более узкие спреды на крупных ордерах.`,
+      q: "У какой криптобиржи самый крупный рынок фьючерсов?",
+      a: `Открытый интерес в ${cmcIn} (${marketDate}): ${ranked.map((e) => `${e.name} — ${formatBn(e.market.openInterestBn)}`).join(", ")}. Открытый интерес показывает размер рынка, а не торговые издержки: спреды и глубину книги ордеров мы не измеряли.`,
     },
     {
       q: "У каких бирж есть платформа с разрешением по MiCA для ЕЭЗ?",
@@ -340,10 +341,8 @@ export const ru: VersusText = {
   rows: {
     futuresFees: { label: "Комиссии на фьючерсах (мейкер / тейкер)", topic: "комиссии на фьючерсах" },
     spotFees: { label: "Комиссии на споте (мейкер / тейкер)", topic: "комиссии на споте" },
-    leverage: { label: "Максимальное кредитное плечо", topic: "максимальное кредитное плечо" },
-    openInterest: { label: "Открытый интерес по деривативам", topic: "открытый интерес" },
-    volume: { label: "Объем деривативов за 24 ч", topic: "объем торгов деривативами за 24 часа" },
-    markets: { label: "Рынки деривативов", topic: "количество рынков деривативов" },
+    leverage: { label: "Максимальное кредитное плечо (не засчитывается)", topic: "" },
+    marketSize: { label: "Рынок деривативов: открытый интерес · объем за 24 ч · рынки", topic: "размер рынка деривативов" },
     users: { label: "Пользователи (данные биржи)", topic: "число пользователей" },
     assets: { label: "Активы в листинге (данные биржи)", topic: "" },
     founded: { label: "Год основания", topic: "" },
@@ -438,7 +437,7 @@ export const ru: VersusText = {
       "at-a-glance": "Коротко о главном",
       verdict: "Что выбрать",
       fees: "Комиссии",
-      leverage: "Плечо и глубина рынка",
+      leverage: "Плечо и размер рынка",
       products: "Продукты",
       countries: "Страны",
       kyc: "Верификация (KYC)",
@@ -451,13 +450,14 @@ export const ru: VersusText = {
     onThisPage: "На этой странице",
 
     /* Hero */
-    updated: (date) => `Проверено и обновлено ${date}`,
+    updated: (checked, updated) =>
+      checked === updated ? `Проверено и обновлено ${updated}` : `Факты проверены ${checked} · страница обновлена ${updated}`,
     h1: (a, b) => `${withReading(a, locale)} vs ${withReading(b, locale)}: сравнение комиссий, кредитного плеча и безопасности`,
     quickAnswer: "Краткий ответ",
     keyFigures: "Ключевые цифры",
     chips: (a, b, oiA, oiB) => [
       `Фьючерсы ${feePair(a.futuresFees)} vs ${feePair(b.futuresFees)}`,
-      `Спот ${feePair(a.spotFees)} vs ${feePair(b.spotFees)}`,
+      `Спот ${spotPair(a)} vs ${spotPair(b)}`,
       `Плечо ${leverageOf(a)}x vs ${leverageOf(b)}x`,
       `Открытый интерес ${oiA} vs ${oiB}`,
     ],
@@ -476,11 +476,13 @@ export const ru: VersusText = {
     glanceText: (a, b, s) =>
       `Ищете ли вы «${a.name} vs ${b.name}» или «${b.name} vs ${a.name}», сравнение одно и то же. Из ${slavicCount(s.measurable, points.of)}, по которым цифры позволяют определить лидера, ${a.name} впереди по ${slavicCount(s.a.length, points.by)}, ${b.name} — по ${s.b.length}${s.tie.length ? `; наравне: ${s.tie.length}` : ""}. Пункты не равнозначны: активному трейдеру низкие комиссии важнее, чем длинный список монет, поэтому ориентируйтесь на те строки, которые соответствуют вашему стилю торговли.`,
     glanceCaption: (a, b) => `${a.name} vs ${b.name}: комиссии, кредитное плечо, размер рынка, продукты, страны, верификация и реферальные правила`,
+    /** Read out before the small line under a fee, which names the platform and the pairs the rate applies to. */
+    appliesTo: "Действует для:",
     compared: "Показатель",
     ahead: "Впереди",
     level: "Наравне",
     glanceNote: (marketDate, date) =>
-      `Комиссии: стандартный уровень (без VIP). Открытый интерес, объем и количество рынков: ${cmc} (${marketDate}). «–» означает, что эти два значения нельзя сравнить между собой. Всё остальное мы проверили ${date} на собственных сайтах бирж.`,
+      `Комиссии: стандартный уровень (без VIP) той платформы, которая названа под каждой ставкой; региональная платформа той же биржи может взимать другие комиссии. Диапазон означает, что ставка зависит от типа аккаунта. Максимальное кредитное плечо указано, но как пункт не засчитывается. Открытый интерес, объем за 24 часа и количество рынков (${cmc}, ${marketDate}) засчитываются как один пункт, и только если все три говорят в пользу одной и той же биржи. «–» означает, что эти два значения нельзя сравнить между собой. Всё остальное мы проверили ${date} на собственных сайтах бирж.`,
 
     /* Verdict */
     verdictTitle: (a, b) => `${a.name} или ${b.name}: что выбрать?`,
@@ -510,7 +512,7 @@ export const ru: VersusText = {
     noTokenDiscount: "Скидка на комиссии при оплате токеном биржи не опубликована.",
 
     /* Leverage */
-    leverageTitle: "Кредитное плечо и глубина рынка",
+    leverageTitle: "Кредитное плечо и размер рынка",
     leverageRisk: "Высокое кредитное плечо резко повышает риск ликвидации: максимум — это предел, а не рекомендация.",
     leverageCaption: (a, b) => `Кредитное плечо и данные рынка деривативов ${a.name} и ${b.name}`,
     maxLeverage: "Максимальное кредитное плечо",
@@ -647,10 +649,11 @@ export const ru: VersusText = {
     answer: hubAnswer,
     faqs: hubFaqs,
 
-    updated: (date) => `Проверено и обновлено ${date}`,
+    updated: (checked, updated) =>
+      checked === updated ? `Проверено и обновлено ${updated}` : `Факты проверены ${checked} · страница обновлена ${updated}`,
     h1: (pairs) => `Сравнение криптобирж: ${slavicCount(pairs, pairForms)}`,
     lead: (exchangeCount) =>
-      `Мы сравниваем ${slavicCount(exchangeCount, exchangeFormsAcc)} попарно, и каждую пару — по одним и тем же пунктам: комиссии, кредитное плечо, глубина рынка, продукты, доступность по странам, верификация личности, регулирование и реферальные предложения. Каждое сравнение опирается на цифры с собственных сайтов бирж.`,
+      `Мы сравниваем ${slavicCount(exchangeCount, exchangeFormsAcc)} попарно, и каждую пару — по одним и тем же пунктам: комиссии, кредитное плечо, размер рынка, продукты, доступность по странам, верификация личности, регулирование и реферальные предложения. Каждое сравнение опирается на цифры с собственных сайтов бирж.`,
     quickAnswer: "Краткий ответ",
 
     pickTitle: "Выберите две биржи для сравнения",
@@ -660,7 +663,7 @@ export const ru: VersusText = {
     referralCodeOf: (e) => `Реферальный код ${e.name}`,
 
     tableTitle: (exchangeCount) => `Все ${slavicCount(exchangeCount, exchangeForms)} бок о бок`,
-    tableText: "Предложения для новых пользователей, стандартные комиссии (без VIP), кредитное плечо и глубина рынка каждой биржи в одной таблице.",
+    tableText: "Предложения для новых пользователей, стандартные комиссии (без VIP), кредитное плечо и размер рынка каждой биржи в одной таблице.",
     tableNote: (date, marketDate) =>
       `Комиссии: стандартный уровень по данным каждой биржи (проверено ${date}). Открытый интерес и количество рынков: CoinMarketCap (${marketDate}).`,
 

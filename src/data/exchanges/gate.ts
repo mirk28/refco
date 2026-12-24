@@ -109,8 +109,8 @@ export const gate: Exchange = {
   users: "63M+ users (per Gate)",
   assets: "5,400+ digital assets",
   maxLeverage: "Up to 200x (BTCUSDT perpetual)",
-  spotFees: { maker: "0.10%", taker: "0.10%" },
-  futuresFees: { maker: "0.02%", taker: "0.05%" },
+  spotFees: { maker: "0.10%", taker: "0.10%", entity: "gate.com" },
+  futuresFees: { maker: "0.02%", taker: "0.05%", entity: "gate.com" },
   feeNote:
     "Higher VIP levels pay less. If you switch on Points Deduction instead of GT, Gate applies fixed rates of 0.2% on spot and a 0.075% taker fee on futures.",
   products: ["Perpetual futures", "Delivery futures", "Options", "Spot", "Margin", "Copy trading", "Launchpad", "Earn"],

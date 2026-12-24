@@ -1,12 +1,12 @@
 import type { AlternativesText } from "../../../types";
 
 export const okx: AlternativesText = {
-  role: "Taxas baixas, opções e MiCA",
-  pick: "A OKX une taxas baixas, opções e uma plataforma autorizada sob o MiCA para o EEE",
+  role: "Taxas de Futuros baixas, opções e MiCA",
+  pick: "A OKX une taxas de Futuros baixas, opções e uma plataforma autorizada sob o MiCA para o EEE",
   pitch:
-    "A OKX cobra 0,08% maker / 0,10% taker no Spot e 0,02% / 0,05% em Futuros e contratos perpétuos, oferece opções a 0,03% e publica uma prova de reservas todo mês. Quem mora no EEE tem uma plataforma autorizada sob o MiCA, a OKX Europe – onde os perpétuos ficam limitados a 10x.",
+    "A OKX cobra 0,02% maker / 0,05% taker em Futuros e contratos perpétuos e, na OKX Europe, 0,08% / 0,10% ou 0,10% / 0,20% no Spot, conforme o tipo de conta; oferece opções a 0,03% e publica uma prova de reservas todo mês. Quem mora no EEE tem uma plataforma autorizada sob o MiCA, a OKX Europe – onde os perpétuos ficam limitados a 10x.",
   chooseIf: [
-    "Você quer taxas padrão baixas em Spot, Futuros e opções",
+    "Você quer taxas padrão baixas em Futuros e opções",
     "Você mora no EEE e quer uma corretora autorizada sob o MiCA",
     "Você valoriza uma prova de reservas mensal que dá para conferir com o seu próprio saldo",
   ],
@@ -16,7 +16,7 @@ export const okx: AlternativesText = {
     "Você pode esquecer o código de indicação – a OKX não o adiciona depois do cadastro",
   ],
   intro:
-    "A OKX é uma das maiores corretoras de Spot e derivativos, com taxas padrão baixas e prova de reservas mensal. Quem procura uma alternativa à OKX geralmente faz isso porque o que dá para negociar depende muito de onde você mora – na OKX Europe, os perpétuos ficam limitados a 10x –, porque o site global para em 100x ou porque a OKX está fechada para Canadá, Índia, Japão e Hong Kong. Esta página compara as seis alternativas mais próximas com a OKX, com números tirados dos próprios sites das corretoras.",
+    "A OKX é uma das maiores corretoras de Spot e derivativos, com taxas padrão baixas em Futuros e prova de reservas mensal. Quem procura uma alternativa à OKX geralmente faz isso porque o que dá para negociar depende muito de onde você mora – na OKX Europe, os perpétuos ficam limitados a 10x –, porque o site global para em 100x ou porque a OKX está fechada para Canadá, Índia, Japão e Hong Kong. Esta página compara as seis alternativas mais próximas com a OKX, com números tirados dos próprios sites das corretoras.",
   reasons: [
     {
       title: "A alavancagem tem teto – principalmente na Europa",
@@ -44,7 +44,7 @@ export const okx: AlternativesText = {
     },
   ],
   stayIf: [
-    "Você presta atenção às taxas: 0,08% / 0,10% no Spot e 0,02% / 0,05% em Futuros são taxas padrão baixas",
+    "Você presta atenção às taxas de Futuros: 0,02% maker / 0,05% taker é uma taxa padrão baixa",
     "Você negocia opções ou futuros com vencimento, além de contratos perpétuos",
     "Você mora no EEE e quer continuar em uma plataforma autorizada sob o MiCA",
   ],

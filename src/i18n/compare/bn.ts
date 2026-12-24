@@ -21,17 +21,26 @@ import { getDictionary } from "@/i18n";
 import { withReading } from "@/i18n/name-readings";
 import {
   addLater,
-  altInfo as altInfoIn,
   alternativesTo as alternativesIn,
+  altInfo as altInfoIn,
+  byAccountType,
+  byFees,
   cheaper,
+  cheaperOnSpot,
   countryGroups,
   feePair,
   highestLeverage,
+  largerMarket,
   largestOpenInterest,
   leverageOf,
   lowestFutures,
   lowestSpot,
   pct,
+  spotComparable,
+  spotEdge,
+  spotFee,
+  spotPair,
+  spotRivals,
   verb,
   withFeature,
   withMica,
@@ -115,8 +124,30 @@ const marketAt = (market: "spot" | "futures") => (market === "spot" ? "স্প
 
 /* ------------------------------ pair comparison ----------------------------- */
 
+/** Said wherever the range of an exchange with account-dependent spot rates is shown, or the exchange was left out of a ranking. One sentence per exchange. */
+const byAccount = (list: Exchange[]) => list.map((e) => `${e.name}-এর স্পট ফি অ্যাকাউন্টের ধরনের ওপর নির্ভর করে: ${spotPair(e)} (মেকার / টেকার)।`).join(" ");
+
+/** Who is cheapest on spot – or, when an exchange with account-dependent rates could undercut them (`rivals`), that no one is for everyone. */
+const spotLowest = (lowS: Exchange[], rivals: Exchange[]) =>
+  rivals.length
+    ? `স্পটে কোনো এক্সচেঞ্জই সবার জন্য সবচেয়ে সস্তা নয়: ${names(lowS)}-এর ফি ${spotPair(lowS[0])}, আর ${joinList(rivals.map((e) => `${e.name} (${spotPair(e)})`))} অ্যাকাউন্টের ধরনভেদে এর চেয়ে সস্তা বা ব্যয়বহুল হতে পারে।`
+    : `স্পটে সবচেয়ে সস্তা ${names(lowS)}: ${spotPair(lowS[0])}।`;
+
+/** The spot sentence of two exchanges when the rate of at least one depends on the account type. */
+function spotByAccount(a: Exchange, x: Exchange): string {
+  const edge = spotEdge(a, x);
+  const verdict =
+    edge === "a"
+      ? `অ্যাকাউন্টের ধরন যা-ই হোক, ${a.name} সস্তা`
+      : edge === "b"
+        ? `অ্যাকাউন্টের ধরন যা-ই হোক, ${x.name} সস্তা`
+        : "দুটির মধ্যে কোনটি সস্তা, তা নির্ভর করে অ্যাকাউন্টের ধরনের ওপর";
+  return `স্পটে ${a.name}-এর ফি ${spotPair(a)}, আর ${x.name}-এর ${spotPair(x)} (মেকার / টেকার) – ${verdict}।`;
+}
+
 /** One sentence comparing the standard fees of two exchanges on one market. */
 function feeSentence(a: Exchange, x: Exchange, market: "spot" | "futures"): string {
+  if (market === "spot" && byAccountType([a, x]).length) return spotByAccount(a, x);
   const fa = market === "spot" ? a.spotFees : a.futuresFees;
   const fx = market === "spot" ? x.spotFees : x.futuresFees;
   const where = marketAt(market);
@@ -142,20 +173,23 @@ function feeSentence(a: Exchange, x: Exchange, market: "spot" | "futures"): stri
 
 /** Which alternatives are cheaper than, level with or more expensive than `x` on one market (standard tier). */
 function feeSummary(x: Exchange, alts: Exchange[], market: "spot" | "futures"): string {
-  const fee = (e: Exchange) => (market === "spot" ? e.spotFees : e.futuresFees);
-  const fx = fee(x);
-  const diff = (a: Exchange) => [Math.sign(pct(fee(a).maker) - pct(fx.maker)), Math.sign(pct(fee(a).taker) - pct(fx.taker))];
-  const same = alts.filter((a) => diff(a).every((d) => d === 0));
-  const lower = alts.filter((a) => !same.includes(a) && diff(a).every((d) => d <= 0));
-  const higher = alts.filter((a) => !same.includes(a) && diff(a).every((d) => d >= 0));
-  const mixed = alts.filter((a) => !same.includes(a) && !lower.includes(a) && !higher.includes(a));
-  const rates = (list: Exchange[]) => joinList(list.map((a) => `${a.name} (${feePair(fee(a))})`));
+  const pair = (e: Exchange) => (market === "spot" ? spotPair(e) : feePair(e.futuresFees));
+  // "a" – the alternative is cheaper, "b" – dearer, "tie" – same rates, null – no single answer.
+  const edge = (a: Exchange) => (market === "spot" ? spotEdge(a, x) : byFees(a.futuresFees, x.futuresFees));
+  const same = alts.filter((a) => edge(a) === "tie");
+  const lower = alts.filter((a) => edge(a) === "a");
+  const higher = alts.filter((a) => edge(a) === "b");
+  // No single answer: on spot the rate of one of the two depends on the account type (`open`), or one is cheaper for makers and the other for takers (`mixed`).
+  const open = alts.filter((a) => edge(a) === null && market === "spot" && byAccountType([a, x]).length > 0);
+  const mixed = alts.filter((a) => edge(a) === null && !open.includes(a));
+  const rates = (list: Exchange[]) => joinList(list.map((a) => `${a.name} (${pair(a)})`));
   return [
-    `${marketAt(market)} ${x.name}-এর ফি ${feePair(fx)} (মেকার / টেকার)।`,
+    `${marketAt(market)} ${x.name}-এর ফি ${pair(x)} (মেকার / টেকার)।`,
     lower.length ? `কম ফি: ${rates(lower)}।` : `${alts.length}টি বিকল্পের কোনোটিই সস্তা নয়।`,
     same.length ? `একই ফি: ${names(same)}।` : "",
     higher.length ? `বেশি ফি: ${rates(higher)}।` : "",
     mixed.length ? `শুধু মেকার বা শুধু টেকার ফি কম: ${rates(mixed)}।` : "",
+    open.length ? `অ্যাকাউন্টের ধরনের ওপর নির্ভর করে: ${rates(open)}।` : "",
   ]
     .filter(Boolean)
     .join(" ");
@@ -174,12 +208,11 @@ function advantages(a: Exchange, x: Exchange): string[] {
     else if (m < 0) out.push(`${where} মেকার ফি কম: ${fx.maker}-এর বদলে ${fa.maker} (তবে টেকার ফি বেশি)`);
     else if (t < 0) out.push(`${where} টেকার ফি কম: ${fx.taker}-এর বদলে ${fa.taker} (তবে মেকার ফি বেশি)`);
   };
-  fee("spot", a.spotFees, x.spotFees);
+  if (spotComparable(a, x)) fee("spot", spotFee(a), spotFee(x));
   fee("futures", a.futuresFees, x.futuresFees);
-  if (leverageOf(a) > leverageOf(x)) out.push(`সর্বোচ্চ লিভারেজ বেশি: ${leverageOf(x)}x-এর বদলে ${leverageOf(a)}x`);
-  if (a.market.openInterestBn > x.market.openInterestBn)
+  // Market size is one point (open interest, volume and markets must agree); maximum leverage is no advantage.
+  if (largerMarket(a, x))
     out.push(`ডেরিভেটিভসে ওপেন ইন্টারেস্ট বেশি: ${formatBn(a.market.openInterestBn)} বনাম ${formatBn(x.market.openInterestBn)}`);
-  if (a.market.markets > x.market.markets) out.push(`ডেরিভেটিভস মার্কেট বেশি: ${a.market.markets}টি বনাম ${x.market.markets}টি`);
   if (addLater(a) === "yes" && addLater(x) !== "yes")
     out.push(`ভুলে যাওয়া রেফারেল কোড পরেও যুক্ত করা যায় (${withoutYes(a.referral.afterSignupShort)})`);
 
@@ -287,7 +320,7 @@ function buildAlternativesFaqs(x: Exchange, alts: Exchange[]): AltFaqGroup[] {
   const highest = highestLeverage(alts);
   const oi = largestOpenInterest(alts);
   const cheaperF = alts.filter((a) => cheaper(a.futuresFees, x.futuresFees));
-  const cheaperS = alts.filter((a) => cheaper(a.spotFees, x.spotFees));
+  const cheaperS = alts.filter((a) => cheaperOnSpot(a, x));
   const mica = withMica(alts);
   const noMica = alts.filter((a) => !altInfo(a).mica);
   const xInfo = altInfo(x);
@@ -310,14 +343,14 @@ function buildAlternativesFaqs(x: Exchange, alts: Exchange[]): AltFaqGroup[] {
   const fees: Faq[] = [
     {
       q: `${x.name}-এর কোন বিকল্পে ফি সবচেয়ে কম?`,
-      a: `${n}টি বিকল্পের মধ্যে স্ট্যান্ডার্ড ফিউচার্স ফি সবচেয়ে কম ${names(lowF)}-এর: ${feePair(lowF[0].futuresFees)} (মেকার / টেকার)। স্পটে সবচেয়ে সস্তা ${names(lowS)}: ${feePair(lowS[0].spotFees)}। ${x.name}-এর ফি ফিউচার্সে ${feePair(x.futuresFees)}, আর স্পটে ${feePair(x.spotFees)}।${lowF.length === 1 ? ` ${stop(lowF[0].feeNote)}` : ""} এগুলো স্ট্যান্ডার্ড লেভেলের হার; VIP লেভেল ও এক্সচেঞ্জের নিজস্ব টোকেনে ফি আরও কমে।`,
+      a: `${n}টি বিকল্পের মধ্যে স্ট্যান্ডার্ড ফিউচার্স ফি সবচেয়ে কম ${names(lowF)}-এর: ${feePair(lowF[0].futuresFees)} (মেকার / টেকার)। ${spotLowest(lowS, spotRivals(alts))} ${x.name}-এর ফি ফিউচার্সে ${feePair(x.futuresFees)}, আর স্পটে ${spotPair(x)}।${lowF.length === 1 ? ` ${stop(lowF[0].feeNote)}` : ""} এগুলো স্ট্যান্ডার্ড লেভেলের হার; VIP লেভেল ও এক্সচেঞ্জের নিজস্ব টোকেনে ফি আরও কমে।`,
     },
     {
       q: `কোন কোন এক্সচেঞ্জ ${x.name}-এর চেয়ে সস্তা?`,
       a:
         cheaperF.length || cheaperS.length
-          ? `${cheaperF.length ? `পারপেচুয়াল ফিউচার্সে: ${joinList(cheaperF.map((a) => `${a.name} (${feePair(a.futuresFees)})`))}, আর ${at(x.name)} ${feePair(x.futuresFees)}।` : `পারপেচুয়াল ফিউচার্সে ${n}টি বিকল্পের কোনোটিই ${x.name}-এর ${feePair(x.futuresFees)}-এর চেয়ে কম ফি নেয় না।`} ${cheaperS.length ? `স্পটে: ${joinList(cheaperS.map((a) => `${a.name} (${feePair(a.spotFees)})`))}, আর ${at(x.name)} ${feePair(x.spotFees)}।` : `স্পটে এদের কোনোটিই ${x.name}-এর ${feePair(x.spotFees)}-এর চেয়ে কম ফি নেয় না।`} সব হার স্ট্যান্ডার্ড লেভেলের মেকার / টেকার ফি।`
-          : `স্ট্যান্ডার্ড লেভেলে ${n}টি বিকল্পের কোনোটিই ${x.name}-এর চেয়ে সস্তা নয়: ${x.name}-এর ফি ফিউচার্সে ${feePair(x.futuresFees)}, আর স্পটে ${feePair(x.spotFees)} (মেকার / টেকার) – এই তুলনায় সবচেয়ে কম। তবু অন্য কারণে বিকল্পগুলো দেখে নেওয়া যায় – রেগুলেশন, প্রোডাক্ট বা কোন কোন দেশের ব্যবহারকারী নেয়।`,
+          ? `${cheaperF.length ? `পারপেচুয়াল ফিউচার্সে: ${joinList(cheaperF.map((a) => `${a.name} (${feePair(a.futuresFees)})`))}, আর ${at(x.name)} ${feePair(x.futuresFees)}।` : `পারপেচুয়াল ফিউচার্সে ${n}টি বিকল্পের কোনোটিই ${x.name}-এর ${feePair(x.futuresFees)}-এর চেয়ে কম ফি নেয় না।`} ${cheaperS.length ? `স্পটে: ${joinList(cheaperS.map((a) => `${a.name} (${spotPair(a)})`))}, আর ${at(x.name)} ${spotPair(x)}।` : `স্পটে এদের কোনোটিই ${x.name}-এর ${spotPair(x)}-এর চেয়ে কম ফি নেয় না।`} সব হার স্ট্যান্ডার্ড লেভেলের মেকার / টেকার ফি।`
+          : `স্ট্যান্ডার্ড লেভেলে ${n}টি বিকল্পের কোনোটিই ${x.name}-এর চেয়ে সস্তা নয়: ${x.name}-এর ফি ফিউচার্সে ${feePair(x.futuresFees)}, আর স্পটে ${spotPair(x)} (মেকার / টেকার) – এই তুলনায় সবচেয়ে কম। তবু অন্য কারণে বিকল্পগুলো দেখে নেওয়া যায় – রেগুলেশন, প্রোডাক্ট বা কোন কোন দেশের ব্যবহারকারী নেয়।`,
     },
     {
       q: `${x.name}-এর কোন বিকল্পে লিভারেজ সবচেয়ে বেশি?`,
@@ -328,6 +361,10 @@ function buildAlternativesFaqs(x: Exchange, alts: Exchange[]): AltFaqGroup[] {
     },
   ];
 
+  // An exchange whose spot rate depends on the account type is named wherever its range is shown or it was left out of the comparison.
+  const accountNote = (list: Exchange[]) => (byAccountType(list).length ? ` ${byAccount(byAccountType(list))}` : "");
+  fees[0].a += accountNote([x]);
+  fees[1].a += accountNote([x, ...alts.filter((a) => cheaperS.includes(a) || !spotComparable(a, x))]);
   const restrictedAtHome = countries.filter((c) => xInfo.countries[c.key].status === "restricted" || xInfo.countries[c.key].status === "partial");
   const countryFaqs: Faq[] = [
     ...restrictedAtHome.slice(0, 4).map((c) => ({
@@ -430,6 +467,7 @@ export const bn: CompareText = {
   statusLabel,
   mark: { yes: "হ্যাঁ", no: "না", notFound: "এক্সচেঞ্জের সাইটে পাওয়া যায়নি" },
   names,
+  byAccount,
   feeSentence,
   feeSummary,
   advantages,

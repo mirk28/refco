@@ -10,7 +10,7 @@ export const binance: ExchangeText = {
       "Sa huling hakbang ng registration, hinihingi ng Binance ang referral code – pagkatapos mong kumpirmahin ang email address o phone number mo at gumawa ng password – sa website man o sa app. Kung dumaan ka sa isang referral link, kusang inilalagay ng Binance ang code at may lumalabas na berdeng tsek at “Linked” sa tabi nito. Kung hindi, ilagay ang NAKAMOTOS sa field na “Referral ID (Optional)”. Opsyonal ang hakbang na ito at puwedeng laktawan.",
     afterSignupShort: "Oo – sa loob ng 30 araw, bago ang anumang deposit o trade",
     afterSignup:
-      "Oo, may mga kondisyon. Sa referral binding page ng Binance (binance.com/en/activity/referral/bind-ref), puwede mong i-link ang nawawalang referral code kung wala pang 30 araw ang account mo, wala pa itong deposit o trading activity, wala pa itong referral at main account ito, kung hindi nagamit sa ibang account ang identity verification mo sa nakaraang 180 araw, at kung hindi minarkahan ang account dahil sa wash trading. Kapag na-link na ang referral, ayon sa Binance, hindi na ito mababago o matatanggal.",
+      "Oo, may mga kondisyon. Sa standard na pag-link ng Binance, puwede mong i-link ang nawawalang referral code sa referral binding page nito (binance.com/en/activity/referral/bind-ref) kung wala pang 30 araw ang account mo, wala pa itong deposit o trading activity, wala pa itong referral at main account ito, kung hindi nagamit sa ibang account ang identity verification mo sa nakaraang 180 araw, at kung hindi minarkahan ang account dahil sa wash trading. Kapag na-link na ang referral, ayon sa Binance, hindi na ito mababago o matatanggal. Para sa ilang dati nang account na walang referrer, may inilalarawan ang Binance na hiwalay na request, ang Affiliate Rebind: ang affiliate ang nagsisimula nito, nagtatakda ang Binance ng sarili nitong mga kondisyon – kabilang ang trading volume na mas mababa sa 5,000 USD sa nakaraang 90 araw at 150,000 USD na volume sa loob ng 30 araw mula sa request – at hindi nito ginagarantiya ang pag-apruba. Kapag ganoon kalaki ang trading, may babayaran kang fees at totoo ang panganib na malugi ka, kaya hindi ito kailanman dahilan para mag-trade nang mas marami.",
     inviteeReward:
       "Ibinabalik sa iyo ng NAKAMOTOS ang hanggang 20% ng trading fees mo: noong Disyembre 17, 2026, ipinakita ng sign-up page ng Binance para sa code ang “Son of Nakamoto (Code: NAKAMOTOS)” kasama ang “Up to 20% trade rebates”. Pinagsasama-sama ng Binance ang rebate kada oras at ipinapasok ito sa Spot account mo sa loob ng humigit-kumulang anim na oras pagkatapos ng bawat trade na may siningil na fee. Bukod diyan, affiliate code ang NAKAMOTOS na may kasamang Affiliate-Boosted Welcome Bonus ng Binance: mga task na nagkakahalaga ng hanggang 100 USD pagkatapos mismo ng registration at, kapag na-verify ang identity mo sa loob ng 30 araw, pitong deposit-and-trading tier na nagkakahalaga ng hanggang 19,700 USD pa – hanggang 19,800 USD na voucher sa kabuuan.",
     guide: [
@@ -70,6 +70,7 @@ export const binance: ExchangeText = {
     "Binance: Paano mag-sign up sa website (hakbang ng referral)",
     "Binance: Paano mag-sign up sa app",
     "Binance: Pag-link ng referral code pagkatapos ng registration",
+    "Binance: Affiliates Rebind feature (hiwalay na request para sa mga dati nang account)",
     "Binance: Ang Referral Pro at Referral Lite mode",
     "Binance: Referral Program Additional Notes (mga restriction sa rehiyon)",
     "Binance: Welcome reward para sa bagong user (fee rebate voucher)",
@@ -100,7 +101,7 @@ export const binance: ExchangeText = {
     "Affiliate welcome bonus: mga task na hanggang 100 USD pagkatapos ng registration, at hanggang 19,700 USD pa sa pitong tier pagkatapos ng identity verification sa loob ng 30 araw",
     "Sakop ng iisang referral ang Spot, Margin at Futures – hindi na kailangan ng pangalawang code",
     "25% diskwento sa spot fees at 10% diskwento sa USDⓈ-M futures fees kapag sa BNB mo binayaran ang fees",
-    "Puwede pang i-link ang code hanggang 30 araw pagkatapos ng registration kung wala ka pang deposit o trade",
+    "Sa standard na pag-link ng Binance, puwede pang i-link ang code hanggang 30 araw pagkatapos ng registration kung wala ka pang deposit o trade",
   ],
   benefitNote:
     "Ang welcome bonus ay ang Affiliate-Boosted Welcome Bonus ng Binance. Para lang ito sa mga sign-up gamit ang link ng aprubadong affiliate gaya ng NAKAMOTOS (sinuri noong Disyembre 19, 2026; noong Disyembre 17, 2026, ipinakita ng sign-up page para sa NAKAMOTOS ang “Up to $19,800 new user bonus”). Ibinibigay ng Binance ang mga reward bilang voucher sa Rewards Hub. Lumalabas ang mga task na nagkakahalaga ng hanggang 19,700 USD sa loob ng 2 oras pagkatapos ng identity verification, basta nakapag-verify ka sa loob ng 30 araw mula sa registration. Bawat tier ay nangangailangan ng net deposit at trading volume sa loob ng 7 hanggang 30 araw: 100 USD at 3,000 USD sa unang tier, at 20,000 USD at 50,000,000 USD sa huling tier, na kailangan para sa buong halaga. Ibinibigay ng Binance ang mga task na ito sa unang 1,000 bagong user ng bawat affiliate sa bawat rolling na 30-araw na panahon, puwedeng magpakita ng ibang task depende sa user at rehiyon, at puwedeng baguhin ang programa nang walang abiso. Kung saan hindi sakop ng referral program, halimbawa sa EEA, hindi rin sakop ang bonus.",
@@ -112,24 +113,24 @@ export const binance: ExchangeText = {
   maxLeverage: "Hanggang 150x (BTCUSDT at ETHUSDT perpetual contract)",
   feeNote: "Mas mababa pa ang mga rate sa mas matataas na VIP level.",
   products: ["Spot", "Margin", "USDⓈ-M at COIN-M futures", "Options", "Copy trading", "Trading bot", "Earn at Launchpool"],
-  tagline: "Pinakamalalim na liquidity sa crypto derivatives",
+  tagline: "Pinakamalaking derivatives market batay sa open interest",
   quickAnswer:
-    "Ang Binance referral code ay NAKAMOTOS. Ibinabalik nito sa iyo ang hanggang 20% ng trading fees mo at ina-unlock nito ang welcome bonus ng Binance na hanggang 19,800 USD na voucher: hanggang 100 USD pagkatapos ng registration, at ang natitira sa mga deposit-and-trading task pagkatapos ng identity verification. Ilagay ito sa field na “Referral ID (Optional)” sa huling hakbang ng registration; awtomatiko itong inilalagay ng button sa page na ito. Nakalimutan mo? Puwede mo pa itong i-link sa loob ng 30 araw, bago ang anumang deposit o trade. Hindi na kasama sa referral program ang mga residente ng EEA mula Hulyo 1, 2026. Sinuri ang code noong Disyembre 17, 2026. Amin ang NAKAMOTOS: binabayaran kami ng Binance ng komisyon, nang walang dagdag na gastos sa iyo.",
+    "Ang Binance referral code ay NAKAMOTOS. Ibinabalik nito sa iyo ang hanggang 20% ng trading fees mo at ina-unlock nito ang welcome bonus ng Binance na hanggang 19,800 USD na voucher: hanggang 100 USD pagkatapos ng registration, at ang natitira sa mga deposit-and-trading task pagkatapos ng identity verification. Ilagay ito sa field na “Referral ID (Optional)” sa huling hakbang ng registration; awtomatiko itong inilalagay ng button sa page na ito. Nakalimutan mo? Sa standard na pag-link ng Binance, puwede mo pa itong i-link sa loob ng 30 araw, bago ang anumang deposit o trade. Hindi na kasama sa referral program ang mga residente ng EEA mula Hulyo 1, 2026. Sinuri ang code noong Disyembre 17, 2026. Amin ang NAKAMOTOS: binabayaran kami ng Binance ng komisyon, nang walang dagdag na gastos sa iyo.",
   about: [
-    "Inilunsad ang Binance noong Hulyo 2017, at ayon sa sarili nitong salaysay, naging pinakamalaking crypto exchange ito sa mundo sa loob ng 180 araw. Ngayon, mahigit 320 milyong rehistradong user sa mahigit 180 bansa ang iniuulat nito, at mahigit 600 cryptocurrency ang nakalista rito. Sa derivatives, malinaw na ito ang numero uno: sa petsa ng aming market data, mas malaki ang open interest nito kaysa sa pinagsamang open interest ng tatlong sumunod na exchange sa derivatives ranking ng CoinMarketCap. Mahalaga ito sa mga trader, dahil mas makitid na spread at mas kaunting slippage sa malalaking order ang dulot ng malalalim na order book.",
+    "Inilunsad ang Binance noong Hulyo 2017, at ayon sa sarili nitong salaysay, naging pinakamalaking crypto exchange ito sa mundo sa loob ng 180 araw. Ngayon, mahigit 320 milyong rehistradong user sa mahigit 180 bansa ang iniuulat nito, at mahigit 600 cryptocurrency ang nakalista rito. Sa derivatives, ito ang pinakamalaki sa pitong exchange na inihahambing dito: sa petsa ng aming market data, mas malaki ang open interest nito kaysa sa pinagsamang open interest ng tatlong sumunod na exchange sa derivatives ranking ng CoinMarketCap. Laki ang ipinapakita ng open interest, hindi ang gastos sa trading – hindi namin sinukat ang spread o slippage.",
     "Sa iisang login, may access ka sa spot at margin trading, USDⓈ-margined at coin-margined futures, options, mga trading bot at copy trading, pati na sa Earn at Launchpool. Sa USDⓈ-M futures, umaabot ang leverage nang hanggang 150x sa BTCUSDT at ETHUSDT perpetual contract para sa mga posisyon na hanggang 300,000 USDT; hanggang 125x naman ang mga coin-margined na kontrata. Hindi puwedeng gumamit ng higit sa 20x ang mga bagong futures account sa unang 30 araw nila.",
     "Tatlong lisensyadong entity ang nagpapatakbo ng Binance.com, at nasa ilalim ang mga ito ng regulasyon ng Financial Services Regulatory Authority ng Abu Dhabi Global Market (ADGM). Naglilista rin ang Binance ng mga lisensya at rehistro sa Dubai (VARA), Bahrain, Kazakhstan, Australia (AUSTRAC), India, Indonesia, Japan, New Zealand, Thailand, Mexico, El Salvador, Argentina, Brazil at South Africa. Naglalathala ang Binance ng proof of reserves at puwedeng suriin ng mga naka-log in na user na kasama ang sarili nilang balance, at ang SAFU emergency fund nito ay may humigit-kumulang US$1 bilyon noong Pebrero 2026.",
   ],
   highlights: [
-    { title: "#1 sa liquidity", text: "Pinakamalaking open interest at futures volume sa lahat ng exchange." },
+    { title: "Pinakamalaking derivatives market", text: "Rank 1 batay sa open interest sa derivatives ranking ng CoinMarketCap." },
     { title: "Mababang futures fees", text: "0.02% maker / 0.05% taker sa standard tier, 10% mas mababa gamit ang BNB." },
     { title: "Lahat sa iisang app", text: "Futures, options, mga bot, copy trading at Earn sa iisang account." },
   ],
   pros: [
-    "Walang kapantay na liquidity sa mga perpetual contract ng BTC, ETH at mga pangunahing altcoin",
+    "Pinakamalaking open interest sa derivatives ranking ng CoinMarketCap",
     "Mapagkumpitensyang standard fees na may dagdag na diskwento sa BNB",
     "Inilalathalang proof of reserves at SAFU fund na humigit-kumulang US$1 bilyon",
-    "Puwede pang i-link ang nawawalang referral code sa loob ng 30 araw",
+    "Puwede pang i-link ang nawawalang referral code sa loob ng 30 araw gamit ang standard na pag-link, bago ang anumang deposit o trade",
   ],
   cons: [
     "Hindi available sa United States, Canada at Netherlands",
@@ -138,7 +139,7 @@ export const binance: ExchangeText = {
     "Hindi na kasama sa referral program ang mga residente ng EEA mula Hulyo 2026",
   ],
   bestFor: [
-    "Mga aktibong futures trader na kailangan ng malalim na liquidity",
+    "Mga aktibong futures trader na gusto ng pinakamalaking derivatives market",
     "Mga trader na gusto ng iisang platform para sa lahat",
     "Mga user na malaki ang volume at nakikinabang sa mga VIP level",
   ],
@@ -180,7 +181,7 @@ export const binance: ExchangeText = {
     {
       topic: "referral",
       q: "Puwede ko pa bang palitan ang Binance referral code ko?",
-      a: "Hindi. Ayon sa Binance, kapag nabuo na ang referral relationship, hindi na ito mababago o matatanggal. Sa account lang na walang anumang referral puwedeng i-link ang code, sa loob ng 30 araw mula sa registration at bago ang unang deposit o trade nito.",
+      a: "Hindi. Ayon sa Binance, kapag nabuo na ang referral relationship, hindi na ito mababago o matatanggal. Sa account lang na walang anumang referral puwedeng i-link ang code: gamit ang standard na pag-link sa loob ng 30 araw mula sa registration at bago ang unang deposit o trade nito, o – para sa ilang dati nang account – gamit ang hiwalay na request na Affiliate Rebind, na may sariling mga kondisyon at walang garantiya ng pag-apruba.",
     },
     {
       topic: "referral",

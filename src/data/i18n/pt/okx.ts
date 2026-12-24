@@ -68,6 +68,7 @@ export const okx: ExchangeText = {
     "OKX: FAQ do New User Bonus (EEE)",
     "OKX: Termos e condições do New User Bonus (global)",
     "OKX: Tabela de taxas",
+    "OKX: Ajuste das taxas de Spot para clientes do EEE a partir de 25 de setembro de 2026",
     "OKX: FAQ sobre as regras das taxas de negociação",
     "OKX: Alavancagem dos X-Perps no EEE",
     "API pública da OKX: instrumentos de contratos perpétuos (alavancagem máxima)",
@@ -84,7 +85,7 @@ export const okx: ExchangeText = {
   bonusHeadline: "Bônus de boas-vindas de até 400 € ou 100 USDT",
   benefits: [
     "Recompensas de boas-vindas da OKX para novos usuários: até 400 € na OKX Europe e até 100 USDT no site global, liberadas com tarefas de depósito e de negociação",
-    "Taxas padrão baixas: 0,08% maker / 0,10% taker no Spot e 0,02% / 0,05% em Futuros e contratos perpétuos",
+    "Taxas padrão de 0,02% maker / 0,05% taker em Futuros e contratos perpétuos; no Spot, a OKX Europe cobra 0,08% / 0,10% em uma conta com derivativos habilitados e 0,10% / 0,20% em uma conta só de Spot",
     "Com o link, não há como digitar o código errado – a OKX trava o código já preenchido",
     "Prova de reservas mensal, que você pode conferir com o seu próprio saldo",
   ],
@@ -96,23 +97,23 @@ export const okx: ExchangeText = {
   assets: "270+ moedas (segundo a OKX Europe)",
   maxLeverage: "Até 100x (site global; até 10x na OKX Europe)",
   feeNote:
-    "Estas são as taxas do nível Regular; o nível seguinte começa em 100.000 em ativos ou em 1.000.000 de volume Spot em 30 dias (5.000.000 em Futuros), valores contados em EUR na OKX Europe e em USD no site global. Os futuros com vencimento têm uma taxa de settlement (liquidação no vencimento) de 0,01%.",
+    "Na OKX Europe, a taxa de Spot depende do tipo de conta: 0,08% maker / 0,10% taker em uma “Spot & derivatives account” (conta com derivativos habilitados) e 0,10% / 0,20% em uma “Spot-only account” – conta só de Spot, sem derivativos – desde 25 de setembro de 2026; os pares de stablecoins custam 0% / 0,05% a uma conta só de Spot, e os pares com taxa zero, nada. Estas são as taxas do nível Regular; o nível seguinte começa em 100.000 em ativos ou em 1.000.000 de volume Spot em 30 dias (5.000.000 em Futuros), valores contados em EUR na OKX Europe e em USD no site global. Os futuros com vencimento têm uma taxa de settlement (liquidação no vencimento) de 0,01%.",
   products: ["Spot", "Contratos perpétuos", "Futuros com vencimento", "Opções", "Robôs de trading"],
-  tagline: "Spot e derivativos com taxas baixas e prova de reservas mensal",
+  tagline: "Spot e derivativos com prova de reservas mensal",
   quickAnswer:
     "O código de indicação da OKX é T7IRGAR3. No site, ele vai no campo “Referral code (optional)”, na etapa do e-mail do cadastro; o botão desta página já aplica o código para você. Ele só funciona durante o cadastro – a OKX não adiciona códigos de convite retroativamente. Novos usuários recebem as recompensas de boas-vindas da OKX: até 400 € na OKX Europe ou até 100 USDT no site global, depois da verificação de identidade e das tarefas de depósito e de negociação.",
   about: [
-    "Fundada em 2017, a OKX é uma das maiores corretoras de criptomoedas tanto no mercado à vista (Spot) quanto em derivativos. As páginas da OKX Europe falam em mais de 120 milhões de usuários e listam mais de 270 moedas. Usuários do nível Regular pagam 0,08% maker e 0,10% taker no Spot, 0,02% / 0,05% em Futuros e contratos perpétuos e 0,03% em opções.",
+    "Fundada em 2017, a OKX é uma das maiores corretoras de criptomoedas tanto no mercado à vista (Spot) quanto em derivativos. As páginas da OKX Europe falam em mais de 120 milhões de usuários e listam mais de 270 moedas. Usuários do nível Regular pagam 0,02% maker e 0,05% taker em Futuros e contratos perpétuos e 0,03% em opções; no Spot, a OKX Europe cobra 0,08% / 0,10% em uma conta com derivativos habilitados e 0,10% / 0,20% em uma conta só de Spot.",
     "A linha de produtos inclui Spot, contratos perpétuos, futuros com vencimento, opções e robôs de trading, mas o que você pode usar depende de onde mora. No site global, a alavancagem máxima é de 100x, disponível em perpétuos como BTC-USDT, ETH-USDT, SOL-USDT e XRP-USDT. Na OKX Europe, o produto perpétuo se chama X-Perps e é limitado a 10x – menos para posições maiores.",
     "A OKX publica uma prova de reservas todo mês. O 49º relatório cobriu US$ 33,87 bilhões em 21 ativos; a verificação de 1º de novembro de 2026 mostrou índices de reserva de 108% para BTC, 101% para ETH, 106% para USDT e 100% para USDC. A prova usa zk-STARK e uma árvore de Merkle, então qualquer usuário logado pode conferir se o próprio saldo está incluído. A OKX Europe Limited é autorizada pela Malta Financial Services Authority como prestadora de serviços de criptoativos sob o MiCA, e a OKX Middle East Fintech FZE tem licença da VARA, de Dubai.",
   ],
   highlights: [
-    { title: "Taxas padrão baixas", text: "0,08% / 0,10% no Spot e 0,02% / 0,05% em Futuros e contratos perpétuos." },
+    { title: "Taxas padrão", text: "0,02% / 0,05% em Futuros e contratos perpétuos; no Spot, 0,08% / 0,10% ou 0,10% / 0,20%, conforme o tipo de conta." },
     { title: "Prova de reservas mensal", text: "49 relatórios até agora, verificáveis com zk-STARK e árvore de Merkle." },
     { title: "Autorizada sob o MiCA no EEE", text: "A OKX Europe Limited é autorizada pelo regulador maltês MFSA." },
   ],
   pros: [
-    "Taxas padrão baixas em Spot, Futuros e opções",
+    "Taxas padrão baixas em Futuros, contratos perpétuos e opções",
     "Prova de reservas mensal, verificável por você, com índices acima de 100%",
     "Entidade autorizada sob o MiCA para usuários do EEE e licença da VARA em Dubai",
     "Opções e futuros com vencimento, além de contratos perpétuos",
@@ -123,7 +124,7 @@ export const okx: ExchangeText = {
     "Na OKX Europe, as recompensas de boas-vindas ficam bloqueadas por até 45 dias",
     "Indisponível no Canadá, na Índia, no Japão, em Hong Kong e em partes dos Estados Unidos",
   ],
-  bestFor: ["Traders de Spot e Futuros atentos às taxas", "Traders de opções", "Usuários do EEE que querem uma plataforma autorizada sob o MiCA"],
+  bestFor: ["Traders de Futuros atentos às taxas", "Traders de opções", "Usuários do EEE que querem uma plataforma autorizada sob o MiCA"],
   signupTip:
     "No celular, informe primeiro seu e-mail na página de convite e instale o app por esse link – se você baixar o app por conta própria e se cadastrar por lá, o código de indicação pode não ser transferido.",
   safety:

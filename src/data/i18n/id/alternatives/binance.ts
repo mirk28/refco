@@ -1,12 +1,12 @@
 import type { AlternativesText } from "../../../types";
 
 export const binance: AlternativesText = {
-  role: "Likuiditas terdalam",
-  pick: "Binance memiliki pasar derivatif terdalam dan mengizinkan Anda menautkan kode referral yang terlupa dalam 30 hari",
+  role: "Pasar derivatif terbesar",
+  pick: "Binance memiliki pasar derivatif terbesar berdasarkan open interest dan mengizinkan Anda menautkan kode referral yang terlupa dalam 30 hari",
   pitch:
-    "Binance adalah exchange terbesar di peringkat derivatif CoinMarketCap sekaligus tolok ukur likuiditas: spread ketat untuk kontrak perpetual BTC, ETH, dan koin berkapitalisasi besar, maker 0,02% / taker 0,05% untuk futures, serta leverage hingga 150x pada BTCUSDT dan ETHUSDT. Spot, margin, futures, opsi, bot, dan copy trading tersedia dalam satu login.",
+    "Binance adalah exchange terbesar di peringkat derivatif CoinMarketCap, dengan biaya maker 0,02% / taker 0,05% untuk futures serta leverage hingga 150x pada BTCUSDT dan ETHUSDT. Spot, margin, futures, opsi, bot, dan copy trading tersedia dalam satu login.",
   chooseIf: [
-    "Anda melakukan trading dengan nominal besar dan membutuhkan spread paling ketat untuk kontrak perpetual BTC, ETH, dan koin berkapitalisasi besar",
+    "Anda melakukan trading dengan nominal besar dan menginginkan pasar derivatif terbesar berdasarkan open interest",
     "Anda ingin spot, margin, futures, opsi, bot, dan copy trading dalam satu login",
     "Anda sudah mendaftar tanpa kode referral – Binance mengizinkan Anda menautkan kode dalam 30 hari selama belum melakukan deposit atau trading",
   ],
@@ -44,7 +44,7 @@ export const binance: AlternativesText = {
     },
   ],
   stayIf: [
-    "Anda paling mementingkan likuiditas – Binance memiliki open interest dan volume futures terbesar dibanding exchange mana pun",
+    "Anda paling mementingkan ukuran pasar – Binance memiliki open interest dan volume 24 jam terbesar di antara ketujuh exchange di peringkat derivatif CoinMarketCap",
     "Anda membayar biaya dengan BNB: diskon 25% untuk biaya spot dan 10% untuk biaya futures USDⓈ-M",
     "Anda menghargai regulasi dari ADGM FSRA, bukti cadangan yang dipublikasikan, dan dana SAFU sekitar US$1 miliar",
   ],

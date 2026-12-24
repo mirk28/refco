@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { site } from "@/config/site";
 import type { Exchange } from "@/data/types";
+import { spotFee, spotPair } from "@/lib/fees";
 import type { Dictionary } from "./en";
 import { DESC_MAX, TITLE_MAX, fit, variant, yearOf } from "@/lib/fit";
 
@@ -207,7 +208,7 @@ export const hi: Dictionary = {
     compareExchanges: "एक्सचेंजों की तुलना करें",
 
     compareTitle: "क्रिप्टो एक्सचेंजों की तुलना: Spot और Futures",
-    compareLead: "नए यूज़र्स के ऑफ़र, Spot और Futures की स्टैंडर्ड (नॉन-VIP) फीस, लीवरेज और मार्केट की गहराई – सब एक नज़र में।",
+    compareLead: "नए यूज़र्स के ऑफ़र, Spot और Futures की स्टैंडर्ड (नॉन-VIP) फीस, लीवरेज और मार्केट का आकार – सब एक नज़र में।",
     compareNote: (reviewed, market) =>
       `फीस: हर एक्सचेंज का प्रकाशित स्टैंडर्ड लेवल, ${reviewed} को जाँचा गया। ओपन इंटरेस्ट और मार्केट: CoinMarketCap, ${market}। फीस बदलती रहती है – ट्रेड करने से पहले एक्सचेंज पर पुष्टि कर लें।`,
     versusStrip: {
@@ -228,8 +229,8 @@ export const hi: Dictionary = {
     picksEyebrow: "सीधा जवाब",
     picksTitle: "आपके लिए कौन-सा एक्सचेंज सबसे अच्छा है?",
     picks: [
-      { label: "सबसे गहरी लिक्विडिटी", slug: "binance", why: "दुनिया में सबसे बड़ा ओपन इंटरेस्ट और सबसे ज़्यादा Futures वॉल्यूम।" },
-      { label: "कम फीस और ऑप्शंस", slug: "okx", why: "Spot पर 0.08% / 0.10%, ऑप्शंस पर 0.03% और हर महीने प्रूफ़ ऑफ़ रिज़र्व्स।" },
+      { label: "सबसे बड़ा डेरिवेटिव्स मार्केट", slug: "binance", why: "CoinMarketCap की डेरिवेटिव्स रैंकिंग में ओपन इंटरेस्ट के हिसाब से रैंक 1।" },
+      { label: "कम Futures फीस और ऑप्शंस", slug: "okx", why: "Futures पर 0.02% / 0.05%, ऑप्शंस पर 0.03% और हर महीने प्रूफ़ ऑफ़ रिज़र्व्स।" },
       { label: "मोबाइल पर एक्टिव Futures ट्रेडिंग", slug: "bybit", why: "तेज़ ट्रेडिंग इंजन और सबसे अच्छे ट्रेडिंग ऐप्स में से एक।" },
       { label: "Copy Trading", slug: "bitget", why: "अनुभवी Futures ट्रेडर्स के ट्रेड अपने-आप कॉपी करें।" },
       { label: "सबसे ज़्यादा ऑल्टकॉइन", slug: "gate", why: "5,400+ एसेट और कम चर्चित टोकन पर भी Futures।" },
@@ -258,7 +259,7 @@ export const hi: Dictionary = {
     trustTitle: "भरोसे के लिए बना, क्लिक के लिए नहीं",
     trustCards: [
       { title: "वेरिफाइड ऑफ़र", text: "हम हर एक्सचेंज का नए यूज़र्स वाला ऑफ़र जाँचते हैं और सिर्फ़ वही दिखाते हैं, जो आप सच में पा सकते हैं।" },
-      { title: "ताज़ा तथ्य, तारीख के साथ", text: "फीस, लीवरेज और लाइसेंस नियमित रूप से दोबारा जाँचे जाते हैं, और हर पेज पर उसकी समीक्षा की तारीख दिखती है।" },
+      { title: "तथ्य, तारीख के साथ", text: "हर एक्सचेंज के पेज और हर तुलना में वह तारीख दिखती है, जब उसकी फीस, लीवरेज और लाइसेंस आख़िरी बार जाँचे गए थे।" },
       { title: "प्राइवेसी सबसे पहले", text: "न विज्ञापन पिक्सेल, न विज्ञापन कुकीज़। एनालिटिक्स तभी चलता है, जब आप इसकी अनुमति दें।" },
       { title: "तेज़ और साफ़", text: "हल्के पेज, जो किसी भी फ़ोन पर तुरंत खुलते हैं – पहले जवाब, फिर विवरण।" },
       { title: "ईमानदार खूबियाँ और कमियाँ", text: "हम कमज़ोरियाँ, घटनाएँ और क्षेत्रीय पाबंदियाँ भी बताते हैं – सिर्फ़ मार्केटिंग की बातें नहीं।" },
@@ -267,7 +268,7 @@ export const hi: Dictionary = {
 
     faqEyebrow: "सवाल-जवाब",
     faqTitle: "रेफरल कोड – अक्सर पूछे जाने वाले सवाल",
-    faqs: (reviewed) => [
+    faqs: (reviewed, marketDate) => [
       {
         q: "क्रिप्टो एक्सचेंज रेफरल कोड क्या होता है?",
         a: "रेफरल कोड (जिसे इनवाइट कोड या रेफरल ID भी कहते हैं) एक छोटा पहचान कोड है, जो नए एक्सचेंज अकाउंट को उस व्यक्ति या वेबसाइट से जोड़ता है, जिसने एक्सचेंज की सिफ़ारिश की थी। एक्सचेंज इसके ज़रिए दोनों पक्षों को इनाम देते हैं – नए यूज़र्स को आम तौर पर वेलकम रिवॉर्ड या ट्रेडिंग फीस पर छूट मिलती है, और रेफर करने वाले को फीस का एक हिस्सा।",
@@ -294,7 +295,7 @@ export const hi: Dictionary = {
       },
       {
         q: "क्रिप्टो डेरिवेटिव्स के लिए कौन-सा एक्सचेंज सबसे अच्छा है?",
-        a: "यह इस पर निर्भर करता है कि आप क्या ट्रेड करते हैं। Binance पर लिक्विडिटी सबसे गहरी है, OKX कम फीस के साथ ऑप्शंस भी देता है, Bybit तेज़ परपेचुअल ट्रेडिंग के लिए बना है, Bitget Copy Trading के लिए, Gate ऑल्टकॉइन Futures के लिए, KuCoin बॉट्स के लिए और MEXC सबसे कम फीस के लिए।",
+        a: "यह इस पर निर्भर करता है कि आप क्या ट्रेड करते हैं। ओपन इंटरेस्ट के हिसाब से सबसे बड़ा डेरिवेटिव्स मार्केट Binance का है, OKX कम Futures फीस के साथ ऑप्शंस भी देता है, Bybit तेज़ परपेचुअल ट्रेडिंग के लिए बना है, Bitget Copy Trading के लिए, Gate ऑल्टकॉइन Futures के लिए, KuCoin बॉट्स के लिए और MEXC सबसे कम फीस के लिए।",
       },
       {
         q: "क्या ये एक्सचेंज अमेरिका में उपलब्ध हैं?",
@@ -302,7 +303,7 @@ export const hi: Dictionary = {
       },
       {
         q: "यह जानकारी कितनी बार अपडेट होती है?",
-        a: `हम फीस, लीवरेज, लाइसेंस और मार्केट डेटा नियमित रूप से दोबारा जाँचते हैं। हर पेज पर उसकी आख़िरी समीक्षा की तारीख दिखती है; मौजूदा डेटा ${reviewed} को जाँचा गया था।`,
+        a: `इसका कोई तय शेड्यूल नहीं है। हर पेज पर उसकी अपनी जाँच की तारीख दिखती है: एक्सचेंजों से जुड़े तथ्य आख़िरी बार ${reviewed} को पढ़े गए थे – जब तक कि कोई पेज किसी एक्सचेंज या उसकी फीस के लिए इसके बाद की तारीख न बताए – और मार्केट डेटा CoinMarketCap की ${marketDate} की डेरिवेटिव्स रैंकिंग है।`,
       },
     ],
     countryFaq: {
@@ -385,7 +386,8 @@ export const hi: Dictionary = {
       `${e.name} पर रजिस्ट्रेशन के स्टेप, जैसे एक्सचेंज ने खुद बताए हैं – साथ में यह भी कि रेफरल कोड ${e.referralCode} कहाँ डाला जाता है।`,
 
     /* Hero */
-    updated: (date) => `${date} को जाँचा और अपडेट किया गया`,
+    updated: (checked, updated) =>
+      checked === updated ? `${updated} को जाँचा और अपडेट किया गया` : `तथ्य ${checked} को जाँचे गए · पेज ${updated} को अपडेट हुआ`,
     h1: (e) => `${e.name} रेफरल कोड: ${e.referralCode}`,
     lead: (e) => (
       <>
@@ -396,7 +398,7 @@ export const hi: Dictionary = {
     quickAnswer: "सीधा जवाब",
     highlights: "खास बातें",
     chips: (e) => [
-      `Spot ${e.spotFees.maker} / ${e.spotFees.taker}`,
+      `Spot ${spotPair(e)}`,
       `Futures ${e.futuresFees.maker} / ${e.futuresFees.taker}`,
       `${shortLeverage(e)} लीवरेज`,
       `${e.market.markets} डेरिवेटिव्स मार्केट`,
@@ -526,6 +528,8 @@ export const hi: Dictionary = {
     taker: "टेकर",
     futuresRow: "Futures / परपेचुअल",
     spotRow: "Spot",
+    /** Row labels of the fee table when the spot rate depends on the account type. */
+    spotRowFor: { spot_and_derivatives: "Spot – डेरिवेटिव्स चालू वाला अकाउंट", spot_only: "Spot – सिर्फ़ Spot वाला अकाउंट" },
     feesNote: (e, date) => `${e.name} के प्रकाशित स्टैंडर्ड (नॉन-VIP) रेट, ${date} को जाँचे गए।`,
     funding: "परपेचुअल कॉन्ट्रैक्ट पर फंडिंग रेट ट्रेडर्स आपस में चुकाते हैं, एक्सचेंज को नहीं।",
     liveSchedule: (e) => `${e.name} की मौजूदा फीस सूची देखें`,
@@ -649,7 +653,7 @@ export const hi: Dictionary = {
         {
           topic: "fees",
           q: `${e.name} पर ट्रेडिंग फीस कितनी है?`,
-          a: `स्टैंडर्ड लेवल पर ${e.name} Spot पर ${e.spotFees.maker} मेकर / ${e.spotFees.taker} टेकर और परपेचुअल Futures पर ${e.futuresFees.maker} मेकर / ${e.futuresFees.taker} टेकर फीस लेता है।${e.tokenDiscount ? ` ${e.tokenDiscount}` : ""} ${e.feeNote}`,
+          a: `स्टैंडर्ड लेवल पर ${e.name} Spot पर ${spotFee(e).maker} मेकर / ${spotFee(e).taker} टेकर और परपेचुअल Futures पर ${e.futuresFees.maker} मेकर / ${e.futuresFees.taker} टेकर फीस लेता है।${e.tokenDiscount ? ` ${e.tokenDiscount}` : ""} ${e.feeNote}`,
         },
         { topic: "safety", q: `${e.name} किन देशों में उपलब्ध नहीं है?`, a: e.restricted },
       ];

@@ -3,6 +3,7 @@ import Link from "next/link";
 import { site } from "@/config/site";
 import { DESC_MAX, TITLE_MAX, fit, variant, yearOf } from "@/lib/fit";
 import type { CountryKey, CountryStatus, Exchange, Faq, FaqTopic } from "@/data/types";
+import { spotFee, spotPair } from "@/lib/fees";
 
 /**
  * Interface texts in English. This file defines the shape of a dictionary (`Dictionary` below);
@@ -211,7 +212,7 @@ export const en = {
     compareExchanges: "Compare exchanges",
 
     compareTitle: "Crypto exchanges compared: spot & futures",
-    compareLead: "New-user offers, standard (non-VIP) spot and futures fees, leverage and market depth at a glance.",
+    compareLead: "New-user offers, standard (non-VIP) spot and futures fees, leverage and market size at a glance.",
     compareNote: (reviewed: string, market: string) =>
       `Fees: standard tier as published by each exchange, checked ${reviewed}. Open interest and markets: CoinMarketCap, ${market}. Fees change – confirm on the exchange before trading.`,
     /** Shown below the table where the pair comparisons and alternatives pages exist in English only (not used in English). */
@@ -235,8 +236,8 @@ export const en = {
     picksEyebrow: "Quick answer",
     picksTitle: "Which exchange is best for you?",
     picks: [
-      { label: "Deepest liquidity", slug: "binance", why: "Largest open interest and futures volume worldwide." },
-      { label: "Low fees & options", slug: "okx", why: "0.08% / 0.10% on spot, 0.03% on options and monthly proof of reserves." },
+      { label: "Largest derivatives market", slug: "binance", why: "Rank 1 by open interest on CoinMarketCap's derivatives ranking." },
+      { label: "Low futures fees & options", slug: "okx", why: "0.02% / 0.05% on futures, 0.03% on options and monthly proof of reserves." },
       { label: "Active futures on mobile", slug: "bybit", why: "Fast engine and one of the best trading apps." },
       { label: "Copy trading", slug: "bitget", why: "Mirror experienced futures traders automatically." },
       { label: "Most altcoins", slug: "gate", why: "5,400+ assets and futures on niche tokens." },
@@ -262,7 +263,7 @@ export const en = {
     trustTitle: "Built for trust, not clicks",
     trustCards: [
       { title: "Verified offers", text: "We check each exchange's new-user offer and only list what you can actually claim." },
-      { title: "Fresh, dated facts", text: "Fees, leverage and licences are re-checked regularly and every page shows its review date." },
+      { title: "Dated facts", text: "Each exchange page and each comparison shows the date on which its fees, leverage and licences were last checked." },
       { title: "Privacy first", text: "No ad pixels and no advertising cookies. Analytics only runs if you allow it." },
       { title: "Fast & clear", text: "Lightweight pages that load instantly on any phone – the answer first, details after." },
       { title: "Honest pros & cons", text: "We list weaknesses, incidents and regional restrictions – not just the marketing." },
@@ -271,7 +272,7 @@ export const en = {
 
     faqEyebrow: "FAQ",
     faqTitle: "Referral codes – frequently asked questions",
-    faqs: (reviewed: string): Faq[] => [
+    faqs: (reviewed: string, marketDate: string): Faq[] => [
       {
         q: "What is a crypto exchange referral code?",
         a: "A referral code (also called invite code or referral ID) is a short identifier that links a new exchange account to the person or website that recommended it. Exchanges use it to reward both sides – new users typically receive welcome rewards or a trading-fee discount, and the referrer earns a share of the fees.",
@@ -298,7 +299,7 @@ export const en = {
       },
       {
         q: "Which exchange is best for crypto derivatives?",
-        a: "It depends on what you trade. Binance offers the deepest liquidity, OKX combines low fees with options, Bybit is built for fast perpetual trading, Bitget for copy trading, Gate for altcoin futures, KuCoin for bots and MEXC for the lowest fees.",
+        a: "It depends on what you trade. Binance has the largest derivatives market by open interest, OKX combines low futures fees with options, Bybit is built for fast perpetual trading, Bitget for copy trading, Gate for altcoin futures, KuCoin for bots and MEXC for the lowest fees.",
       },
       {
         q: "Are these exchanges available in the US?",
@@ -306,7 +307,7 @@ export const en = {
       },
       {
         q: "How often is this information updated?",
-        a: `We re-check fees, leverage, licences and market data regularly. Every page shows the date of its last review; the current data was checked on ${reviewed}.`,
+        a: `There is no fixed schedule. Every page shows the date of its own check: the exchange facts were last read on ${reviewed}, unless a page names a later date for an exchange or its fees, and the market data is CoinMarketCap's derivatives ranking of ${marketDate}.`,
       },
     ],
 
@@ -381,7 +382,8 @@ export const en = {
       `Registration steps for ${e.name} as documented by the exchange, including where the referral code ${e.referralCode} is entered.`,
 
     /* Hero */
-    updated: (date: string) => `Checked and updated ${date}`,
+    updated: (checked: string, updated: string) =>
+      checked === updated ? `Checked and updated ${updated}` : `Facts checked ${checked} · page updated ${updated}`,
     h1: (e: Exchange) => `${e.name} Referral Code: ${e.referralCode}`,
     lead: (e: Exchange): ReactNode => (
       <>
@@ -392,7 +394,7 @@ export const en = {
     quickAnswer: "Quick answer",
     highlights: "Highlights",
     chips: (e: Exchange) => [
-      `Spot ${e.spotFees.maker} / ${e.spotFees.taker}`,
+      `Spot ${spotPair(e)}`,
       `Futures ${e.futuresFees.maker} / ${e.futuresFees.taker}`,
       `${shortLeverage(e)} leverage`,
       `${e.market.markets} derivatives markets`,
@@ -518,6 +520,8 @@ export const en = {
     taker: "Taker",
     futuresRow: "Futures / perpetuals",
     spotRow: "Spot",
+    /** Row labels of the fee table when the spot rate depends on the account type. */
+    spotRowFor: { spot_and_derivatives: "Spot – account with derivatives enabled", spot_only: "Spot – spot-only account" },
     feesNote: (e: Exchange, date: string) => `Standard (non-VIP) rates as published by ${e.name}, checked ${date}.`,
     funding: "Funding rates on perpetual contracts are paid between traders, not to the exchange.",
     liveSchedule: (e: Exchange) => `See the live ${e.name} fee schedule`,
@@ -642,7 +646,7 @@ export const en = {
         {
           topic: "fees",
           q: `What are the trading fees on ${e.name}?`,
-          a: `On the standard tier ${e.name} charges ${e.spotFees.maker} maker / ${e.spotFees.taker} taker on spot and ${e.futuresFees.maker} maker / ${e.futuresFees.taker} taker on perpetual futures.${e.tokenDiscount ? ` ${e.tokenDiscount}` : ""} ${e.feeNote}`,
+          a: `On the standard tier ${e.name} charges ${spotFee(e).maker} maker / ${spotFee(e).taker} taker on spot and ${e.futuresFees.maker} maker / ${e.futuresFees.taker} taker on perpetual futures.${e.tokenDiscount ? ` ${e.tokenDiscount}` : ""} ${e.feeNote}`,
         },
         { topic: "safety", q: `In which countries is ${e.name} not available?`, a: e.restricted },
       ];

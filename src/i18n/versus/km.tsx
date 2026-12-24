@@ -16,7 +16,7 @@ import type { Exchange, Faq } from "@/data/exchanges";
 import type { CountryKey, FeatureKey } from "@/data/alternatives";
 import { getDictionary } from "@/i18n";
 import { compareText } from "@/i18n/compare";
-import { addLater, altInfo as altInfoIn, feePair, leverageOf } from "@/lib/compare";
+import { addLater, altInfo as altInfoIn, byAccountType, feePair, leverageOf, spotPair } from "@/lib/compare";
 import { formatBn as formatBnIn, prettyDate as prettyDateIn } from "@/lib/seo";
 import type { ScoreRow, ScoreSummary } from "@/lib/versus";
 import { site } from "@/config/site";
@@ -30,7 +30,7 @@ const joinList = getDictionary(locale).list;
 const altInfo = (e: Exchange) => altInfoIn(e, locale);
 const formatBn = (n: number) => formatBnIn(n, locale);
 const prettyDate = (iso: string) => prettyDateIn(iso, locale);
-const { advantages, names } = ct;
+const { advantages, byAccount, names } = ct;
 const featureList = ct.features;
 const countryList = ct.countries;
 type Country = (typeof countryList)[number];
@@ -61,7 +61,7 @@ const regionalNote = "វេទិកាប្រចាំតំបន់ជា�
 const safeWay = "វិធីដែលមានសុវត្ថិភាព គឺចុះឈ្មោះតាមតំណភ្ជាប់ណែនាំ";
 const cmcRanking = "តារាងចំណាត់ថ្នាក់ Derivatives របស់ CoinMarketCap";
 const ownFigures = "តាមតួលេខដែលវេទិកានីមួយៗប្រកាស";
-const deeperMeans = "ទីផ្សារដែលជ្រៅជាង ជាធម្មតាមានន័យថា Spread តូចជាងសម្រាប់ការបញ្ជាទិញលក់ទំហំធំ។";
+const sizeNotCost = "Open Interest បង្ហាញទំហំទីផ្សារ មិនមែនចំណាយលើការជួញដូរទេ៖ យើងមិនបានវាស់ Spread ឬជម្រៅ Order Book ទេ។";
 const noMicaEntity = "មិនបានបញ្ជាក់នីតិបុគ្គលណាមួយ ដែលមានអាជ្ញាប័ណ្ណ MiCA នៅលើទំព័ររបស់ខ្លួនទេ";
 
 /** "Binance នាំមុខ 5 ចំណុច ហើយ OKX នាំមុខ 4 ចំណុច" / "… OKX នាំមុខ 4 ចំណុច ហើយ 3 ចំណុចទៀតស្មើគ្នា" */
@@ -90,8 +90,8 @@ function leverageSentence(a: Exchange, b: Exchange): string {
 }
 
 function depthSentence(a: Exchange, b: Exchange): string {
-  const deeper = a.market.openInterestBn >= b.market.openInterestBn ? a : b;
-  return `តាម${cmcRanking} (ថ្ងៃទី ${prettyDate(site.marketDataDate)}) ${a.name} មាន Open Interest ${formatBn(a.market.openInterestBn)} លើទីផ្សារ ${a.market.markets} ហើយ ${b.name} មាន ${formatBn(b.market.openInterestBn)} លើទីផ្សារ ${b.market.markets}។ ${deeper.name} មានទីផ្សារជ្រៅជាង ដែលជាធម្មតាមានន័យថា Spread តូចជាងសម្រាប់ការបញ្ជាទិញលក់ទំហំធំ។`;
+  const larger = a.market.openInterestBn >= b.market.openInterestBn ? a : b;
+  return `តាម${cmcRanking} (ថ្ងៃទី ${prettyDate(site.marketDataDate)}) ${a.name} មាន Open Interest ${formatBn(a.market.openInterestBn)} លើទីផ្សារ ${a.market.markets} ហើយ ${b.name} មាន ${formatBn(b.market.openInterestBn)} លើទីផ្សារ ${b.market.markets}។ ${larger.name} មាន Open Interest ធំជាង។ ${sizeNotCost}`;
 }
 
 /** Products that `a` shows on its site and `b` does not, as one sentence ("" when there are none). */
@@ -250,27 +250,28 @@ function buildVersusFaqs(a: Exchange, b: Exchange, s: ScoreSummary, differing: C
 /* ------------------------------ comparison hub ------------------------------ */
 
 const hubAnswer = ({ lowF, hi: top, oi, mica }: HubFacts) =>
-  `${names(lowF)} មានកម្រៃស្តង់ដារលើ Futures ទាបជាងគេ (${feePair(lowF[0].futuresFees)} Maker / Taker) ${names(top)} មាន Leverage ខ្ពស់ជាងគេ (${leverageOf(top[0])}x) ហើយ ${names(oi)} មានទីផ្សារ Derivatives ជ្រៅជាងគេ (Open Interest ${formatBn(oi[0].market.openInterestBn)})។ ${names(mica)} បញ្ជាក់អំពីវេទិកាដែលមានអាជ្ញាប័ណ្ណ MiCA សម្រាប់អ្នករស់នៅតំបន់សេដ្ឋកិច្ចអឺរ៉ុប (EEA)។ វេទិកាណាល្អជាងសម្រាប់អ្នក អាស្រ័យលើគូដែលអ្នកកំពុងសម្រេចចិត្ត – ជ្រើសរើសគូនោះនៅខាងក្រោម។`;
+  `${names(lowF)} មានកម្រៃស្តង់ដារលើ Futures ទាបជាងគេ (${feePair(lowF[0].futuresFees)} Maker / Taker) ${names(top)} មាន Leverage ខ្ពស់ជាងគេ (${leverageOf(top[0])}x) ហើយ ${names(oi)} មាន Open Interest លើទីផ្សារ Derivatives ធំជាងគេ (${formatBn(oi[0].market.openInterestBn)})។ ${names(mica)} បញ្ជាក់អំពីវេទិកាដែលមានអាជ្ញាប័ណ្ណ MiCA សម្រាប់អ្នករស់នៅតំបន់សេដ្ឋកិច្ចអឺរ៉ុប (EEA)។ វេទិកាណាល្អជាងសម្រាប់អ្នក អាស្រ័យលើគូដែលអ្នកកំពុងសម្រេចចិត្ត – ជ្រើសរើសគូនោះនៅខាងក្រោម។`;
 
 function hubFaqs({ all, ranked, lowF, lowS, hi: top, mica, date, marketDate }: HubFacts): Faq[] {
   const later = all.filter((e) => addLater(e) !== "no");
+  const multi = byAccountType(all);
   const signupOnly = all.filter((e) => addLater(e) === "no");
   const noMica = all.filter((e) => !altInfo(e).mica);
   return [
     {
       q: "វេទិកាជួញដូរគ្រីបតូណា មានកម្រៃជួញដូរទាបជាងគេ?",
-      a: `នៅកម្រិតស្តង់ដារ ${names(lowF)} មានកម្រៃ Futures ទាបជាងគេ គឺ ${feePair(lowF[0].futuresFees)} (Maker / Taker) ហើយ ${names(lowS)} មានកម្រៃ Spot ទាបជាងគេ គឺ ${feePair(lowS[0].spotFees)}។ វេទិកាផ្សេងទៀត៖ ${ranked
+      a: `នៅកម្រិតស្តង់ដារ ${names(lowF)} មានកម្រៃ Futures ទាបជាងគេ គឺ ${feePair(lowF[0].futuresFees)} (Maker / Taker) ហើយ ${names(lowS)} មានកម្រៃ Spot ទាបជាងគេ គឺ ${spotPair(lowS[0])}។ វេទិកាផ្សេងទៀត៖ ${ranked
         .filter((e) => !lowF.includes(e))
-        .map((e) => `${e.name} ${feePair(e.futuresFees)} លើ Futures និង ${feePair(e.spotFees)} លើ Spot`)
-        .join("; ")}។ កម្រិត VIP និង Token របស់វេទិកា អាចបញ្ចុះអត្រាទាំងនេះបន្ថែមទៀត។`,
+        .map((e) => `${e.name} ${feePair(e.futuresFees)} លើ Futures និង ${spotPair(e)} លើ Spot`)
+        .join("; ")}។${multi.length ? ` ${byAccount(multi)}` : ""} កម្រិត VIP និង Token របស់វេទិកា អាចបញ្ចុះអត្រាទាំងនេះបន្ថែមទៀត។`,
     },
     {
       q: "វេទិកាជួញដូរគ្រីបតូណា ផ្តល់ Leverage ខ្ពស់ជាងគេ?",
       a: `${names(top)}៖ ${bare(top[0].maxLeverage)}។ វេទិកាផ្សេងទៀត៖ ${joinList(ranked.filter((e) => !top.includes(e)).map((e) => `${e.name} ${leverageOf(e)}x`))}។ ${leverageRiskFirst}`,
     },
     {
-      q: "វេទិកាជួញដូរគ្រីបតូណា មានទីផ្សារ Futures ជ្រៅជាងគេ?",
-      a: `វាស់តាម Open Interest លើ${cmcRanking} (ថ្ងៃទី ${marketDate})៖ ${joinList(ranked.map((e) => `${e.name} ${formatBn(e.market.openInterestBn)}`))}។ ${deeperMeans}`,
+      q: "វេទិកាជួញដូរគ្រីបតូណា មានទីផ្សារ Futures ធំជាងគេ?",
+      a: `វាស់តាម Open Interest លើ${cmcRanking} (ថ្ងៃទី ${marketDate})៖ ${joinList(ranked.map((e) => `${e.name} ${formatBn(e.market.openInterestBn)}`))}។ ${sizeNotCost}`,
     },
     {
       q: "វេទិកាជួញដូរណាខ្លះ មានវេទិកាសម្រាប់ EEA ដែលមានអាជ្ញាប័ណ្ណ MiCA?",
@@ -294,10 +295,8 @@ export const km: VersusText = {
   rows: {
     futuresFees: { label: "កម្រៃ Futures (Maker / Taker)", topic: "កម្រៃ Futures" },
     spotFees: { label: "កម្រៃ Spot (Maker / Taker)", topic: "កម្រៃ Spot" },
-    leverage: { label: "Leverage អតិបរមា", topic: "Leverage អតិបរមា" },
-    openInterest: { label: "Open Interest លើទីផ្សារ Derivatives", topic: "Open Interest" },
-    volume: { label: "បរិមាណជួញដូរ Derivatives 24 ម៉ោង", topic: "បរិមាណជួញដូរ Derivatives 24 ម៉ោង" },
-    markets: { label: "ចំនួនទីផ្សារ Derivatives", topic: "ចំនួនទីផ្សារ Derivatives" },
+    leverage: { label: "Leverage អតិបរមា (មិនរាប់ជាចំណុច)", topic: "" },
+    marketSize: { label: "ទីផ្សារ Derivatives៖ Open Interest · បរិមាណ 24 ម៉ោង · ចំនួនទីផ្សារ", topic: "ទំហំទីផ្សារ Derivatives" },
     users: { label: "អ្នកប្រើប្រាស់ (តួលេខដែលវេទិកាប្រកាស)", topic: "ចំនួនអ្នកប្រើប្រាស់" },
     assets: { label: "ទ្រព្យសកម្មដែលបានចុះបញ្ជី (តួលេខដែលវេទិកាប្រកាស)", topic: "" },
     founded: { label: "ឆ្នាំបង្កើត", topic: "" },
@@ -382,7 +381,7 @@ export const km: VersusText = {
       "at-a-glance": "ទិដ្ឋភាពរួម",
       verdict: "គួរជ្រើសរើសមួយណា",
       fees: "កម្រៃជួញដូរ",
-      leverage: "Leverage និងជម្រៅទីផ្សារ",
+      leverage: "Leverage និងទំហំទីផ្សារ",
       products: "ផលិតផល",
       countries: "ប្រទេស",
       kyc: "ការផ្ទៀងផ្ទាត់ (KYC)",
@@ -395,13 +394,14 @@ export const km: VersusText = {
     onThisPage: "នៅលើទំព័រនេះ",
 
     /* Hero */
-    updated: (date) => `បានពិនិត្យ និងធ្វើបច្ចុប្បន្នភាពថ្ងៃទី ${date}`,
+    updated: (checked, updated) =>
+      checked === updated ? `បានពិនិត្យ និងធ្វើបច្ចុប្បន្នភាពថ្ងៃទី ${updated}` : `ពិនិត្យព័ត៌មានថ្ងៃទី ${checked} · ធ្វើបច្ចុប្បន្នភាពទំព័រថ្ងៃទី ${updated}`,
     h1: (a, b) => `${named(a)} vs ${named(b)}៖ ប្រៀបធៀបកម្រៃជួញដូរ, Leverage និងសុវត្ថិភាព`,
     quickAnswer: "ចម្លើយខ្លី",
     keyFigures: "តួលេខសំខាន់ៗ",
     chips: (a, b, oiA, oiB) => [
       `Futures ${feePair(a.futuresFees)} vs ${feePair(b.futuresFees)}`,
-      `Spot ${feePair(a.spotFees)} vs ${feePair(b.spotFees)}`,
+      `Spot ${spotPair(a)} vs ${spotPair(b)}`,
       `Leverage ${leverageOf(a)}x vs ${leverageOf(b)}x`,
       `Open Interest ${oiA} vs ${oiB}`,
     ],
@@ -420,11 +420,13 @@ export const km: VersusText = {
       `ទោះអ្នកស្វែងរក «${a.name} vs ${b.name}» ឬ «${b.name} vs ${a.name}» ក៏ដោយ ការប្រៀបធៀបនៅតែដូចគ្នា។ ក្នុងចំណោម ${s.measurable} ចំណុចដែលតួលេខអាចសម្រេចបាន ${tally(a, b, s)}។ ចំណុចទាំងនេះមិនសំខាន់ស្មើគ្នាទេ – សម្រាប់អ្នកជួញដូរសកម្ម កម្រៃជួញដូរទាបជាង សំខាន់ជាងបញ្ជីកាក់វែងជាង – ដូច្នេះ ផ្តោតលើចំណុច ដែលត្រូវនឹងរបៀបជួញដូររបស់អ្នក។`,
     glanceCaption: (a, b) =>
       `${a.name} vs ${b.name}៖ កម្រៃជួញដូរ, Leverage, ទំហំទីផ្សារ, ផលិតផល, ប្រទេស, ការផ្ទៀងផ្ទាត់អត្តសញ្ញាណ និងលក្ខខណ្ឌកូដណែនាំ`,
+    /** Read out before the small line under a fee, which names the platform and the pairs the rate applies to. */
+    appliesTo: "អនុវត្តចំពោះ៖",
     compared: "ចំណុចប្រៀបធៀប",
     ahead: "នាំមុខ",
     level: "ស្មើគ្នា",
     glanceNote: (marketDate, date) =>
-      `កម្រៃជួញដូរ៖ កម្រិតស្តង់ដារ (មិនមែន VIP)។ Open Interest, បរិមាណជួញដូរ និងចំនួនទីផ្សារ៖ ${cmcRanking} ថ្ងៃទី ${marketDate}។ «–» មានន័យថា តម្លៃទាំងពីរមិនអាចតម្រៀបធៀបគ្នាបាន។ ព័ត៌មានផ្សេងទៀតទាំងអស់ យើងអានពីគេហទំព័ររបស់វេទិកាផ្ទាល់ កាលពីថ្ងៃទី ${date}។`,
+      `កម្រៃជួញដូរ៖ កម្រិតស្តង់ដារ (មិនមែន VIP) របស់វេទិកា ដែលមានឈ្មោះនៅក្រោមអត្រានីមួយៗ ហើយវេទិកាប្រចាំតំបន់ របស់វេទិកាជួញដូរដដែល អាចគិតកម្រៃខុសពីនេះ។ អត្រាដែលបង្ហាញជាចន្លោះ មានន័យថា អត្រានោះអាស្រ័យលើប្រភេទគណនី។ Leverage អតិបរមា មានបង្ហាញ ប៉ុន្តែមិនរាប់ជាចំណុចទេ។ Open Interest, បរិមាណជួញដូរ 24 ម៉ោង និងចំនួនទីផ្សារ (${cmcRanking} ថ្ងៃទី ${marketDate}) រាប់ជាចំណុចតែមួយ ហើយរាប់តែនៅពេលតួលេខទាំងបី ឱ្យលទ្ធផលដូចគ្នាប៉ុណ្ណោះ។ «–» មានន័យថា តម្លៃទាំងពីរមិនអាចតម្រៀបធៀបគ្នាបាន។ ព័ត៌មានផ្សេងទៀតទាំងអស់ យើងអានពីគេហទំព័ររបស់វេទិកាផ្ទាល់ កាលពីថ្ងៃទី ${date}។`,
 
     /* Verdict */
     verdictTitle: (a, b) => `${a.name} ឬ ${b.name}៖ គួរជ្រើសរើសមួយណា?`,
@@ -454,7 +456,7 @@ export const km: VersusText = {
     noTokenDiscount: "វេទិកានេះមិនបានប្រកាសការបញ្ចុះកម្រៃ ពេលបង់កម្រៃដោយ Token របស់ខ្លួនទេ។",
 
     /* Leverage */
-    leverageTitle: "Leverage និងជម្រៅទីផ្សារ",
+    leverageTitle: "Leverage និងទំហំទីផ្សារ",
     leverageRisk:
       "Leverage ខ្ពស់ធ្វើឱ្យហានិភ័យ Liquidation (ការបិទ Position ដោយបង្ខំ) កើនឡើងយ៉ាងខ្លាំង – កម្រិតអតិបរមាជាដែនកំណត់ មិនមែនជាអនុសាសន៍ទេ។",
     leverageCaption: (a, b) => `Leverage និងទិន្នន័យទីផ្សារ Derivatives៖ ${a.name} និង ${b.name}`,
@@ -588,10 +590,11 @@ export const km: VersusText = {
     answer: hubAnswer,
     faqs: hubFaqs,
 
-    updated: (date) => `បានពិនិត្យ និងធ្វើបច្ចុប្បន្នភាពថ្ងៃទី ${date}`,
+    updated: (checked, updated) =>
+      checked === updated ? `បានពិនិត្យ និងធ្វើបច្ចុប្បន្នភាពថ្ងៃទី ${updated}` : `ពិនិត្យព័ត៌មានថ្ងៃទី ${checked} · ធ្វើបច្ចុប្បន្នភាពទំព័រថ្ងៃទី ${updated}`,
     h1: (pairs) => `ប្រៀបធៀបវេទិកាជួញដូរគ្រីបតូ៖ ប្រៀបធៀបមួយទល់មួយ ${pairs} គូ`,
     lead: (exchangeCount) =>
-      `យើងប្រៀបធៀបវេទិកាជួញដូររូបិយប័ណ្ណគ្រីបតូ ${exchangeCount} គ្រប់គូ លើចំណុចដូចគ្នា៖ កម្រៃជួញដូរ, Leverage, ជម្រៅទីផ្សារ, ផលិតផល, ប្រទេសដែលអាចប្រើបាន, ការផ្ទៀងផ្ទាត់អត្តសញ្ញាណ, បទប្បញ្ញត្តិ និងប្រូម៉ូសិនកូដណែនាំ។ ការប្រៀបធៀបនីមួយៗ ប្រើតួលេខពីគេហទំព័ររបស់វេទិកាជួញដូរផ្ទាល់។`,
+      `យើងប្រៀបធៀបវេទិកាជួញដូររូបិយប័ណ្ណគ្រីបតូ ${exchangeCount} គ្រប់គូ លើចំណុចដូចគ្នា៖ កម្រៃជួញដូរ, Leverage, ទំហំទីផ្សារ, ផលិតផល, ប្រទេសដែលអាចប្រើបាន, ការផ្ទៀងផ្ទាត់អត្តសញ្ញាណ, បទប្បញ្ញត្តិ និងប្រូម៉ូសិនកូដណែនាំ។ ការប្រៀបធៀបនីមួយៗ ប្រើតួលេខពីគេហទំព័ររបស់វេទិកាជួញដូរផ្ទាល់។`,
     quickAnswer: "ចម្លើយខ្លី",
 
     pickTitle: "ជ្រើសរើសវេទិកាពីរដើម្បីប្រៀបធៀប",
@@ -601,7 +604,7 @@ export const km: VersusText = {
     referralCodeOf: (e) => `កូដណែនាំ ${e.name}`,
 
     tableTitle: (exchangeCount) => `វេទិកាជួញដូរទាំង ${exchangeCount} ដាក់ក្បែរគ្នា`,
-    tableText: "ប្រូម៉ូសិនសម្រាប់អ្នកប្រើប្រាស់ថ្មី, កម្រៃស្តង់ដារ (មិនមែន VIP), Leverage និងជម្រៅទីផ្សាររបស់វេទិកានីមួយៗ ក្នុងតារាងតែមួយ។",
+    tableText: "ប្រូម៉ូសិនសម្រាប់អ្នកប្រើប្រាស់ថ្មី, កម្រៃស្តង់ដារ (មិនមែន VIP), Leverage និងទំហំទីផ្សាររបស់វេទិកានីមួយៗ ក្នុងតារាងតែមួយ។",
     tableNote: (date, marketDate) =>
       `កម្រៃជួញដូរ៖ កម្រិតស្តង់ដារ តាមការប្រកាសរបស់វេទិកានីមួយៗ បានពិនិត្យថ្ងៃទី ${date}។ Open Interest និងចំនួនទីផ្សារ៖ CoinMarketCap ថ្ងៃទី ${marketDate}។`,
 

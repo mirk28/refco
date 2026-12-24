@@ -17,16 +17,20 @@ import { ArrowIcon } from "@/components/Icons";
 import {
   absoluteUrl,
   breadcrumbLd,
+  factsDate,
   faqLd,
+  feesDate,
   graph,
   monthYearFor,
+  monthYearOf,
+  oldest,
   pageListLd,
   prettyDate,
   shareImages,
   shortMonthYearFor,
   translationOfLd,
 } from "@/lib/seo";
-import { altInfo, highestLeverage, largestOpenInterest, lowestFutures, lowestSpot, withMica } from "@/lib/compare";
+import { altInfo, highestLeverage, largestOpenInterest, lowestFutures, lowestSpot, spotRivals, withMica } from "@/lib/compare";
 
 /*
  * Hub of all head-to-head comparisons, in every language. The words come from `hub` in `versusText(locale)`
@@ -39,7 +43,7 @@ const descriptionOf = (locale: Locale) =>
   versusText(locale).hub.description(
     getDictionary(locale).list(exchangesFor(locale).map((e) => e.name)),
     versusPairsFor(locale).length,
-    monthYearFor(locale),
+    monthYearOf(oldest(exchangesFor(locale).map(factsDate)), locale),
   );
 
 export function compareHubMetadata(locale: Locale): Metadata {
@@ -67,7 +71,10 @@ export function CompareHubPage({ locale }: { locale: Locale }) {
   const description = descriptionOf(locale);
   const monthYear = monthYearFor(locale);
   const ranked = [...exchanges].sort((a, b) => a.market.rank - b.market.rank);
-  const date = prettyDate(site.lastReviewed, locale);
+  const date = prettyDate(oldest(exchanges.map(factsDate)), locale);
+  const feeDate = prettyDate(oldest(exchanges.map(feesDate)), locale);
+  // The hub names one exchange as the cheapest on spot; it has no wording for a field without one.
+  if (spotRivals(exchanges).length) throw new Error("Compare hub: no exchange is the cheapest on spot for every account type – the hub texts need a wording for that");
   const marketDate = prettyDate(site.marketDataDate, locale);
   const crumbs = [
     { name: t.crumbHome, path: homePath(locale) },
@@ -118,7 +125,7 @@ export function CompareHubPage({ locale }: { locale: Locale }) {
           <Breadcrumbs items={crumbs} locale={locale} />
           <div style={{ padding: "18px 0 48px", maxWidth: 860 }}>
             <span className="updated">
-              <span className="dot" aria-hidden="true" /> {t.updated(prettyDate(site.allPagesUpdated, locale))}
+              <span className="dot" aria-hidden="true" /> {t.updated(date, prettyDate(site.allPagesUpdated, locale))}
             </span>
             <h1 style={{ margin: "14px 0", fontSize: "clamp(1.9rem, 3.6vw, 2.7rem)" }}>
               {t.h1(pairs.length)} <span className="muted" style={{ fontWeight: 650 }}>({monthYear})</span>
@@ -171,7 +178,7 @@ export function CompareHubPage({ locale }: { locale: Locale }) {
               <p>{t.tableText}</p>
               <ComparisonTable list={ranked} locale={locale} />
               <p className="small muted" style={{ marginTop: 12 }}>
-                {t.tableNote(date, marketDate)}
+                {t.tableNote(feeDate, marketDate)}
               </p>
             </section>
 

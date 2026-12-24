@@ -15,7 +15,7 @@ import { exchanges } from "@/data/exchanges";
 import type { CountryKey, FeatureKey } from "@/data/alternatives";
 import { getDictionary } from "@/i18n";
 import { compareText } from "@/i18n/compare";
-import { addLater, altInfo as altInfoIn, feePair, leverageOf, verb } from "@/lib/compare";
+import { addLater, altInfo as altInfoIn, byAccountType, feePair, leverageOf, spotPair, verb } from "@/lib/compare";
 import { formatBn as formatBnIn, prettyDate as prettyDateIn } from "@/lib/seo";
 import type { ScoreRow, ScoreSummary } from "@/lib/versus";
 import { site } from "@/config/site";
@@ -28,7 +28,7 @@ const joinList = getDictionary(locale).list;
 const altInfo = (e: Exchange) => altInfoIn(e, locale);
 const formatBn = (n: number) => formatBnIn(n, locale);
 const prettyDate = (iso: string) => prettyDateIn(iso, locale);
-const { advantages, feeSentence, names } = ct;
+const { advantages, byAccount, feeSentence, names } = ct;
 const featureList = ct.features;
 const countryList = ct.countries;
 type Country = (typeof countryList)[number];
@@ -95,8 +95,8 @@ function leverageSentence(a: Exchange, b: Exchange): string {
 }
 
 function depthSentence(a: Exchange, b: Exchange): string {
-  const deeper = a.market.openInterestBn >= b.market.openInterestBn ? a : b;
-  return `Selon le classement des produits dérivés de CoinMarketCap (${prettyDate(site.marketDataDate)}), ${a.name} affichait ${formatBn(a.market.openInterestBn)} d'open interest (intérêt ouvert) sur ${a.market.markets} marchés et ${b.name} ${formatBn(b.market.openInterestBn)} sur ${b.market.markets}. ${deeper.name} offre le marché le plus profond, ce qui se traduit en général par des spreads plus serrés sur les gros ordres.`;
+  const larger = a.market.openInterestBn >= b.market.openInterestBn ? a : b;
+  return `Selon le classement des produits dérivés de CoinMarketCap (${prettyDate(site.marketDataDate)}), ${a.name} affichait ${formatBn(a.market.openInterestBn)} d'open interest (intérêt ouvert) sur ${a.market.markets} marchés et ${b.name} ${formatBn(b.market.openInterestBn)} sur ${b.market.markets}. ${larger.name} a l'open interest le plus élevé des deux. L'open interest indique la taille d'un marché, pas le coût du trading : nous n'avons mesuré ni les spreads ni la profondeur des carnets d'ordres.`;
 }
 
 /** Products that `a` shows on its site and `b` does not, as one sentence ("" when there are none). */
@@ -253,19 +253,20 @@ function buildVersusFaqs(a: Exchange, b: Exchange, s: ScoreSummary, differing: C
 /* ------------------------------ comparison hub ------------------------------ */
 
 const hubAnswer = ({ lowF, hi, oi, mica }: HubFacts) =>
-  `${names(lowF)} ${verb(lowF, "a", "ont")} les frais futures standard les plus bas (${feePair(lowF[0].futuresFees)} maker / taker), ${names(hi)} le levier le plus élevé (${leverageOf(hi[0])}x) et ${names(oi)} le marché des dérivés le plus profond, avec ${formatBn(oi[0].market.openInterestBn)} d'open interest (intérêt ouvert). ${names(mica)} ${verb(mica, "dispose", "disposent")} d'une plateforme agréée MiCA pour les utilisateurs résidant dans l'Espace économique européen (EEE). La plateforme qui vous convient le mieux dépend des deux entre lesquelles vous hésitez : choisissez la paire ci-dessous.`;
+  `${names(lowF)} ${verb(lowF, "a", "ont")} les frais futures standard les plus bas (${feePair(lowF[0].futuresFees)} maker / taker), ${names(hi)} le levier le plus élevé (${leverageOf(hi[0])}x) et ${names(oi)} l'open interest (intérêt ouvert) le plus élevé sur les dérivés, avec ${formatBn(oi[0].market.openInterestBn)}. ${names(mica)} ${verb(mica, "dispose", "disposent")} d'une plateforme agréée MiCA pour les utilisateurs résidant dans l'Espace économique européen (EEE). La plateforme qui vous convient le mieux dépend des deux entre lesquelles vous hésitez : choisissez la paire ci-dessous.`;
 
 function hubFaqs({ all, ranked, lowF, lowS, hi, mica, date, marketDate }: HubFacts): Faq[] {
   const later = all.filter((e) => addLater(e) !== "no");
+  const multi = byAccountType(all);
   const signupOnly = all.filter((e) => addLater(e) === "no");
   const noMica = all.filter((e) => !altInfo(e).mica);
   return [
     {
       q: "Quelle plateforme crypto a les frais les plus bas ?",
-      a: `Au niveau standard, ${names(lowF)} ${verb(lowF, "a", "ont")} les frais futures les plus bas avec ${feePair(lowF[0].futuresFees)} (maker / taker), et ${names(lowS)} les frais spot les plus bas avec ${feePair(lowS[0].spotFees)}. Les autres plateformes : ${ranked
+      a: `Au niveau standard, ${names(lowF)} ${verb(lowF, "a", "ont")} les frais futures les plus bas avec ${feePair(lowF[0].futuresFees)} (maker / taker), et ${names(lowS)} les frais spot les plus bas avec ${spotPair(lowS[0])}. Les autres plateformes : ${ranked
         .filter((e) => !lowF.includes(e))
-        .map((e) => `${e.name} ${feePair(e.futuresFees)} sur les futures et ${feePair(e.spotFees)} sur le spot`)
-        .join(" ; ")}. Les niveaux VIP et les tokens des plateformes réduisent encore ces taux.`,
+        .map((e) => `${e.name} ${feePair(e.futuresFees)} sur les futures et ${spotPair(e)} sur le spot`)
+        .join(" ; ")}.${multi.length ? ` ${byAccount(multi)}` : ""} Les niveaux VIP et les tokens des plateformes réduisent encore ces taux.`,
     },
     {
       q: "Quelle plateforme crypto offre le levier le plus élevé ?",
@@ -275,8 +276,8 @@ function hubFaqs({ all, ranked, lowF, lowS, hi, mica, date, marketDate }: HubFac
         .join(", ")}. ${leverageRisk}`,
     },
     {
-      q: "Quelle plateforme crypto a le marché futures le plus profond ?",
-      a: `En open interest (intérêt ouvert), selon le classement des produits dérivés de CoinMarketCap (${marketDate}) : ${ranked.map((e) => `${e.name} ${formatBn(e.market.openInterestBn)}`).join(", ")}. Un marché plus profond se traduit en général par des spreads plus serrés sur les gros ordres.`,
+      q: "Quelle plateforme crypto a le plus grand marché des futures ?",
+      a: `En open interest (intérêt ouvert), selon le classement des produits dérivés de CoinMarketCap (${marketDate}) : ${ranked.map((e) => `${e.name} ${formatBn(e.market.openInterestBn)}`).join(", ")}. L'open interest indique la taille d'un marché, pas le coût du trading : nous n'avons mesuré ni les spreads ni la profondeur des carnets d'ordres.`,
     },
     {
       q: "Quelles plateformes crypto ont une entité agréée MiCA pour l'EEE ?",
@@ -300,10 +301,8 @@ export const fr: VersusText = {
   rows: {
     futuresFees: { label: "Frais futures (maker / taker)", topic: "les frais futures" },
     spotFees: { label: "Frais spot (maker / taker)", topic: "les frais spot" },
-    leverage: { label: "Levier max.", topic: "le levier maximal" },
-    openInterest: { label: "Open interest des dérivés", topic: "l'open interest" },
-    volume: { label: "Volume des dérivés (24 h)", topic: "le volume des dérivés sur 24 heures" },
-    markets: { label: "Marchés dérivés", topic: "le nombre de marchés dérivés" },
+    leverage: { label: "Levier max. (non compté)", topic: "" },
+    marketSize: { label: "Marché des dérivés : open interest · volume 24 h · marchés", topic: "la taille du marché des dérivés" },
     users: { label: "Utilisateurs (selon la plateforme)", topic: "le nombre d'utilisateurs" },
     assets: { label: "Actifs listés (selon la plateforme)", topic: "" },
     founded: { label: "Création", topic: "" },
@@ -373,7 +372,7 @@ export const fr: VersusText = {
       "at-a-glance": "Vue d'ensemble",
       verdict: "Laquelle choisir",
       fees: "Frais",
-      leverage: "Levier et profondeur",
+      leverage: "Levier et taille du marché",
       products: "Produits",
       countries: "Pays",
       kyc: "Vérification (KYC)",
@@ -386,13 +385,14 @@ export const fr: VersusText = {
     onThisPage: "Sur cette page",
 
     /* Hero */
-    updated: (date) => `Vérifié et mis à jour le ${date}`,
+    updated: (checked, updated) =>
+      checked === updated ? `Vérifié et mis à jour le ${updated}` : `Informations vérifiées le ${checked} · page mise à jour le ${updated}`,
     h1: (a, b) => `${a.name} vs ${b.name} : frais, levier et sécurité comparés`,
     quickAnswer: "En bref",
     keyFigures: "Chiffres clés",
     chips: (a, b, oiA, oiB) => [
       `Futures ${feePair(a.futuresFees)} vs ${feePair(b.futuresFees)}`,
-      `Spot ${feePair(a.spotFees)} vs ${feePair(b.spotFees)}`,
+      `Spot ${spotPair(a)} vs ${spotPair(b)}`,
       `Levier ${leverageOf(a)}x vs ${leverageOf(b)}x`,
       `Open interest ${oiA} vs ${oiB}`,
     ],
@@ -411,11 +411,13 @@ export const fr: VersusText = {
     glanceText: (a, b, s) =>
       `Que vous cherchiez ${a.name} vs ${b.name} ou ${b.name} vs ${a.name}, le comparatif est le même. Sur les ${s.measurable} points que les chiffres permettent de départager, ${a.name} a l'avantage sur ${s.a.length} et ${b.name} sur ${s.b.length}${s.tie.length ? ` ; ${level(s.tie.length)}` : ""}. Tous les points n'ont pas le même poids : pour un trader actif, des frais plus bas comptent davantage qu'une liste de cryptos plus longue. Regardez donc d'abord les lignes qui correspondent à votre façon de trader.`,
     glanceCaption: (a, b) => `${a.name} vs ${b.name} : frais, levier, taille du marché, produits, pays, vérification et règles de parrainage`,
+    /** Read out before the small line under a fee, which names the platform and the pairs the rate applies to. */
+    appliesTo: "S'applique à :",
     compared: "Critère",
     ahead: "Avantage",
     level: "Égalité",
     glanceNote: (marketDate, date) =>
-      `Frais : niveau standard (hors VIP). Open interest, volume et marchés : classement des produits dérivés de CoinMarketCap, ${marketDate}. « – » signifie que les deux valeurs ne peuvent pas être départagées. Tout le reste a été relevé sur les sites des plateformes le ${date}.`,
+      `Frais : niveau standard (hors VIP) de la plateforme indiquée sous chaque taux ; une plateforme régionale de la même marque peut facturer d'autres taux. Une fourchette signifie que le taux dépend du type de compte. Le levier maximal figure dans le tableau, mais ne compte pas comme un point. L'open interest, le volume sur 24 heures et le nombre de marchés (classement des produits dérivés de CoinMarketCap, ${marketDate}) comptent pour un seul point, et seulement lorsque les trois vont dans le même sens. « – » signifie que les deux valeurs ne peuvent pas être départagées. Tout le reste a été relevé sur les sites des plateformes le ${date}.`,
 
     /* Verdict */
     verdictTitle: (a, b) => `${a.name} ou ${b.name} : quelle plateforme choisir ?`,
@@ -444,7 +446,7 @@ export const fr: VersusText = {
     noTokenDiscount: "Aucune réduction n'est publiée pour le paiement des frais avec un token de la plateforme.",
 
     /* Leverage */
-    leverageTitle: "Levier et profondeur de marché",
+    leverageTitle: "Levier et taille du marché",
     leverageRisk: "Un effet de levier élevé augmente fortement le risque de liquidation : le maximum est une limite, pas une recommandation.",
     leverageCaption: (a, b) => `Levier et données du marché des dérivés ${de(a.name)} et ${de(b.name)}`,
     maxLeverage: "Levier max.",
@@ -581,10 +583,11 @@ export const fr: VersusText = {
     answer: hubAnswer,
     faqs: hubFaqs,
 
-    updated: (date) => `Vérifié et mis à jour le ${date}`,
+    updated: (checked, updated) =>
+      checked === updated ? `Vérifié et mis à jour le ${updated}` : `Informations vérifiées le ${checked} · page mise à jour le ${updated}`,
     h1: (pairs) => `Comparatif des plateformes crypto : ${pairs} face-à-face`,
     lead: (exchangeCount) =>
-      `${exchangeCount} plateformes d'échange de cryptomonnaies, chaque paire comparée sur les mêmes points : frais, levier, profondeur de marché, produits, disponibilité par pays, vérification d'identité, régulation et offres de parrainage. Chaque face-à-face repose sur les chiffres publiés par les plateformes sur leurs propres sites.`,
+      `${exchangeCount} plateformes d'échange de cryptomonnaies, chaque paire comparée sur les mêmes points : frais, levier, taille du marché, produits, disponibilité par pays, vérification d'identité, régulation et offres de parrainage. Chaque face-à-face repose sur les chiffres publiés par les plateformes sur leurs propres sites.`,
     quickAnswer: "En bref",
 
     pickTitle: "Choisissez deux plateformes à comparer",
@@ -594,7 +597,7 @@ export const fr: VersusText = {
     referralCodeOf: (e) => `Code de parrainage ${e.name}`,
 
     tableTitle: (exchangeCount) => `Les ${exchangeCount} plateformes côte à côte`,
-    tableText: "Offres de bienvenue, frais standard (hors VIP), levier et profondeur de marché de chaque plateforme, dans un seul tableau.",
+    tableText: "Offres de bienvenue, frais standard (hors VIP), levier et taille du marché de chaque plateforme, dans un seul tableau.",
     tableNote: (date, marketDate) =>
       `Frais : niveau standard publié par chaque plateforme, vérifié le ${date}. Open interest et marchés : CoinMarketCap, ${marketDate}.`,
 

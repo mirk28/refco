@@ -28,7 +28,7 @@ export const kucoin: AlternativesText = {
     },
     {
       title: "Soko dogo la futures",
-      text: "Kiasi cha biashara ya futures kwenye KuCoin ni kidogo kuliko cha majukwaa matano yanayoongoza kwenye orodha ya derivatives ya CoinMarketCap. Vitabu vikubwa vya oda kwa kawaida humaanisha spread finyu zaidi kwa oda kubwa.",
+      text: "Kiasi cha biashara ya futures kwenye KuCoin ni kidogo kuliko cha majukwaa matano yanayoongoza kwenye orodha ya derivatives ya CoinMarketCap. Hatukupima spread wala kina cha kitabu cha oda.",
     },
     {
       title: "Ada za juu zaidi kwa tokeni ndogo",

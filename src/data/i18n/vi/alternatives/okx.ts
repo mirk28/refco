@@ -1,12 +1,12 @@
 import type { AlternativesText } from "../../../types";
 
 export const okx: AlternativesText = {
-  role: "Phí thấp, quyền chọn và MiCA",
-  pick: "OKX kết hợp phí thấp với quyền chọn và nền tảng được cấp phép theo MiCA dành cho Khu vực Kinh tế châu Âu (EEA)",
+  role: "Phí Futures thấp, quyền chọn và MiCA",
+  pick: "OKX kết hợp phí Futures thấp với quyền chọn và nền tảng được cấp phép theo MiCA dành cho Khu vực Kinh tế châu Âu (EEA)",
   pitch:
-    "OKX thu phí 0,08% maker / 0,10% taker cho Spot và 0,02% / 0,05% cho Futures và hợp đồng vĩnh cửu, niêm yết quyền chọn với phí 0,03% và công bố bằng chứng dự trữ mỗi tháng. Người cư trú tại Khu vực Kinh tế châu Âu (EEA) có nền tảng được cấp phép theo MiCA là OKX Europe – nhưng tại đây hợp đồng vĩnh cửu chỉ có đòn bẩy tối đa 10x.",
+    "OKX thu phí 0,02% maker / 0,05% taker cho Futures và hợp đồng vĩnh cửu, còn với Spot trên OKX Europe là 0,08% / 0,10% hoặc 0,10% / 0,20% tùy theo loại tài khoản; sàn niêm yết quyền chọn với phí 0,03% và công bố bằng chứng dự trữ mỗi tháng. Người cư trú tại Khu vực Kinh tế châu Âu (EEA) có nền tảng được cấp phép theo MiCA là OKX Europe – nhưng tại đây hợp đồng vĩnh cửu chỉ có đòn bẩy tối đa 10x.",
   chooseIf: [
-    "Bạn muốn mức phí tiêu chuẩn thấp cho Spot, Futures và quyền chọn",
+    "Bạn muốn mức phí tiêu chuẩn thấp cho Futures và quyền chọn",
     "Bạn sống tại EEA và muốn dùng sàn được cấp phép theo MiCA",
     "Bạn coi trọng bằng chứng dự trữ hằng tháng có thể tự đối chiếu với số dư tài khoản",
   ],
@@ -16,7 +16,7 @@ export const okx: AlternativesText = {
     "Bạn có thể quên nhập mã giới thiệu – OKX không bổ sung mã sau khi đăng ký",
   ],
   intro:
-    "OKX là một trong những sàn giao dịch lớn nhất cho giao dịch giao ngay (Spot) và phái sinh, với mức phí tiêu chuẩn thấp và bằng chứng dự trữ (Proof of Reserves) công bố hằng tháng. Người dùng tìm sàn thay thế OKX chủ yếu vì những gì bạn giao dịch được phụ thuộc nhiều vào nơi bạn sống (trên OKX Europe, hợp đồng tương lai vĩnh cửu chỉ có đòn bẩy tối đa 10x), vì trang toàn cầu dừng ở mức 100x hoặc vì OKX không phục vụ người dùng tại Canada, Ấn Độ, Nhật Bản và Hồng Kông. Trang này so sánh OKX với sáu sàn thay thế gần nhất, dựa trên số liệu từ trang web của chính các sàn.",
+    "OKX là một trong những sàn giao dịch lớn nhất cho giao dịch giao ngay (Spot) và phái sinh, với mức phí Futures tiêu chuẩn thấp và bằng chứng dự trữ (Proof of Reserves) công bố hằng tháng. Người dùng tìm sàn thay thế OKX chủ yếu vì những gì bạn giao dịch được phụ thuộc nhiều vào nơi bạn sống (trên OKX Europe, hợp đồng tương lai vĩnh cửu chỉ có đòn bẩy tối đa 10x), vì trang toàn cầu dừng ở mức 100x hoặc vì OKX không phục vụ người dùng tại Canada, Ấn Độ, Nhật Bản và Hồng Kông. Trang này so sánh OKX với sáu sàn thay thế gần nhất, dựa trên số liệu từ trang web của chính các sàn.",
   reasons: [
     {
       title: "Đòn bẩy bị giới hạn – nhất là tại châu Âu",
@@ -44,7 +44,7 @@ export const okx: AlternativesText = {
     },
   ],
   stayIf: [
-    "Bạn quan tâm đến phí: 0,08% / 0,10% cho Spot và 0,02% / 0,05% cho Futures là mức phí tiêu chuẩn thấp",
+    "Bạn quan tâm đến phí Futures: 0,02% maker / 0,05% taker là mức phí tiêu chuẩn thấp",
     "Bạn giao dịch quyền chọn hoặc Futures có kỳ hạn bên cạnh hợp đồng vĩnh cửu",
     "Bạn cư trú tại EEA và muốn ở lại trên nền tảng được cấp phép theo MiCA",
   ],

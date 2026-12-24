@@ -55,7 +55,8 @@ export const es: AlternativesTexts = {
   noneOfThem: "Ninguna de ellas",
 
   /* ---------------------------------- hero ---------------------------------- */
-  updated: (date) => `Comprobado y actualizado el ${date}`,
+  updated: (checked, updated) =>
+    checked === updated ? `Comprobado y actualizado el ${updated}` : `Datos comprobados el ${checked} · página actualizada el ${updated}`,
   h1: (name, n) => `Alternativas a ${name}: ${n} exchanges comparados`,
   quickAnswer: "Respuesta rápida",
   chipsLabel: "Qué se compara",
@@ -152,7 +153,7 @@ export const es: AlternativesTexts = {
   needLowestFutures: "Las comisiones de futuros más bajas",
   needLowestSpot: "Las comisiones spot más bajas",
   needHighestLeverage: "El mayor apalancamiento",
-  needDeepest: "El mercado de derivados más profundo",
+  needDeepest: "El mayor interés abierto en derivados",
   needMostMarkets: "El mayor número de mercados de derivados",
   needMica: "Una plataforma autorizada bajo MiCA para el EEE",
   needAddLater: "Poder añadir el código de referido después del registro",

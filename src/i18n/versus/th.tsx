@@ -16,7 +16,7 @@ import type { Exchange, Faq } from "@/data/exchanges";
 import type { CountryKey, FeatureKey } from "@/data/alternatives";
 import { getDictionary } from "@/i18n";
 import { compareText } from "@/i18n/compare";
-import { addLater, altInfo as altInfoIn, feePair, leverageOf } from "@/lib/compare";
+import { addLater, altInfo as altInfoIn, byAccountType, feePair, leverageOf, spotPair } from "@/lib/compare";
 import { formatBn as formatBnIn, prettyDate as prettyDateIn } from "@/lib/seo";
 import type { ScoreRow, ScoreSummary } from "@/lib/versus";
 import { site } from "@/config/site";
@@ -30,7 +30,7 @@ const joinList = getDictionary(locale).list;
 const altInfo = (e: Exchange) => altInfoIn(e, locale);
 const formatBn = (n: number) => formatBnIn(n, locale);
 const prettyDate = (iso: string) => prettyDateIn(iso, locale);
-const { advantages, feeSentence, names } = ct;
+const { advantages, byAccount, feeSentence, names } = ct;
 const featureList = ct.features;
 const countryList = ct.countries;
 type Country = (typeof countryList)[number];
@@ -79,8 +79,8 @@ function leverageSentence(a: Exchange, b: Exchange): string {
 }
 
 function depthSentence(a: Exchange, b: Exchange): string {
-  const deeper = a.market.openInterestBn >= b.market.openInterestBn ? a : b;
-  return `ใน${cmcRanking} (${prettyDate(site.marketDataDate)}) ${a.name} มี Open Interest (สถานะคงค้าง) ${formatBn(a.market.openInterestBn)} ในตลาดอนุพันธ์ ${a.market.markets} ตลาด และ ${b.name} มี ${formatBn(b.market.openInterestBn)} ใน ${b.market.markets} ตลาด ${deeper.name} มีตลาดที่ลึกกว่า ซึ่งมักหมายถึงสเปรดที่แคบกว่าสำหรับคำสั่งขนาดใหญ่`;
+  const larger = a.market.openInterestBn >= b.market.openInterestBn ? a : b;
+  return `ใน${cmcRanking} (${prettyDate(site.marketDataDate)}) ${a.name} มี Open Interest (สถานะคงค้าง) ${formatBn(a.market.openInterestBn)} ในตลาดอนุพันธ์ ${a.market.markets} ตลาด และ ${b.name} มี ${formatBn(b.market.openInterestBn)} ใน ${b.market.markets} ตลาด ${larger.name} มี Open Interest สูงกว่า Open Interest แสดงขนาดของตลาด ไม่ใช่ต้นทุนการเทรด เราไม่ได้วัดสเปรดหรือความลึกของ Order Book`;
 }
 
 /** Products that `a` shows on its site and `b` does not, as one sentence ("" when there are none). */
@@ -234,26 +234,27 @@ function buildVersusFaqs(a: Exchange, b: Exchange, s: ScoreSummary, differing: C
 /* ------------------------------ comparison hub ------------------------------ */
 
 const hubAnswer = ({ lowF, hi: top, oi, mica }: HubFacts) =>
-  `${names(lowF)} มีค่าธรรมเนียม Futures มาตรฐานต่ำที่สุด (${feePair(lowF[0].futuresFees)} Maker / Taker) ${names(top)} มีเลเวอเรจสูงที่สุด (${leverageOf(top[0])}x) และ ${names(oi)} มีตลาดอนุพันธ์ที่ลึกที่สุด (Open Interest ${formatBn(oi[0].market.openInterestBn)}) ${names(mica)} ระบุแพลตฟอร์มที่ได้รับอนุญาตตาม MiCA สำหรับผู้ที่อาศัยอยู่ในเขตเศรษฐกิจยุโรป (EEA) กระดานเทรดแห่งไหนดีกว่าสำหรับคุณขึ้นอยู่กับคู่ที่กำลังตัดสินใจ เลือกคู่นั้นได้ด้านล่าง`;
+  `${names(lowF)} มีค่าธรรมเนียม Futures มาตรฐานต่ำที่สุด (${feePair(lowF[0].futuresFees)} Maker / Taker) ${names(top)} มีเลเวอเรจสูงที่สุด (${leverageOf(top[0])}x) และ ${names(oi)} มี Open Interest ในตลาดอนุพันธ์สูงที่สุด (${formatBn(oi[0].market.openInterestBn)}) ${names(mica)} ระบุแพลตฟอร์มที่ได้รับอนุญาตตาม MiCA สำหรับผู้ที่อาศัยอยู่ในเขตเศรษฐกิจยุโรป (EEA) กระดานเทรดแห่งไหนดีกว่าสำหรับคุณขึ้นอยู่กับคู่ที่กำลังตัดสินใจ เลือกคู่นั้นได้ด้านล่าง`;
 
 function hubFaqs({ all, ranked, lowF, lowS, hi: top, mica, date, marketDate }: HubFacts): Faq[] {
   const later = all.filter((e) => addLater(e) !== "no");
+  const multi = byAccountType(all);
   const signupOnly = all.filter((e) => addLater(e) === "no");
   const noMica = all.filter((e) => !altInfo(e).mica);
   return [
     {
       q: "กระดานเทรดคริปโตไหนค่าธรรมเนียมต่ำที่สุด?",
-      a: `ที่ระดับมาตรฐาน ${names(lowF)} มีค่าธรรมเนียม Futures ต่ำที่สุดที่ ${feePair(lowF[0].futuresFees)} (Maker / Taker) และ ${names(lowS)} มีค่าธรรมเนียม Spot ต่ำที่สุดที่ ${feePair(lowS[0].spotFees)} กระดานเทรดอื่น: ${joinList(
-        ranked.filter((e) => !lowF.includes(e)).map((e) => `${e.name} (Futures ${feePair(e.futuresFees)}, Spot ${feePair(e.spotFees)})`),
-      )} ระดับ VIP และโทเคนของกระดานเทรดช่วยลดอัตราค่าธรรมเนียมลงได้อีก`,
+      a: `ที่ระดับมาตรฐาน ${names(lowF)} มีค่าธรรมเนียม Futures ต่ำที่สุดที่ ${feePair(lowF[0].futuresFees)} (Maker / Taker) และ ${names(lowS)} มีค่าธรรมเนียม Spot ต่ำที่สุดที่ ${spotPair(lowS[0])} กระดานเทรดอื่น: ${joinList(
+        ranked.filter((e) => !lowF.includes(e)).map((e) => `${e.name} (Futures ${feePair(e.futuresFees)}, Spot ${spotPair(e)})`),
+      )}${multi.length ? ` ${byAccount(multi)}` : ""} ระดับ VIP และโทเคนของกระดานเทรดช่วยลดอัตราค่าธรรมเนียมลงได้อีก`,
     },
     {
       q: "กระดานเทรดคริปโตไหนให้เลเวอเรจสูงที่สุด?",
       a: `${names(top)}: ${bare(top[0].maxLeverage)} กระดานเทรดอื่น: ${joinList(ranked.filter((e) => !top.includes(e)).map((e) => `${e.name} ${leverageOf(e)}x`))} ${leverageRisk}`,
     },
     {
-      q: "กระดานเทรดคริปโตไหนมีตลาด Futures ลึกที่สุด?",
-      a: `วัดจาก Open Interest (สถานะคงค้าง) ใน${cmcRanking} (${marketDate}): ${joinList(ranked.map((e) => `${e.name} ${formatBn(e.market.openInterestBn)}`))} ตลาดที่ลึกกว่ามักหมายถึงสเปรดที่แคบกว่าสำหรับคำสั่งขนาดใหญ่`,
+      q: "กระดานเทรดคริปโตไหนมีตลาด Futures ใหญ่ที่สุด?",
+      a: `วัดจาก Open Interest (สถานะคงค้าง) ใน${cmcRanking} (${marketDate}): ${joinList(ranked.map((e) => `${e.name} ${formatBn(e.market.openInterestBn)}`))} Open Interest แสดงขนาดของตลาด ไม่ใช่ต้นทุนการเทรด เราไม่ได้วัดสเปรดหรือความลึกของ Order Book`,
     },
     {
       q: "กระดานเทรดไหนมีแพลตฟอร์มที่ได้รับอนุญาตตาม MiCA สำหรับ EEA?",
@@ -277,10 +278,8 @@ export const th: VersusText = {
   rows: {
     futuresFees: { label: "ค่าธรรมเนียม Futures (Maker / Taker)", topic: "ค่าธรรมเนียม Futures" },
     spotFees: { label: "ค่าธรรมเนียม Spot (Maker / Taker)", topic: "ค่าธรรมเนียม Spot" },
-    leverage: { label: "เลเวอเรจสูงสุด", topic: "เลเวอเรจสูงสุด" },
-    openInterest: { label: "Open Interest ของตลาดอนุพันธ์", topic: "มูลค่า Open Interest" },
-    volume: { label: "ปริมาณการซื้อขายอนุพันธ์ 24 ชั่วโมง", topic: "ปริมาณการซื้อขายอนุพันธ์ 24 ชั่วโมง" },
-    markets: { label: "จำนวนตลาดอนุพันธ์", topic: "จำนวนตลาดอนุพันธ์" },
+    leverage: { label: "เลเวอเรจสูงสุด (ไม่นับรวม)", topic: "" },
+    marketSize: { label: "ตลาดอนุพันธ์: Open Interest · ปริมาณการซื้อขาย 24 ชั่วโมง · จำนวนตลาด", topic: "ขนาดตลาดอนุพันธ์" },
     users: { label: "ผู้ใช้ (ตัวเลขของกระดานเทรดเอง)", topic: "จำนวนผู้ใช้" },
     assets: { label: "สินทรัพย์ที่เปิดให้เทรด (ตัวเลขของกระดานเทรดเอง)", topic: "" },
     founded: { label: "ปีที่ก่อตั้ง", topic: "" },
@@ -365,7 +364,7 @@ export const th: VersusText = {
       "at-a-glance": "ภาพรวม",
       verdict: "ควรเลือกแห่งไหน",
       fees: "ค่าธรรมเนียม",
-      leverage: "เลเวอเรจและความลึกของตลาด",
+      leverage: "เลเวอเรจและขนาดตลาด",
       products: "ผลิตภัณฑ์",
       countries: "ประเทศ",
       kyc: "การยืนยันตัวตน (KYC)",
@@ -378,13 +377,14 @@ export const th: VersusText = {
     onThisPage: "ในหน้านี้",
 
     /* Hero */
-    updated: (date) => `ตรวจสอบและอัปเดตเมื่อ ${date}`,
+    updated: (checked, updated) =>
+      checked === updated ? `ตรวจสอบและอัปเดตเมื่อ ${updated}` : `ตรวจสอบข้อมูลเมื่อ ${checked} · อัปเดตหน้าเมื่อ ${updated}`,
     h1: (a, b) => `${named(a)} vs ${named(b)}: เปรียบเทียบค่าธรรมเนียม เลเวอเรจ และความปลอดภัย`,
     quickAnswer: "สรุปสั้น ๆ",
     keyFigures: "ตัวเลขสำคัญ",
     chips: (a, b, oiA, oiB) => [
       `Futures ${feePair(a.futuresFees)} vs ${feePair(b.futuresFees)}`,
-      `Spot ${feePair(a.spotFees)} vs ${feePair(b.spotFees)}`,
+      `Spot ${spotPair(a)} vs ${spotPair(b)}`,
       `เลเวอเรจ ${leverageOf(a)}x vs ${leverageOf(b)}x`,
       `Open Interest ${oiA} vs ${oiB}`,
     ],
@@ -402,11 +402,13 @@ export const th: VersusText = {
     glanceText: (a, b, s) =>
       `จะค้นหา “${a.name} vs ${b.name}” หรือ “${b.name} vs ${a.name}” ก็ได้ผลเปรียบเทียบเดียวกัน จาก ${s.measurable} ข้อที่ตัดสินได้ด้วยตัวเลข ${tally(a, b, s)} แต่ละข้อมีน้ำหนักไม่เท่ากัน เช่น สำหรับเทรดเดอร์ที่เทรดบ่อย ค่าธรรมเนียมที่ต่ำกว่าสำคัญกว่ารายชื่อเหรียญที่ยาวกว่า จึงควรดูข้อที่ตรงกับวิธีเทรดของคุณ`,
     glanceCaption: (a, b) => `${a.name} vs ${b.name}: ค่าธรรมเนียม เลเวอเรจ ขนาดตลาด ผลิตภัณฑ์ ประเทศ การยืนยันตัวตน และกฎของรหัสแนะนำ`,
+    /** Read out before the small line under a fee, which names the platform and the pairs the rate applies to. */
+    appliesTo: "ใช้กับ:",
     compared: "หัวข้อ",
     ahead: "ได้เปรียบ",
     level: "เสมอกัน",
     glanceNote: (marketDate, date) =>
-      `ค่าธรรมเนียม: ระดับมาตรฐาน (ไม่ใช่ VIP) Open Interest ปริมาณการซื้อขาย และจำนวนตลาด: ${cmcRanking} ณ วันที่ ${marketDate} “–” หมายถึงจัดอันดับสองค่านี้เทียบกันไม่ได้ ข้อมูลอื่นทั้งหมดอ่านจากเว็บไซต์ของกระดานเทรดเองเมื่อวันที่ ${date}`,
+      `ค่าธรรมเนียม: ระดับมาตรฐาน (ไม่ใช่ VIP) ของแพลตฟอร์มที่ระบุไว้ใต้แต่ละอัตรา แพลตฟอร์มเฉพาะภูมิภาคของกระดานเทรดเดียวกันอาจคิดอัตราต่างออกไป ช่วงตัวเลขหมายถึงอัตราขึ้นอยู่กับประเภทบัญชี เลเวอเรจสูงสุดแสดงไว้ในตาราง แต่ไม่นับรวมในข้อที่ตัดสิน Open Interest ปริมาณการซื้อขาย 24 ชั่วโมง และจำนวนตลาด (${cmcRanking} ณ วันที่ ${marketDate}) นับรวมเป็นหนึ่งข้อ และเฉพาะเมื่อทั้งสามค่าชี้ไปทางเดียวกันเท่านั้น “–” หมายถึงจัดอันดับสองค่านี้เทียบกันไม่ได้ ข้อมูลอื่นทั้งหมดอ่านจากเว็บไซต์ของกระดานเทรดเองเมื่อวันที่ ${date}`,
 
     /* Verdict */
     verdictTitle: (a, b) => `${a.name} หรือ ${b.name}: ควรเลือกแห่งไหน?`,
@@ -436,7 +438,7 @@ export const th: VersusText = {
     noTokenDiscount: "ไม่ได้ประกาศส่วนลดเมื่อจ่ายค่าธรรมเนียมด้วยโทเคนของกระดานเทรด",
 
     /* Leverage */
-    leverageTitle: "เลเวอเรจและความลึกของตลาด",
+    leverageTitle: "เลเวอเรจและขนาดตลาด",
     leverageRisk: "เลเวอเรจสูงเพิ่มความเสี่ยงที่จะถูกบังคับปิดสถานะอย่างมาก ค่าสูงสุดเป็นเพียงเพดาน ไม่ใช่คำแนะนำ",
     leverageCaption: (a, b) => `เลเวอเรจและข้อมูลตลาดอนุพันธ์ของ ${a.name} และ ${b.name}`,
     maxLeverage: "เลเวอเรจสูงสุด",
@@ -565,10 +567,11 @@ export const th: VersusText = {
     answer: hubAnswer,
     faqs: hubFaqs,
 
-    updated: (date) => `ตรวจสอบและอัปเดตเมื่อ ${date}`,
+    updated: (checked, updated) =>
+      checked === updated ? `ตรวจสอบและอัปเดตเมื่อ ${updated}` : `ตรวจสอบข้อมูลเมื่อ ${checked} · อัปเดตหน้าเมื่อ ${updated}`,
     h1: (pairs) => `เปรียบเทียบกระดานเทรดคริปโต: เปรียบเทียบตัวต่อตัว ${pairs} คู่`,
     lead: (exchangeCount) =>
-      `กระดานเทรด ${exchangeCount} แห่ง ทุกคู่เทียบกันด้วยหัวข้อเดียวกัน ได้แก่ ค่าธรรมเนียม เลเวอเรจ ความลึกของตลาด ผลิตภัณฑ์ ประเทศที่ให้บริการ การยืนยันตัวตน การกำกับดูแล และข้อเสนอรหัสแนะนำ ทุกการเปรียบเทียบใช้ตัวเลขจากเว็บไซต์ของกระดานเทรดเอง`,
+      `กระดานเทรด ${exchangeCount} แห่ง ทุกคู่เทียบกันด้วยหัวข้อเดียวกัน ได้แก่ ค่าธรรมเนียม เลเวอเรจ ขนาดตลาด ผลิตภัณฑ์ ประเทศที่ให้บริการ การยืนยันตัวตน การกำกับดูแล และข้อเสนอรหัสแนะนำ ทุกการเปรียบเทียบใช้ตัวเลขจากเว็บไซต์ของกระดานเทรดเอง`,
     quickAnswer: "สรุปสั้น ๆ",
 
     pickTitle: "เลือกกระดานเทรดสองแห่งเพื่อเปรียบเทียบ",
@@ -578,7 +581,7 @@ export const th: VersusText = {
     referralCodeOf: (e) => `รหัสแนะนำ ${e.name}`,
 
     tableTitle: (exchangeCount) => `กระดานเทรดทั้ง ${exchangeCount} แห่งในตารางเดียว`,
-    tableText: "ข้อเสนอสำหรับผู้ใช้ใหม่ ค่าธรรมเนียมมาตรฐาน (ไม่ใช่ VIP) เลเวอเรจ และความลึกของตลาดของทุกแห่งในตารางเดียว",
+    tableText: "ข้อเสนอสำหรับผู้ใช้ใหม่ ค่าธรรมเนียมมาตรฐาน (ไม่ใช่ VIP) เลเวอเรจ และขนาดตลาดของทุกแห่งในตารางเดียว",
     tableNote: (date, marketDate) =>
       `ค่าธรรมเนียม: ระดับมาตรฐานตามที่กระดานเทรดแต่ละแห่งเผยแพร่ ตรวจสอบเมื่อวันที่ ${date} Open Interest และจำนวนตลาด: CoinMarketCap ณ วันที่ ${marketDate}`,
 

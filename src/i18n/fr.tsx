@@ -2,6 +2,7 @@ import { DESC_MAX, TITLE_MAX, fit, variant, yearOf } from "@/lib/fit";
 import Link from "next/link";
 import { site } from "@/config/site";
 import type { Exchange } from "@/data/types";
+import { spotFee, spotPair } from "@/lib/fees";
 import type { Dictionary } from "./en";
 import { de, que } from "./fr-elision";
 
@@ -228,7 +229,7 @@ export const fr: Dictionary = {
     compareExchanges: "Comparer les plateformes",
 
     compareTitle: "Plateformes crypto comparées : spot et futures",
-    compareLead: "Offres de bienvenue, frais standard (hors VIP) en spot et en futures, levier et profondeur de marché en un coup d'œil.",
+    compareLead: "Offres de bienvenue, frais standard (hors VIP) en spot et en futures, levier et taille du marché en un coup d'œil.",
     compareNote: (reviewed, market) =>
       `Frais : niveau standard publié par chaque plateforme, vérifié le ${reviewed}. Open interest et marchés : CoinMarketCap, ${market}. Les frais changent : vérifiez-les sur la plateforme avant de trader.`,
     versusStrip: {
@@ -249,8 +250,8 @@ export const fr: Dictionary = {
     picksEyebrow: "Réponse rapide",
     picksTitle: "Quelle plateforme vous convient le mieux ?",
     picks: [
-      { label: "Liquidité la plus profonde", slug: "binance", why: "Le plus grand open interest et le plus gros volume de futures au monde." },
-      { label: "Frais bas et options", slug: "okx", why: "0,08 % / 0,10 % sur le spot, 0,03 % sur les options et une preuve de réserves chaque mois." },
+      { label: "Plus grand marché de dérivés", slug: "binance", why: "N° 1 par l'open interest au classement des dérivés de CoinMarketCap." },
+      { label: "Frais futures bas et options", slug: "okx", why: "0,02 % / 0,05 % sur les futures, 0,03 % sur les options et une preuve de réserves chaque mois." },
       { label: "Trading actif de futures sur mobile", slug: "bybit", why: "Un moteur rapide et l'une des meilleures applications de trading." },
       { label: "Copy trading", slug: "bitget", why: "Copiez automatiquement des traders de futures expérimentés." },
       { label: "Le plus d'altcoins", slug: "gate", why: "5 400+ actifs et des futures sur des tokens de niche." },
@@ -283,8 +284,8 @@ export const fr: Dictionary = {
         text: "Nous vérifions l'offre de bienvenue de chaque plateforme et ne listons que ce que vous pouvez réellement obtenir.",
       },
       {
-        title: "Des faits récents et datés",
-        text: "Frais, levier et licences sont revérifiés régulièrement, et chaque page indique sa date de vérification.",
+        title: "Des faits datés",
+        text: "La page de chaque plateforme et chaque comparatif indiquent la date à laquelle les frais, le levier et les licences ont été vérifiés pour la dernière fois.",
       },
       { title: "La confidentialité d'abord", text: "Aucun pixel publicitaire, aucun cookie publicitaire. La mesure d'audience ne fonctionne que si vous l'autorisez." },
       {
@@ -300,7 +301,7 @@ export const fr: Dictionary = {
 
     faqEyebrow: "FAQ",
     faqTitle: "Codes de parrainage : questions fréquentes",
-    faqs: (reviewed) => [
+    faqs: (reviewed, marketDate) => [
       {
         q: "Qu'est-ce qu'un code de parrainage sur une plateforme crypto ?",
         a: "Un code de parrainage (aussi appelé code parrain, code d'invitation ou referral ID) est un identifiant court qui relie un nouveau compte sur une plateforme à la personne ou au site qui l'a recommandée. Les plateformes s'en servent pour récompenser les deux parties : les nouveaux utilisateurs reçoivent en général des récompenses de bienvenue ou une réduction des frais de trading, et le parrain touche une part des frais.",
@@ -327,7 +328,7 @@ export const fr: Dictionary = {
       },
       {
         q: "Quelle est la meilleure plateforme pour les produits dérivés crypto ?",
-        a: "Tout dépend de ce que vous tradez. Binance offre la liquidité la plus profonde, OKX associe frais bas et options, Bybit mise sur le trading rapide de contrats perpétuels, Bitget sur le copy trading, Gate sur les futures d'altcoins, KuCoin sur les bots et MEXC sur les frais les plus bas.",
+        a: "Tout dépend de ce que vous tradez. Binance a le plus grand marché de produits dérivés par l'open interest (intérêt ouvert), OKX associe frais futures bas et options, Bybit mise sur le trading rapide de contrats perpétuels, Bitget sur le copy trading, Gate sur les futures d'altcoins, KuCoin sur les bots et MEXC sur les frais les plus bas.",
       },
       {
         q: "Ces plateformes sont-elles disponibles aux États-Unis ?",
@@ -335,7 +336,7 @@ export const fr: Dictionary = {
       },
       {
         q: "À quelle fréquence ces informations sont-elles mises à jour ?",
-        a: `Nous revérifions régulièrement les frais, le levier, les licences et les données de marché. Chaque page affiche la date de sa dernière vérification ; les données actuelles ont été vérifiées le ${reviewed}.`,
+        a: `Il n'y a pas de calendrier fixe. Chaque page affiche la date de sa propre vérification : les informations sur les plateformes ont été relevées pour la dernière fois le ${reviewed}, sauf si une page indique une date plus récente pour une plateforme ou pour ses frais, et les données de marché sont celles du classement des dérivés de CoinMarketCap du ${marketDate}.`,
       },
     ],
     countryFaq: {
@@ -422,7 +423,8 @@ export const fr: Dictionary = {
       `Les étapes d'inscription sur ${e.name} telles que la plateforme les documente, y compris l'endroit où saisir le code de parrainage ${e.referralCode}.`,
 
     /* Hero */
-    updated: (date) => `Vérifié et mis à jour le ${date}`,
+    updated: (checked, updated) =>
+      checked === updated ? `Vérifié et mis à jour le ${updated}` : `Informations vérifiées le ${checked} · page mise à jour le ${updated}`,
     h1: (e) => `Code de parrainage ${e.name} : ${e.referralCode}`,
     lead: (e) => (
       <>
@@ -433,7 +435,7 @@ export const fr: Dictionary = {
     quickAnswer: "Réponse rapide",
     highlights: "Points clés",
     chips: (e) => [
-      `Spot ${e.spotFees.maker} / ${e.spotFees.taker}`,
+      `Spot ${spotPair(e)}`,
       `Futures ${e.futuresFees.maker} / ${e.futuresFees.taker}`,
       `Levier ${lcStart(shortLeverage(e))}`,
       `${e.market.markets} marchés de dérivés`,
@@ -564,6 +566,8 @@ export const fr: Dictionary = {
     taker: "Taker",
     futuresRow: "Futures / perpétuels",
     spotRow: "Spot",
+    /** Row labels of the fee table when the spot rate depends on the account type. */
+    spotRowFor: { spot_and_derivatives: "Spot – compte avec dérivés activés", spot_only: "Spot – compte limité au spot" },
     feesNote: (e, date) => `Taux standard (hors VIP) publiés par ${e.name}, vérifiés le ${date}.`,
     funding: "Les taux de financement (funding) des contrats perpétuels sont versés entre traders, et non à la plateforme.",
     liveSchedule: (e) => `Voir la grille tarifaire actuelle ${de(e.name)}`,
@@ -687,7 +691,7 @@ export const fr: Dictionary = {
         {
           topic: "fees",
           q: `Quels sont les frais de trading sur ${e.name} ?`,
-          a: `Au niveau standard, ${e.name} facture ${e.spotFees.maker} maker / ${e.spotFees.taker} taker sur le spot et ${e.futuresFees.maker} maker / ${e.futuresFees.taker} taker sur les contrats perpétuels.${e.tokenDiscount ? ` ${e.tokenDiscount}` : ""} ${e.feeNote}`,
+          a: `Au niveau standard, ${e.name} facture ${spotFee(e).maker} maker / ${spotFee(e).taker} taker sur le spot et ${e.futuresFees.maker} maker / ${e.futuresFees.taker} taker sur les contrats perpétuels.${e.tokenDiscount ? ` ${e.tokenDiscount}` : ""} ${e.feeNote}`,
         },
         { topic: "safety", q: `Dans quels pays ${e.name} n'est-elle pas disponible ?`, a: e.restricted },
       ];

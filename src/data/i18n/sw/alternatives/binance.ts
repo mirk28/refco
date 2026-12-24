@@ -1,12 +1,12 @@
 import type { AlternativesText } from "../../../types";
 
 export const binance: AlternativesText = {
-  role: "Ukwasi mkubwa zaidi",
-  pick: "Binance ina soko la derivatives lenye ukwasi mkubwa zaidi na inakuruhusu kuunganisha msimbo wa rufaa uliousahau ndani ya siku 30",
+  role: "Soko kubwa zaidi la derivatives",
+  pick: "Binance ina soko kubwa zaidi la derivatives kwa open interest na inakuruhusu kuunganisha msimbo wa rufaa uliousahau ndani ya siku 30",
   pitch:
-    "Binance ni jukwaa kubwa zaidi kwenye orodha ya derivatives ya CoinMarketCap na ndiyo kipimo cha ukwasi (liquidity): spread ndogo kwenye mikataba ya perpetual ya BTC, ETH na sarafu kubwa, 0.02% maker / 0.05% taker kwenye futures na leverage ya hadi 150x kwenye BTCUSDT na ETHUSDT. Spot, margin, futures, options, roboti na copy trading zote ziko chini ya akaunti moja.",
+    "Binance ni jukwaa kubwa zaidi kwenye orodha ya derivatives ya CoinMarketCap, lenye ada za 0.02% maker / 0.05% taker kwenye futures na leverage ya hadi 150x kwenye BTCUSDT na ETHUSDT. Spot, margin, futures, options, roboti na copy trading zote ziko chini ya akaunti moja.",
   chooseIf: [
-    "Unafanya biashara kwa kiasi kikubwa na unahitaji spread ndogo zaidi kwenye mikataba ya perpetual ya BTC, ETH na sarafu kubwa",
+    "Unafanya biashara kwa kiasi kikubwa na unataka soko kubwa zaidi la derivatives kwa open interest",
     "Unataka spot, margin, futures, options, roboti na copy trading chini ya akaunti moja",
     "Ulijisajili bila msimbo wa rufaa – Binance inakuruhusu kuunganisha msimbo ndani ya siku 30 ikiwa hujaweka pesa wala kufanya biashara",
   ],
@@ -44,7 +44,7 @@ export const binance: AlternativesText = {
     },
   ],
   stayIf: [
-    "Unathamini ukwasi kuliko yote – Binance ina open interest kubwa zaidi na kiasi kikubwa zaidi cha biashara ya futures kuliko jukwaa lolote",
+    "Unathamini ukubwa wa soko kuliko yote – Binance ina open interest kubwa zaidi na kiasi kikubwa zaidi cha biashara cha saa 24 kati ya majukwaa saba kwenye orodha ya derivatives ya CoinMarketCap",
     "Unalipa ada kwa BNB: punguzo la 25% kwenye ada za spot na la 10% kwenye ada za futures za USDⓈ-M",
     "Unathamini usimamizi wa ADGM FSRA, uthibitisho wa akiba uliochapishwa na mfuko wa SAFU wa takriban dola bilioni 1 za Marekani",
   ],

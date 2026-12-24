@@ -2,6 +2,7 @@ import { DESC_MAX, TITLE_MAX, fit, variant, yearOf } from "@/lib/fit";
 import Link from "next/link";
 import { site } from "@/config/site";
 import type { Exchange } from "@/data/types";
+import { spotFee, spotPair } from "@/lib/fees";
 import type { Dictionary } from "./en";
 
 /**
@@ -216,7 +217,7 @@ export const de: Dictionary = {
     compareExchanges: "Börsen vergleichen",
 
     compareTitle: "Kryptobörsen im Vergleich: Spot & Futures",
-    compareLead: "Neukundenangebote, Standardgebühren (ohne VIP-Stufe) für Spot und Futures, Hebel und Markttiefe auf einen Blick.",
+    compareLead: "Neukundenangebote, Standardgebühren (ohne VIP-Stufe) für Spot und Futures, Hebel und Marktgröße auf einen Blick.",
     compareNote: (reviewed, market) =>
       `Gebühren: Standardstufe laut Angaben der jeweiligen Börse, geprüft am ${reviewed}. Open Interest und Märkte: CoinMarketCap, ${market}. Gebühren ändern sich – prüfe sie vor dem Handel direkt bei der Börse.`,
     versusStrip: {
@@ -237,8 +238,8 @@ export const de: Dictionary = {
     picksEyebrow: "Kurze Antwort",
     picksTitle: "Welche Börse passt am besten zu dir?",
     picks: [
-      { label: "Höchste Liquidität", slug: "binance", why: "Größtes Open Interest und höchstes Futures-Volumen weltweit." },
-      { label: "Niedrige Gebühren & Optionen", slug: "okx", why: "0,08 % / 0,10 % im Spot-Handel, 0,03 % auf Optionen und ein monatlicher Reservenachweis." },
+      { label: "Größter Derivatemarkt", slug: "binance", why: "Platz 1 nach Open Interest im Derivate-Ranking von CoinMarketCap." },
+      { label: "Niedrige Futures-Gebühren & Optionen", slug: "okx", why: "0,02 % / 0,05 % bei Futures, 0,03 % auf Optionen und ein monatlicher Reservenachweis." },
       { label: "Aktives Futures-Trading per App", slug: "bybit", why: "Schnelle Handels-Engine und eine der besten Trading-Apps." },
       { label: "Copy Trading", slug: "bitget", why: "Kopiere erfahrene Futures-Trader automatisch." },
       { label: "Die meisten Altcoins", slug: "gate", why: "5.400+ Kryptowerte und Futures auf Nischen-Token." },
@@ -267,7 +268,7 @@ export const de: Dictionary = {
     trustTitle: "Gemacht für Vertrauen, nicht für Klicks",
     trustCards: [
       { title: "Geprüfte Angebote", text: "Wir prüfen das Neukundenangebot jeder Börse und listen nur, was du tatsächlich bekommen kannst." },
-      { title: "Aktuelle Fakten mit Datum", text: "Gebühren, Hebel und Lizenzen werden regelmäßig neu geprüft, und jede Seite nennt ihr Prüfdatum." },
+      { title: "Fakten mit Datum", text: "Jede Börsenseite und jeder Vergleich nennt das Datum, an dem Gebühren, Hebel und Lizenzen zuletzt geprüft wurden." },
       { title: "Datenschutz zuerst", text: "Keine Werbepixel und keine Werbe-Cookies. Die Analyse läuft nur, wenn du sie erlaubst." },
       { title: "Schnell & klar", text: "Schlanke Seiten, die auf jedem Smartphone sofort laden – zuerst die Antwort, dann die Details." },
       { title: "Ehrliche Vor- & Nachteile", text: "Wir nennen Schwächen, Vorfälle und regionale Einschränkungen – nicht nur das Marketing." },
@@ -276,7 +277,7 @@ export const de: Dictionary = {
 
     faqEyebrow: "FAQ",
     faqTitle: "Empfehlungscodes – häufige Fragen",
-    faqs: (reviewed) => [
+    faqs: (reviewed, marketDate) => [
       {
         q: "Was ist ein Empfehlungscode bei einer Kryptobörse?",
         a: "Ein Empfehlungscode (auch Einladungscode, Referral-Code oder Referral ID genannt) ist eine kurze Kennung, die ein neues Börsenkonto mit der Person oder Website verknüpft, die die Börse empfohlen hat. Die Börsen belohnen damit beide Seiten – Neukunden erhalten meist Willkommensprämien oder einen Rabatt auf die Handelsgebühren, der Werber bekommt einen Anteil an den Gebühren.",
@@ -303,7 +304,7 @@ export const de: Dictionary = {
       },
       {
         q: "Welche Börse ist die beste für Krypto-Derivate?",
-        a: "Das hängt davon ab, was du handelst. Binance bietet die höchste Liquidität, OKX verbindet niedrige Gebühren mit Optionen, und Bybit ist für den schnellen Handel mit Perpetual Futures gebaut. Bitget steht für Copy Trading, Gate für Altcoin-Futures, KuCoin für Bots und MEXC für die niedrigsten Gebühren.",
+        a: "Das hängt davon ab, was du handelst. Binance hat gemessen am Open Interest den größten Derivatemarkt, OKX verbindet niedrige Futures-Gebühren mit Optionen, und Bybit ist für den schnellen Handel mit Perpetual Futures gebaut. Bitget steht für Copy Trading, Gate für Altcoin-Futures, KuCoin für Bots und MEXC für die niedrigsten Gebühren.",
       },
       {
         q: "Sind diese Börsen in den USA verfügbar?",
@@ -311,7 +312,7 @@ export const de: Dictionary = {
       },
       {
         q: "Wie oft werden diese Informationen aktualisiert?",
-        a: `Wir prüfen Gebühren, Hebel, Lizenzen und Marktdaten regelmäßig neu. Jede Seite zeigt das Datum ihrer letzten Prüfung; die aktuellen Daten wurden am ${reviewed} geprüft.`,
+        a: `Einen festen Zeitplan gibt es nicht. Jede Seite zeigt das Datum ihrer eigenen Prüfung: Die Angaben zu den Börsen haben wir zuletzt am ${reviewed} nachgelesen, sofern eine Seite für eine Börse oder deren Gebühren kein späteres Datum nennt, und die Marktdaten stammen aus dem Derivate-Ranking von CoinMarketCap vom ${marketDate}.`,
       },
     ],
     countryFaq: null,
@@ -386,7 +387,8 @@ export const de: Dictionary = {
       `Die Schritte der Registrierung bei ${e.name}, wie die Börse sie dokumentiert – einschließlich der Stelle, an der der Empfehlungscode ${e.referralCode} eingegeben wird.`,
 
     /* Hero */
-    updated: (date) => `Geprüft und aktualisiert am ${date}`,
+    updated: (checked, updated) =>
+      checked === updated ? `Geprüft und aktualisiert am ${updated}` : `Fakten geprüft am ${checked} · Seite aktualisiert am ${updated}`,
     h1: (e) => `${e.name} Empfehlungscode: ${e.referralCode}`,
     lead: (e) => (
       <>
@@ -397,7 +399,7 @@ export const de: Dictionary = {
     quickAnswer: "Kurze Antwort",
     highlights: "Das Wichtigste",
     chips: (e) => [
-      `Spot ${e.spotFees.maker} / ${e.spotFees.taker}`,
+      `Spot ${spotPair(e)}`,
       `Futures ${e.futuresFees.maker} / ${e.futuresFees.taker}`,
       `Hebel ${lcStart(shortLeverage(e))}`,
       `${e.market.markets} Derivatemärkte`,
@@ -529,6 +531,8 @@ export const de: Dictionary = {
     taker: "Taker",
     futuresRow: "Futures / Perpetuals",
     spotRow: "Spot",
+    /** Row labels of the fee table when the spot rate depends on the account type. */
+    spotRowFor: { spot_and_derivatives: "Spot – Konto mit aktivierten Derivaten", spot_only: "Spot – reines Spot-Konto" },
     feesNote: (e, date) => `Standardsätze (ohne VIP-Stufe) laut ${e.name}, geprüft am ${date}.`,
     funding: "Funding-Zahlungen bei Perpetual Futures fließen zwischen den Tradern, nicht an die Börse.",
     liveSchedule: (e) => `Zur aktuellen Gebührentabelle von ${e.name}`,
@@ -651,7 +655,7 @@ export const de: Dictionary = {
         {
           topic: "fees",
           q: `Wie hoch sind die Handelsgebühren bei ${e.name}?`,
-          a: `In der Standardstufe verlangt ${e.name} im Spot-Handel ${e.spotFees.maker} Maker / ${e.spotFees.taker} Taker und bei Perpetual Futures ${e.futuresFees.maker} Maker / ${e.futuresFees.taker} Taker.${e.tokenDiscount ? ` ${e.tokenDiscount}` : ""} ${e.feeNote}`,
+          a: `In der Standardstufe verlangt ${e.name} im Spot-Handel ${spotFee(e).maker} Maker / ${spotFee(e).taker} Taker und bei Perpetual Futures ${e.futuresFees.maker} Maker / ${e.futuresFees.taker} Taker.${e.tokenDiscount ? ` ${e.tokenDiscount}` : ""} ${e.feeNote}`,
         },
         { topic: "safety", q: `In welchen Ländern ist ${e.name} nicht verfügbar?`, a: e.restricted },
       ];

@@ -44,6 +44,8 @@ export type LocaleInfo = {
   comma?: string;
   /** Dash with its spaces between a label and its explanation that the layout sets itself; default " – ". Russian uses " — ". */
   dash?: string;
+  /** Sign between the two ends of a range of rates that the code builds itself; default "–". Korean writes "~" ("0.08%~0.10%"). */
+  range?: string;
 };
 
 export type CardFont = {
@@ -75,7 +77,7 @@ export const localeInfo: Record<Locale, LocaleInfo> = {
     fullStop: "۔",
     comma: "، ",
   },
-  ko: { name: "한국어", short: "KO", htmlLang: "ko", ogLocale: "ko_KR", dateLocale: "ko-KR", decimal: "." },
+  ko: { name: "한국어", short: "KO", htmlLang: "ko", ogLocale: "ko_KR", dateLocale: "ko-KR", decimal: ".", range: "~" },
   // Arabic runs right to left; Latin digits as on Arabic crypto sites (and in the number check). The cards take Latin
   // from Noto Sans and Arabic from Noto Sans Arabic.
   ar: {
@@ -119,6 +121,8 @@ export function localRate(rate: string, locale: Locale): string {
 /** The comma a language puts between list items (`", "`, Urdu and Arabic `"، "`). */
 export const listComma = (locale: Locale) => localeInfo[locale].comma ?? ", ";
 export const dashFor = (locale: Locale) => localeInfo[locale].dash ?? " – ";
+/** The sign between the two ends of a range ("0.08%–0.10%"); English when no language is given. */
+export const rangeSignFor = (locale?: Locale) => (locale ? localeInfo[locale].range : undefined) ?? "–";
 
 /** The number in a fee rate of any language (`0,02%`, `%0,02`, `0.02%`) – for comparisons. */
 export const rateValue = (rate: string) => Number.parseFloat(rate.replace("%", "").replace(/\s/g, "").replace(",", "."));

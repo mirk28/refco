@@ -10,7 +10,7 @@ export const binance: ExchangeText = {
       "A Binance pede o código de indicação na última etapa do cadastro – depois que você confirma seu e-mail ou número de telefone e cria uma senha –, tanto no site quanto no app. Se você chegar por um link de indicação, a Binance preenche o código sozinha e mostra ao lado dele um ícone verde de confirmação com “Linked”. Caso contrário, digite NAKAMOTOS no campo “Referral ID (Optional)”. A etapa é opcional e pode ser pulada.",
     afterSignupShort: "Sim – em até 30 dias, antes de qualquer depósito ou operação",
     afterSignup:
-      "Sim, com condições. A Binance permite vincular depois um código de indicação que ficou faltando, pela página de vínculo de indicação (binance.com/en/activity/referral/bind-ref), se a sua conta tiver menos de 30 dias, não tiver nenhum depósito nem atividade de negociação, ainda não tiver indicação e for uma conta principal, se a sua verificação de identidade não tiver sido usada em outra conta nos últimos 180 dias e se a conta não estiver sinalizada por wash trading. Depois que a indicação é vinculada, a Binance afirma que ela não pode ser alterada nem removida.",
+      "Sim, com condições. Pela vinculação padrão da Binance, você vincula um código de indicação que ficou faltando na página de vínculo de indicação (binance.com/en/activity/referral/bind-ref), se a sua conta tiver menos de 30 dias, não tiver nenhum depósito nem atividade de negociação, ainda não tiver indicação e for uma conta principal, se a sua verificação de identidade não tiver sido usada em outra conta nos últimos 180 dias e se a conta não estiver sinalizada por wash trading. Depois que a indicação é vinculada, a Binance afirma que ela não pode ser alterada nem removida. Para algumas contas já existentes sem indicador, a Binance descreve um pedido separado, o Affiliate Rebind (revinculação por afiliado): quem inicia o pedido é o afiliado, a Binance define condições próprias – entre elas, menos de 5.000 USD de volume de negociação nos últimos 90 dias e 150.000 USD de volume em até 30 dias após o pedido – e não garante a aprovação. Negociar tanto assim custa taxas e traz um risco real de perda, por isso nunca é motivo para negociar mais.",
     inviteeReward:
       "O NAKAMOTOS devolve a você até 20% das suas taxas de negociação: em 17 de dezembro de 2026, a página de cadastro da Binance para o código mostrava “Son of Nakamoto (Code: NAKAMOTOS)” com “Up to 20% trade rebates”. A Binance soma o reembolso a cada hora e o paga na sua conta Spot em cerca de seis horas após cada operação que cobrou taxa. Além disso, o NAKAMOTOS é um código de afiliado com o Affiliate-Boosted Welcome Bonus da Binance: tarefas que valem até 100 USD logo após o cadastro e, depois que sua identidade for verificada em até 30 dias, sete níveis de depósito e negociação que valem até mais 19.700 USD – até 19.800 USD em vouchers no total.",
     guide: [
@@ -70,6 +70,7 @@ export const binance: ExchangeText = {
     "Binance: Como se cadastrar pelo site (etapa do código de indicação)",
     "Binance: Como se cadastrar pelo app",
     "Binance: Vincular um código de indicação depois do cadastro",
+    "Binance: Recurso Affiliates Rebind (pedido separado para contas já existentes)",
     "Binance: Modos Referral Pro e Referral Lite",
     "Binance: Referral Program Additional Notes (restrições regionais)",
     "Binance: Recompensas de boas-vindas para novos usuários (vouchers de reembolso de taxas)",
@@ -100,7 +101,7 @@ export const binance: ExchangeText = {
     "Bônus de boas-vindas de afiliado: tarefas que valem até 100 USD após o cadastro e depois até mais 19.700 USD em sete níveis após a verificação de identidade em até 30 dias",
     "Uma indicação vale para Spot, Margem e Futuros – sem segundo código",
     "25% de desconto no Spot e 10% nos Futuros USDⓈ-M pagando as taxas em BNB",
-    "O código ainda pode ser vinculado até 30 dias após o cadastro, se você não tiver feito depósitos nem operações",
+    "A vinculação padrão da Binance ainda aceita o código até 30 dias após o cadastro, se você não tiver feito depósitos nem operações",
   ],
   benefitNote:
     "O bônus de boas-vindas é o Affiliate-Boosted Welcome Bonus da Binance. Ele só vale para cadastros feitos pelo link de um afiliado aprovado, como o NAKAMOTOS (verificado em 19 de dezembro de 2026; em 17 de dezembro de 2026, a página de cadastro do NAKAMOTOS mostrava “Up to $19,800 new user bonus”). A Binance paga as recompensas como vouchers no Rewards Hub. As tarefas que valem até 19.700 USD são atribuídas em até 2 horas após a verificação de identidade, e só se você se verificar em até 30 dias após o cadastro. Cada nível exige um depósito líquido e um volume de negociação em 7 a 30 dias: o primeiro, 100 USD e 3.000 USD; o último, necessário para chegar ao valor total, 20.000 USD e 50.000.000 USD. A Binance dá essas tarefas aos primeiros 1.000 novos usuários por afiliado em cada período móvel de 30 dias, pode mostrar tarefas diferentes conforme o usuário e a região e pode alterar o programa sem aviso prévio. Onde o programa de indicação não vale, por exemplo no EEE, o bônus também não vale.",
@@ -112,24 +113,24 @@ export const binance: ExchangeText = {
   maxLeverage: "Até 150x (contratos perpétuos BTCUSDT e ETHUSDT)",
   feeNote: "Níveis VIP mais altos reduzem ainda mais as taxas.",
   products: ["Spot", "Margem", "Futuros USDⓈ-M e COIN-M", "Opções", "Copy trading", "Robôs de trading", "Earn e Launchpool"],
-  tagline: "A maior liquidez em derivativos de cripto",
+  tagline: "O maior mercado de derivativos em open interest",
   quickAnswer:
-    "O código de indicação da Binance é NAKAMOTOS. Ele devolve a você até 20% das suas taxas de negociação e libera o bônus de boas-vindas da Binance de até 19.800 USD em vouchers: até 100 USD após o cadastro e o restante em tarefas de depósito e negociação após a verificação de identidade. Digite-o no campo “Referral ID (Optional)” na última etapa do cadastro; o botão desta página já preenche o código para você. Esqueceu? Você pode vinculá-lo em até 30 dias, antes de qualquer depósito ou operação. Residentes do EEE estão excluídos desde 1º de julho de 2026. Código verificado em 17 de dezembro de 2026. NAKAMOTOS é o nosso código: a Binance nos paga uma comissão, sem custo extra para você.",
+    "O código de indicação da Binance é NAKAMOTOS. Ele devolve a você até 20% das suas taxas de negociação e libera o bônus de boas-vindas da Binance de até 19.800 USD em vouchers: até 100 USD após o cadastro e o restante em tarefas de depósito e negociação após a verificação de identidade. Digite-o no campo “Referral ID (Optional)” na última etapa do cadastro; o botão desta página já preenche o código para você. Esqueceu? A vinculação padrão da Binance aceita o código em até 30 dias, antes de qualquer depósito ou operação. Residentes do EEE estão excluídos desde 1º de julho de 2026. Código verificado em 17 de dezembro de 2026. NAKAMOTOS é o nosso código: a Binance nos paga uma comissão, sem custo extra para você.",
   about: [
-    "A Binance foi lançada em julho de 2017 e, segundo a própria empresa, tornou-se a maior exchange de criptomoedas do mundo em 180 dias. Hoje ela informa ter mais de 320 milhões de usuários cadastrados em mais de 180 países e lista mais de 600 criptomoedas. Em derivativos, é com folga a número um: na data dos nossos dados de mercado, tinha mais open interest (contratos em aberto) do que as três corretoras seguintes do ranking de derivativos da CoinMarketCap somadas. Para traders, isso faz diferença, porque livros de ofertas profundos significam spreads menores e menos slippage em ordens grandes.",
+    "A Binance foi lançada em julho de 2017 e, segundo a própria empresa, tornou-se a maior exchange de criptomoedas do mundo em 180 dias. Hoje ela informa ter mais de 320 milhões de usuários cadastrados em mais de 180 países e lista mais de 600 criptomoedas. Em derivativos, é a maior das sete corretoras comparadas aqui: na data dos nossos dados de mercado, tinha mais open interest (contratos em aberto) do que as três corretoras seguintes do ranking de derivativos da CoinMarketCap somadas. O open interest mostra tamanho, não custos de negociação – não medimos spreads nem slippage.",
     "Com um único login, você acessa a negociação Spot (mercado à vista) e com margem, Futuros com margem em USDⓈ e com margem em moeda, opções, robôs de trading e copy trading, além de Earn e Launchpool. A alavancagem nos Futuros USDⓈ-M chega a 150x nos contratos perpétuos BTCUSDT e ETHUSDT para posições de até 300.000 USDT; os contratos com margem em moeda vão até 125x. Contas de Futuros novas não podem usar mais de 20x nos primeiros 30 dias.",
     "A Binance.com é regulada pela Financial Services Regulatory Authority do Abu Dhabi Global Market (ADGM) por meio de três entidades licenciadas. A Binance também informa licenças e registros em Dubai (VARA), Bahrein, Cazaquistão, Austrália (AUSTRAC), Índia, Indonésia, Japão, Nova Zelândia, Tailândia, México, El Salvador, Argentina, Brasil e África do Sul. A Binance publica uma prova de reservas e permite que usuários logados confiram se o próprio saldo está incluído, e seu fundo de emergência SAFU tinha cerca de US$ 1 bilhão em fevereiro de 2026.",
   ],
   highlights: [
-    { title: "Nº 1 em liquidez", text: "O maior open interest e o maior volume de Futuros entre todas as corretoras." },
+    { title: "Maior mercado de derivativos", text: "1º lugar em open interest no ranking de derivativos da CoinMarketCap." },
     { title: "Taxas baixas em Futuros", text: "0,02% maker / 0,05% taker no nível padrão, 10% a menos com BNB." },
     { title: "Tudo em um só app", text: "Futuros, opções, robôs, copy trading e Earn em uma única conta." },
   ],
   pros: [
-    "Liquidez sem igual nos contratos perpétuos de BTC, ETH e das principais altcoins",
+    "O maior open interest do ranking de derivativos da CoinMarketCap",
     "Taxas padrão competitivas, com desconto extra para quem paga em BNB",
     "Prova de reservas publicada e fundo SAFU de cerca de US$ 1 bilhão",
-    "Um código de indicação que ficou faltando ainda pode ser vinculado em até 30 dias",
+    "Pela vinculação padrão, um código de indicação que ficou faltando ainda pode ser adicionado em até 30 dias, antes de qualquer depósito ou operação",
   ],
   cons: [
     "Indisponível nos Estados Unidos, no Canadá e na Holanda",
@@ -138,7 +139,7 @@ export const binance: ExchangeText = {
     "Residentes do EEE estão excluídos do programa de indicação desde julho de 2026",
   ],
   bestFor: [
-    "Traders ativos de Futuros que precisam de liquidez profunda",
+    "Traders ativos de Futuros que querem o maior mercado de derivativos",
     "Traders que querem uma única plataforma para tudo",
     "Usuários de alto volume que aproveitam os níveis VIP",
   ],
@@ -180,7 +181,7 @@ export const binance: ExchangeText = {
     {
       topic: "referral",
       q: "Posso trocar o código de indicação da Binance depois?",
-      a: "Não. A Binance afirma que, depois que o vínculo de indicação é criado, ele não pode ser alterado nem removido. Só uma conta sem nenhuma indicação pode vincular um código, em até 30 dias após o cadastro e antes do primeiro depósito ou da primeira operação.",
+      a: "Não. A Binance afirma que, depois que o vínculo de indicação é criado, ele não pode ser alterado nem removido. Só uma conta sem nenhuma indicação pode vincular um código: pela vinculação padrão, em até 30 dias após o cadastro e antes do primeiro depósito ou da primeira operação, ou – no caso de algumas contas já existentes – pelo pedido separado de Affiliate Rebind, que tem condições próprias e não tem aprovação garantida.",
     },
     {
       topic: "referral",

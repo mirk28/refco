@@ -68,6 +68,7 @@ export const okx: ExchangeText = {
     "OKX: FAQ về New User Bonus (EEA)",
     "OKX: Điều khoản và điều kiện New User Bonus (toàn cầu)",
     "OKX: Biểu phí",
+    "OKX: Điều chỉnh phí Spot cho khách hàng EEA từ ngày 25 tháng 9 năm 2026",
     "OKX: FAQ về quy tắc phí giao dịch",
     "OKX: Đòn bẩy X-Perps tại EEA",
     "API công khai của OKX: danh sách hợp đồng vĩnh cửu (đòn bẩy tối đa)",
@@ -84,7 +85,7 @@ export const okx: ExchangeText = {
   bonusHeadline: "Thưởng chào mừng lên đến 400 EUR hoặc 100 USDT",
   benefits: [
     "Phần thưởng chào mừng OKX cho người dùng mới: lên đến 400 EUR trên OKX Europe, lên đến 100 USDT trên trang toàn cầu, mở khóa qua nhiệm vụ nạp tiền và giao dịch",
-    "Mức phí tiêu chuẩn thấp: 0,08% maker / 0,10% taker cho Spot và 0,02% / 0,05% cho Futures và hợp đồng tương lai vĩnh cửu",
+    "Mức phí tiêu chuẩn 0,02% maker / 0,05% taker cho Futures và hợp đồng tương lai vĩnh cửu; với Spot, OKX Europe thu 0,08% / 0,10% trên tài khoản đã bật phái sinh và 0,10% / 0,20% trên tài khoản chỉ giao dịch Spot",
     "Mã có sẵn trong liên kết thì không thể gõ nhầm – OKX khóa mã đã điền sẵn",
     "Bằng chứng dự trữ (Proof of Reserves) hằng tháng mà bạn có thể tự đối chiếu với số dư tài khoản",
   ],
@@ -96,23 +97,23 @@ export const okx: ExchangeText = {
   assets: "270+ coin (theo OKX Europe)",
   maxLeverage: "Tối đa 100x (trang toàn cầu; tối đa 10x trên OKX Europe)",
   feeNote:
-    "Đây là mức phí cho người dùng cấp Regular; cấp tiếp theo bắt đầu khi tài sản đạt 100.000 hoặc khối lượng giao dịch Spot 30 ngày đạt 1.000.000 (5.000.000 với Futures), tính bằng EUR trên OKX Europe và bằng USD trên trang toàn cầu. Futures có kỳ hạn chịu phí tất toán (settlement fee) 0,01%.",
+    "Trên OKX Europe, phí Spot tùy theo loại tài khoản: 0,08% maker / 0,10% taker với “Spot & derivatives account” (tài khoản đã bật phái sinh), và 0,10% / 0,20% với “Spot-only account” (tài khoản chỉ giao dịch Spot, tức không có phái sinh) từ ngày 25 tháng 9 năm 2026; với cặp stablecoin, tài khoản chỉ giao dịch Spot trả 0% / 0,05%, còn cặp giao dịch miễn phí thì không mất phí. Đây là mức phí cho người dùng cấp Regular; cấp tiếp theo bắt đầu khi tài sản đạt 100.000 hoặc khối lượng giao dịch Spot 30 ngày đạt 1.000.000 (5.000.000 với Futures), tính bằng EUR trên OKX Europe và bằng USD trên trang toàn cầu. Futures có kỳ hạn chịu phí tất toán (settlement fee) 0,01%.",
   products: ["Spot", "Hợp đồng vĩnh cửu", "Futures có kỳ hạn", "Quyền chọn", "Bot giao dịch"],
-  tagline: "Spot và phái sinh phí thấp, có bằng chứng dự trữ hằng tháng",
+  tagline: "Spot và phái sinh, có bằng chứng dự trữ hằng tháng",
   quickAnswer:
     "Mã giới thiệu OKX là T7IRGAR3. Trên website, bạn nhập mã vào ô “Referral code (optional)” (mã giới thiệu, không bắt buộc) ở bước nhập email khi đăng ký; nút trên trang này mang sẵn mã cho bạn. Mã chỉ có hiệu lực khi đăng ký – OKX không bổ sung mã giới thiệu về sau. Người dùng mới nhận phần thưởng chào mừng của OKX: lên đến 400 EUR trên OKX Europe hoặc lên đến 100 USDT trên trang toàn cầu, sau khi xác minh danh tính và hoàn thành nhiệm vụ nạp tiền và giao dịch.",
   about: [
-    "OKX được thành lập năm 2017 và là một trong những sàn giao dịch tiền mã hóa lớn nhất cho cả giao dịch giao ngay (Spot) lẫn phái sinh. Trang web OKX Europe nêu con số hơn 120 triệu người dùng và niêm yết hơn 270 coin. Người dùng cấp Regular trả phí maker 0,08% và taker 0,10% cho Spot; 0,02% / 0,05% cho hợp đồng tương lai (Futures) và hợp đồng tương lai vĩnh cửu; 0,03% cho quyền chọn (Options).",
+    "OKX được thành lập năm 2017 và là một trong những sàn giao dịch tiền mã hóa lớn nhất cho cả giao dịch giao ngay (Spot) lẫn phái sinh. Trang web OKX Europe nêu con số hơn 120 triệu người dùng và niêm yết hơn 270 coin. Người dùng cấp Regular trả phí maker 0,02% và taker 0,05% cho hợp đồng tương lai (Futures) và hợp đồng tương lai vĩnh cửu, 0,03% cho quyền chọn (Options); với Spot, OKX Europe thu 0,08% / 0,10% khi tài khoản đã bật phái sinh và 0,10% / 0,20% trên tài khoản chỉ giao dịch Spot.",
     "Danh mục sản phẩm gồm Spot, hợp đồng vĩnh cửu, Futures có kỳ hạn, quyền chọn và bot giao dịch, nhưng bạn dùng được những gì còn tùy nơi bạn sống. Trên trang toàn cầu, đòn bẩy cao nhất là 100x, áp dụng cho hợp đồng vĩnh cửu như BTC-USDT, ETH-USDT, SOL-USDT và XRP-USDT. Trên OKX Europe, sản phẩm hợp đồng vĩnh cửu mang tên X-Perps và bị giới hạn ở 10x, thấp hơn với vị thế lớn.",
     "OKX công bố bằng chứng dự trữ mỗi tháng. Báo cáo thứ 49 bao quát 33,87 tỷ USD trên 21 tài sản; đợt kiểm chứng ngày 1 tháng 11 năm 2026 cho thấy tỷ lệ dự trữ 108% với BTC, 101% với ETH, 106% với USDT và 100% với USDC. Báo cáo dựa trên zk-STARK và cây Merkle, nhờ đó người dùng đã đăng nhập có thể kiểm tra số dư của chính họ có nằm trong báo cáo hay không. OKX Europe Limited được Malta Financial Services Authority cấp phép là nhà cung cấp dịch vụ tài sản mã hóa theo MiCA, còn OKX Middle East Fintech FZE có giấy phép của VARA tại Dubai.",
   ],
   highlights: [
-    { title: "Mức phí tiêu chuẩn thấp", text: "0,08% / 0,10% cho Spot và 0,02% / 0,05% cho Futures và hợp đồng vĩnh cửu." },
+    { title: "Mức phí tiêu chuẩn", text: "0,02% / 0,05% cho Futures và hợp đồng vĩnh cửu; với Spot là 0,08% / 0,10% hoặc 0,10% / 0,20%, tùy theo loại tài khoản." },
     { title: "Bằng chứng dự trữ hằng tháng", text: "Đã có 49 báo cáo, có thể kiểm chứng bằng zk-STARK và cây Merkle." },
     { title: "Được cấp phép MiCA tại EEA", text: "OKX Europe Limited được MFSA, cơ quan quản lý tài chính Malta, cấp phép." },
   ],
   pros: [
-    "Phí tiêu chuẩn thấp cho Spot, Futures và quyền chọn",
+    "Phí tiêu chuẩn thấp cho Futures, hợp đồng vĩnh cửu và quyền chọn",
     "Bằng chứng dự trữ hằng tháng, tự kiểm chứng được, tỷ lệ trên 100%",
     "Pháp nhân được cấp phép MiCA cho người dùng tại EEA và giấy phép VARA tại Dubai",
     "Có quyền chọn và Futures có kỳ hạn bên cạnh hợp đồng vĩnh cửu",
@@ -123,7 +124,7 @@ export const okx: ExchangeText = {
     "Phần thưởng chào mừng trên OKX Europe bị khóa tối đa 45 ngày",
     "Không phục vụ người dùng tại Canada, Ấn Độ, Nhật Bản, Hồng Kông và một số khu vực của Mỹ",
   ],
-  bestFor: ["Nhà giao dịch Spot và Futures quan tâm đến phí", "Nhà giao dịch quyền chọn", "Người dùng tại EEA muốn dùng nền tảng được cấp phép MiCA"],
+  bestFor: ["Nhà giao dịch Futures quan tâm đến phí", "Nhà giao dịch quyền chọn", "Người dùng tại EEA muốn dùng nền tảng được cấp phép MiCA"],
   signupTip:
     "Trên điện thoại, hãy nhập email trên trang mời trước rồi cài ứng dụng qua chính liên kết đó – nếu bạn tải ứng dụng riêng và đăng ký trong ứng dụng, mã giới thiệu có thể không được ghi nhận.",
   safety:

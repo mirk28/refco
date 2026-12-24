@@ -4,8 +4,38 @@
  * Every factual value about a referral code, registration, verification, welcome offer or fee
  * is read from the exchange's own website or help centre and listed under `sources`.
  */
+import type { Locale } from "@/i18n/config";
 
-export type Fee = { maker: string; taker: string };
+/**
+ * `verified` – read on the exchange's current price sheet on `verifiedAt`.
+ * `needs_review` – sources disagree or the sheet could not be read; the rate is shown with its note and never ranked.
+ */
+export type FeeStatus = "verified" | "needs_review";
+/**
+ * One published entry-tier rate; `maker` and `taker` are its two order roles.
+ * The other fields say whose price sheet it is and which accounts and pairs it covers. Leave them out where the
+ * exchange has one sheet for every account: then `Exchange.feesUrl` and the exchange's review date apply.
+ * A rate that is not established stays out of the data; it is never written as 0.
+ */
+export type Fee = {
+  maker: string;
+  taker: string;
+  /** Company whose price sheet this is, e.g. "OKX Europe". */
+  entity?: string;
+  /** Account model the rate applies to, where the sheet has more than one. */
+  account?: "spot_and_derivatives" | "spot_only";
+  /** Pairs the rate covers, where the sheet has groups. */
+  pairGroup?: string;
+  /** Fee tier. Every rate on this site is the entry tier. */
+  tier?: "regular";
+  /** ISO date the rate took effect, where the exchange announced one. */
+  effectiveFrom?: string;
+  /** ISO date we read the rate on the price sheet. */
+  verifiedAt?: string;
+  sourceUrl?: string;
+  /** Default: "verified". */
+  status?: FeeStatus;
+};
 export type FaqTopic = "referral" | "signup" | "bonus" | "fees" | "safety";
 export type Faq = { q: string; a: string; topic?: FaqTopic };
 /** An official page of the exchange that a fact on our page was checked against. */
@@ -278,6 +308,8 @@ export type SignupInfo = {
 };
 
 export type Exchange = {
+  /** Language of the texts of this entry; the English data has none. Set by `localizeExchange`. */
+  locale?: Locale;
   slug: string;
   name: string;
   homepage: string;
@@ -335,6 +367,12 @@ export type Exchange = {
   assets: string;
   maxLeverage: string;
   spotFees: Fee;
+  /**
+   * Entry-tier spot rates of the exchange's other account models. While this is set, tables show the range over
+   * all rates and the exchange is not ranked on spot fees (`rankedOnSpot` in src/lib/compare.ts); `feeNote` says
+   * which rate belongs to which account.
+   */
+  spotFeesOther?: Fee[];
   futuresFees: Fee;
   feeNote: string;
   products: string[];

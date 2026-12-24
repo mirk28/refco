@@ -103,7 +103,8 @@ export const tr: AlternativesTexts = {
   noneOfThem: "Hiçbiri",
 
   /* ---------------------------------- hero ---------------------------------- */
-  updated: (date) => `Kontrol edildi ve güncellendi: ${date}`,
+  updated: (checked, updated) =>
+    checked === updated ? `Kontrol edildi ve güncellendi: ${updated}` : `Bilgi kontrolü: ${checked} · sayfa güncellemesi: ${updated}`,
   h1: (name, n) => `${name} Alternatifleri: ${n} Borsa Karşılaştırması`,
   quickAnswer: "Kısa cevap",
   chipsLabel: "Neler karşılaştırılıyor",
@@ -202,7 +203,7 @@ export const tr: AlternativesTexts = {
   needLowestFutures: "En düşük vadeli işlem komisyonu",
   needLowestSpot: "En düşük Spot komisyonu",
   needHighestLeverage: "En yüksek kaldıraç",
-  needDeepest: "En derin türev piyasası",
+  needDeepest: "En yüksek türev açık pozisyonu",
   needMostMarkets: "En fazla türev piyasası",
   needMica: "AEA için MiCA kapsamında yetkili platform",
   needAddLater: "Kayıttan sonra eklenebilen referans kodu",

@@ -28,7 +28,7 @@ export const kucoin: AlternativesText = {
     },
     {
       title: "ទីផ្សារ Futures តូចជាង",
-      text: "បរិមាណ Futures របស់ KuCoin ទាបជាងវេទិកាជួញដូរកំពូលទាំងប្រាំ ក្នុងចំណាត់ថ្នាក់ Derivatives របស់ CoinMarketCap។ Order Book ធំជាង ជាធម្មតាមានន័យថា Spread តូចជាង សម្រាប់ការបញ្ជាទិញលក់ធំៗ។",
+      text: "បរិមាណ Futures របស់ KuCoin ទាបជាងវេទិកាជួញដូរកំពូលទាំងប្រាំ ក្នុងចំណាត់ថ្នាក់ Derivatives របស់ CoinMarketCap។ យើងមិនបានវាស់ Spread ឬជម្រៅ Order Book ទេ។",
     },
     {
       title: "កម្រៃខ្ពស់ជាងលើ Token តូចៗ",

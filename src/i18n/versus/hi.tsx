@@ -13,7 +13,7 @@ import type { Exchange, Faq } from "@/data/exchanges";
 import type { CountryKey, FeatureKey } from "@/data/alternatives";
 import { getDictionary } from "@/i18n";
 import { compareText } from "@/i18n/compare";
-import { addLater, altInfo as altInfoIn, feePair, leverageOf, verb } from "@/lib/compare";
+import { addLater, altInfo as altInfoIn, byAccountType, feePair, leverageOf, spotPair, verb } from "@/lib/compare";
 import { formatBn as formatBnIn, prettyDate as prettyDateIn } from "@/lib/seo";
 import type { ScoreRow, ScoreSummary } from "@/lib/versus";
 import { site } from "@/config/site";
@@ -26,7 +26,7 @@ const joinList = getDictionary(locale).list;
 const altInfo = (e: Exchange) => altInfoIn(e, locale);
 const formatBn = (n: number) => formatBnIn(n, locale);
 const prettyDate = (iso: string) => prettyDateIn(iso, locale);
-const { advantages, feeSentence, names } = ct;
+const { advantages, byAccount, feeSentence, names } = ct;
 const featureList = ct.features;
 const countryList = ct.countries;
 type Country = (typeof countryList)[number];
@@ -43,6 +43,8 @@ const points = (n: number) => (n === 1 ? "पॉइंट" : "पॉइंट्
 const leverageRisk = "ज़्यादा लीवरेज से लिक्विडेशन का जोखिम बहुत बढ़ जाता है।";
 const regionalNote = "क्षेत्रीय प्लेटफ़ॉर्म पर आमतौर पर प्रोडक्ट्स की रेंज, फीस और लिमिट्स अलग होती हैं।";
 const safeWay = "सुरक्षित तरीका यही है कि आप रेफरल लिंक से रजिस्टर करें।";
+/** Said wherever open interest is compared: it shows size, and nothing about spreads or depth was measured. */
+const sizeNotCost = "ओपन इंटरेस्ट किसी मार्केट का आकार बताता है, उसमें ट्रेडिंग का खर्च नहीं: हमने स्प्रेड या ऑर्डर बुक की गहराई नहीं मापी।";
 
 /** The "answer first" paragraph of a head-to-head page. */
 function versusAnswer(a: Exchange, b: Exchange, s: ScoreSummary): string {
@@ -62,8 +64,8 @@ function leverageSentence(a: Exchange, b: Exchange): string {
 }
 
 function depthSentence(a: Exchange, b: Exchange): string {
-  const deeper = a.market.openInterestBn >= b.market.openInterestBn ? a : b;
-  return `CoinMarketCap की डेरिवेटिव्स रैंकिंग (${prettyDate(site.marketDataDate)}) में ${a.name} का ओपन इंटरेस्ट ${a.market.markets} मार्केट्स में ${formatBn(a.market.openInterestBn)} था और ${b.name} का ${b.market.markets} मार्केट्स में ${formatBn(b.market.openInterestBn)}। ${deeper.name} का मार्केट ज़्यादा गहरा है, और इसका मतलब आमतौर पर बड़े ऑर्डर्स पर कम स्प्रेड होता है।`;
+  const larger = a.market.openInterestBn >= b.market.openInterestBn ? a : b;
+  return `CoinMarketCap की डेरिवेटिव्स रैंकिंग (${prettyDate(site.marketDataDate)}) में ${a.name} का ओपन इंटरेस्ट ${a.market.markets} मार्केट्स में ${formatBn(a.market.openInterestBn)} था और ${b.name} का ${b.market.markets} मार्केट्स में ${formatBn(b.market.openInterestBn)}। ${larger.name} का ओपन इंटरेस्ट ज़्यादा है। ${sizeNotCost}`;
 }
 
 /** Products that `a` shows on its site and `b` does not, as one sentence ("" when there are none). */
@@ -211,19 +213,20 @@ function buildVersusFaqs(a: Exchange, b: Exchange, s: ScoreSummary, differing: C
 /* ------------------------------ comparison hub ------------------------------ */
 
 const hubAnswer = ({ lowF, hi: top, oi, mica }: HubFacts) =>
-  `सबसे कम स्टैंडर्ड Futures फीस ${names(lowF)} की है (${feePair(lowF[0].futuresFees)} मेकर / टेकर), सबसे ज़्यादा लीवरेज ${names(top)} पर मिलता है (${leverageOf(top[0])}x) और सबसे गहरा डेरिवेटिव्स मार्केट ${names(oi)} का है (${formatBn(oi[0].market.openInterestBn)} ओपन इंटरेस्ट)। ${names(mica)} EEA (यूरोपीय आर्थिक क्षेत्र) के निवासियों के लिए MiCA के तहत मंज़ूरी वाले प्लेटफ़ॉर्म का नाम ${verb(mica, "बताता है", "बताते हैं")}। आपके लिए कौन-सा एक्सचेंज बेहतर है, यह इस पर निर्भर करता है कि आप किन दो के बीच फ़ैसला कर रहे हैं – नीचे वह जोड़ी चुनें।`;
+  `सबसे कम स्टैंडर्ड Futures फीस ${names(lowF)} की है (${feePair(lowF[0].futuresFees)} मेकर / टेकर), सबसे ज़्यादा लीवरेज ${names(top)} पर मिलता है (${leverageOf(top[0])}x) और डेरिवेटिव्स में सबसे बड़ा ओपन इंटरेस्ट ${names(oi)} का है (${formatBn(oi[0].market.openInterestBn)})। ${names(mica)} EEA (यूरोपीय आर्थिक क्षेत्र) के निवासियों के लिए MiCA के तहत मंज़ूरी वाले प्लेटफ़ॉर्म का नाम ${verb(mica, "बताता है", "बताते हैं")}। आपके लिए कौन-सा एक्सचेंज बेहतर है, यह इस पर निर्भर करता है कि आप किन दो के बीच फ़ैसला कर रहे हैं – नीचे वह जोड़ी चुनें।`;
 
 function hubFaqs({ all, ranked, lowF, lowS, hi: top, mica, date, marketDate }: HubFacts): Faq[] {
   const later = all.filter((e) => addLater(e) !== "no");
+  const multi = byAccountType(all);
   const signupOnly = all.filter((e) => addLater(e) === "no");
   const noMica = all.filter((e) => !altInfo(e).mica);
   return [
     {
       q: "किस क्रिप्टो एक्सचेंज की फीस सबसे कम है?",
-      a: `स्टैंडर्ड टियर पर सबसे कम Futures फीस ${names(lowF)} की है: ${feePair(lowF[0].futuresFees)} (मेकर / टेकर)। सबसे कम Spot फीस ${names(lowS)} की है: ${feePair(lowS[0].spotFees)}। बाकी एक्सचेंज: ${ranked
+      a: `स्टैंडर्ड टियर पर सबसे कम Futures फीस ${names(lowF)} की है: ${feePair(lowF[0].futuresFees)} (मेकर / टेकर)। सबसे कम Spot फीस ${names(lowS)} की है: ${spotPair(lowS[0])}। बाकी एक्सचेंज: ${ranked
         .filter((e) => !lowF.includes(e))
-        .map((e) => `${e.name} – Futures पर ${feePair(e.futuresFees)} और Spot पर ${feePair(e.spotFees)}`)
-        .join("; ")}। VIP लेवल और एक्सचेंज टोकन इन रेट्स को और कम कर देते हैं।`,
+        .map((e) => `${e.name} – Futures पर ${feePair(e.futuresFees)} और Spot पर ${spotPair(e)}`)
+        .join("; ")}।${multi.length ? ` ${byAccount(multi)}` : ""} VIP लेवल और एक्सचेंज टोकन इन रेट्स को और कम कर देते हैं।`,
     },
     {
       q: "किस क्रिप्टो एक्सचेंज पर सबसे ज़्यादा लीवरेज मिलता है?",
@@ -233,8 +236,8 @@ function hubFaqs({ all, ranked, lowF, lowS, hi: top, mica, date, marketDate }: H
         .join(", ")}। ${leverageRisk}`,
     },
     {
-      q: "किस क्रिप्टो एक्सचेंज का Futures मार्केट सबसे गहरा है?",
-      a: `CoinMarketCap की डेरिवेटिव्स रैंकिंग (${marketDate}) में ओपन इंटरेस्ट के हिसाब से: ${ranked.map((e) => `${e.name} ${formatBn(e.market.openInterestBn)}`).join(", ")}। गहरे मार्केट का मतलब आमतौर पर बड़े ऑर्डर्स पर कम स्प्रेड होता है।`,
+      q: "किस क्रिप्टो एक्सचेंज का Futures मार्केट सबसे बड़ा है?",
+      a: `CoinMarketCap की डेरिवेटिव्स रैंकिंग (${marketDate}) में ओपन इंटरेस्ट के हिसाब से: ${ranked.map((e) => `${e.name} ${formatBn(e.market.openInterestBn)}`).join(", ")}। ${sizeNotCost}`,
     },
     {
       q: "किन एक्सचेंजों के पास EEA के लिए MiCA के तहत मंज़ूरी वाला प्लेटफ़ॉर्म है?",
@@ -258,10 +261,8 @@ export const hi: VersusText = {
   rows: {
     futuresFees: { label: "Futures फीस (मेकर / टेकर)", topic: "Futures फीस" },
     spotFees: { label: "Spot फीस (मेकर / टेकर)", topic: "Spot फीस" },
-    leverage: { label: "अधिकतम लीवरेज", topic: "अधिकतम लीवरेज" },
-    openInterest: { label: "डेरिवेटिव्स ओपन इंटरेस्ट", topic: "ओपन इंटरेस्ट" },
-    volume: { label: "24 घंटे का डेरिवेटिव्स वॉल्यूम", topic: "24 घंटे के डेरिवेटिव्स वॉल्यूम" },
-    markets: { label: "डेरिवेटिव्स मार्केट्स", topic: "डेरिवेटिव्स मार्केट्स की संख्या" },
+    leverage: { label: "अधिकतम लीवरेज (गिनती में शामिल नहीं)", topic: "" },
+    marketSize: { label: "डेरिवेटिव्स मार्केट: ओपन इंटरेस्ट · 24 घंटे का वॉल्यूम · मार्केट्स", topic: "डेरिवेटिव्स मार्केट के आकार" },
     users: { label: "यूज़र्स (एक्सचेंज के अपने आँकड़े)", topic: "यूज़र्स की संख्या" },
     assets: { label: "लिस्टेड एसेट्स (एक्सचेंज के अपने आँकड़े)", topic: "" },
     founded: { label: "स्थापना", topic: "" },
@@ -327,7 +328,7 @@ export const hi: VersusText = {
       "at-a-glance": "एक नज़र में",
       verdict: "कौन-सा चुनें",
       fees: "फीस",
-      leverage: "लीवरेज और मार्केट डेप्थ",
+      leverage: "लीवरेज और मार्केट का आकार",
       products: "प्रोडक्ट्स",
       countries: "देश",
       kyc: "वेरिफिकेशन (KYC)",
@@ -340,13 +341,14 @@ export const hi: VersusText = {
     onThisPage: "इस पेज पर",
 
     /* Hero */
-    updated: (date) => `${date} को जाँचा और अपडेट किया गया`,
+    updated: (checked, updated) =>
+      checked === updated ? `${updated} को जाँचा और अपडेट किया गया` : `तथ्य ${checked} को जाँचे गए · पेज ${updated} को अपडेट हुआ`,
     h1: (a, b) => `${a.name} vs ${b.name}: फीस, लीवरेज और सुरक्षा की तुलना`,
     quickAnswer: "सीधा जवाब",
     keyFigures: "मुख्य आँकड़े",
     chips: (a, b, oiA, oiB) => [
       `Futures ${feePair(a.futuresFees)} vs ${feePair(b.futuresFees)}`,
-      `Spot ${feePair(a.spotFees)} vs ${feePair(b.spotFees)}`,
+      `Spot ${spotPair(a)} vs ${spotPair(b)}`,
       `लीवरेज ${leverageOf(a)}x vs ${leverageOf(b)}x`,
       `ओपन इंटरेस्ट ${oiA} vs ${oiB}`,
     ],
@@ -364,11 +366,13 @@ export const hi: VersusText = {
     glanceText: (a, b, s) =>
       `आप ${a.name} vs ${b.name} सर्च करें या ${b.name} vs ${a.name}, तुलना वही रहती है। जिन ${s.measurable} पॉइंट्स का फ़ैसला आँकड़ों से हो सकता है, उनमें से ${a.name} ${s.a.length} में आगे है और ${b.name} ${s.b.length} में${s.tie.length ? `; ${s.tie.length} ${points(s.tie.length)} पर दोनों बराबर हैं` : ""}। सभी पॉइंट्स बराबर अहम नहीं हैं – एक्टिव ट्रेडर के लिए लंबी कॉइन लिस्ट से ज़्यादा कम फीस मायने रखती है – इसलिए वही कॉलम देखें, जो आपके ट्रेड करने के तरीके से मेल खाता है।`,
     glanceCaption: (a, b) => `${a.name} vs ${b.name}: फीस, लीवरेज, मार्केट का आकार, प्रोडक्ट्स, देश, वेरिफिकेशन और रेफरल के नियम`,
+    /** Read out before the small line under a fee, which names the platform and the pairs the rate applies to. */
+    appliesTo: "इस पर लागू:",
     compared: "पैमाना",
     ahead: "आगे",
     level: "बराबर",
     glanceNote: (marketDate, date) =>
-      `फीस: स्टैंडर्ड (नॉन-VIP) टियर। ओपन इंटरेस्ट, वॉल्यूम और मार्केट्स: CoinMarketCap डेरिवेटिव्स रैंकिंग, ${marketDate}। “–” का मतलब है कि दोनों वैल्यू को एक-दूसरे के मुकाबले रैंक नहीं किया जा सकता। बाकी सब कुछ ${date} को एक्सचेंजों की अपनी वेबसाइटों पर पढ़ा गया।`,
+      `फीस: हर रेट के नीचे जिस प्लेटफ़ॉर्म का नाम है, उसका स्टैंडर्ड (नॉन-VIP) टियर; उसी एक्सचेंज के किसी क्षेत्रीय प्लेटफ़ॉर्म की फीस अलग हो सकती है। रेंज का मतलब है कि रेट अकाउंट टाइप पर निर्भर करता है। अधिकतम लीवरेज सिर्फ़ दिखाया गया है, उसे पॉइंट के तौर पर नहीं गिना जाता। ओपन इंटरेस्ट, 24 घंटे का वॉल्यूम और मार्केट्स (CoinMarketCap डेरिवेटिव्स रैंकिंग, ${marketDate}) मिलकर एक ही पॉइंट गिने जाते हैं, और वह भी तभी जब तीनों एक ही तरफ़ इशारा करें। “–” का मतलब है कि दोनों वैल्यू को एक-दूसरे के मुकाबले रैंक नहीं किया जा सकता। बाकी सब कुछ ${date} को एक्सचेंजों की अपनी वेबसाइटों पर पढ़ा गया।`,
 
     /* Verdict */
     verdictTitle: (a, b) => `${a.name} या ${b.name}: आपको कौन-सा चुनना चाहिए?`,
@@ -397,7 +401,7 @@ export const hi: VersusText = {
     noTokenDiscount: "एक्सचेंज टोकन से फीस भरने पर किसी डिस्काउंट की जानकारी प्रकाशित नहीं है।",
 
     /* Leverage */
-    leverageTitle: "लीवरेज और मार्केट डेप्थ",
+    leverageTitle: "लीवरेज और मार्केट का आकार",
     leverageRisk: "ज़्यादा लीवरेज से लिक्विडेशन का जोखिम बहुत बढ़ जाता है – अधिकतम लीवरेज एक सीमा है, कोई सुझाव नहीं।",
     leverageCaption: (a, b) => `${a.name} और ${b.name} का लीवरेज और डेरिवेटिव्स मार्केट डेटा`,
     maxLeverage: "अधिकतम लीवरेज",
@@ -524,10 +528,11 @@ export const hi: VersusText = {
     answer: hubAnswer,
     faqs: hubFaqs,
 
-    updated: (date) => `${date} को जाँचा और अपडेट किया गया`,
+    updated: (checked, updated) =>
+      checked === updated ? `${updated} को जाँचा और अपडेट किया गया` : `तथ्य ${checked} को जाँचे गए · पेज ${updated} को अपडेट हुआ`,
     h1: (pairs) => `क्रिप्टो एक्सचेंज तुलना: ${pairs} आमने-सामने मुकाबले`,
     lead: (exchangeCount) =>
-      `${exchangeCount} एक्सचेंज, और हर जोड़ी की तुलना एक जैसे पॉइंट्स पर: फीस, लीवरेज, मार्केट डेप्थ, प्रोडक्ट्स, देशों में उपलब्धता, पहचान सत्यापन, रेगुलेशन और रेफरल ऑफ़र। हर तुलना में एक्सचेंजों की अपनी वेबसाइटों के आँकड़े इस्तेमाल किए गए हैं।`,
+      `${exchangeCount} एक्सचेंज, और हर जोड़ी की तुलना एक जैसे पॉइंट्स पर: फीस, लीवरेज, मार्केट का आकार, प्रोडक्ट्स, देशों में उपलब्धता, पहचान सत्यापन, रेगुलेशन और रेफरल ऑफ़र। हर तुलना में एक्सचेंजों की अपनी वेबसाइटों के आँकड़े इस्तेमाल किए गए हैं।`,
     quickAnswer: "सीधा जवाब",
 
     pickTitle: "तुलना के लिए दो एक्सचेंज चुनें",
@@ -537,7 +542,7 @@ export const hi: VersusText = {
     referralCodeOf: (e) => `${e.name} रेफरल कोड`,
 
     tableTitle: (exchangeCount) => `सभी ${exchangeCount} एक्सचेंज एक साथ`,
-    tableText: "हर एक्सचेंज के नए यूज़र्स वाले ऑफ़र, स्टैंडर्ड (नॉन-VIP) फीस, लीवरेज और मार्केट डेप्थ एक ही टेबल में।",
+    tableText: "हर एक्सचेंज के नए यूज़र्स वाले ऑफ़र, स्टैंडर्ड (नॉन-VIP) फीस, लीवरेज और मार्केट का आकार एक ही टेबल में।",
     tableNote: (date, marketDate) =>
       `फीस: हर एक्सचेंज का प्रकाशित स्टैंडर्ड टियर, ${date} को जाँचा गया। ओपन इंटरेस्ट और मार्केट्स: CoinMarketCap, ${marketDate}।`,
 

@@ -82,7 +82,8 @@ export const am: AlternativesTexts = {
   noneOfThem: "አንዳቸውም የሉም",
 
   /* ---------------------------------- hero ---------------------------------- */
-  updated: (date) => `የተረጋገጠው እና የተሻሻለው፦ ${date}`,
+  updated: (checked, updated) =>
+    checked === updated ? `የተረጋገጠው እና የተሻሻለው፦ ${updated}` : `መረጃው የተረጋገጠው፦ ${checked} · ገጹ የተሻሻለው፦ ${updated}`,
   h1: (name, n) => `${read(name)} አማራጮች፦ የ${count(n, "መድረክ", "መድረኮች")} ንጽጽር`,
   quickAnswer: "አጭር መልስ",
   chipsLabel: "የሚነጻጸሩት ነጥቦች",
@@ -188,7 +189,7 @@ export const am: AlternativesTexts = {
   needLowestFutures: "ዝቅተኛው የፊውቸርስ ክፍያ",
   needLowestSpot: "ዝቅተኛው የስፖት ክፍያ",
   needHighestLeverage: "ከፍተኛው ሌቨሬጅ",
-  needDeepest: "ከፍተኛው ሊኩዊዲቲ ያለው የዴሪቬቲቭስ ገበያ",
+  needDeepest: "ትልቁ የዴሪቬቲቭስ ኦፕን ኢንተረስት",
   needMostMarkets: "በጣም ብዙ የዴሪቬቲቭስ ገበያዎች",
   needMica: "ለአውሮፓ ኢኮኖሚያዊ ቀጣና (EEA) በMiCA ሥር ፈቃድ ያገኘ መድረክ",
   needAddLater: "ከምዝገባ በኋላ ሪፈራል ኮድ ማስገባት ይቻላል",

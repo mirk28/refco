@@ -16,7 +16,7 @@ import type { Exchange, Faq } from "@/data/exchanges";
 import type { CountryKey, FeatureKey } from "@/data/alternatives";
 import { getDictionary } from "@/i18n";
 import { compareText } from "@/i18n/compare";
-import { addLater, altInfo as altInfoIn, feePair, leverageOf } from "@/lib/compare";
+import { addLater, altInfo as altInfoIn, byAccountType, feePair, leverageOf, spotPair } from "@/lib/compare";
 import { formatBn as formatBnIn, prettyDate as prettyDateIn } from "@/lib/seo";
 import type { ScoreRow, ScoreSummary } from "@/lib/versus";
 import { site } from "@/config/site";
@@ -30,7 +30,7 @@ const joinList = getDictionary(locale).list;
 const altInfo = (e: Exchange) => altInfoIn(e, locale);
 const formatBn = (n: number) => formatBnIn(n, locale);
 const prettyDate = (iso: string) => prettyDateIn(iso, locale);
-const { advantages, feeSentence, names } = ct;
+const { advantages, byAccount, feeSentence, names } = ct;
 const featureList = ct.features;
 const countryList = ct.countries;
 type Country = (typeof countryList)[number];
@@ -66,6 +66,8 @@ const regionalNote = "وللمنصة الإقليمية عادةً مجموعة 
 const safeWay = "التسجيل عبر رابط الإحالة";
 const noMicaEntity = "لا تذكر على صفحاتها أي كيان مرخّص بموجب MiCA";
 const vipNote = "وتنخفض هذه الرسوم أكثر مع مستويات VIP وعند الدفع بتوكن المنصة.";
+/** Said wherever open interest is compared: it is a measure of size only. */
+const sizeNotCost = "والعقود المفتوحة تدل على حجم السوق لا على تكاليف التداول فيه: فنحن لم نقِس فروق الأسعار ولا عمق دفاتر الأوامر.";
 
 /** "تتقدّم Binance في 6 نقاط" / "لا تتقدّم Binance في أي نقطة". */
 const aheadIn = (e: Exchange, n: number) => (n ? `تتقدّم ${e.name} في ${points(n)}` : `لا تتقدّم ${e.name} في أي نقطة`);
@@ -90,8 +92,8 @@ function leverageSentence(a: Exchange, b: Exchange): string {
 }
 
 function depthSentence(a: Exchange, b: Exchange): string {
-  const deeper = a.market.openInterestBn >= b.market.openInterestBn ? a : b;
-  return `في تصنيف المشتقات على CoinMarketCap (${prettyDate(site.marketDataDate)}) بلغت العقود المفتوحة على ${a.name} ${formatBn(a.market.openInterestBn)} عبر ${marketsOf(a.market.markets)}، وعلى ${b.name} ${formatBn(b.market.openInterestBn)} عبر ${marketsOf(b.market.markets)}. والسوق على ${deeper.name} أعمق، وهذا يعني عادةً فروق أسعار (Spread) أضيق في الأوامر الكبيرة.`;
+  const larger = a.market.openInterestBn >= b.market.openInterestBn ? a : b;
+  return `في تصنيف المشتقات على CoinMarketCap (${prettyDate(site.marketDataDate)}) بلغت العقود المفتوحة على ${a.name} ${formatBn(a.market.openInterestBn)} عبر ${marketsOf(a.market.markets)}، وعلى ${b.name} ${formatBn(b.market.openInterestBn)} عبر ${marketsOf(b.market.markets)}. فلدى ${larger.name} عقود مفتوحة أكبر. ${sizeNotCost}`;
 }
 
 /** Products that `a` shows on its site and `b` does not, as one sentence ("" when there are none). */
@@ -244,25 +246,26 @@ const hubAnswer = ({ lowF, hi: top, oi, mica }: HubFacts) => {
   const named = (list: Exchange[]) => joinList(list.map((e) => (seen.has(e.slug) ? e.name : (seen.add(e.slug), withArabic(e)))));
   const fees = named(lowF);
   const leverage = named(top);
-  const depth = named(oi);
+  const largest = named(oi);
   const micaNames = named(mica);
   const micaSentence = mica.length
     ? ` ${mica.length === 1 ? "وتُعلن" : "وتُعلن كلٌّ من"} ${micaNames} عن منصة مرخّصة بموجب MiCA للمقيمين في المنطقة الاقتصادية الأوروبية (EEA).`
     : "";
-  return `أقل الرسوم الأساسية على العقود الآجلة (صانع / آخذ: ${feePair(lowF[0].futuresFees)}) لدى ${fees}، وأعلى رافعة مالية (${leverageOf(top[0])}x) لدى ${leverage}، وأعمق سوق للمشتقات (عقود مفتوحة بقيمة ${formatBn(oi[0].market.openInterestBn)}) لدى ${depth}.${micaSentence} أما المنصة الأفضل لك فتتوقف على المنصتين اللتين تفاضل بينهما – اختر الزوج من القائمة أدناه.`;
+  return `أقل الرسوم الأساسية على العقود الآجلة (صانع / آخذ: ${feePair(lowF[0].futuresFees)}) لدى ${fees}، وأعلى رافعة مالية (${leverageOf(top[0])}x) لدى ${leverage}، وأكبر حجم للعقود المفتوحة في المشتقات (${formatBn(oi[0].market.openInterestBn)}) لدى ${largest}.${micaSentence} أما المنصة الأفضل لك فتتوقف على المنصتين اللتين تفاضل بينهما – اختر الزوج من القائمة أدناه.`;
 };
 
 function hubFaqs({ all, ranked, lowF, lowS, hi: top, mica, date, marketDate }: HubFacts): Faq[] {
   const later = all.filter((e) => addLater(e) !== "no");
+  const multi = byAccountType(all);
   const signupOnly = all.filter((e) => addLater(e) === "no");
   const noMica = all.filter((e) => !altInfo(e).mica);
   return [
     {
       q: "ما هي منصة العملات الرقمية الأقل رسومًا؟",
-      a: `على المستوى الأساسي، أقل رسوم على العقود الآجلة لدى ${names(lowF)} بواقع ${feePair(lowF[0].futuresFees)} (صانع / آخذ)، وأقل رسوم على التداول الفوري لدى ${names(lowS)} بواقع ${feePair(lowS[0].spotFees)}. وبقية المنصات: ${ranked
+      a: `على المستوى الأساسي، أقل رسوم على العقود الآجلة لدى ${names(lowF)} بواقع ${feePair(lowF[0].futuresFees)} (صانع / آخذ)، وأقل رسوم على التداول الفوري لدى ${names(lowS)} بواقع ${spotPair(lowS[0])}. وبقية المنصات: ${ranked
         .filter((e) => !lowF.includes(e))
-        .map((e) => `${e.name}: ${feePair(e.futuresFees)} على العقود الآجلة و${feePair(e.spotFees)} على التداول الفوري`)
-        .join("؛ ")}. ${vipNote}`,
+        .map((e) => `${e.name}: ${feePair(e.futuresFees)} على العقود الآجلة و${spotPair(e)} على التداول الفوري`)
+        .join("؛ ")}.${multi.length ? ` ${byAccount(multi)}` : ""} ${vipNote}`,
     },
     {
       q: "ما هي منصة العملات الرقمية التي تقدّم أعلى رافعة مالية؟",
@@ -272,8 +275,8 @@ function hubFaqs({ all, ranked, lowF, lowS, hi: top, mica, date, marketDate }: H
         .join("، ")}. ${leverageRisk}`,
     },
     {
-      q: "ما هي منصة العملات الرقمية صاحبة أعمق سوق للعقود الآجلة؟",
-      a: `بحسب قيمة العقود المفتوحة في تصنيف المشتقات على CoinMarketCap (${marketDate}): ${ranked.map((e) => `${e.name} ${formatBn(e.market.openInterestBn)}`).join("، ")}. والسوق الأعمق يعني عادةً فروق أسعار أضيق في الأوامر الكبيرة.`,
+      q: "ما هي منصة العملات الرقمية صاحبة أكبر سوق للعقود الآجلة؟",
+      a: `بحسب قيمة العقود المفتوحة في تصنيف المشتقات على CoinMarketCap (${marketDate}): ${ranked.map((e) => `${e.name} ${formatBn(e.market.openInterestBn)}`).join("، ")}. ${sizeNotCost}`,
     },
     {
       q: "أي المنصات لديها منصة مرخّصة بموجب MiCA للمنطقة الاقتصادية الأوروبية؟",
@@ -297,10 +300,8 @@ export const ar: VersusText = {
   rows: {
     futuresFees: { label: "رسوم العقود الآجلة (صانع / آخذ)", topic: "رسوم العقود الآجلة" },
     spotFees: { label: "رسوم التداول الفوري (صانع / آخذ)", topic: "رسوم التداول الفوري" },
-    leverage: { label: "الرافعة المالية القصوى", topic: "الرافعة المالية القصوى" },
-    openInterest: { label: "قيمة العقود المفتوحة (المشتقات)", topic: "قيمة العقود المفتوحة" },
-    volume: { label: "حجم تداول المشتقات خلال 24 ساعة", topic: "حجم تداول المشتقات خلال 24 ساعة" },
-    markets: { label: "أسواق المشتقات", topic: "عدد أسواق المشتقات" },
+    leverage: { label: "الرافعة المالية القصوى (لا تُحتسب)", topic: "" },
+    marketSize: { label: "سوق المشتقات: العقود المفتوحة · حجم التداول خلال 24 ساعة · عدد الأسواق", topic: "حجم سوق المشتقات" },
     users: { label: "المستخدمون (أرقام المنصة)", topic: "عدد المستخدمين" },
     assets: { label: "الأصول المدرجة (أرقام المنصة)", topic: "" },
     founded: { label: "سنة التأسيس", topic: "" },
@@ -375,7 +376,7 @@ export const ar: VersusText = {
       "at-a-glance": "نظرة سريعة",
       verdict: "أيهما تختار",
       fees: "الرسوم",
-      leverage: "الرافعة وعمق السوق",
+      leverage: "الرافعة وحجم السوق",
       products: "المنتجات",
       countries: "الدول",
       kyc: "التحقق من الهوية (KYC)",
@@ -388,13 +389,14 @@ export const ar: VersusText = {
     onThisPage: "في هذه الصفحة",
 
     /* Hero */
-    updated: (date) => `تم التحقق والتحديث: ${date}`,
+    updated: (checked, updated) =>
+      checked === updated ? `تم التحقق والتحديث: ${updated}` : `التحقق من المعلومات: ${checked} · تحديث الصفحة: ${updated}`,
     h1: (a, b) => `${withArabic(a)} أم ${withArabic(b)}: مقارنة الرسوم والرافعة المالية والأمان`,
     quickAnswer: "الإجابة المختصرة",
     keyFigures: "أبرز الأرقام",
     chips: (a, b, oiA, oiB) => [
       `العقود الآجلة ${feePair(a.futuresFees)} مقابل ${feePair(b.futuresFees)}`,
-      `التداول الفوري ${feePair(a.spotFees)} مقابل ${feePair(b.spotFees)}`,
+      `التداول الفوري ${spotPair(a)} مقابل ${spotPair(b)}`,
       `رافعة ${leverageOf(a)}x مقابل ${leverageOf(b)}x`,
       `العقود المفتوحة ${oiA} مقابل ${oiB}`,
     ],
@@ -412,11 +414,13 @@ export const ar: VersusText = {
     glanceText: (a, b, s) =>
       `سواء بحثت عن «${a.name} أم ${b.name}» أو «${b.name} أم ${a.name}»، فالمقارنة واحدة. ومن بين ${points(s.measurable)} يمكن حسمها بالأرقام، ${aheadIn(a, s.a.length)}، و${aheadIn(b, s.b.length)}${tieTail(s)}. والنقاط ليست متساوية في الأهمية – فالرسوم المنخفضة تهمّ المتداول النشط أكثر من قائمة عملات أطول – لذا ركّز في الجدول على الصفوف التي تناسب أسلوب تداولك.`,
     glanceCaption: (a, b) => `${a.name} مقابل ${b.name}: الرسوم والرافعة المالية وحجم السوق والمنتجات والدول والتحقق من الهوية وقواعد الإحالة`,
+    /** Read out before the small line under a fee, which names the platform and the pairs the rate applies to. */
+    appliesTo: "تسري على:",
     compared: "وجه المقارنة",
     ahead: "الأفضلية",
     level: "تعادل",
     glanceNote: (marketDate, date) =>
-      `الرسوم: المستوى الأساسي (خارج مستويات VIP). العقود المفتوحة وحجم التداول والأسواق: تصنيف المشتقات على CoinMarketCap، ${marketDate}. والعلامة «–» تعني أنه لا يمكن تفضيل إحدى القيمتين على الأخرى. وكل ما عدا ذلك مأخوذ من الموقعين الرسميين للمنصتين في ${date}.`,
+      `الرسوم: المستوى الأساسي (خارج مستويات VIP) للمنصة المذكورة تحت كل نسبة؛ وقد تتقاضى منصة إقليمية تابعة للمنصة نفسها رسومًا مختلفة. وإذا ورد نطاق بدل نسبة واحدة فمعناه أن الرسوم تتوقف على نوع الحساب. الرافعة المالية القصوى مذكورة، لكنها لا تُحتسب نقطة. أما العقود المفتوحة وحجم التداول خلال 24 ساعة وعدد الأسواق (تصنيف المشتقات على CoinMarketCap، ${marketDate}) فتُحتسب نقطة واحدة، وذلك فقط إذا رجّحت الثلاثة كلها المنصة نفسها. والعلامة «–» تعني أنه لا يمكن تفضيل إحدى القيمتين على الأخرى. وكل ما عدا ذلك مأخوذ من الموقعين الرسميين للمنصتين في ${date}.`,
 
     /* Verdict */
     verdictTitle: (a, b) => `${a.name} أم ${b.name}: أيهما تختار؟`,
@@ -445,7 +449,7 @@ export const ar: VersusText = {
     noTokenDiscount: "لا يوجد خصم معلن عند دفع الرسوم بتوكن المنصة.",
 
     /* Leverage */
-    leverageTitle: "الرافعة المالية وعمق السوق",
+    leverageTitle: "الرافعة المالية وحجم السوق",
     leverageRisk: "الرافعة المالية العالية ترفع خطر التصفية بشدة – والحد الأقصى سقف، وليس توصية.",
     leverageCaption: (a, b) => `الرافعة المالية وبيانات سوق المشتقات على ${a.name} و${b.name}`,
     maxLeverage: "الرافعة المالية القصوى",
@@ -574,10 +578,11 @@ export const ar: VersusText = {
     answer: hubAnswer,
     faqs: hubFaqs,
 
-    updated: (date) => `تم التحقق والتحديث: ${date}`,
+    updated: (checked, updated) =>
+      checked === updated ? `تم التحقق والتحديث: ${updated}` : `التحقق من المعلومات: ${checked} · تحديث الصفحة: ${updated}`,
     h1: (pairs) => `مقارنة منصات العملات الرقمية: ${headToHead(pairs)}`,
     lead: (exchangeCount) =>
-      `${exchangesNom(exchangeCount)}، وكل زوج منها مقارَن على النقاط نفسها: الرسوم والرافعة المالية وعمق السوق والمنتجات والتوفر حسب الدولة والتحقق من الهوية والتنظيم وعروض الإحالة. وتعتمد كل مقارنة على الأرقام المنشورة في المواقع الرسمية للمنصات.`,
+      `${exchangesNom(exchangeCount)}، وكل زوج منها مقارَن على النقاط نفسها: الرسوم والرافعة المالية وحجم السوق والمنتجات والتوفر حسب الدولة والتحقق من الهوية والتنظيم وعروض الإحالة. وتعتمد كل مقارنة على الأرقام المنشورة في المواقع الرسمية للمنصات.`,
     quickAnswer: "الإجابة المختصرة",
 
     pickTitle: "اختر منصتين للمقارنة",
@@ -587,7 +592,7 @@ export const ar: VersusText = {
     referralCodeOf: (e) => `كود إحالة ${e.name}`,
 
     tableTitle: (exchangeCount) => `${exchangesNom(exchangeCount)} جنبًا إلى جنب`,
-    tableText: "عروض المستخدمين الجدد والرسوم الأساسية (خارج مستويات VIP) والرافعة المالية وعمق السوق لكل منصة في جدول واحد.",
+    tableText: "عروض المستخدمين الجدد والرسوم الأساسية (خارج مستويات VIP) والرافعة المالية وحجم السوق لكل منصة في جدول واحد.",
     tableNote: (date, marketDate) =>
       `الرسوم: المستوى الأساسي كما تنشره كل منصة، تم التحقق منه في ${date}. العقود المفتوحة والأسواق: CoinMarketCap، ${marketDate}.`,
 

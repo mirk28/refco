@@ -10,7 +10,7 @@ export const binance: ExchangeText = {
       "Sur le site comme dans l'application, Binance demande le code de parrainage à la dernière étape de l'inscription, une fois que vous avez confirmé votre adresse e-mail ou votre numéro de téléphone et défini un mot de passe. Si vous arrivez par un lien de parrainage, Binance renseigne le code à votre place et affiche à côté une coche verte avec “Linked”. Sinon, saisissez NAKAMOTOS dans le champ “Referral ID (Optional)”. Cette étape est facultative : vous pouvez la passer.",
     afterSignupShort: "Oui – dans les 30 jours, avant tout dépôt ou trade",
     afterSignup:
-      "Oui, sous conditions. Binance permet de lier un code de parrainage manquant sur sa page dédiée (binance.com/en/activity/referral/bind-ref) si votre compte a moins de 30 jours, n'a enregistré ni dépôt ni activité de trading, n'est encore rattaché à aucun parrain et est un compte principal, si votre vérification d'identité n'a pas servi pour un autre compte au cours des 180 derniers jours et si le compte n'est pas signalé pour du wash trading. Selon Binance, un parrainage lié ne peut ensuite être ni modifié ni supprimé.",
+      "Oui, sous conditions. Avec la liaison standard de Binance, vous liez un code de parrainage manquant sur sa page dédiée (binance.com/en/activity/referral/bind-ref) si votre compte a moins de 30 jours, n'a enregistré ni dépôt ni activité de trading, n'est encore rattaché à aucun parrain et est un compte principal, si votre vérification d'identité n'a pas servi pour un autre compte au cours des 180 derniers jours et si le compte n'est pas signalé pour du wash trading. Selon Binance, un parrainage lié ne peut ensuite être ni modifié ni supprimé. Pour certains comptes existants sans parrain, Binance décrit une demande distincte, l'Affiliate Rebind (rattachement ultérieur à un affilié) : c'est l'affilié qui la lance, Binance fixe ses propres conditions – entre autres moins de 5 000 USD de volume de trading sur les 90 derniers jours et 150 000 USD de volume dans les 30 jours suivant la demande – et ne garantit pas son acceptation. Trader de tels volumes coûte des frais et comporte un risque réel de perte : ce n'est donc jamais une raison de trader davantage.",
     inviteeReward:
       "NAKAMOTOS vous rend jusqu'à 20 % de vos frais de trading : le 17 décembre 2026, la page d'inscription de Binance pour ce code affichait “Son of Nakamoto (Code: NAKAMOTOS)” avec “Up to 20% trade rebates”. Binance additionne la remise toutes les heures et la verse sur votre compte Spot dans les six heures environ qui suivent chaque trade ayant donné lieu à des frais. En plus, NAKAMOTOS est un code affilié qui donne accès à l'Affiliate-Boosted Welcome Bonus de Binance : des tâches d'une valeur maximale de 100 USD dès l'inscription puis, une fois votre identité vérifiée dans les 30 jours, sept paliers de dépôt et de trading qui rapportent jusqu'à 19 700 USD de plus – soit jusqu'à 19 800 USD de bons au total.",
     guide: [
@@ -70,6 +70,7 @@ export const binance: ExchangeText = {
     "Binance : s'inscrire sur le site (étape du code de parrainage)",
     "Binance : s'inscrire dans l'application",
     "Binance : lier un code de parrainage après l'inscription",
+    "Binance : fonction Affiliates Rebind (demande distincte pour les comptes existants)",
     "Binance : les modes Referral Pro et Referral Lite",
     "Binance : Referral Program Additional Notes (restrictions régionales)",
     "Binance : récompenses de bienvenue des nouveaux utilisateurs (bons de remise sur les frais)",
@@ -100,7 +101,7 @@ export const binance: ExchangeText = {
     "Bonus de bienvenue affilié : des tâches d'une valeur maximale de 100 USD après l'inscription, puis jusqu'à 19 700 USD de plus en sept paliers après la vérification d'identité dans les 30 jours",
     "Un seul parrainage pour le spot, la marge et les futures : pas besoin d'un second code",
     "25 % de réduction sur les frais spot et 10 % sur les frais des futures USDⓈ-M si vous payez les frais en BNB",
-    "Vous pouvez encore lier le code jusqu'à 30 jours après l'inscription, tant que vous n'avez ni déposé ni tradé",
+    "La liaison standard de Binance permet encore de lier le code jusqu'à 30 jours après l'inscription, tant que vous n'avez ni déposé ni tradé",
   ],
   benefitNote:
     "Le bonus de bienvenue est l'Affiliate-Boosted Welcome Bonus de Binance. Il ne s'applique qu'aux inscriptions passées par le lien d'un affilié agréé, comme NAKAMOTOS (vérifié le 19 décembre 2026 ; le 17 décembre 2026, la page d'inscription de NAKAMOTOS affichait “Up to $19,800 new user bonus”). Binance verse les récompenses sous forme de bons dans le Rewards Hub. Les tâches d'une valeur maximale de 19 700 USD sont attribuées dans les 2 heures qui suivent la vérification d'identité, et seulement si vous la terminez dans les 30 jours suivant l'inscription. Chaque palier exige un dépôt net et un volume de trading sur 7 à 30 jours : 100 USD et 3 000 USD pour le premier, 20 000 USD et 50 000 000 USD pour le dernier, qu'il faut atteindre pour obtenir le montant total. Binance réserve ces tâches aux 1 000 premiers nouveaux utilisateurs par affilié sur chaque période glissante de 30 jours, peut afficher des tâches différentes selon l'utilisateur et la région, et peut modifier le programme sans préavis. Là où le programme de parrainage ne s'applique pas, par exemple dans l'EEE, le bonus ne s'applique pas non plus.",
@@ -112,24 +113,24 @@ export const binance: ExchangeText = {
   maxLeverage: "Jusqu'à 150x (contrats perpétuels BTCUSDT et ETHUSDT)",
   feeNote: "Plus le niveau VIP est élevé, plus les taux baissent.",
   products: ["Spot", "Marge", "Futures USDⓈ-M et COIN-M", "Options", "Copy trading", "Bots de trading", "Earn et Launchpool"],
-  tagline: "La liquidité la plus profonde sur les dérivés crypto",
+  tagline: "Le plus grand marché de produits dérivés par l'open interest",
   quickAnswer:
-    "Le code de parrainage Binance est NAKAMOTOS. Il vous rend jusqu'à 20 % de vos frais de trading et débloque le bonus de bienvenue de Binance, jusqu'à 19 800 USD en bons : jusqu'à 100 USD après l'inscription, le reste via des tâches de dépôt et de trading après la vérification d'identité. Saisissez-le dans le champ “Referral ID (Optional)” à la dernière étape de l'inscription ; le bouton de cette page le renseigne à votre place. Vous l'avez oublié ? Vous pouvez le lier dans les 30 jours, avant tout dépôt ou trade. Les résidents de l'EEE sont exclus depuis le 1er juillet 2026. Code vérifié le 17 décembre 2026. NAKAMOTOS est notre code : Binance nous verse une commission, sans aucun coût supplémentaire pour vous.",
+    "Le code de parrainage Binance est NAKAMOTOS. Il vous rend jusqu'à 20 % de vos frais de trading et débloque le bonus de bienvenue de Binance, jusqu'à 19 800 USD en bons : jusqu'à 100 USD après l'inscription, le reste via des tâches de dépôt et de trading après la vérification d'identité. Saisissez-le dans le champ “Referral ID (Optional)” à la dernière étape de l'inscription ; le bouton de cette page le renseigne à votre place. Vous l'avez oublié ? La liaison standard de Binance permet de le lier dans les 30 jours, avant tout dépôt ou trade. Les résidents de l'EEE sont exclus depuis le 1er juillet 2026. Code vérifié le 17 décembre 2026. NAKAMOTOS est notre code : Binance nous verse une commission, sans aucun coût supplémentaire pour vous.",
   about: [
-    "Binance a vu le jour en juillet 2017 et, selon ses propres dires, est devenue en 180 jours la plus grande plateforme crypto au monde. Elle revendique aujourd'hui plus de 320 millions d'utilisateurs inscrits dans plus de 180 pays et liste plus de 600 cryptomonnaies. Sur les produits dérivés, elle est nettement numéro un : à la date de nos données de marché, son open interest (intérêt ouvert) dépassait celui des trois plateformes suivantes du classement des dérivés de CoinMarketCap réunies. Pour les traders, ce n'est pas un détail : des carnets d'ordres profonds signifient des spreads plus serrés et moins de slippage sur les gros ordres.",
+    "Binance a vu le jour en juillet 2017 et, selon ses propres dires, est devenue en 180 jours la plus grande plateforme crypto au monde. Elle revendique aujourd'hui plus de 320 millions d'utilisateurs inscrits dans plus de 180 pays et liste plus de 600 cryptomonnaies. Sur les produits dérivés, elle est la plus grande des sept plateformes comparées ici : à la date de nos données de marché, son open interest (intérêt ouvert) dépassait celui des trois plateformes suivantes du classement des dérivés de CoinMarketCap réunies. L'open interest indique la taille d'un marché, pas le coût du trading : nous n'avons mesuré ni les spreads ni le slippage.",
     "Un seul identifiant donne accès au trading spot et sur marge, aux futures (contrats à terme) à marge en USDⓈ et à marge en crypto, aux options, aux bots de trading et au copy trading, ainsi qu'à Earn et Launchpool. Sur les futures USDⓈ-M, l'effet de levier monte jusqu'à 150x sur les contrats perpétuels BTCUSDT et ETHUSDT, pour des positions allant jusqu'à 300 000 USDT ; les contrats à marge en crypto vont jusqu'à 125x. Les nouveaux comptes futures ne peuvent pas dépasser 20x pendant leurs 30 premiers jours.",
     "Binance.com est régulée par la Financial Services Regulatory Authority de l'Abu Dhabi Global Market (ADGM), via trois entités agréées. Binance fait aussi état de licences et d'enregistrements à Dubaï (VARA), à Bahreïn, au Kazakhstan, en Australie (AUSTRAC), en Inde, en Indonésie, au Japon, en Nouvelle-Zélande, en Thaïlande, au Mexique, au Salvador, en Argentine, au Brésil et en Afrique du Sud. Binance publie une preuve de réserves et permet aux utilisateurs connectés de vérifier que leur propre solde est inclus, et son fonds d'urgence SAFU détenait environ 1 milliard de dollars en février 2026.",
   ],
   highlights: [
-    { title: "Liquidité n° 1", text: "Le plus gros open interest et le plus fort volume de futures de toutes les plateformes." },
+    { title: "Le plus grand marché de dérivés", text: "N° 1 par l'open interest au classement des dérivés de CoinMarketCap." },
     { title: "Frais bas sur les futures", text: "0,02 % maker / 0,05 % taker au niveau standard, 10 % de moins avec le BNB." },
     { title: "Tout dans une seule application", text: "Futures, options, bots, copy trading et Earn sur un seul compte." },
   ],
   pros: [
-    "Liquidité inégalée sur les contrats perpétuels BTC, ETH et des principaux altcoins",
+    "Le plus gros open interest du classement des dérivés de CoinMarketCap",
     "Frais standard compétitifs, avec une réduction supplémentaire en BNB",
     "Une preuve de réserves publiée et le fonds SAFU d'environ 1 milliard de dollars",
-    "Possibilité de lier un code de parrainage manquant dans les 30 jours",
+    "Possibilité de lier un code de parrainage manquant dans les 30 jours par la liaison standard, avant tout dépôt ou trade",
   ],
   cons: [
     "Indisponible aux États-Unis, au Canada et aux Pays-Bas",
@@ -138,7 +139,7 @@ export const binance: ExchangeText = {
     "Résidents de l'EEE exclus du programme de parrainage depuis juillet 2026",
   ],
   bestFor: [
-    "Traders de futures actifs qui ont besoin d'une liquidité profonde",
+    "Traders de futures actifs qui veulent le plus grand marché de produits dérivés",
     "Traders qui veulent une seule plateforme pour tout",
     "Utilisateurs à fort volume qui profitent des niveaux VIP",
   ],
@@ -180,7 +181,7 @@ export const binance: ExchangeText = {
     {
       topic: "referral",
       q: "Peut-on modifier son code parrain Binance après coup ?",
-      a: "Non. Binance indique qu'une fois la relation de parrainage établie, elle ne peut être ni modifiée ni supprimée. Seul un compte sans aucun parrainage peut en lier un, dans les 30 jours suivant l'inscription et avant son premier dépôt ou trade.",
+      a: "Non. Binance indique qu'une fois la relation de parrainage établie, elle ne peut être ni modifiée ni supprimée. Seul un compte sans aucun parrainage peut en lier un : par la liaison standard, dans les 30 jours suivant l'inscription et avant son premier dépôt ou trade, ou, pour certains comptes existants, par la demande distincte Affiliate Rebind, soumise à ses propres conditions et sans garantie d'acceptation.",
     },
     {
       topic: "referral",

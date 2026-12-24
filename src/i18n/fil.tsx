@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { site } from "@/config/site";
 import type { Exchange } from "@/data/types";
+import { spotFee, spotPair } from "@/lib/fees";
 import type { Dictionary } from "./en";
 import { DESC_MAX, TITLE_MAX, fit, variant, yearOf } from "@/lib/fit";
 
@@ -213,7 +214,7 @@ export const fil: Dictionary = {
     compareExchanges: "Ikumpara ang mga exchange",
 
     compareTitle: "Paghahambing ng mga crypto exchange: spot & futures",
-    compareLead: "Offer para sa bagong user, standard (non-VIP) na spot at futures fees, leverage at lalim ng market – sa isang tingin.",
+    compareLead: "Offer para sa bagong user, standard (non-VIP) na spot at futures fees, leverage at laki ng market – sa isang tingin.",
     compareNote: (reviewed, market) =>
       `Fees: standard tier ayon sa inilathala ng bawat exchange, sinuri noong ${reviewed}. Open interest at market: CoinMarketCap, ${market}. Nagbabago ang fees – kumpirmahin muna sa exchange bago mag-trade.`,
     versusStrip: {
@@ -234,8 +235,8 @@ export const fil: Dictionary = {
     picksEyebrow: "Mabilis na sagot",
     picksTitle: "Aling exchange ang pinakabagay sa iyo?",
     picks: [
-      { label: "Pinakamalalim na liquidity", slug: "binance", why: "Pinakamalaking open interest at futures volume sa buong mundo." },
-      { label: "Mababang fees & options", slug: "okx", why: "0.08% / 0.10% sa spot, 0.03% sa options at buwanang proof of reserves." },
+      { label: "Pinakamalaking derivatives market", slug: "binance", why: "Rank 1 batay sa open interest sa derivatives ranking ng CoinMarketCap." },
+      { label: "Mababang futures fees & options", slug: "okx", why: "0.02% / 0.05% sa futures, 0.03% sa options at buwanang proof of reserves." },
       { label: "Aktibong futures sa mobile", slug: "bybit", why: "Mabilis na engine at isa sa pinakamahusay na trading app." },
       { label: "Copy trading", slug: "bitget", why: "Awtomatikong gayahin ang mga bihasang futures trader." },
       { label: "Pinakamaraming altcoin", slug: "gate", why: "5,400+ asset at futures sa mga niche token." },
@@ -268,8 +269,8 @@ export const fil: Dictionary = {
         text: "Sinusuri namin ang offer para sa bagong user ng bawat exchange at inililista lang namin ang talagang makukuha mo.",
       },
       {
-        title: "Bago at may petsang datos",
-        text: "Regular naming sinusuri ulit ang fees, leverage at lisensya, at ipinapakita ng bawat pahina ang petsa ng huling pagsusuri nito.",
+        title: "Mga datos na may petsa",
+        text: "Ipinapakita ng pahina ng bawat exchange at ng bawat paghahambing ang petsa kung kailan huling sinuri ang fees, leverage at lisensya.",
       },
       { title: "Privacy muna", text: "Walang ad pixel at walang cookie para sa advertising. Gumagana lang ang analytics kapag pinayagan mo." },
       { title: "Mabilis at malinaw", text: "Magaan ang mga pahina at agad nagbubukas sa kahit anong phone – sagot muna, saka ang detalye." },
@@ -282,7 +283,7 @@ export const fil: Dictionary = {
 
     faqEyebrow: "FAQ",
     faqTitle: "Referral code – mga madalas itanong",
-    faqs: (reviewed) => [
+    faqs: (reviewed, marketDate) => [
       {
         q: "Ano ang crypto exchange referral code?",
         a: "Ang referral code (tinatawag ding invite code o referral ID) ay maikling identifier na nag-uugnay sa bagong exchange account sa tao o website na nagrekomenda nito. Ginagamit ito ng mga exchange para gantimpalaan ang dalawang panig – karaniwang nakakatanggap ng welcome reward o diskwento sa trading fees ang bagong user, at kumikita naman ang referrer ng bahagi ng fees.",
@@ -309,7 +310,7 @@ export const fil: Dictionary = {
       },
       {
         q: "Aling exchange ang pinakamaganda para sa crypto derivatives?",
-        a: "Depende sa uri ng trading mo. Pinakamalalim ang liquidity ng Binance, pinagsasama ng OKX ang mababang fees at options, ginawa ang Bybit para sa mabilis na perpetual trading, ang Bitget para sa copy trading, ang Gate para sa altcoin futures, ang KuCoin para sa mga bot at ang MEXC para sa pinakamababang fees.",
+        a: "Depende sa uri ng trading mo. Nasa Binance ang pinakamalaking derivatives market batay sa open interest, pinagsasama ng OKX ang mababang futures fees at options, ginawa ang Bybit para sa mabilis na perpetual trading, ang Bitget para sa copy trading, ang Gate para sa altcoin futures, ang KuCoin para sa mga bot at ang MEXC para sa pinakamababang fees.",
       },
       {
         q: "Available ba ang mga exchange na ito sa US?",
@@ -317,7 +318,7 @@ export const fil: Dictionary = {
       },
       {
         q: "Gaano kadalas sinusuri ulit ang impormasyong ito?",
-        a: `Regular naming sinusuri ulit ang fees, leverage, lisensya at market data. Ipinapakita ng bawat pahina ang petsa ng huling pagsusuri nito; sinuri ang kasalukuyang datos noong ${reviewed}.`,
+        a: `Walang takdang iskedyul. Ipinapakita ng bawat pahina ang petsa ng sarili nitong pagsusuri: huling binasa ang mga datos ng mga exchange noong ${reviewed}, maliban kung may mas bagong petsang binabanggit ang isang pahina para sa isang exchange o sa fees nito, at ang market data ay ang derivatives ranking ng CoinMarketCap noong ${marketDate}.`,
       },
     ],
     countryFaq: null,
@@ -392,7 +393,8 @@ export const fil: Dictionary = {
       `Mga hakbang ng registration sa ${e.name} ayon sa dokumentasyon ng exchange, kasama kung saan ilalagay ang referral code na ${e.referralCode}.`,
 
     /* Hero */
-    updated: (date) => `Sinuri at na-update noong ${date}`,
+    updated: (checked, updated) =>
+      checked === updated ? `Sinuri at na-update noong ${updated}` : `Sinuri ang mga datos noong ${checked} · na-update ang pahina noong ${updated}`,
     h1: (e) => `${e.name} Referral Code: ${e.referralCode}`,
     lead: (e) => (
       <>
@@ -403,7 +405,7 @@ export const fil: Dictionary = {
     quickAnswer: "Mabilis na sagot",
     highlights: "Mga tampok",
     chips: (e) => [
-      `Spot ${e.spotFees.maker} / ${e.spotFees.taker}`,
+      `Spot ${spotPair(e)}`,
       `Futures ${e.futuresFees.maker} / ${e.futuresFees.taker}`,
       `Leverage na ${lcLeverage(shortLeverage(e))}`,
       `${e.market.markets} derivatives market`,
@@ -535,6 +537,8 @@ export const fil: Dictionary = {
     taker: "Taker",
     futuresRow: "Futures / perpetual",
     spotRow: "Spot",
+    /** Row labels of the fee table when the spot rate depends on the account type. */
+    spotRowFor: { spot_and_derivatives: "Spot – account na may derivatives", spot_only: "Spot – spot-only na account" },
     feesNote: (e, date) => `Standard (non-VIP) na rate ayon sa inilathala ng ${e.name}, sinuri noong ${date}.`,
     funding: "Binabayaran ng mga trader sa isa't isa ang funding rate ng mga perpetual contract, hindi sa exchange.",
     liveSchedule: (e) => `Tingnan ang kasalukuyang fee schedule ng ${e.name}`,
@@ -658,7 +662,7 @@ export const fil: Dictionary = {
         {
           topic: "fees",
           q: `Magkano ang trading fees sa ${e.name}?`,
-          a: `Sa standard tier, naniningil ang ${e.name} ng ${e.spotFees.maker} maker / ${e.spotFees.taker} taker sa spot at ${e.futuresFees.maker} maker / ${e.futuresFees.taker} taker sa perpetual futures.${e.tokenDiscount ? ` ${e.tokenDiscount}` : ""} ${e.feeNote}`,
+          a: `Sa standard tier, naniningil ang ${e.name} ng ${spotFee(e).maker} maker / ${spotFee(e).taker} taker sa spot at ${e.futuresFees.maker} maker / ${e.futuresFees.taker} taker sa perpetual futures.${e.tokenDiscount ? ` ${e.tokenDiscount}` : ""} ${e.feeNote}`,
         },
         { topic: "safety", q: `Saang mga bansa hindi available ang ${e.name}?`, a: e.restricted },
       ];

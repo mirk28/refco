@@ -28,7 +28,7 @@ export const kucoin: AlternativesText = {
     },
     {
       title: "더 작은 선물 시장",
-      text: "CoinMarketCap 파생상품 순위에서 KuCoin의 선물 거래량은 상위 다섯 개 거래소보다 적습니다. 대체로 호가창 규모가 클수록 대량 주문의 스프레드가 좁아집니다.",
+      text: "CoinMarketCap 파생상품 순위에서 KuCoin의 선물 거래량은 상위 다섯 개 거래소보다 적습니다. 저희는 스프레드나 호가창 깊이를 측정하지 않았습니다.",
     },
     {
       title: "소형 토큰의 높은 수수료",

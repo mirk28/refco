@@ -28,7 +28,7 @@ export const kucoin: AlternativesText = {
     },
     {
       title: "Um mercado de Futuros menor",
-      text: "O volume de Futuros da KuCoin é menor que o das cinco primeiras corretoras do ranking de derivativos do CoinMarketCap. Livros de ofertas maiores costumam significar spreads mais apertados em ordens grandes.",
+      text: "O volume de Futuros da KuCoin é menor que o das cinco primeiras corretoras do ranking de derivativos do CoinMarketCap. Não medimos spreads nem a profundidade do livro de ofertas.",
     },
     {
       title: "Taxas mais altas em tokens menores",

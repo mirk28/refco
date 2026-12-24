@@ -1,0 +1,3 @@
+[
+  { "id": "spot-only", "input": { "exchange": "OKX", "market": "EEA", "tier": "regular", "xPerps": false, "pairGroup": null, "sourceConflict": true } }
+]

@@ -14,7 +14,7 @@ import type { Exchange, Faq } from "@/data/exchanges";
 import type { CountryKey, FeatureKey } from "@/data/alternatives";
 import { getDictionary } from "@/i18n";
 import { compareText } from "@/i18n/compare";
-import { addLater, altInfo as altInfoIn, feePair, leverageOf } from "@/lib/compare";
+import { addLater, altInfo as altInfoIn, byAccountType, feePair, leverageOf, spotPair } from "@/lib/compare";
 import { formatBn as formatBnIn, prettyDate as prettyDateIn } from "@/lib/seo";
 import type { ScoreRow, ScoreSummary } from "@/lib/versus";
 import { site } from "@/config/site";
@@ -33,7 +33,7 @@ const joinList = getDictionary(locale).list;
 const altInfo = (e: Exchange) => altInfoIn(e, locale);
 const formatBn = (n: number) => formatBnIn(n, locale);
 const prettyDate = (iso: string) => prettyDateIn(iso, locale);
-const { advantages, feeSentence, names } = ct;
+const { advantages, byAccount, feeSentence, names } = ct;
 const featureList = ct.features;
 const countryList = ct.countries;
 type Country = (typeof countryList)[number];
@@ -71,8 +71,8 @@ function leverageSentence(a: Exchange, b: Exchange): string {
 }
 
 function depthSentence(a: Exchange, b: Exchange): string {
-  const deeper = a.market.openInterestBn >= b.market.openInterestBn ? a : b;
-  return `CoinMarketCap 파생상품 순위(${prettyDate(site.marketDataDate)})에서 ${josa(a.name, "은/는")} ${a.market.markets}개 마켓에서 미결제약정 ${josa(formatBn(a.market.openInterestBn), "을/를")}, ${josa(b.name, "은/는")} ${b.market.markets}개 마켓에서 ${josa(formatBn(b.market.openInterestBn), "을/를")} 기록했습니다. 시장은 ${deeper.name} 쪽이 더 깊으며, 이는 보통 대량 주문에서 스프레드가 더 좁다는 뜻입니다.`;
+  const larger = a.market.openInterestBn >= b.market.openInterestBn ? a : b;
+  return `CoinMarketCap 파생상품 순위(${prettyDate(site.marketDataDate)})에서 ${josa(a.name, "은/는")} ${a.market.markets}개 마켓에서 미결제약정 ${josa(formatBn(a.market.openInterestBn), "을/를")}, ${josa(b.name, "은/는")} ${b.market.markets}개 마켓에서 ${josa(formatBn(b.market.openInterestBn), "을/를")} 기록했습니다. ${larger.name}의 미결제약정이 더 큽니다. 미결제약정은 시장의 규모를 보여 줄 뿐 거래 비용을 보여 주지는 않습니다. 저희는 스프레드나 호가창 깊이를 측정하지 않았습니다.`;
 }
 
 /** Products that `a` shows on its site and `b` does not, as one sentence ("" when there are none). */
@@ -230,22 +230,23 @@ const hubAnswer = ({ lowF, hi: top, oi, mica }: HubFacts) => {
   const named = (list: Exchange[]) => joinList(list.map((e) => (seen.has(e.slug) ? e.name : (seen.add(e.slug), withHangul(e)))));
   const fees = `${josa(named(lowF), "이/가")} 가장 낮고`;
   const leverage = `${josa(named(top), "이/가")} 가장 높으며`;
-  const depth = `${josa(named(oi), "이/가")} 가장 깊습니다`;
+  const size = `${josa(named(oi), "이/가")} 가장 큽니다`;
   const micaNames = josa(named(mica), "은/는");
-  return `선물 기본 수수료는 메이커 / 테이커 ${feePair(lowF[0].futuresFees)}인 ${fees}, 레버리지는 ${leverageOf(top[0])}배인 ${leverage}, 파생상품 시장은 미결제약정 ${formatBn(oi[0].market.openInterestBn)}인 ${depth}. ${micaNames} EEA(유럽경제지역) 거주자를 위한 MiCA 인가 플랫폼을 두고 있습니다. 어느 거래소가 더 나은지는 어떤 두 곳 사이에서 고민하느냐에 따라 달라집니다 – 아래에서 비교할 두 거래소를 고르세요.`;
+  return `선물 기본 수수료는 메이커 / 테이커 ${feePair(lowF[0].futuresFees)}인 ${fees}, 레버리지는 ${leverageOf(top[0])}배인 ${leverage}, 파생상품 미결제약정은 ${formatBn(oi[0].market.openInterestBn)}인 ${size}. ${micaNames} EEA(유럽경제지역) 거주자를 위한 MiCA 인가 플랫폼을 두고 있습니다. 어느 거래소가 더 나은지는 어떤 두 곳 사이에서 고민하느냐에 따라 달라집니다 – 아래에서 비교할 두 거래소를 고르세요.`;
 };
 
 function hubFaqs({ all, ranked, lowF, lowS, hi: top, mica, date, marketDate }: HubFacts): Faq[] {
   const later = all.filter((e) => addLater(e) !== "no");
+  const multi = byAccountType(all);
   const signupOnly = all.filter((e) => addLater(e) === "no");
   const noMica = all.filter((e) => !altInfo(e).mica);
   return [
     {
       q: "수수료가 가장 낮은 암호화폐 거래소는 어디인가요?",
-      a: `기본 등급 기준으로 선물 수수료는 ${josa(names(lowF), "이/가")} ${josa(`${feePair(lowF[0].futuresFees)}(메이커 / 테이커)`, "으로/로")} 가장 낮고, 현물 수수료는 ${josa(names(lowS), "이/가")} ${josa(feePair(lowS[0].spotFees), "으로/로")} 가장 낮습니다. 나머지 거래소: ${ranked
+      a: `기본 등급 기준으로 선물 수수료는 ${josa(names(lowF), "이/가")} ${josa(`${feePair(lowF[0].futuresFees)}(메이커 / 테이커)`, "으로/로")} 가장 낮고, 현물 수수료는 ${josa(names(lowS), "이/가")} ${josa(spotPair(lowS[0]), "으로/로")} 가장 낮습니다. 나머지 거래소: ${ranked
         .filter((e) => !lowF.includes(e))
-        .map((e) => `${e.name} 선물 ${feePair(e.futuresFees)}, 현물 ${feePair(e.spotFees)}`)
-        .join("; ")}. VIP 등급과 거래소 토큰을 이용하면 요율이 더 낮아집니다.`,
+        .map((e) => `${e.name} 선물 ${feePair(e.futuresFees)}, 현물 ${spotPair(e)}`)
+        .join("; ")}.${multi.length ? ` ${byAccount(multi)}` : ""} VIP 등급과 거래소 토큰을 이용하면 요율이 더 낮아집니다.`,
     },
     {
       q: "레버리지가 가장 높은 암호화폐 거래소는 어디인가요?",
@@ -255,8 +256,8 @@ function hubFaqs({ all, ranked, lowF, lowS, hi: top, mica, date, marketDate }: H
         .join(", ")}. ${leverageRisk}`,
     },
     {
-      q: "선물 시장이 가장 깊은 암호화폐 거래소는 어디인가요?",
-      a: `CoinMarketCap 파생상품 순위(${marketDate})의 미결제약정 기준: ${ranked.map((e) => `${e.name} ${formatBn(e.market.openInterestBn)}`).join(", ")}. 시장이 깊을수록 보통 대량 주문에서 스프레드가 좁습니다.`,
+      q: "선물 시장이 가장 큰 암호화폐 거래소는 어디인가요?",
+      a: `CoinMarketCap 파생상품 순위(${marketDate})의 미결제약정 기준: ${ranked.map((e) => `${e.name} ${formatBn(e.market.openInterestBn)}`).join(", ")}. 미결제약정은 시장의 규모를 보여 줄 뿐 거래 비용을 보여 주지는 않습니다. 저희는 스프레드나 호가창 깊이를 측정하지 않았습니다.`,
     },
     {
       q: "EEA용 MiCA 인가 플랫폼이 있는 거래소는 어디인가요?",
@@ -280,10 +281,8 @@ export const ko: VersusText = {
   rows: {
     futuresFees: { label: "선물 수수료(메이커 / 테이커)", topic: "선물 수수료" },
     spotFees: { label: "현물 수수료(메이커 / 테이커)", topic: "현물 수수료" },
-    leverage: { label: "최대 레버리지", topic: "최대 레버리지" },
-    openInterest: { label: "파생상품 미결제약정", topic: "미결제약정" },
-    volume: { label: "24시간 파생상품 거래량", topic: "24시간 파생상품 거래량" },
-    markets: { label: "파생상품 마켓 수", topic: "파생상품 마켓 수" },
+    leverage: { label: "최대 레버리지(집계 제외)", topic: "" },
+    marketSize: { label: "파생상품 시장: 미결제약정 · 24시간 거래량 · 마켓 수", topic: "파생상품 시장 규모" },
     users: { label: "사용자 수(자체 발표)", topic: "사용자 수" },
     assets: { label: "상장 자산(자체 발표)", topic: "" },
     founded: { label: "설립 연도", topic: "" },
@@ -351,7 +350,7 @@ export const ko: VersusText = {
       "at-a-glance": "한눈에 보기",
       verdict: "어느 쪽을 고를까",
       fees: "수수료",
-      leverage: "레버리지·시장 깊이",
+      leverage: "레버리지·시장 규모",
       products: "상품",
       countries: "국가",
       kyc: "본인 인증(KYC)",
@@ -364,13 +363,14 @@ export const ko: VersusText = {
     onThisPage: "목차",
 
     /* Hero */
-    updated: (date) => `확인 및 업데이트: ${date}`,
+    updated: (checked, updated) =>
+      checked === updated ? `확인 및 업데이트: ${updated}` : `정보 확인: ${checked} · 페이지 업데이트: ${updated}`,
     h1: (a, b) => `${withHangul(a)} vs ${withHangul(b)} 비교: 수수료, 레버리지, 안전성`,
     quickAnswer: "핵심 요약",
     keyFigures: "주요 수치",
     chips: (a, b, oiA, oiB) => [
       `선물 ${feePair(a.futuresFees)} vs ${feePair(b.futuresFees)}`,
-      `현물 ${feePair(a.spotFees)} vs ${feePair(b.spotFees)}`,
+      `현물 ${spotPair(a)} vs ${spotPair(b)}`,
       `레버리지 ${leverageOf(a)}배 vs ${leverageOf(b)}배`,
       `미결제약정 ${oiA} vs ${oiB}`,
     ],
@@ -388,11 +388,13 @@ export const ko: VersusText = {
     glanceText: (a, b, s) =>
       `${josa(`${a.name} vs ${b.name}`, "으로/로")} 검색하든 ${josa(`${b.name} vs ${a.name}`, "으로/로")} 검색하든 비교 내용은 같습니다. 수치로 가릴 수 있는 ${s.measurable}개 항목 가운데 ${josa(a.name, "이/가")} ${s.a.length}개, ${josa(b.name, "이/가")} ${s.b.length}개 항목에서 ${aheadTail(s)}. 항목마다 중요도는 다릅니다 – 활발하게 거래하는 트레이더에게는 상장 코인이 많은 것보다 수수료가 낮은 것이 더 중요하므로, 자신의 거래 방식에 맞는 항목을 중심으로 보세요.`,
     glanceCaption: (a, b) => `${a.name} vs ${b.name}: 수수료, 레버리지, 시장 규모, 상품, 국가, 본인 인증, 레퍼럴 규정`,
+    /** Read out before the small line under a fee, which names the platform and the pairs the rate applies to. */
+    appliesTo: "적용 대상:",
     compared: "비교 항목",
     ahead: "우위",
     level: "동률",
     glanceNote: (marketDate, date) =>
-      `수수료: 기본(VIP 미적용) 등급. 미결제약정, 거래량, 마켓 수: CoinMarketCap 파생상품 순위, ${marketDate}. “–”는 두 값의 우열을 가릴 수 없다는 뜻입니다. 그 밖의 내용은 모두 ${date}에 각 거래소 공식 사이트에서 확인했습니다.`,
+      `수수료: 각 요율 아래에 적힌 플랫폼의 기본(VIP 미적용) 등급이며, 같은 거래소라도 지역 플랫폼에서는 수수료가 다를 수 있습니다. 범위로 표시된 요율은 계정 유형에 따라 달라진다는 뜻입니다. 최대 레버리지는 표에 싣되 항목으로 세지는 않습니다. 미결제약정, 24시간 거래량, 마켓 수(CoinMarketCap 파생상품 순위, ${marketDate})는 하나의 항목으로 세며, 세 수치가 모두 같은 쪽을 가리킬 때만 셉니다. “–”는 두 값의 우열을 가릴 수 없다는 뜻입니다. 그 밖의 내용은 모두 ${date}에 각 거래소 공식 사이트에서 확인했습니다.`,
 
     /* Verdict */
     verdictTitle: (a, b) => `${josa(a.name, "과/와")} ${b.name} 중 어느 쪽을 선택해야 할까요?`,
@@ -421,7 +423,7 @@ export const ko: VersusText = {
     noTokenDiscount: "거래소 토큰으로 수수료를 낼 때 적용되는 할인은 공개되어 있지 않습니다.",
 
     /* Leverage */
-    leverageTitle: "레버리지와 시장 깊이",
+    leverageTitle: "레버리지와 시장 규모",
     leverageRisk: "레버리지가 높을수록 청산 위험이 크게 높아집니다 – 최대 레버리지는 한도일 뿐 권장 수준이 아닙니다.",
     leverageCaption: (a, b) => `${josa(a.name, "과/와")} ${b.name}의 레버리지와 파생상품 시장 데이터`,
     maxLeverage: "최대 레버리지",
@@ -551,10 +553,11 @@ export const ko: VersusText = {
     answer: hubAnswer,
     faqs: hubFaqs,
 
-    updated: (date) => `확인 및 업데이트: ${date}`,
+    updated: (checked, updated) =>
+      checked === updated ? `확인 및 업데이트: ${updated}` : `정보 확인: ${checked} · 페이지 업데이트: ${updated}`,
     h1: (pairs) => `암호화폐 거래소 비교: 맞대결 비교 ${pairs}개`,
     lead: (exchangeCount) =>
-      `거래소 ${exchangeCount}곳의 모든 조합을 같은 항목으로 비교했습니다. 수수료, 레버리지, 시장 깊이, 상품, 국가별 이용 가능 여부, 본인 인증, 규제, 레퍼럴 혜택입니다. 비교마다 각 거래소 공식 사이트의 수치를 사용했습니다.`,
+      `거래소 ${exchangeCount}곳의 모든 조합을 같은 항목으로 비교했습니다. 수수료, 레버리지, 시장 규모, 상품, 국가별 이용 가능 여부, 본인 인증, 규제, 레퍼럴 혜택입니다. 비교마다 각 거래소 공식 사이트의 수치를 사용했습니다.`,
     quickAnswer: "핵심 요약",
 
     pickTitle: "비교할 거래소 두 곳을 고르세요",
@@ -564,7 +567,7 @@ export const ko: VersusText = {
     referralCodeOf: (e) => `${e.name} 레퍼럴 코드`,
 
     tableTitle: (exchangeCount) => `거래소 ${exchangeCount}곳 전체 나란히 보기`,
-    tableText: "모든 거래소의 신규 가입 혜택, 기본(VIP 미적용) 수수료, 레버리지, 시장 깊이를 표 하나에 담았습니다.",
+    tableText: "모든 거래소의 신규 가입 혜택, 기본(VIP 미적용) 수수료, 레버리지, 시장 규모를 표 하나에 담았습니다.",
     tableNote: (date, marketDate) => `수수료: 각 거래소가 공개한 기본 등급, ${date} 확인. 미결제약정과 마켓 수: CoinMarketCap, ${marketDate}.`,
 
     alternativesTitle: "거래소 하나를 나머지 모두와 비교",

@@ -59,7 +59,8 @@ export const id: AlternativesTexts = {
   noneOfThem: "Tidak satu pun",
 
   /* ---------------------------------- hero ---------------------------------- */
-  updated: (date) => `Diperiksa dan diperbarui ${date}`,
+  updated: (checked, updated) =>
+    checked === updated ? `Diperiksa dan diperbarui ${updated}` : `Fakta diperiksa ${checked} · halaman diperbarui ${updated}`,
   h1: (name, n) => `Alternatif ${name}: Perbandingan ${n} Exchange`,
   quickAnswer: "Jawaban singkat",
   chipsLabel: "Yang dibandingkan",
@@ -158,7 +159,7 @@ export const id: AlternativesTexts = {
   needLowestFutures: "Biaya futures terendah",
   needLowestSpot: "Biaya spot terendah",
   needHighestLeverage: "Leverage tertinggi",
-  needDeepest: "Pasar derivatif terdalam",
+  needDeepest: "Open interest derivatif terbesar",
   needMostMarkets: "Pasar derivatif terbanyak",
   needMica: "Platform berizin MiCA untuk Wilayah Ekonomi Eropa (EEA)",
   needAddLater: "Kode referral bisa ditambahkan setelah pendaftaran",

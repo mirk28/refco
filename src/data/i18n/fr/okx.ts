@@ -68,6 +68,7 @@ export const okx: ExchangeText = {
     "OKX : FAQ du New User Bonus (EEE)",
     "OKX : conditions générales du New User Bonus (site mondial)",
     "OKX : barème des frais",
+    "OKX : ajustement des frais spot pour les clients de l'EEE à compter du 25 septembre 2026",
     "OKX : FAQ sur les règles des frais de trading",
     "OKX : effet de levier des X-Perps dans l'EEE",
     "API publique d'OKX : instruments de contrats perpétuels (levier maximal)",
@@ -84,7 +85,7 @@ export const okx: ExchangeText = {
   bonusHeadline: "Récompense de bienvenue pouvant atteindre 400 € ou 100 USDT",
   benefits: [
     "Récompenses de bienvenue OKX pour les nouveaux utilisateurs : jusqu'à 400 € sur OKX Europe et jusqu'à 100 USDT sur le site mondial, débloquées par des tâches de dépôt et de trading",
-    "Frais standard bas : 0,08 % maker / 0,10 % taker sur le spot et 0,02 % / 0,05 % sur les futures et les perpétuels",
+    "Frais standard de 0,02 % maker / 0,05 % taker sur les futures et les perpétuels ; sur le spot, OKX Europe facture 0,08 % / 0,10 % sur un compte avec dérivés activés et 0,10 % / 0,20 % sur un compte limité au spot",
     "Un code transmis par le lien ne peut pas être mal saisi : OKX verrouille un code prérempli",
     "Preuve de réserves mensuelle, que vous pouvez vérifier avec votre propre solde",
   ],
@@ -97,23 +98,23 @@ export const okx: ExchangeText = {
   assets: "270+ cryptomonnaies (selon OKX Europe)",
   maxLeverage: "Jusqu'à 100x (site mondial ; jusqu'à 10x sur OKX Europe)",
   feeNote:
-    "Ce sont les taux du niveau Regular ; le niveau supérieur commence à 100 000 en actifs ou à 1 000 000 de volume spot sur 30 jours (5 000 000 pour les futures), comptés en EUR sur OKX Europe et en USD sur le site mondial. Les futures à échéance entraînent des frais de règlement de 0,01 %.",
+    "Sur OKX Europe, le taux spot dépend du type de compte : 0,08 % maker / 0,10 % taker sur un “Spot & derivatives account” (compte avec dérivés activés), et 0,10 % / 0,20 % sur un “Spot-only account” (compte limité au spot, sans produits dérivés) depuis le 25 septembre 2026 ; sur un compte limité au spot, les paires de stablecoins coûtent 0 % / 0,05 % et les paires sans frais ne coûtent rien. Ce sont les taux du niveau Regular ; le niveau supérieur commence à 100 000 en actifs ou à 1 000 000 de volume spot sur 30 jours (5 000 000 pour les futures), comptés en EUR sur OKX Europe et en USD sur le site mondial. Les futures à échéance entraînent des frais de règlement de 0,01 %.",
   products: ["Spot", "Contrats perpétuels", "Futures à échéance", "Options", "Bots de trading"],
-  tagline: "Spot et produits dérivés à frais bas, avec preuve de réserves mensuelle",
+  tagline: "Spot et produits dérivés, avec preuve de réserves mensuelle",
   quickAnswer:
     "Le code de parrainage OKX est T7IRGAR3. Sur le site, il se saisit dans le champ “Referral code (optional)” à l'étape de l'adresse e-mail de l'inscription ; le bouton de cette page le renseigne à votre place. Il ne fonctionne qu'à l'inscription : OKX n'ajoute pas les codes d'invitation après coup. Les nouveaux utilisateurs reçoivent les récompenses de bienvenue d'OKX, soit jusqu'à 400 € sur OKX Europe ou jusqu'à 100 USDT sur le site mondial, après la vérification d'identité et des tâches de dépôt et de trading.",
   about: [
-    "OKX a été fondée en 2017 et compte parmi les plus grandes plateformes d'échange de cryptomonnaies, aussi bien pour le spot que pour les produits dérivés. Les pages d'OKX Europe font état de plus de 120 millions d'utilisateurs et de plus de 270 cryptomonnaies listées. Les utilisateurs du niveau Regular paient 0,08 % en maker et 0,10 % en taker sur le spot, 0,02 % / 0,05 % sur les futures (contrats à terme) et les contrats perpétuels, et 0,03 % sur les options.",
+    "OKX a été fondée en 2017 et compte parmi les plus grandes plateformes d'échange de cryptomonnaies, aussi bien pour le spot que pour les produits dérivés. Les pages d'OKX Europe font état de plus de 120 millions d'utilisateurs et de plus de 270 cryptomonnaies listées. Les utilisateurs du niveau Regular paient 0,02 % en maker et 0,05 % en taker sur les futures (contrats à terme) et les contrats perpétuels, et 0,03 % sur les options ; sur le spot, OKX Europe facture 0,08 % / 0,10 % sur un compte avec dérivés activés et 0,10 % / 0,20 % sur un compte limité au spot.",
     "La gamme couvre le spot, les contrats perpétuels, les futures à échéance, les options et les bots de trading, mais ce que vous pouvez utiliser dépend de votre lieu de résidence. Sur le site mondial, l'effet de levier maximal est de 100x, disponible sur des contrats perpétuels comme BTC-USDT, ETH-USDT, SOL-USDT et XRP-USDT. Sur OKX Europe, le produit perpétuel s'appelle X-Perps et il est limité à 10x, moins pour les positions plus importantes.",
     "OKX publie une preuve de réserves chaque mois. Le 49e rapport portait sur 33,87 milliards de dollars répartis sur 21 actifs ; la vérification du 1er novembre 2026 affichait des ratios de réserves de 108 % pour BTC, 101 % pour ETH, 106 % pour USDT et 100 % pour USDC. Cette preuve repose sur zk-STARK et un arbre de Merkle, ce qui permet aux utilisateurs connectés de vérifier que leur propre solde y figure. OKX Europe Limited est agréée par la Malta Financial Services Authority en tant que prestataire de services sur crypto-actifs au titre de MiCA, et OKX Middle East Fintech FZE détient une licence de la VARA de Dubaï.",
   ],
   highlights: [
-    { title: "Frais standard bas", text: "0,08 % / 0,10 % sur le spot et 0,02 % / 0,05 % sur les futures et les perpétuels." },
+    { title: "Frais standard", text: "0,02 % / 0,05 % sur les futures et les perpétuels ; sur le spot, 0,08 % / 0,10 % ou 0,10 % / 0,20 % selon le type de compte." },
     { title: "Preuve de réserves mensuelle", text: "49 rapports publiés à ce jour, vérifiables grâce à zk-STARK et à un arbre de Merkle." },
     { title: "Agrément MiCA dans l'EEE", text: "OKX Europe Limited est agréée par la MFSA, le régulateur maltais." },
   ],
   pros: [
-    "Frais standard bas sur le spot, les futures et les options",
+    "Frais standard bas sur les futures, les perpétuels et les options",
     "Preuve de réserves mensuelle, vérifiable par chacun, avec des ratios supérieurs à 100 %",
     "Entité agréée MiCA pour les utilisateurs de l'EEE et licence VARA à Dubaï",
     "Options et futures à échéance en plus des contrats perpétuels",
@@ -124,7 +125,7 @@ export const okx: ExchangeText = {
     "Les récompenses de bienvenue restent bloquées jusqu'à 45 jours sur OKX Europe",
     "Indisponible au Canada, en Inde, au Japon, à Hong Kong et dans une partie des États-Unis",
   ],
-  bestFor: ["Traders spot et futures attentifs aux frais", "Traders d'options", "Utilisateurs de l'EEE qui veulent une plateforme agréée MiCA"],
+  bestFor: ["Traders de futures attentifs aux frais", "Traders d'options", "Utilisateurs de l'EEE qui veulent une plateforme agréée MiCA"],
   signupTip:
     "Sur téléphone, saisissez d'abord votre adresse e-mail sur la page d'invitation, puis installez l'application via ce lien. Si vous téléchargez l'application séparément et vous y inscrivez, le code de parrainage risque de ne pas être repris.",
   safety:

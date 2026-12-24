@@ -13,7 +13,7 @@ import { exchanges } from "@/data/exchanges";
 import type { CountryKey, FeatureKey } from "@/data/alternatives";
 import { getDictionary } from "@/i18n";
 import { compareText } from "@/i18n/compare";
-import { addLater, altInfo as altInfoIn, feePair, leverageOf } from "@/lib/compare";
+import { addLater, altInfo as altInfoIn, byAccountType, feePair, leverageOf, spotPair } from "@/lib/compare";
 import { formatBn as formatBnIn, prettyDate as prettyDateIn } from "@/lib/seo";
 import type { ScoreRow, ScoreSummary } from "@/lib/versus";
 import { site } from "@/config/site";
@@ -26,7 +26,7 @@ const joinList = getDictionary(locale).list;
 const altInfo = (e: Exchange) => altInfoIn(e, locale);
 const formatBn = (n: number) => formatBnIn(n, locale);
 const prettyDate = (iso: string) => prettyDateIn(iso, locale);
-const { advantages, feeSentence, names } = ct;
+const { advantages, byAccount, feeSentence, names } = ct;
 const featureList = ct.features;
 const countryList = ct.countries;
 type Country = (typeof countryList)[number];
@@ -105,8 +105,8 @@ function leverageSentence(a: Exchange, b: Exchange): string {
 }
 
 function depthSentence(a: Exchange, b: Exchange): string {
-  const deeper = a.market.openInterestBn >= b.market.openInterestBn ? a : b;
-  return `CoinMarketCap'in türev sıralamasına göre (${prettyDate(site.marketDataDate)}) ${inCase(a, "loc")} ${a.market.markets} piyasada ${formatBn(a.market.openInterestBn)} açık pozisyon vardı, ${inCase(b, "loc")} ise ${b.market.markets} piyasada ${formatBn(b.market.openInterestBn)}. ${inCase(deeper, "gen")} piyasası daha derin; bu da büyük emirlerde genellikle daha dar alış-satış makası (spread) anlamına gelir.`;
+  const larger = a.market.openInterestBn >= b.market.openInterestBn ? a : b;
+  return `CoinMarketCap'in türev sıralamasına göre (${prettyDate(site.marketDataDate)}) ${inCase(a, "loc")} ${a.market.markets} piyasada ${formatBn(a.market.openInterestBn)} açık pozisyon vardı, ${inCase(b, "loc")} ise ${b.market.markets} piyasada ${formatBn(b.market.openInterestBn)}. ${inCase(larger, "gen")} açık pozisyonu daha yüksek. Açık pozisyon bir piyasanın işlem maliyetlerini değil, büyüklüğünü gösterir: alış-satış makasını (spread) ve emir defteri derinliğini ölçmedik.`;
 }
 
 /** Products that `a` shows on its site and `b` does not, as one sentence ("" when there are none). */
@@ -259,19 +259,20 @@ function buildVersusFaqs(a: Exchange, b: Exchange, s: ScoreSummary, differing: C
 /* ------------------------------ comparison hub ------------------------------ */
 
 const hubAnswer = ({ lowF, hi, oi, mica }: HubFacts) =>
-  `En düşük standart vadeli işlem komisyonu ${namesIn(lowF, "loc")} (${feePair(lowF[0].futuresFees)} maker / taker), en yüksek kaldıraç ${namesIn(hi, "loc")} (${leverageOf(hi[0])}x), en derin türev piyasası ise ${namesIn(oi, "loc")} (${formatBn(oi[0].market.openInterestBn)} açık pozisyon). ${names(mica)}, AEA'da yaşayanlar için MiCA yetkisi almış bir platformu olduğunu belirtiyor. Hangi borsanın sana daha uygun olduğu, arasında karar vermeye çalıştığın ikiliye bağlı – aşağıdan seç.`;
+  `En düşük standart vadeli işlem komisyonu ${namesIn(lowF, "loc")} (${feePair(lowF[0].futuresFees)} maker / taker), en yüksek kaldıraç ${namesIn(hi, "loc")} (${leverageOf(hi[0])}x), en yüksek türev açık pozisyonu ise ${namesIn(oi, "loc")} (${formatBn(oi[0].market.openInterestBn)}). ${names(mica)}, AEA'da yaşayanlar için MiCA yetkisi almış bir platformu olduğunu belirtiyor. Hangi borsanın sana daha uygun olduğu, arasında karar vermeye çalıştığın ikiliye bağlı – aşağıdan seç.`;
 
 function hubFaqs({ all, ranked, lowF, lowS, hi, mica, date, marketDate }: HubFacts): Faq[] {
   const later = all.filter((e) => addLater(e) !== "no");
+  const multi = byAccountType(all);
   const signupOnly = all.filter((e) => addLater(e) === "no");
   const noMica = all.filter((e) => !altInfo(e).mica);
   return [
     {
       q: "Komisyonu en düşük kripto para borsası hangisi?",
-      a: `Standart kademede en düşük vadeli işlem komisyonu ${namesIn(lowF, "loc")}: ${feePair(lowF[0].futuresFees)} (maker / taker); en düşük Spot komisyonu ise ${namesIn(lowS, "loc")}: ${feePair(lowS[0].spotFees)}. Diğer borsalar: ${ranked
+      a: `Standart kademede en düşük vadeli işlem komisyonu ${namesIn(lowF, "loc")}: ${feePair(lowF[0].futuresFees)} (maker / taker); en düşük Spot komisyonu ise ${namesIn(lowS, "loc")}: ${spotPair(lowS[0])}. Diğer borsalar: ${ranked
         .filter((e) => !lowF.includes(e))
-        .map((e) => `${e.name}: vadeli işlemlerde ${feePair(e.futuresFees)}, Spot'ta ${feePair(e.spotFees)}`)
-        .join("; ")}. VIP seviyeleri ve borsa token indirimleri bu oranları daha da düşürür.`,
+        .map((e) => `${e.name}: vadeli işlemlerde ${feePair(e.futuresFees)}, Spot'ta ${spotPair(e)}`)
+        .join("; ")}.${multi.length ? ` ${byAccount(multi)}` : ""} VIP seviyeleri ve borsa token indirimleri bu oranları daha da düşürür.`,
     },
     {
       q: "En yüksek kaldıracı sunan kripto para borsası hangisi?",
@@ -281,8 +282,8 @@ function hubFaqs({ all, ranked, lowF, lowS, hi, mica, date, marketDate }: HubFac
         .join(", ")}. Yüksek kaldıraç likidasyon riskini ciddi şekilde artırır.`,
     },
     {
-      q: "Vadeli işlem piyasası en derin kripto para borsası hangisi?",
-      a: `CoinMarketCap'in türev sıralamasındaki açık pozisyona göre (${marketDate}): ${ranked.map((e) => `${e.name} ${formatBn(e.market.openInterestBn)}`).join(", ")}. Daha derin bir piyasa, büyük emirlerde genellikle daha dar alış-satış makası (spread) demektir.`,
+      q: "Vadeli işlem piyasası en büyük kripto para borsası hangisi?",
+      a: `CoinMarketCap'in türev sıralamasındaki açık pozisyona göre (${marketDate}): ${ranked.map((e) => `${e.name} ${formatBn(e.market.openInterestBn)}`).join(", ")}. Açık pozisyon bir piyasanın işlem maliyetlerini değil, büyüklüğünü gösterir: alış-satış makasını (spread) ve emir defteri derinliğini ölçmedik.`,
     },
     {
       q: "Hangi borsaların AEA için MiCA yetkili bir platformu var?",
@@ -305,10 +306,8 @@ export const tr: VersusText = {
   rows: {
     futuresFees: { label: "Vadeli işlem komisyonu (maker / taker)", topic: "vadeli işlem komisyonu" },
     spotFees: { label: "Spot komisyonu (maker / taker)", topic: "Spot komisyonu" },
-    leverage: { label: "Maksimum kaldıraç", topic: "maksimum kaldıraç" },
-    openInterest: { label: "Türev açık pozisyonu (open interest)", topic: "açık pozisyon" },
-    volume: { label: "24 saatlik türev hacmi", topic: "24 saatlik türev hacmi" },
-    markets: { label: "Türev piyasası sayısı", topic: "türev piyasası sayısı" },
+    leverage: { label: "Maksimum kaldıraç (sayılmaz)", topic: "" },
+    marketSize: { label: "Türev piyasası: açık pozisyon · 24 saatlik hacim · piyasa sayısı", topic: "türev piyasasının büyüklüğü" },
     users: { label: "Kullanıcılar (borsanın kendi verisi)", topic: "kullanıcı sayısı" },
     assets: { label: "Listelenen varlıklar (borsanın kendi verisi)", topic: "" },
     founded: { label: "Kuruluş yılı", topic: "" },
@@ -388,7 +387,7 @@ export const tr: VersusText = {
       "at-a-glance": "Bir bakışta",
       verdict: "Hangisini seçmeli",
       fees: "Komisyonlar",
-      leverage: "Kaldıraç ve derinlik",
+      leverage: "Kaldıraç ve piyasa büyüklüğü",
       products: "Ürünler",
       countries: "Ülkeler",
       kyc: "Doğrulama (KYC)",
@@ -401,13 +400,14 @@ export const tr: VersusText = {
     onThisPage: "Bu sayfada",
 
     /* Hero */
-    updated: (date) => `Kontrol edildi ve güncellendi: ${date}`,
+    updated: (checked, updated) =>
+      checked === updated ? `Kontrol edildi ve güncellendi: ${updated}` : `Bilgi kontrolü: ${checked} · sayfa güncellemesi: ${updated}`,
     h1: (a, b) => `${a.name} vs ${b.name}: Komisyon, Kaldıraç ve Güvenlik Karşılaştırması`,
     quickAnswer: "Kısa cevap",
     keyFigures: "Temel rakamlar",
     chips: (a, b, oiA, oiB) => [
       `Vadeli ${feePair(a.futuresFees)} vs ${feePair(b.futuresFees)}`,
-      `Spot ${feePair(a.spotFees)} vs ${feePair(b.spotFees)}`,
+      `Spot ${spotPair(a)} vs ${spotPair(b)}`,
       `Kaldıraç ${leverageOf(a)}x vs ${leverageOf(b)}x`,
       `Açık pozisyon ${oiA} vs ${oiB}`,
     ],
@@ -425,11 +425,13 @@ export const tr: VersusText = {
     glanceText: (a, b, s) =>
       `İster ${a.name} vs ${b.name} ister ${b.name} vs ${a.name} diye ara, karşılaştırma aynı. Rakamlarla karara bağlanabilen ${s.measurable} noktanın ${s.a.length} tanesinde ${a.name}, ${s.b.length} tanesinde ${b.name} önde${s.tie.length ? `; ${s.tie.length} noktada ise ikisi eşit` : ""}. Bu noktaların hepsi aynı ağırlıkta değil – aktif bir trader için düşük komisyon, uzun bir coin listesinden daha önemlidir – bu yüzden işlem tarzına uyan sütuna bak.`,
     glanceCaption: (a, b) => `${a.name} vs ${b.name}: komisyonlar, kaldıraç, piyasa büyüklüğü, ürünler, ülkeler, doğrulama ve referans kuralları`,
+    /** Read out before the small line under a fee, which names the platform and the pairs the rate applies to. */
+    appliesTo: "Geçerli olduğu yer:",
     compared: "Karşılaştırılan",
     ahead: "Önde",
     level: "Eşit",
     glanceNote: (marketDate, date) =>
-      `Komisyonlar: standart (VIP olmayan) kademe. Açık pozisyon, hacim ve piyasa sayısı: CoinMarketCap türev sıralaması, ${marketDate}. "–" iki değerin birbirine göre sıralanamadığını gösterir. Diğer tüm bilgiler ${date} tarihinde borsaların kendi sitelerinden alındı.`,
+      `Komisyonlar: her oranın altında adı yazan platformun standart (VIP olmayan) kademesi; aynı borsanın bölgesel bir platformu farklı oranlar uygulayabilir. Aralık, oranın hesap türüne bağlı olduğunu gösterir. Maksimum kaldıraç tabloda yer alır, ancak nokta olarak sayılmaz. Açık pozisyon, 24 saatlik hacim ve piyasa sayısı (CoinMarketCap türev sıralaması, ${marketDate}) tek nokta sayılır; o da yalnızca üçü de aynı yönü gösterdiğinde. "–" iki değerin birbirine göre sıralanamadığını gösterir. Diğer tüm bilgiler ${date} tarihinde borsaların kendi sitelerinden alındı.`,
 
     /* Verdict */
     verdictTitle: (a, b) => `${either(a, b)}: hangisini seçmelisin?`,
@@ -459,7 +461,7 @@ export const tr: VersusText = {
     noTokenDiscount: "Komisyonu borsa tokenıyla ödemeye yönelik bir indirim yayımlanmamış.",
 
     /* Leverage */
-    leverageTitle: "Kaldıraç ve piyasa derinliği",
+    leverageTitle: "Kaldıraç ve piyasa büyüklüğü",
     leverageRisk: "Yüksek kaldıraç likidasyon riskini ciddi şekilde artırır – maksimum değer bir tavsiye değil, bir sınırdır.",
     leverageCaption: (a, b) => `${a.name} ve ${inCase(b, "gen")} kaldıraç ve türev piyasası verileri`,
     maxLeverage: "Maksimum kaldıraç",
@@ -591,10 +593,11 @@ export const tr: VersusText = {
     answer: hubAnswer,
     faqs: hubFaqs,
 
-    updated: (date) => `Kontrol edildi ve güncellendi: ${date}`,
+    updated: (checked, updated) =>
+      checked === updated ? `Kontrol edildi ve güncellendi: ${updated}` : `Bilgi kontrolü: ${checked} · sayfa güncellemesi: ${updated}`,
     h1: (pairs) => `Kripto borsası karşılaştırmaları: ${pairs} birebir kıyaslama`,
     lead: (exchangeCount) =>
-      `${exchangeCount} borsa, her ikili aynı noktalarda karşılaştırıldı: komisyonlar, kaldıraç, piyasa derinliği, ürünler, ülkelere göre erişim, kimlik doğrulama, regülasyon ve referans teklifleri. Her karşılaştırma, borsaların kendi sitelerindeki rakamları kullanıyor.`,
+      `${exchangeCount} borsa, her ikili aynı noktalarda karşılaştırıldı: komisyonlar, kaldıraç, piyasa büyüklüğü, ürünler, ülkelere göre erişim, kimlik doğrulama, regülasyon ve referans teklifleri. Her karşılaştırma, borsaların kendi sitelerindeki rakamları kullanıyor.`,
     quickAnswer: "Kısa cevap",
 
     pickTitle: "Karşılaştırmak için iki borsa seç",
@@ -604,7 +607,7 @@ export const tr: VersusText = {
     referralCodeOf: (e) => `${e.name} referans kodu`,
 
     tableTitle: (exchangeCount) => `${exchangeCount} borsa yan yana`,
-    tableText: "Her borsanın yeni kullanıcı ödülleri, standart (VIP olmayan) komisyonları, kaldıracı ve piyasa derinliği tek tabloda.",
+    tableText: "Her borsanın yeni kullanıcı ödülleri, standart (VIP olmayan) komisyonları, kaldıracı ve piyasa büyüklüğü tek tabloda.",
     tableNote: (date, marketDate) =>
       `Komisyonlar: her borsanın yayımladığı standart kademe, kontrol tarihi: ${date}. Açık pozisyon ve piyasa sayısı: CoinMarketCap, ${marketDate}.`,
 

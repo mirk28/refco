@@ -14,7 +14,7 @@ import type { Exchange, Faq } from "@/data/exchanges";
 import type { CountryKey, FeatureKey } from "@/data/alternatives";
 import { getDictionary } from "@/i18n";
 import { compareText } from "@/i18n/compare";
-import { addLater, altInfo as altInfoIn, feePair, leverageOf, verb } from "@/lib/compare";
+import { addLater, altInfo as altInfoIn, byAccountType, feePair, leverageOf, spotPair, verb } from "@/lib/compare";
 import { formatBn as formatBnIn, prettyDate as prettyDateIn } from "@/lib/seo";
 import type { ScoreRow, ScoreSummary } from "@/lib/versus";
 import { site } from "@/config/site";
@@ -27,7 +27,7 @@ const joinList = getDictionary(locale).list;
 const altInfo = (e: Exchange) => altInfoIn(e, locale);
 const formatBn = (n: number) => formatBnIn(n, locale);
 const prettyDate = (iso: string) => prettyDateIn(iso, locale);
-const { advantages, feeSentence, names } = ct;
+const { advantages, byAccount, feeSentence, names } = ct;
 const featureList = ct.features;
 const countryList = ct.countries;
 type Country = (typeof countryList)[number];
@@ -82,8 +82,8 @@ function leverageSentence(a: Exchange, b: Exchange): string {
 }
 
 function depthSentence(a: Exchange, b: Exchange): string {
-  const deeper = a.market.openInterestBn >= b.market.openInterestBn ? a : b;
-  return `Kwenye orodha ya viwango vya derivatives ya CoinMarketCap (${prettyDate(site.marketDataDate)}), ${a.name} ilikuwa na open interest ya ${formatBn(a.market.openInterestBn)} katika masoko ${a.market.markets}; ${b.name} ilikuwa na ${formatBn(b.market.openInterestBn)} katika masoko ${b.market.markets}. ${deeper.name} ina soko lenye kina zaidi, jambo ambalo kwa kawaida humaanisha spread ndogo zaidi kwa oda kubwa.`;
+  const larger = a.market.openInterestBn >= b.market.openInterestBn ? a : b;
+  return `Kwenye orodha ya viwango vya derivatives ya CoinMarketCap (${prettyDate(site.marketDataDate)}), ${a.name} ilikuwa na open interest ya ${formatBn(a.market.openInterestBn)} katika masoko ${a.market.markets}; ${b.name} ilikuwa na ${formatBn(b.market.openInterestBn)} katika masoko ${b.market.markets}. ${larger.name} ina open interest kubwa zaidi. Open interest huonyesha ukubwa wa soko, si gharama zake za biashara: hatukupima spread wala kina cha kitabu cha oda.`;
 }
 
 /** Products that `a` shows on its site and `b` does not, as one sentence ("" when there are none). */
@@ -239,19 +239,20 @@ function buildVersusFaqs(a: Exchange, b: Exchange, s: ScoreSummary, differing: C
 /* ------------------------------ comparison hub ------------------------------ */
 
 const hubAnswer = ({ lowF, hi, oi, mica }: HubFacts) =>
-  `${names(lowF)} ${verb(lowF, "ina", "zina")} ada za kawaida za futures zilizo chini zaidi (${feePair(lowF[0].futuresFees)} maker / taker), ${names(hi)} ${verb(hi, "ina", "zina")} leverage ya juu zaidi (${leverageOf(hi[0])}x) na ${names(oi)} ${verb(oi, "ina", "zina")} soko la derivatives lenye kina zaidi, lenye open interest (jumla ya mikataba iliyo wazi) ya ${formatBn(oi[0].market.openInterestBn)}. ${names(mica)} ${verb(mica, "inataja", "zinataja")} jukwaa lililoidhinishwa chini ya MiCA kwa wakazi wa Eneo la Kiuchumi la Ulaya (EEA). Jukwaa lipi linakufaa zaidi hutegemea majukwaa mawili unayoamua kati yake – chagua jozi hiyo hapa chini.`;
+  `${names(lowF)} ${verb(lowF, "ina", "zina")} ada za kawaida za futures zilizo chini zaidi (${feePair(lowF[0].futuresFees)} maker / taker), ${names(hi)} ${verb(hi, "ina", "zina")} leverage ya juu zaidi (${leverageOf(hi[0])}x) na ${names(oi)} ${verb(oi, "ina", "zina")} open interest (jumla ya mikataba iliyo wazi) kubwa zaidi kwenye derivatives (${formatBn(oi[0].market.openInterestBn)}). ${names(mica)} ${verb(mica, "inataja", "zinataja")} jukwaa lililoidhinishwa chini ya MiCA kwa wakazi wa Eneo la Kiuchumi la Ulaya (EEA). Jukwaa lipi linakufaa zaidi hutegemea majukwaa mawili unayoamua kati yake – chagua jozi hiyo hapa chini.`;
 
 function hubFaqs({ all, ranked, lowF, lowS, hi, mica, date, marketDate }: HubFacts): Faq[] {
   const later = all.filter((e) => addLater(e) !== "no");
+  const multi = byAccountType(all);
   const signupOnly = all.filter((e) => addLater(e) === "no");
   const noMica = all.filter((e) => !altInfo(e).mica);
   return [
     {
       q: "Jukwaa la crypto lenye ada za chini zaidi ni lipi?",
-      a: `Kwenye kiwango cha kawaida, ${names(lowF)} ${verb(lowF, "ina", "zina")} ada za futures zilizo chini zaidi – ${feePair(lowF[0].futuresFees)} (maker / taker) – na ${names(lowS)} ${verb(lowS, "ina", "zina")} ada za spot zilizo chini zaidi – ${feePair(lowS[0].spotFees)}. Majukwaa mengine: ${ranked
+      a: `Kwenye kiwango cha kawaida, ${names(lowF)} ${verb(lowF, "ina", "zina")} ada za futures zilizo chini zaidi – ${feePair(lowF[0].futuresFees)} (maker / taker) – na ${names(lowS)} ${verb(lowS, "ina", "zina")} ada za spot zilizo chini zaidi – ${spotPair(lowS[0])}. Majukwaa mengine: ${ranked
         .filter((e) => !lowF.includes(e))
-        .map((e) => `${e.name} ${feePair(e.futuresFees)} kwenye futures na ${feePair(e.spotFees)} kwenye spot`)
-        .join("; ")}. Ngazi za VIP na tokeni za majukwaa yenyewe hushusha viwango hivi zaidi.`,
+        .map((e) => `${e.name} ${feePair(e.futuresFees)} kwenye futures na ${spotPair(e)} kwenye spot`)
+        .join("; ")}.${multi.length ? ` ${byAccount(multi)}` : ""} Ngazi za VIP na tokeni za majukwaa yenyewe hushusha viwango hivi zaidi.`,
     },
     {
       q: "Jukwaa la crypto lenye leverage ya juu zaidi ni lipi?",
@@ -261,8 +262,8 @@ function hubFaqs({ all, ranked, lowF, lowS, hi, mica, date, marketDate }: HubFac
         .join(", ")}. Leverage kubwa huongeza sana hatari ya liquidation (nafasi kufungwa kwa lazima).`,
     },
     {
-      q: "Soko la futures lenye kina zaidi liko kwenye jukwaa lipi?",
-      a: `Kwa kipimo cha open interest kwenye orodha ya viwango vya derivatives ya CoinMarketCap (${marketDate}): ${ranked.map((e) => `${e.name} ${formatBn(e.market.openInterestBn)}`).join(", ")}. Soko lenye kina zaidi kwa kawaida humaanisha spread ndogo zaidi kwa oda kubwa.`,
+      q: "Jukwaa la crypto lenye soko kubwa zaidi la futures ni lipi?",
+      a: `Kwa kipimo cha open interest kwenye orodha ya viwango vya derivatives ya CoinMarketCap (${marketDate}): ${ranked.map((e) => `${e.name} ${formatBn(e.market.openInterestBn)}`).join(", ")}. Open interest huonyesha ukubwa wa soko, si gharama zake za biashara: hatukupima spread wala kina cha kitabu cha oda.`,
     },
     {
       q: "Majukwaa yenye jukwaa la EEA lililoidhinishwa chini ya MiCA ni yapi?",
@@ -286,10 +287,8 @@ export const sw: VersusText = {
   rows: {
     futuresFees: { label: "Ada za futures (maker / taker)", topic: "ada za futures" },
     spotFees: { label: "Ada za spot (maker / taker)", topic: "ada za spot" },
-    leverage: { label: "Leverage ya juu zaidi", topic: "leverage ya juu zaidi" },
-    openInterest: { label: "Open interest ya derivatives", topic: "open interest (jumla ya mikataba iliyo wazi)" },
-    volume: { label: "Kiasi cha biashara ya derivatives (saa 24)", topic: "kiasi cha biashara ya derivatives cha saa 24" },
-    markets: { label: "Masoko ya derivatives", topic: "idadi ya masoko ya derivatives" },
+    leverage: { label: "Leverage ya juu zaidi (haihesabiwi)", topic: "" },
+    marketSize: { label: "Soko la derivatives: open interest · kiasi cha biashara cha saa 24 · masoko", topic: "ukubwa wa soko la derivatives" },
     users: { label: "Watumiaji (takwimu za jukwaa)", topic: "idadi ya watumiaji" },
     assets: { label: "Mali zilizoorodheshwa (takwimu za jukwaa)", topic: "" },
     founded: { label: "Mwaka wa kuanzishwa", topic: "" },
@@ -356,7 +355,7 @@ export const sw: VersusText = {
       "at-a-glance": "Kwa muhtasari",
       verdict: "Lipi la kuchagua",
       fees: "Ada",
-      leverage: "Leverage na kina cha soko",
+      leverage: "Leverage na ukubwa wa soko",
       products: "Bidhaa",
       countries: "Nchi",
       kyc: "Uthibitishaji (KYC)",
@@ -369,13 +368,14 @@ export const sw: VersusText = {
     onThisPage: "Kwenye ukurasa huu",
 
     /* Hero */
-    updated: (date) => `Imekaguliwa na kusasishwa ${date}`,
+    updated: (checked, updated) =>
+      checked === updated ? `Imekaguliwa na kusasishwa ${updated}` : `Taarifa zilikaguliwa ${checked} · ukurasa ulisasishwa ${updated}`,
     h1: (a, b) => `${a.name} vs ${b.name}: Ulinganisho wa ada, leverage na usalama`,
     quickAnswer: "Jibu la haraka",
     keyFigures: "Takwimu kuu",
     chips: (a, b, oiA, oiB) => [
       `Futures ${feePair(a.futuresFees)} vs ${feePair(b.futuresFees)}`,
-      `Spot ${feePair(a.spotFees)} vs ${feePair(b.spotFees)}`,
+      `Spot ${spotPair(a)} vs ${spotPair(b)}`,
       `Leverage ${leverageOf(a)}x vs ${leverageOf(b)}x`,
       `Open interest ${oiA} vs ${oiB}`,
     ],
@@ -393,11 +393,13 @@ export const sw: VersusText = {
     glanceText: (a, b, s) =>
       `Iwe unatafuta ${a.name} vs ${b.name} au ${b.name} vs ${a.name}, ulinganisho ni uleule. Kati ya vipengele ${s.measurable} vinavyoweza kuamuliwa kwa takwimu, ${a.name} iko mbele katika ${s.a.length} na ${b.name} katika ${s.b.length}${s.tie.length ? `; ${tieText(s.tie.length)}` : ""}. Vipengele hivi havina uzito sawa – kwa mfanyabiashara anayefanya biashara mara kwa mara, ada za chini ni muhimu kuliko orodha ndefu ya sarafu – kwa hivyo zingatia safu inayolingana na jinsi unavyofanya biashara.`,
     glanceCaption: (a, b) => `${a.name} vs ${b.name}: ada, leverage, ukubwa wa soko, bidhaa, nchi, uthibitishaji na masharti ya rufaa`,
+    /** Read out before the small line under a fee, which names the platform and the pairs the rate applies to. */
+    appliesTo: "Inahusu:",
     compared: "Kipengele",
     ahead: "Mbele",
     level: "Sare",
     glanceNote: (marketDate, date) =>
-      `Ada: kiwango cha kawaida (bila VIP). Open interest, kiasi cha biashara na masoko: orodha ya viwango vya derivatives ya CoinMarketCap, ${marketDate}. ‘–’ inamaanisha haiwezekani kusema ipi kati ya thamani hizo mbili iko mbele. Kila kitu kingine kimesomwa kwenye tovuti za majukwaa yenyewe mnamo ${date}.`,
+      `Ada: kiwango cha kawaida (bila VIP) cha tovuti iliyotajwa chini ya kila ada; tovuti ya kikanda ya jukwaa lilelile inaweza kutoza ada tofauti. Wigo wa viwango unamaanisha kwamba ada inategemea aina ya akaunti. Leverage ya juu zaidi inaonyeshwa, lakini haihesabiwi kama kipengele. Open interest, kiasi cha biashara cha saa 24 na idadi ya masoko (orodha ya viwango vya derivatives ya CoinMarketCap, ${marketDate}) huhesabiwa kama kipengele kimoja, na ni pale tu vyote vitatu vinapoelekeza upande mmoja. ‘–’ inamaanisha haiwezekani kusema ipi kati ya thamani hizo mbili iko mbele. Kila kitu kingine kimesomwa kwenye tovuti za majukwaa yenyewe mnamo ${date}.`,
 
     /* Verdict */
     verdictTitle: (a, b) => `${a.name} au ${b.name}: uchague ipi?`,
@@ -426,7 +428,7 @@ export const sw: VersusText = {
     noTokenDiscount: "Hakuna punguzo lililochapishwa la kulipa ada kwa tokeni ya jukwaa.",
 
     /* Leverage */
-    leverageTitle: "Leverage na kina cha soko",
+    leverageTitle: "Leverage na ukubwa wa soko",
     leverageRisk: "Leverage kubwa huongeza sana hatari ya liquidation (nafasi kufungwa kwa lazima) – kiwango cha juu ni kikomo, si pendekezo.",
     leverageCaption: (a, b) => `${a.name} na ${b.name}: leverage na takwimu za soko la derivatives`,
     maxLeverage: "Leverage ya juu zaidi",
@@ -561,10 +563,11 @@ export const sw: VersusText = {
     answer: hubAnswer,
     faqs: hubFaqs,
 
-    updated: (date) => `Imekaguliwa na kusasishwa ${date}`,
+    updated: (checked, updated) =>
+      checked === updated ? `Imekaguliwa na kusasishwa ${updated}` : `Taarifa zilikaguliwa ${checked} · ukurasa ulisasishwa ${updated}`,
     h1: (pairs) => `Ulinganisho wa majukwaa ya crypto: jozi ${pairs} za ana kwa ana`,
     lead: (exchangeCount) =>
-      `Majukwaa ${exchangeCount} ya crypto (exchanges), kila jozi imelinganishwa kwa vipengele vilevile: ada, leverage, kina cha soko, bidhaa, upatikanaji katika nchi, uthibitishaji wa utambulisho, usimamizi na ofa za rufaa. Kila ulinganisho unatumia takwimu kutoka kwenye tovuti za majukwaa yenyewe.`,
+      `Majukwaa ${exchangeCount} ya crypto (exchanges), kila jozi imelinganishwa kwa vipengele vilevile: ada, leverage, ukubwa wa soko, bidhaa, upatikanaji katika nchi, uthibitishaji wa utambulisho, usimamizi na ofa za rufaa. Kila ulinganisho unatumia takwimu kutoka kwenye tovuti za majukwaa yenyewe.`,
     quickAnswer: "Jibu la haraka",
 
     pickTitle: "Chagua majukwaa mawili ya kulinganisha",
@@ -574,7 +577,7 @@ export const sw: VersusText = {
     referralCodeOf: (e) => `Msimbo wa Rufaa ${e.name}`,
 
     tableTitle: (exchangeCount) => `Majukwaa yote ${exchangeCount} bega kwa bega`,
-    tableText: "Ofa za watumiaji wapya, ada za kawaida (bila VIP), leverage na kina cha soko cha kila jukwaa katika jedwali moja.",
+    tableText: "Ofa za watumiaji wapya, ada za kawaida (bila VIP), leverage na ukubwa wa soko wa kila jukwaa katika jedwali moja.",
     tableNote: (date, marketDate) =>
       `Ada: kiwango cha kawaida ambacho kila jukwaa limechapisha, kimekaguliwa ${date}. Open interest na masoko: CoinMarketCap, ${marketDate}.`,
 

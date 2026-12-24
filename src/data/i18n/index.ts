@@ -364,8 +364,10 @@ export function localizeExchange(e: Exchange, t: ExchangeText, locale: Locale): 
   return {
     ...e,
     ...text,
-    spotFees: { maker: rate(e.spotFees.maker), taker: rate(e.spotFees.taker) },
-    futuresFees: { maker: rate(e.futuresFees.maker), taker: rate(e.futuresFees.taker) },
+    locale,
+    spotFees: { ...e.spotFees, maker: rate(e.spotFees.maker), taker: rate(e.spotFees.taker) },
+    spotFeesOther: e.spotFeesOther?.map((f) => ({ ...f, maker: rate(f.maker), taker: rate(f.taker) })),
+    futuresFees: { ...e.futuresFees, maker: rate(e.futuresFees.maker), taker: rate(e.futuresFees.taker) },
     extraFees: e.extraFees.map((f, i) => ({ ...f, market: extraFeeMarkets[i], maker: rate(f.maker), taker: rate(f.taker) })),
     sources: e.sources.map((s, i) => ({ ...s, label: sourceLabels[i] })),
     guides: e.guides && guides ? { ...e.guides, ...guides } : e.guides,

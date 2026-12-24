@@ -25,7 +25,7 @@ export const binance: Exchange = {
       "Binance asks for the referral code on the last step of registration – after you have confirmed your email address or phone number and set a password – both on the website and in the app. If you arrive through a referral link, Binance fills the code in for you and shows a green tick with “Linked” next to it. Otherwise type NAKAMOTOS into the “Referral ID (Optional)” field. The step is optional and can be skipped.",
     afterSignupShort: "Yes – within 30 days, before any deposit or trade",
     afterSignup:
-      "Yes, under conditions. Binance lets you bind a missing referral code on its referral binding page (binance.com/en/activity/referral/bind-ref) if your account is less than 30 days old, has no deposit or trading activity, has no referral yet and is a main account, if your identity verification was not used on another account in the past 180 days, and if the account is not flagged for wash trading. Once a referral is linked, Binance states that it cannot be changed or removed.",
+      "Yes, under conditions. With Binance's standard binding you bind a missing referral code on its referral binding page (binance.com/en/activity/referral/bind-ref) if your account is less than 30 days old, has no deposit or trading activity, has no referral yet and is a main account, if your identity verification was not used on another account in the past 180 days, and if the account is not flagged for wash trading. Once a referral is linked, Binance states that it cannot be changed or removed. For some existing accounts without a referrer Binance describes a separate request, Affiliate Rebind: the affiliate starts it, Binance sets conditions of its own – among them less than 5,000 USD of trading volume in the past 90 days and 150,000 USD of volume within 30 days of the request – and does not guarantee approval. Trading that much costs fees and carries a real risk of loss, so it is never a reason to trade more.",
     inviteeReward:
       "NAKAMOTOS gives you back up to 20% of your trading fees: on 17 December 2026 Binance's sign-up page for the code showed “Son of Nakamoto (Code: NAKAMOTOS)” with “Up to 20% trade rebates”. Binance adds up the rebate every hour and pays it into your Spot account within about six hours of each trade that charged a fee. On top of that, NAKAMOTOS is an affiliate code with Binance's Affiliate-Boosted Welcome Bonus: tasks worth up to 100 USD right after registration and, once your identity is verified within 30 days, seven deposit-and-trading tiers worth up to 19,700 USD more – up to 19,800 USD in vouchers in total.",
     guide: [
@@ -85,6 +85,7 @@ export const binance: Exchange = {
     { label: "Binance: How to register on the website (referral step)", url: "https://www.binance.com/en/support/faq/detail/08f314ad219e45fc9b7a27b67801a5c4" },
     { label: "Binance: How to register in the app", url: "https://www.binance.com/en/support/faq/detail/360042718372" },
     { label: "Binance: Binding a referral code after registration", url: "https://www.binance.com/en/support/faq/detail/6233094e540b4ea4ac50387d1518911b" },
+    { label: "Binance: Affiliates Rebind feature (separate request for existing accounts)", url: "https://www.binance.com/en/support/faq/detail/185520b0cb3d43d2a1ab0d12ba223d35" },
     { label: "Binance: Referral Pro and Referral Lite modes", url: "https://www.binance.com/en/support/faq/detail/d10f95a5ac8847bdb6f422a26921745d" },
     { label: "Binance: Referral Program Additional Notes (regional restrictions)", url: "https://www.binance.com/en/support/faq/detail/d06a66559cdd4185aea360752405633e" },
     { label: "Binance: New-user welcome rewards (fee rebate vouchers)", url: "https://www.binance.com/en/support/faq/detail/cfb6e84202c54687b1b639228b56f59e" },
@@ -155,7 +156,7 @@ export const binance: Exchange = {
     "Affiliate welcome bonus: tasks worth up to 100 USD after registration, then up to 19,700 USD more in seven tiers after identity verification within 30 days",
     "One referral covers Spot, Margin and Futures – no second code needed",
     "25% off spot fees and 10% off USDⓈ-M futures fees when you pay fees in BNB",
-    "The code can still be linked up to 30 days after registration if you have not deposited or traded",
+    "Binance's standard binding still takes the code up to 30 days after registration if you have not deposited or traded",
   ],
   benefitNote:
     "The welcome bonus is Binance's Affiliate-Boosted Welcome Bonus. It only applies to sign-ups through an approved affiliate's link such as NAKAMOTOS (checked 19 December 2026; on 17 December 2026 the sign-up page for NAKAMOTOS showed “Up to $19,800 new user bonus”). Binance pays the rewards as vouchers in the Rewards Hub. The tasks worth up to 19,700 USD are assigned within 2 hours of identity verification, and only if you verify within 30 days of registration. Each tier needs a net deposit and a trading volume within 7 to 30 days: the first tier 100 USD and 3,000 USD, the last tier, which the full amount requires, 20,000 USD and 50,000,000 USD. Binance gives these tasks to the first 1,000 new users per affiliate in each rolling 30-day period, may show different tasks per user and region, and can change the programme without notice. Where the referral programme does not apply, for example in the EEA, the bonus does not apply either.",
@@ -169,29 +170,29 @@ export const binance: Exchange = {
   users: "320M+ registered users (per Binance)",
   assets: "600+ cryptocurrencies",
   maxLeverage: "Up to 150x (BTCUSDT and ETHUSDT perpetuals)",
-  spotFees: { maker: "0.10%", taker: "0.10%" },
-  futuresFees: { maker: "0.02%", taker: "0.05%" },
+  spotFees: { maker: "0.10%", taker: "0.10%", entity: "binance.com" },
+  futuresFees: { maker: "0.02%", taker: "0.05%", entity: "binance.com" },
   feeNote: "Higher VIP levels lower the rates further.",
   products: ["Spot", "Margin", "USDⓈ-M & COIN-M futures", "Options", "Copy trading", "Trading bots", "Earn & Launchpool"],
   market: { rank: 1, openInterestBn: 34.09, volume24hBn: 27.59, markets: 819 },
-  tagline: "The deepest liquidity in crypto derivatives",
+  tagline: "The largest derivatives market by open interest",
   quickAnswer:
-    "The Binance referral code is NAKAMOTOS. It gives you back up to 20% of your trading fees and unlocks Binance's welcome bonus of up to 19,800 USD in vouchers: up to 100 USD after registration, the rest in deposit-and-trading tasks after identity verification. Enter it in the “Referral ID (Optional)” field on the last step of registration; the button on this page fills it in for you. Forgot it? You can bind it within 30 days, before any deposit or trade. EEA residents are excluded since 1 July 2026. Code checked on 17 December 2026. NAKAMOTOS is our code: Binance pays us a commission, at no extra cost to you.",
+    "The Binance referral code is NAKAMOTOS. It gives you back up to 20% of your trading fees and unlocks Binance's welcome bonus of up to 19,800 USD in vouchers: up to 100 USD after registration, the rest in deposit-and-trading tasks after identity verification. Enter it in the “Referral ID (Optional)” field on the last step of registration; the button on this page fills it in for you. Forgot it? Binance's standard binding takes it within 30 days, before any deposit or trade. EEA residents are excluded since 1 July 2026. Code checked on 17 December 2026. NAKAMOTOS is our code: Binance pays us a commission, at no extra cost to you.",
   about: [
-    "Binance launched in July 2017 and, by its own account, became the largest crypto exchange in the world within 180 days. Today it reports more than 320 million registered users in over 180 countries and lists more than 600 cryptocurrencies. In derivatives it is the clear number one: on our market-data date it held more open interest than the next three exchanges on CoinMarketCap's derivatives ranking combined. For traders that matters, because deep order books mean tighter spreads and less slippage on large orders.",
+    "Binance launched in July 2017 and, by its own account, became the largest crypto exchange in the world within 180 days. Today it reports more than 320 million registered users in over 180 countries and lists more than 600 cryptocurrencies. In derivatives it is the largest of the seven exchanges compared here: on our market-data date it held more open interest than the next three exchanges on CoinMarketCap's derivatives ranking combined. Open interest shows size, not trading costs – we did not measure spreads or slippage.",
     "One login gives access to spot and margin trading, USDⓈ-margined and coin-margined futures, options, trading bots and copy trading, plus Earn and Launchpool. Leverage on USDⓈ-M futures goes up to 150x on the BTCUSDT and ETHUSDT perpetuals for positions of up to 300,000 USDT; coin-margined contracts go up to 125x. New futures accounts cannot use more than 20x during their first 30 days.",
     "Binance.com is regulated by the Financial Services Regulatory Authority of Abu Dhabi Global Market (ADGM) through three licensed entities. Binance also lists licences and registrations in Dubai (VARA), Bahrain, Kazakhstan, Australia (AUSTRAC), India, Indonesia, Japan, New Zealand, Thailand, Mexico, El Salvador, Argentina, Brazil and South Africa. Binance publishes a proof of reserves and lets logged-in users check that their own balance is included, and its SAFU emergency fund held about US$1 billion as of February 2026.",
   ],
   highlights: [
-    { title: "#1 liquidity", text: "Largest open interest and futures volume of any exchange." },
+    { title: "Largest derivatives market", text: "Rank 1 by open interest on CoinMarketCap's derivatives ranking." },
     { title: "Low futures fees", text: "0.02% maker / 0.05% taker on the standard tier, 10% less with BNB." },
     { title: "Everything in one app", text: "Futures, options, bots, copy trading and Earn under one account." },
   ],
   pros: [
-    "Unmatched liquidity on BTC, ETH and major altcoin perpetuals",
+    "The largest open interest on CoinMarketCap's derivatives ranking",
     "Competitive standard fees with an extra BNB discount",
     "A published proof of reserves and the SAFU fund of about US$1 billion",
-    "A missing referral code can still be linked within 30 days",
+    "A missing referral code can still be bound within 30 days by standard binding, before any deposit or trade",
   ],
   cons: [
     "Not available in the United States, Canada and the Netherlands",
@@ -199,7 +200,7 @@ export const binance: Exchange = {
     "New futures accounts are limited to 20x leverage for the first 30 days",
     "EEA residents have been excluded from the referral programme since July 2026",
   ],
-  bestFor: ["Active futures traders who need deep liquidity", "Traders who want one platform for everything", "High-volume users who benefit from VIP tiers"],
+  bestFor: ["Active futures traders who want the largest derivatives market", "Traders who want one platform for everything", "High-volume users who benefit from VIP tiers"],
   firstTrade: {
     heading: "Deposited but no rebate yet? Make your first trade",
     intro:
@@ -238,7 +239,7 @@ export const binance: Exchange = {
     {
       topic: "referral",
       q: "Can I change my Binance referral code later?",
-      a: "No. Binance states that once the referral relationship has been established, it cannot be changed or removed. Only an account without any referral can bind one, within 30 days of registration and before its first deposit or trade.",
+      a: "No. Binance states that once the referral relationship has been established, it cannot be changed or removed. Only an account without any referral can bind one: by standard binding within 30 days of registration and before its first deposit or trade, or – for some existing accounts – through the separate Affiliate Rebind request, which has conditions of its own and no guaranteed approval.",
     },
     {
       topic: "referral",

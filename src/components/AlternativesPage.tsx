@@ -21,9 +21,13 @@ import {
   alternativesPageLd,
   breadcrumbLd,
   faqLd,
+  factsDate,
+  feesDate,
   formatBn,
   graph,
   monthYearFor,
+  monthYearOf,
+  oldest,
   prettyDate,
   shareImages,
   shortMonthYearFor,
@@ -40,6 +44,9 @@ import {
   lowestSpot,
   mostMarkets,
   shortLeverage,
+  spotFee,
+  spotPair,
+  spotRivals,
   withFeature,
   withMica,
 } from "@/lib/compare";
@@ -52,7 +59,7 @@ import {
 
 const titleFor = (x: Exchange, n: number, locale: Locale) => alternativesTexts(locale).title(x, n, shortMonthYearFor(locale));
 const descFor = (x: Exchange, alts: Exchange[], locale: Locale) =>
-  alternativesTexts(locale).description(x, getDictionary(locale).list(alts.map((a) => a.name)), alts.length, altInfo(x, locale).formerName, monthYearFor(locale));
+  alternativesTexts(locale).description(x, getDictionary(locale).list(alts.map((a) => a.name)), alts.length, altInfo(x, locale).formerName, monthYearOf(oldest([x, ...alts].map(factsDate)), locale));
 
 export function alternativesMetadata(x: Exchange, locale: Locale): Metadata {
   const alts = alternativesTo(x, locale);
@@ -139,7 +146,9 @@ export function AlternativesPage({ exchange: x, locale }: { exchange: Exchange; 
   const path = alternativesPath(x.slug, locale);
   const title = titleFor(x, n, locale);
   const description = descFor(x, alts, locale);
-  const date = prettyDate(site.lastReviewed, locale);
+  // The page is as fresh as the oldest fact check among the exchanges on it; fees carry their own date.
+  const date = prettyDate(oldest([x, ...alts].map(factsDate)), locale);
+  const feeDate = prettyDate(oldest([x, ...alts].map(feesDate)), locale);
   const marketDate = prettyDate(site.marketDataDate, locale);
   const monthYear = monthYearFor(locale);
   const bn = (value: number) => formatBn(value, locale);
@@ -165,7 +174,8 @@ export function AlternativesPage({ exchange: x, locale }: { exchange: Exchange; 
   const featureNeed = (key: FeatureKey) => ({ need: ct.features.find((f) => f.key === key)!.label, who: withFeature(alts, key), why: t.whyFeature });
   const needs: { need: string; who: Exchange[]; why: string }[] = [
     { need: t.needLowestFutures, who: lowF, why: t.whyStandardTier(feePair(lowF[0].futuresFees)) },
-    { need: t.needLowestSpot, who: lowS, why: t.whyStandardTier(feePair(lowS[0].spotFees)) },
+    // No row when an alternative with account-dependent spot rates could undercut the lowest single rate: then no one is "the lowest".
+    ...(spotRivals(alts).length ? [] : [{ need: t.needLowestSpot, who: lowS, why: t.whyStandardTier(spotPair(lowS[0])) }]),
     { need: t.needHighestLeverage, who: hi, why: hi[0].maxLeverage },
     { need: t.needDeepest, who: oi, why: t.whyOpenInterest(bn(oi[0].market.openInterestBn), marketDate) },
     { need: t.needMostMarkets, who: mm, why: t.whyMarkets(mm[0].market.markets, marketDate) },
@@ -212,7 +222,7 @@ export function AlternativesPage({ exchange: x, locale }: { exchange: Exchange; 
           <div className="lp-hero-inner">
             <div>
               <span className="updated">
-                <span className="dot" aria-hidden="true" /> {t.updated(prettyDate(x.pageUpdated ?? site.allPagesUpdated, locale))}
+                <span className="dot" aria-hidden="true" /> {t.updated(date, prettyDate(x.pageUpdated ?? site.allPagesUpdated, locale))}
               </span>
               <div className="lp-title-row">
                 <ExchangeLogo exchange={x} size={60} />
@@ -305,7 +315,7 @@ export function AlternativesPage({ exchange: x, locale }: { exchange: Exchange; 
                         </th>
                         <td className="wrap">{info(e).role}</td>
                         <td className="num">{feePair(e.futuresFees)}</td>
-                        <td className="num">{feePair(e.spotFees)}</td>
+                        <td className="num">{spotPair(e)}</td>
                         <td>{shortLeverage(e)}</td>
                         <td>
                           <Link href={referralHref(e)} className="code-link">
@@ -360,7 +370,7 @@ export function AlternativesPage({ exchange: x, locale }: { exchange: Exchange; 
                 const behind = ct.advantages(x, a);
                 const rows: [string, React.ReactNode, React.ReactNode][] = [
                   [t.rowFuturesFees, feePair(a.futuresFees), feePair(x.futuresFees)],
-                  [t.rowSpotFees, feePair(a.spotFees), feePair(x.spotFees)],
+                  [t.rowSpotFees, spotPair(a), spotPair(x)],
                   [t.rowMaxLeverage, a.maxLeverage, x.maxLeverage],
                   [t.rowAssets, a.assets, x.assets],
                   [t.rowOpenInterest, bn(a.market.openInterestBn), bn(x.market.openInterestBn)],
@@ -531,8 +541,8 @@ export function AlternativesPage({ exchange: x, locale }: { exchange: Exchange; 
                         </th>
                         <td className="num">{e.futuresFees.maker}</td>
                         <td className="num">{e.futuresFees.taker}</td>
-                        <td className="num">{e.spotFees.maker}</td>
-                        <td className="num">{e.spotFees.taker}</td>
+                        <td className="num">{spotFee(e).maker}</td>
+                        <td className="num">{spotFee(e).taker}</td>
                         <td className="wrap small">{e.extraFees.map((f) => `${f.market}: ${f.maker} / ${f.taker}`).join(" · ") || "–"}</td>
                       </tr>
                     ))}
@@ -540,7 +550,7 @@ export function AlternativesPage({ exchange: x, locale }: { exchange: Exchange; 
                 </table>
               </div>
               <p className="small muted" style={{ marginTop: 10 }}>
-                {t.feesNote(date)}
+                {t.feesNote(feeDate)}
               </p>
               <h3 style={{ marginTop: 26 }}>{t.cheaperTitle(x.name)}</h3>
               <p>{ct.feeSummary(x, alts, "futures")}</p>

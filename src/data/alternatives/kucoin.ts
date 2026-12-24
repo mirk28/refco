@@ -32,7 +32,7 @@ export const kucoin: AlternativesInfo = {
     },
     {
       title: "A smaller futures market",
-      text: "KuCoin's futures volume is lower than that of the top five exchanges on CoinMarketCap's derivatives ranking. Larger order books usually mean tighter spreads on big orders.",
+      text: "KuCoin's futures volume is lower than that of the top five exchanges on CoinMarketCap's derivatives ranking. We did not measure spreads or order-book depth.",
     },
     {
       title: "Higher fees on smaller tokens",

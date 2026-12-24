@@ -3,7 +3,7 @@ import { exchanges, exchangePath } from "@/data/exchanges";
 import { alternativesPath } from "@/data/alternatives";
 import { summary as coinSummary } from "@/data/coin-db/summary";
 import { coinListPath } from "@/i18n/coins";
-import { alternativesTo, altInfo, feePair, leverageOf } from "@/lib/compare";
+import { alternativesTo, altInfo, feePair, leverageOf, spotFee, spotPair } from "@/lib/compare";
 import { comparePath, comparePathFor, versusLabel, versusPairs, versusPath } from "@/data/versus";
 import { scoreSummary } from "@/lib/versus";
 import { absoluteUrl, prettyDate } from "@/lib/seo";
@@ -32,7 +32,7 @@ export function GET() {
     "## Exchange referral code pages",
     ...exchanges.map(
       (e) =>
-        `- [${e.name} referral code](${absoluteUrl(exchangePath(e.slug))}): The ${e.name} referral code is ${e.referralCode}. New-user offer: ${e.feeDiscount || e.bonusHeadline}. Where the code goes: ${e.referral.whereShort}. Can it be added after sign-up: ${e.referral.afterSignupShort}. One referral covers ${e.referralCovers.join(", ")}. Identity verification: ${e.signup.kycShort}. Spot fees ${e.spotFees.maker} maker / ${e.spotFees.taker} taker, futures fees ${e.futuresFees.maker} maker / ${e.futuresFees.taker} taker (standard tier). Max leverage: ${e.maxLeverage}. Founded ${e.founded}.${e.codePage ? ` Page for the code on ${new URL(e.codePage.urls.en.url).hostname.replace(/^www\./, "")}: ${e.codePage.urls.en.url}.` : ""}`,
+        `- [${e.name} referral code](${absoluteUrl(exchangePath(e.slug))}): The ${e.name} referral code is ${e.referralCode}. New-user offer: ${e.feeDiscount || e.bonusHeadline}. Where the code goes: ${e.referral.whereShort}. Can it be added after sign-up: ${e.referral.afterSignupShort}. One referral covers ${e.referralCovers.join(", ")}. Identity verification: ${e.signup.kycShort}. Spot fees ${spotFee(e).maker} maker / ${spotFee(e).taker} taker${e.spotFeesOther ? " (range across the account types)" : ""}, futures fees ${e.futuresFees.maker} maker / ${e.futuresFees.taker} taker (standard tier). Max leverage: ${e.maxLeverage}. Founded ${e.founded}.${e.codePage ? ` Page for the code on ${new URL(e.codePage.urls.en.url).hostname.replace(/^www\./, "")}: ${e.codePage.urls.en.url}.` : ""}`,
     ),
     "",
     "## Exchange alternatives pages",
@@ -45,11 +45,11 @@ export function GET() {
     `- [All exchange comparisons](${absoluteUrl(comparePath)}): overview of the ${versusPairs.length} head-to-head pages and the ${exchanges.length} alternatives pages.`,
     ...versusPairs.map(({ a, b }) => {
       const s = scoreSummary(a, b);
-      return `- [${versusLabel(a, b)}](${absoluteUrl(versusPath(a, b))}): ${a.name} charges ${feePair(a.futuresFees)} on futures and ${feePair(a.spotFees)} on spot (maker / taker), ${b.name} ${feePair(b.futuresFees)} and ${feePair(b.spotFees)}. Maximum leverage: ${leverageOf(a)}x against ${leverageOf(b)}x. Of ${s.measurable} measurable points ${a.name} is ahead on ${s.a.length}, ${b.name} on ${s.b.length} and ${s.tie.length} are level. Also compared: products, country availability, identity verification, regulation, proof of reserves and referral codes.`;
+      return `- [${versusLabel(a, b)}](${absoluteUrl(versusPath(a, b))}): ${a.name} charges ${feePair(a.futuresFees)} on futures and ${spotPair(a)} on spot (maker / taker), ${b.name} ${feePair(b.futuresFees)} and ${spotPair(b)}. Maximum leverage: ${leverageOf(a)}x against ${leverageOf(b)}x. Of ${s.measurable} measurable points ${a.name} is ahead on ${s.a.length}, ${b.name} on ${s.b.length} and ${s.tie.length} are level. Also compared: products, country availability, identity verification, regulation, proof of reserves and referral codes.`;
     }),
     "",
     "## Coin and stock listings",
-    `- [Coin & stock listings on ${exchanges.length} exchanges](${absoluteUrl(coinListPath("en"))}): which of ${exchanges.map((e) => e.name).join(", ")} lists which of ${coinSummary.total.toLocaleString("en-US")} assets (${coinSummary.byType.c.toLocaleString("en-US")} crypto assets, plus tokenized shares, share and ETF perpetuals, commodities and FX), on spot, margin and futures with max. leverage, price, market cap and category; filterable, data of ${coinSummary.generated.slice(0, 10)}. Raw data: ${absoluteUrl("/data/coin-db.json")}.`,
+    `- [Coin & stock listings on ${exchanges.length} exchanges](${absoluteUrl(coinListPath("en"))}): which of ${exchanges.map((e) => e.name).join(", ")} lists which of ${coinSummary.total.toLocaleString("en-US")} assets (${coinSummary.byType.c.toLocaleString("en-US")} crypto assets, ${coinSummary.byType.s.toLocaleString("en-US")} shares, ${coinSummary.byType.e.toLocaleString("en-US")} ETFs, ${coinSummary.byType.m.toLocaleString("en-US")} commodities and ${coinSummary.byType.f.toLocaleString("en-US")} FX markets), on spot, margin and futures with max. leverage, price, market cap and category; filterable, data of ${coinSummary.generated.slice(0, 10)}. Raw data: ${absoluteUrl("/data/coin-db.json")}.`,
     "",
     ...exchanges.flatMap(({ name, guides }) =>
       guides

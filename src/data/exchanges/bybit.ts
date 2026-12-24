@@ -110,8 +110,8 @@ export const bybit: Exchange = {
   users: "90M+ users (per Bybit)",
   assets: "390 coins, 509 spot pairs (Bybit API)",
   maxLeverage: "Up to 150x (BTCUSDT perpetual)",
-  spotFees: { maker: "0.10%", taker: "0.10%" },
-  futuresFees: { maker: "0.02%", taker: "0.055%" },
+  spotFees: { maker: "0.10%", taker: "0.10%", entity: "bybit.com" },
+  futuresFees: { maker: "0.02%", taker: "0.055%", entity: "bybit.com" },
   feeNote:
     "Rates fall with the VIP level – Supreme VIP pays 0% maker on derivatives – and can differ by region; the “My Fee Rate” page in your account is authoritative.",
   products: ["USDT & USDC perpetuals", "Inverse contracts", "Options", "Spot", "Copy trading", "Trading bots", "Unified trading account"],

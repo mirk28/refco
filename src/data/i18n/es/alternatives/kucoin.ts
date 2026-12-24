@@ -28,7 +28,7 @@ export const kucoin: AlternativesText = {
     },
     {
       title: "Un mercado de futuros más pequeño",
-      text: "El volumen de futuros de KuCoin es menor que el de los cinco primeros exchanges del ranking de derivados de CoinMarketCap. Los libros de órdenes más grandes suelen significar spreads más estrechos en las órdenes grandes.",
+      text: "El volumen de futuros de KuCoin es menor que el de los cinco primeros exchanges del ranking de derivados de CoinMarketCap. No medimos los spreads ni la profundidad del libro de órdenes.",
     },
     {
       title: "Comisiones más altas en los tokens más pequeños",

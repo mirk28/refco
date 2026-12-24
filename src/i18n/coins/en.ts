@@ -83,16 +83,20 @@ export type CoinsUi = {
   >;
 };
 
+/** How many assets the list holds, by type – already formatted. The five types add up to `total`. */
+export type CoinCounts = { total: string; crypto: string; shares: string; etfs: string; commodities: string; fx: string };
+
 export type CoinsText = {
   title: (total: string, monthYear: string) => string;
-  description: (crypto: string, shares: string) => string;
+  /** Names the same five types and counts as `lead`. */
+  description: (counts: CoinCounts) => string;
   crumbHome: string;
   crumbPage: string;
   /** Short link text in the main navigation. */
   navLabel: string;
   updated: (date: string) => string;
   h1: string;
-  lead: (total: string, crypto: string, tradfi: string) => string;
+  lead: (counts: CoinCounts) => string;
   quickAnswer: string;
   answer: (f: { onAll: string; onOne: string; most: string; mostCount: string; mostFutures: string; mostFuturesCount: string }) => string;
   explorerTitle: string;
@@ -114,15 +118,15 @@ export type CoinsText = {
 
 export const en: CoinsText = {
   title: (total, monthYear) => `Crypto Exchange Coin List: ${total} Coins & Stocks by Exchange (${monthYear})`,
-  description: (crypto, shares) =>
-    `Which exchange lists which coin? Filter ${crypto} crypto assets and ${shares} tokenized stocks and stock perpetuals across Binance, OKX, Bybit, Bitget, Gate, KuCoin and MEXC – spot, margin and futures, with price, market cap and category.`,
+  description: ({ total, crypto, shares, etfs, commodities, fx }) =>
+    `Which exchange lists which coin? Filter ${total} assets – ${crypto} crypto assets, ${shares} shares, ${etfs} ETFs, ${commodities} commodities and ${fx} FX markets – across Binance, OKX, Bybit, Bitget, Gate, KuCoin and MEXC: spot, margin and futures, with price, market cap and category.`,
   crumbHome: "Home",
   crumbPage: "Coin & stock listings",
   navLabel: "Coin list",
   updated: (date) => `Data updated ${date}`,
   h1: "Which exchange lists which coin? Every coin and stock on 7 exchanges",
-  lead: (total, crypto, tradfi) =>
-    `One searchable list of the ${total} assets you can trade on Binance, OKX, Bybit, Bitget, Gate, KuCoin and MEXC: ${crypto} crypto assets and ${tradfi} shares, ETFs, commodities and FX markets. Filter by exchange, by market (spot, margin, futures), by category and by market cap, and combine the filters any way you like.`,
+  lead: ({ total, crypto, shares, etfs, commodities, fx }) =>
+    `One searchable list of the ${total} assets you can trade on Binance, OKX, Bybit, Bitget, Gate, KuCoin and MEXC: ${crypto} crypto assets, ${shares} shares, ${etfs} ETFs, ${commodities} commodities and ${fx} FX markets. Filter by exchange, by market (spot, margin, futures), by category and by market cap, and combine the filters any way you like.`,
   quickAnswer: "Quick answer",
   answer: ({ onAll, onOne, most, mostCount, mostFutures, mostFuturesCount }) =>
     `${onAll} crypto assets have a spot market on all seven exchanges; ${onOne} are listed on a single exchange only. ${most} lists the most crypto assets for spot trading (${mostCount}), ${mostFutures} has the most crypto futures (${mostFuturesCount}). Pick exchanges and markets below to see exactly where a coin trades.`,

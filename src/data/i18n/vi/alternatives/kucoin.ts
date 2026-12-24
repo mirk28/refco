@@ -28,7 +28,7 @@ export const kucoin: AlternativesText = {
     },
     {
       title: "Thị trường Futures nhỏ hơn",
-      text: "Khối lượng Futures của KuCoin thấp hơn năm sàn dẫn đầu trên bảng xếp hạng phái sinh của CoinMarketCap. Sổ lệnh lớn hơn thường đồng nghĩa với chênh lệch giá (spread) hẹp hơn cho lệnh lớn.",
+      text: "Khối lượng Futures của KuCoin thấp hơn năm sàn dẫn đầu trên bảng xếp hạng phái sinh của CoinMarketCap. Chúng tôi không đo chênh lệch giá (spread) hay độ sâu sổ lệnh.",
     },
     {
       title: "Phí cao hơn với token nhỏ",

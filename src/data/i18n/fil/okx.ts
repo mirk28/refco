@@ -68,6 +68,7 @@ export const okx: ExchangeText = {
     "OKX: FAQ sa New User Bonus (EEA)",
     "OKX: Mga tuntunin ng New User Bonus (global)",
     "OKX: Listahan ng fees",
+    "OKX: Pagbabago sa spot fees para sa mga client sa EEA mula Setyembre 25, 2026",
     "OKX: FAQ sa mga patakaran ng trading fees",
     "OKX: Leverage ng X-Perps sa EEA",
     "Public API ng OKX: mga perpetual swap instrument (maximum na leverage)",
@@ -84,7 +85,7 @@ export const okx: ExchangeText = {
   bonusHeadline: "Welcome reward na hanggang €400 o 100 USDT",
   benefits: [
     "Welcome Rewards ng OKX para sa bagong user: hanggang €400 sa OKX Europe at hanggang 100 USDT sa global site, na nabubuksan kapag natapos mo ang mga deposit at trading task",
-    "Mababang standard fees: 0.08% maker / 0.10% taker sa spot at 0.02% / 0.05% sa futures at mga perpetual contract",
+    "Standard fees na 0.02% maker / 0.05% taker sa futures at mga perpetual contract; sa spot, naniningil ang OKX Europe ng 0.08% / 0.10% sa account na may derivatives at 0.10% / 0.20% sa spot-only na account",
     "Hindi ka magkakamali sa code na dala ng link – hindi na mababago sa OKX ang code na awtomatikong nakalagay",
     "Buwanang proof of reserves na puwede mong ikumpara sa sarili mong balance",
   ],
@@ -96,23 +97,23 @@ export const okx: ExchangeText = {
   assets: "270+ coin (ayon sa OKX Europe)",
   maxLeverage: "Hanggang 100x (global site; hanggang 10x sa OKX Europe)",
   feeNote:
-    "Ito ang fees para sa Regular user; nagsisimula ang kasunod na tier sa asset balance na 100,000 o sa spot volume na 1,000,000 sa loob ng 30 araw (5,000,000 para sa futures), na binibilang sa EUR sa OKX Europe at sa USD sa global site. May 0.01% na settlement fee ang expiry futures.",
+    "Sa OKX Europe, nakadepende sa uri ng account ang spot fees: 0.08% maker / 0.10% taker sa “Spot & derivatives account” (account na may derivatives), at 0.10% / 0.20% sa “Spot-only account” – account na walang derivatives – mula Setyembre 25, 2026; sa spot-only na account, 0% / 0.05% ang fees sa mga stablecoin pair at walang bayad ang mga zero-fee pair. Ito ang fees para sa Regular user; nagsisimula ang kasunod na tier sa asset balance na 100,000 o sa spot volume na 1,000,000 sa loob ng 30 araw (5,000,000 para sa futures), na binibilang sa EUR sa OKX Europe at sa USD sa global site. May 0.01% na settlement fee ang expiry futures.",
   products: ["Spot", "Perpetual swap", "Expiry futures", "Options", "Trading bot"],
-  tagline: "Spot at derivatives na mababa ang fees, na may buwanang proof of reserves",
+  tagline: "Spot at derivatives na may buwanang proof of reserves",
   quickAnswer:
     "Ang OKX referral code ay T7IRGAR3. Sa website, inilalagay ito sa field na “Referral code (optional)” sa hakbang ng email sa pag-sign up; awtomatiko itong dala ng button sa page na ito. Gumagana lang ito sa pag-sign up – hindi nagdadagdag ang OKX ng invite code sa account na nagawa na. Makukuha ng mga bagong user ang Welcome Rewards ng OKX: hanggang €400 sa OKX Europe o hanggang 100 USDT sa global site, pagkatapos ng identity verification at ng mga deposit at trading task.",
   about: [
-    "Itinatag ang OKX noong 2017, at isa ito sa pinakamalalaking crypto exchange para sa spot at derivatives. Binabanggit ng mga page ng OKX Europe ang mahigit 120 milyong user at mahigit 270 nakalistang coin. Nagbabayad ang mga Regular user ng 0.08% maker at 0.10% taker sa spot, 0.02% / 0.05% sa futures at perpetual swap, at 0.03% sa options.",
+    "Itinatag ang OKX noong 2017, at isa ito sa pinakamalalaking crypto exchange para sa spot at derivatives. Binabanggit ng mga page ng OKX Europe ang mahigit 120 milyong user at mahigit 270 nakalistang coin. Nagbabayad ang mga Regular user ng 0.02% maker at 0.05% taker sa futures at perpetual swap, at 0.03% sa options; sa spot, naniningil ang OKX Europe ng 0.08% / 0.10% sa account na may derivatives at 0.10% / 0.20% sa spot-only na account.",
     "Saklaw ng mga produkto nito ang spot, perpetual swap, expiry futures, options at trading bot, pero nakadepende sa kung saan ka nakatira kung alin ang puwede mong gamitin. Sa global site, 100x ang pinakamataas na leverage, sa mga perpetual tulad ng BTC-USDT, ETH-USDT, SOL-USDT at XRP-USDT. Sa OKX Europe, X-Perps ang tawag sa perpetual na produkto at limitado ito sa 10x, at mas mababa pa para sa mas malalaking posisyon.",
     "Naglalabas ang OKX ng proof of reserves bawat buwan. Saklaw ng ika-49 na report ang $33.87 bilyon sa 21 asset; ipinakita ng verification noong Nobyembre 1, 2026 ang reserve ratio na 108% para sa BTC, 101% para sa ETH, 106% para sa USDT at 100% para sa USDC. Nakabatay ito sa zk-STARK at Merkle tree, kaya masusuri ng mga naka-log in na user na kasama ang sarili nilang balance. Awtorisado ang OKX Europe Limited ng Malta Financial Services Authority bilang crypto-asset service provider sa ilalim ng MiCA, at may lisensya ang OKX Middle East Fintech FZE mula sa VARA ng Dubai.",
   ],
   highlights: [
-    { title: "Mababang standard fees", text: "0.08% / 0.10% sa spot at 0.02% / 0.05% sa futures at mga perpetual contract." },
+    { title: "Standard fees", text: "0.02% / 0.05% sa futures at mga perpetual contract; sa spot, 0.08% / 0.10% o 0.10% / 0.20%, depende sa uri ng account." },
     { title: "Buwanang proof of reserves", text: "May 49 report na sa ngayon, na puwedeng i-verify gamit ang zk-STARK at Merkle tree." },
     { title: "Awtorisado sa ilalim ng MiCA sa EEA", text: "Awtorisado ang OKX Europe Limited ng MFSA, ang regulator ng Malta." },
   ],
   pros: [
-    "Mababang standard fees sa spot, futures at options",
+    "Mababang standard fees sa futures, mga perpetual contract at options",
     "Buwanang proof of reserves na puwede mong i-verify mismo, na may ratio na higit sa 100%",
     "Kompanyang awtorisado sa ilalim ng MiCA para sa mga user sa EEA, at lisensya ng VARA sa Dubai",
     "Options at expiry futures bukod sa perpetual swap",
@@ -123,7 +124,7 @@ export const okx: ExchangeText = {
     "Naka-lock nang hanggang 45 araw ang mga welcome reward sa OKX Europe",
     "Hindi available sa Canada, India, Japan, Hong Kong at sa ilang bahagi ng United States",
   ],
-  bestFor: ["Mga spot at futures trader na maingat sa fees", "Mga options trader", "Mga user sa EEA na gusto ng platform na awtorisado sa ilalim ng MiCA"],
+  bestFor: ["Mga futures trader na maingat sa fees", "Mga options trader", "Mga user sa EEA na gusto ng platform na awtorisado sa ilalim ng MiCA"],
   signupTip:
     "Sa phone, ilagay muna ang email mo sa invite page at i-download ang app gamit ang link na iyon – kung hiwalay mong i-download ang app at doon ka mag-sign up, puwedeng hindi madala ang referral code.",
   safety:

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { site } from "@/config/site";
 import type { Exchange } from "@/data/types";
+import { spotFee, spotPair } from "@/lib/fees";
 import type { Dictionary } from "./en";
 import { DESC_MAX, TITLE_MAX, fit, variant, yearOf } from "@/lib/fit";
 
@@ -206,7 +207,7 @@ export const ur: Dictionary = {
     compareExchanges: "ایکسچینجز کا موازنہ کریں",
 
     compareTitle: "کرپٹو ایکسچینجز کا موازنہ: Spot اور Futures",
-    compareLead: "نئے یوزرز کی آفرز، Spot اور Futures کی اسٹینڈرڈ (نان-VIP) فیس، لیوریج اور مارکیٹ کی گہرائی – سب ایک نظر میں۔",
+    compareLead: "نئے یوزرز کی آفرز، Spot اور Futures کی اسٹینڈرڈ (نان-VIP) فیس، لیوریج اور مارکیٹ کا سائز – سب ایک نظر میں۔",
     compareNote: (reviewed, market) =>
       `فیس: ہر ایکسچینج کا شائع کردہ اسٹینڈرڈ لیول، ${reviewed} کو چیک کیا گیا۔ اوپن انٹرسٹ اور مارکیٹس: CoinMarketCap، ${market}۔ فیس بدلتی رہتی ہے – ٹریڈنگ سے پہلے ایکسچینج پر تصدیق کر لیں۔`,
     versusStrip: {
@@ -227,8 +228,8 @@ export const ur: Dictionary = {
     picksEyebrow: "مختصر جواب",
     picksTitle: "آپ کے لیے کون سا ایکسچینج بہترین ہے؟",
     picks: [
-      { label: "سب سے زیادہ لیکویڈیٹی", slug: "binance", why: "دنیا بھر میں سب سے بڑا اوپن انٹرسٹ اور سب سے زیادہ Futures والیوم۔" },
-      { label: "کم فیس اور آپشنز", slug: "okx", why: "Spot پر 0.08% / 0.10%، آپشنز پر 0.03% اور ہر ماہ پروف آف ریزرو۔" },
+      { label: "سب سے بڑی ڈیریویٹیوز مارکیٹ", slug: "binance", why: "CoinMarketCap کی ڈیریویٹیوز رینکنگ میں اوپن انٹرسٹ کے لحاظ سے نمبر 1۔" },
+      { label: "کم Futures فیس اور آپشنز", slug: "okx", why: "Futures پر 0.02% / 0.05%، آپشنز پر 0.03% اور ہر ماہ پروف آف ریزرو۔" },
       { label: "موبائل پر ایکٹو Futures ٹریڈنگ", slug: "bybit", why: "تیز ٹریڈنگ انجن اور بہترین ٹریڈنگ ایپس میں سے ایک۔" },
       { label: "Copy Trading", slug: "bitget", why: "تجربہ کار Futures ٹریڈرز کی ٹریڈز خود بخود کاپی کریں۔" },
       { label: "سب سے زیادہ آلٹ کوائنز", slug: "gate", why: "5,400+ ایسیٹس اور کم معروف ٹوکنز پر بھی Futures۔" },
@@ -257,7 +258,7 @@ export const ur: Dictionary = {
     trustTitle: "اعتماد کے لیے بنایا گیا، کلکس کے لیے نہیں",
     trustCards: [
       { title: "تصدیق شدہ آفرز", text: "ہم ہر ایکسچینج کی نئے یوزرز والی آفر چیک کرتے ہیں اور صرف وہی دکھاتے ہیں جو آپ واقعی حاصل کر سکتے ہیں۔" },
-      { title: "تازہ حقائق، تاریخ کے ساتھ", text: "فیس، لیوریج اور لائسنس باقاعدگی سے دوبارہ چیک کیے جاتے ہیں، اور ہر پیج پر اس کے جائزے کی تاریخ درج ہوتی ہے۔" },
+      { title: "حقائق، تاریخ کے ساتھ", text: "ہر ایکسچینج کے پیج اور ہر موازنے پر وہ تاریخ درج ہوتی ہے جب فیس، لیوریج اور لائسنس آخری بار چیک کیے گئے تھے۔" },
       { title: "پرائیویسی سب سے پہلے", text: "نہ اشتہاری پکسلز، نہ اشتہاری کوکیز۔ اینالیٹکس صرف اسی وقت چلتا ہے جب آپ اس کی اجازت دیں۔" },
       { title: "تیز اور واضح", text: "ہلکے پھلکے پیجز جو کسی بھی فون پر فوراً کھل جاتے ہیں – پہلے جواب، پھر تفصیل۔" },
       { title: "خوبیاں اور خامیاں، ایمانداری سے", text: "ہم کمزوریاں، ماضی کے واقعات اور علاقائی پابندیاں بھی بتاتے ہیں – صرف مارکیٹنگ کی باتیں نہیں۔" },
@@ -266,7 +267,7 @@ export const ur: Dictionary = {
 
     faqEyebrow: "سوال و جواب",
     faqTitle: "ریفرل کوڈز – اکثر پوچھے جانے والے سوالات",
-    faqs: (reviewed) => [
+    faqs: (reviewed, marketDate) => [
       {
         q: "کرپٹو ایکسچینج ریفرل کوڈ کیا ہوتا ہے؟",
         a: "ریفرل کوڈ (جسے انوائٹ کوڈ یا ریفرل ID بھی کہا جاتا ہے) ایک مختصر شناختی کوڈ ہے جو نئے ایکسچینج اکاؤنٹ کو اس شخص یا ویب سائٹ سے جوڑتا ہے جس نے اس ایکسچینج کی سفارش کی تھی۔ ایکسچینجز اس کے ذریعے دونوں فریقوں کو انعام دیتے ہیں – نئے یوزرز کو عموماً ویلکم ریوارڈز یا ٹریڈنگ فیس میں رعایت ملتی ہے، اور ریفر کرنے والے کو فیس کا ایک حصہ۔",
@@ -293,7 +294,7 @@ export const ur: Dictionary = {
       },
       {
         q: "کرپٹو ڈیریویٹیوز کے لیے کون سا ایکسچینج بہترین ہے؟",
-        a: "یہ اس بات پر منحصر ہے کہ آپ کیا ٹریڈ کرتے ہیں۔ Binance پر لیکویڈیٹی سب سے زیادہ ہے، OKX کم فیس کے ساتھ آپشنز بھی دیتا ہے، Bybit تیز رفتار پرپیچوئل ٹریڈنگ کے لیے بنا ہے، Bitget Copy Trading کے لیے، Gate آلٹ کوائن Futures کے لیے، KuCoin بوٹس کے لیے اور MEXC سب سے کم فیس کے لیے۔",
+        a: "یہ اس بات پر منحصر ہے کہ آپ کیا ٹریڈ کرتے ہیں۔ اوپن انٹرسٹ کے لحاظ سے سب سے بڑی ڈیریویٹیوز مارکیٹ Binance کی ہے، OKX کم Futures فیس کے ساتھ آپشنز بھی دیتا ہے، Bybit تیز رفتار پرپیچوئل ٹریڈنگ کے لیے بنا ہے، Bitget Copy Trading کے لیے، Gate آلٹ کوائن Futures کے لیے، KuCoin بوٹس کے لیے اور MEXC سب سے کم فیس کے لیے۔",
       },
       {
         q: "کیا یہ ایکسچینجز امریکہ میں دستیاب ہیں؟",
@@ -301,7 +302,7 @@ export const ur: Dictionary = {
       },
       {
         q: "یہ معلومات کتنی بار اپ ڈیٹ ہوتی ہیں؟",
-        a: `ہم فیس، لیوریج، لائسنس اور مارکیٹ ڈیٹا باقاعدگی سے دوبارہ چیک کرتے ہیں۔ ہر پیج پر اس کے آخری جائزے کی تاریخ درج ہوتی ہے؛ موجودہ ڈیٹا ${reviewed} کو چیک کیا گیا تھا۔`,
+        a: `اس کا کوئی مقررہ شیڈول نہیں۔ ہر پیج پر اس کی اپنی جانچ کی تاریخ درج ہوتی ہے: ایکسچینجز کے حقائق آخری بار ${reviewed} کو پڑھے گئے تھے، سوائے اس کے کہ کوئی پیج کسی ایکسچینج یا اس کی فیس کے لیے بعد کی تاریخ بتائے، اور مارکیٹ ڈیٹا CoinMarketCap کی ${marketDate} کی ڈیریویٹیوز رینکنگ ہے۔`,
       },
     ],
     // Pakistan is not one of the researched countries in src/data/alternatives/, so there is no country question.
@@ -376,7 +377,8 @@ export const ur: Dictionary = {
       `${e.name} پر رجسٹریشن کے مراحل، جیسے ایکسچینج نے خود بیان کیے ہیں – ساتھ یہ بھی کہ ریفرل کوڈ ${e.referralCode} کہاں درج کیا جاتا ہے۔`,
 
     /* Hero */
-    updated: (date) => `${date} کو چیک اور اپ ڈیٹ کیا گیا`,
+    updated: (checked, updated) =>
+      checked === updated ? `${updated} کو چیک اور اپ ڈیٹ کیا گیا` : `حقائق ${checked} کو چیک کیے گئے · پیج ${updated} کو اپ ڈیٹ ہوا`,
     h1: (e) => `${e.name} ریفرل کوڈ: ${e.referralCode}`,
     lead: (e) => (
       <>
@@ -387,7 +389,7 @@ export const ur: Dictionary = {
     quickAnswer: "مختصر جواب",
     highlights: "اہم نکات",
     chips: (e) => [
-      `Spot ${e.spotFees.maker} / ${e.spotFees.taker}`,
+      `Spot ${spotPair(e)}`,
       `Futures ${e.futuresFees.maker} / ${e.futuresFees.taker}`,
       `${shortLeverage(e)} لیوریج`,
       `${e.market.markets} ڈیریویٹیوز مارکیٹس`,
@@ -516,6 +518,8 @@ export const ur: Dictionary = {
     taker: "ٹیکر",
     futuresRow: "Futures / پرپیچوئل",
     spotRow: "Spot",
+    /** Row labels of the fee table when the spot rate depends on the account type. */
+    spotRowFor: { spot_and_derivatives: "Spot – ڈیریویٹیوز والا اکاؤنٹ", spot_only: "Spot – صرف Spot والا اکاؤنٹ" },
     feesNote: (e, date) => `${e.name} کے شائع کردہ اسٹینڈرڈ (نان-VIP) ریٹس، ${date} کو چیک کیے گئے۔`,
     funding: "پرپیچوئل کنٹریکٹس پر فنڈنگ ریٹ ٹریڈرز آپس میں ادا کرتے ہیں، ایکسچینج کو نہیں۔",
     liveSchedule: (e) => `${e.name} کا موجودہ فیس شیڈول دیکھیں`,
@@ -637,7 +641,7 @@ export const ur: Dictionary = {
         {
           topic: "fees",
           q: `${e.name} پر ٹریڈنگ فیس کتنی ہے؟`,
-          a: `اسٹینڈرڈ لیول پر ${e.name} Spot پر ${e.spotFees.maker} میکر / ${e.spotFees.taker} ٹیکر اور پرپیچوئل Futures پر ${e.futuresFees.maker} میکر / ${e.futuresFees.taker} ٹیکر فیس لیتا ہے۔${e.tokenDiscount ? ` ${e.tokenDiscount}` : ""} ${e.feeNote}`,
+          a: `اسٹینڈرڈ لیول پر ${e.name} Spot پر ${spotFee(e).maker} میکر / ${spotFee(e).taker} ٹیکر اور پرپیچوئل Futures پر ${e.futuresFees.maker} میکر / ${e.futuresFees.taker} ٹیکر فیس لیتا ہے۔${e.tokenDiscount ? ` ${e.tokenDiscount}` : ""} ${e.feeNote}`,
         },
         { topic: "safety", q: `${e.name} کن ممالک میں دستیاب نہیں ہے؟`, a: e.restricted },
       ];

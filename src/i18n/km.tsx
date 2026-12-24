@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { site } from "@/config/site";
 import type { Exchange } from "@/data/types";
+import { spotFee, spotPair } from "@/lib/fees";
 import type { Dictionary } from "./en";
 import { readingOf, withReading } from "./name-readings";
 import { DESC_MAX, TITLE_MAX, fit, variant, yearOf } from "@/lib/fit";
@@ -217,7 +218,7 @@ export const km: Dictionary = {
 
     compareTitle: "ប្រៀបធៀបវេទិកាជួញដូរគ្រីបតូ៖ Spot និង Futures",
     compareLead:
-      "ប្រូម៉ូសិនសម្រាប់អ្នកប្រើប្រាស់ថ្មី, កម្រៃស្តង់ដារ (មិនមែន VIP) សម្រាប់ Spot និង Futures, Leverage និងជម្រៅទីផ្សារ – មើលឃើញភ្លាមៗក្នុងតារាងតែមួយ។",
+      "ប្រូម៉ូសិនសម្រាប់អ្នកប្រើប្រាស់ថ្មី, កម្រៃស្តង់ដារ (មិនមែន VIP) សម្រាប់ Spot និង Futures, Leverage និងទំហំទីផ្សារ – មើលឃើញភ្លាមៗក្នុងតារាងតែមួយ។",
     compareNote: (reviewed, market) =>
       `កម្រៃ៖ កម្រិតស្តង់ដារ តាមការប្រកាសរបស់វេទិកានីមួយៗ បានពិនិត្យថ្ងៃទី ${reviewed}។ Open Interest និងចំនួនទីផ្សារ៖ CoinMarketCap ថ្ងៃទី ${market}។ កម្រៃអាចផ្លាស់ប្តូរ – ពិនិត្យលើវេទិកាជួញដូរម្តងទៀត មុនពេលជួញដូរ។`,
     versusStrip: {
@@ -238,11 +239,11 @@ export const km: Dictionary = {
     picksEyebrow: "ចម្លើយខ្លី",
     picksTitle: "វេទិកាជួញដូរមួយណាល្អបំផុតសម្រាប់អ្នក?",
     picks: [
-      { label: "Liquidity ជ្រៅបំផុត", slug: "binance", why: "Open Interest និងបរិមាណជួញដូរ Futures ធំជាងគេលើពិភពលោក។" },
+      { label: "ទីផ្សារ Derivatives ធំជាងគេ", slug: "binance", why: "លំដាប់ទី 1 តាម Open Interest ក្នុងចំណាត់ថ្នាក់ Derivatives របស់ CoinMarketCap។" },
       {
-        label: "កម្រៃទាប និង Options",
+        label: "កម្រៃ Futures ទាប និង Options",
         slug: "okx",
-        why: "0.08% / 0.10% សម្រាប់ Spot, 0.03% សម្រាប់ Options និងភស្តុតាងទុនបម្រុង (Proof of Reserves) ប្រចាំខែ។",
+        why: "0.02% / 0.05% សម្រាប់ Futures, 0.03% សម្រាប់ Options និងភស្តុតាងទុនបម្រុង (Proof of Reserves) ប្រចាំខែ។",
       },
       { label: "ជួញដូរ Futures សកម្មលើទូរសព្ទ", slug: "bybit", why: "ប្រព័ន្ធដំណើរការលឿន ហើយជាកម្មវិធីជួញដូរមួយ ក្នុងចំណោមកម្មវិធីល្អបំផុត។" },
       { label: "Copy Trading", slug: "bitget", why: "ចម្លងការជួញដូររបស់អ្នកជួញដូរ Futures ដែលមានបទពិសោធន៍ ដោយស្វ័យប្រវត្តិ។" },
@@ -272,7 +273,7 @@ export const km: Dictionary = {
     trustTitle: "បង្កើតឡើងដើម្បីភាពជឿជាក់ មិនមែនដើម្បីការចុច",
     trustCards: [
       { title: "ប្រូម៉ូសិនដែលបានផ្ទៀងផ្ទាត់", text: "យើងពិនិត្យប្រូម៉ូសិនរបស់វេទិកានីមួយៗ សម្រាប់អ្នកប្រើប្រាស់ថ្មី ហើយដាក់បង្ហាញតែអ្វី ដែលអ្នកអាចទទួលបានពិតប្រាកដ។" },
-      { title: "ព័ត៌មានថ្មី មានកាលបរិច្ឆេទ", text: "យើងពិនិត្យកម្រៃ, Leverage និងអាជ្ញាប័ណ្ណឡើងវិញជាប្រចាំ ហើយទំព័រនីមួយៗបង្ហាញកាលបរិច្ឆេទពិនិត្យ។" },
+      { title: "ព័ត៌មានមានកាលបរិច្ឆេទ", text: "ទំព័ររបស់វេទិកានីមួយៗ និងការប្រៀបធៀបនីមួយៗ បង្ហាញកាលបរិច្ឆេទចុងក្រោយ ដែលយើងបានពិនិត្យកម្រៃ, Leverage និងអាជ្ញាប័ណ្ណ។" },
       { title: "ឯកជនភាពមុនគេ", text: "គ្មាន Pixel ផ្សាយពាណិជ្ជកម្ម និងគ្មានខូគីផ្សាយពាណិជ្ជកម្ម។ ការវិភាគដំណើរការ លុះត្រាតែអ្នកអនុញ្ញាត។" },
       { title: "លឿន និងច្បាស់", text: "ទំព័រស្រាលៗ ដែលបើកភ្លាមលើទូរសព្ទគ្រប់ប្រភេទ – ចម្លើយមកមុន ព័ត៌មានលម្អិតមកក្រោយ។" },
       { title: "គុណសម្បត្តិ និងគុណវិបត្តិពិតៗ", text: "យើងរៀបរាប់ចំណុចខ្សោយ, ឧប្បត្តិហេតុ និងការរឹតត្បិតតាមតំបន់ – មិនមែនតែពាក្យផ្សព្វផ្សាយទេ។" },
@@ -281,7 +282,7 @@ export const km: Dictionary = {
 
     faqEyebrow: "សំណួរដែលសួរញឹកញាប់",
     faqTitle: "កូដណែនាំ – សំណួរដែលសួរញឹកញាប់",
-    faqs: (reviewed) => [
+    faqs: (reviewed, marketDate) => [
       {
         q: "កូដណែនាំវេទិកាជួញដូរគ្រីបតូ (Referral Code) ជាអ្វី?",
         a: "កូដណែនាំ (ហៅផងដែរថា លេខកូដណែនាំ, កូដអញ្ជើញ ឬ Referral ID) ជាលេខសម្គាល់ខ្លីមួយ ដែលភ្ជាប់គណនីថ្មីលើវេទិកាជួញដូរ ទៅនឹងបុគ្គល ឬគេហទំព័រដែលបានណែនាំ។ វេទិកាជួញដូរប្រើកូដនេះ ដើម្បីផ្តល់រង្វាន់ដល់ភាគីទាំងពីរ – ជាធម្មតា អ្នកប្រើប្រាស់ថ្មីទទួលបានរង្វាន់ស្វាគមន៍ ឬការបញ្ចុះកម្រៃជួញដូរ ហើយអ្នកណែនាំទទួលបានចំណែកពីកម្រៃ។",
@@ -308,7 +309,7 @@ export const km: Dictionary = {
       },
       {
         q: "វេទិកាជួញដូរមួយណាល្អបំផុតសម្រាប់ Derivatives គ្រីបតូ?",
-        a: "អាស្រ័យលើអ្វីដែលអ្នកជួញដូរ។ Binance មាន Liquidity ជ្រៅបំផុត។ OKX ផ្សំកម្រៃទាបជាមួយ Options។ Bybit រចនាឡើងសម្រាប់ការជួញដូរកិច្ចសន្យា Perpetual យ៉ាងលឿន។ Bitget សម្រាប់ Copy Trading, Gate សម្រាប់ Futures លើ Altcoin, KuCoin សម្រាប់ Bot ជួញដូរ និង MEXC សម្រាប់កម្រៃទាបបំផុត។",
+        a: "អាស្រ័យលើអ្វីដែលអ្នកជួញដូរ។ Binance មានទីផ្សារ Derivatives ធំជាងគេ បើគិតតាម Open Interest។ OKX ផ្សំកម្រៃ Futures ទាបជាមួយ Options។ Bybit រចនាឡើងសម្រាប់ការជួញដូរកិច្ចសន្យា Perpetual យ៉ាងលឿន។ Bitget សម្រាប់ Copy Trading, Gate សម្រាប់ Futures លើ Altcoin, KuCoin សម្រាប់ Bot ជួញដូរ និង MEXC សម្រាប់កម្រៃទាបបំផុត។",
       },
       {
         q: "វេទិកាជួញដូរទាំងនេះ ប្រើបាននៅអាមេរិកដែរឬទេ?",
@@ -316,7 +317,7 @@ export const km: Dictionary = {
       },
       {
         q: "ព័ត៌មាននេះ ធ្វើបច្ចុប្បន្នភាពញឹកញាប់ប៉ុណ្ណា?",
-        a: `យើងពិនិត្យកម្រៃ, Leverage, អាជ្ញាប័ណ្ណ និងទិន្នន័យទីផ្សារឡើងវិញជាប្រចាំ។ ទំព័រនីមួយៗ បង្ហាញកាលបរិច្ឆេទពិនិត្យចុងក្រោយ ហើយទិន្នន័យបច្ចុប្បន្នបានពិនិត្យនៅថ្ងៃទី ${reviewed}។`,
+        a: `គ្មានកាលវិភាគកំណត់ទេ។ ទំព័រនីមួយៗ បង្ហាញកាលបរិច្ឆេទពិនិត្យ របស់ទំព័រនោះផ្ទាល់៖ យើងបានអានព័ត៌មានអំពីវេទិកាជួញដូរ ចុងក្រោយនៅថ្ងៃទី ${reviewed} លើកលែងតែទំព័រណាមួយ បញ្ជាក់កាលបរិច្ឆេទក្រោយនេះ សម្រាប់វេទិកាជួញដូរណាមួយ ឬកម្រៃរបស់វេទិកានោះ ហើយទិន្នន័យទីផ្សារ គឺចំណាត់ថ្នាក់ Derivatives របស់ CoinMarketCap ថ្ងៃទី ${marketDate}។`,
       },
     ],
     countryFaq: null,
@@ -404,7 +405,8 @@ export const km: Dictionary = {
     howToDescription: (e) => `ជំហានចុះឈ្មោះលើ ${e.name} តាមការពន្យល់របស់វេទិកាផ្ទាល់ រួមទាំងកន្លែងដែលត្រូវបញ្ចូលកូដណែនាំ ${e.referralCode}។`,
 
     /* Hero */
-    updated: (date) => `បានពិនិត្យ និងធ្វើបច្ចុប្បន្នភាពថ្ងៃទី ${date}`,
+    updated: (checked, updated) =>
+      checked === updated ? `បានពិនិត្យ និងធ្វើបច្ចុប្បន្នភាពថ្ងៃទី ${updated}` : `ពិនិត្យព័ត៌មានថ្ងៃទី ${checked} · ធ្វើបច្ចុប្បន្នភាពទំព័រថ្ងៃទី ${updated}`,
     h1: (e) => `កូដណែនាំ ${withReading(e, "km")}៖ ${e.referralCode}`,
     lead: (e) => (
       <>
@@ -415,7 +417,7 @@ export const km: Dictionary = {
     quickAnswer: "ចម្លើយខ្លី",
     highlights: "ចំណុចលេចធ្លោ",
     chips: (e) => [
-      `Spot ${e.spotFees.maker} / ${e.spotFees.taker}`,
+      `Spot ${spotPair(e)}`,
       `Futures ${e.futuresFees.maker} / ${e.futuresFees.taker}`,
       `Leverage ${shortLeverage(e)}`,
       `ទីផ្សារ Derivatives ${e.market.markets}`,
@@ -545,6 +547,8 @@ export const km: Dictionary = {
     taker: "Taker",
     futuresRow: "Futures / កិច្ចសន្យា Perpetual",
     spotRow: "Spot",
+    /** Row labels of the fee table when the spot rate depends on the account type. */
+    spotRowFor: { spot_and_derivatives: "Spot – គណនីដែលបានបើក Derivatives", spot_only: "Spot – គណនីដែលមានតែ Spot" },
     feesNote: (e, date) => `អត្រាស្តង់ដារ (មិនមែន VIP) តាមការប្រកាសរបស់ ${e.name} បានពិនិត្យថ្ងៃទី ${date}។`,
     funding: "Funding Rate លើកិច្ចសន្យា Perpetual ជាប្រាក់ដែលអ្នកជួញដូរបង់ឱ្យគ្នាទៅវិញទៅមក មិនមែនបង់ឱ្យវេទិកាជួញដូរទេ។",
     liveSchedule: (e) => `មើលតារាងកម្រៃបច្ចុប្បន្នរបស់ ${e.name}`,
@@ -666,7 +670,7 @@ export const km: Dictionary = {
         {
           topic: "fees",
           q: `កម្រៃជួញដូរ ${e.name} មានប៉ុន្មាន?`,
-          a: `នៅកម្រិតស្តង់ដារ ${e.name} គិតកម្រៃ Maker ${e.spotFees.maker} / Taker ${e.spotFees.taker} លើ Spot និង Maker ${e.futuresFees.maker} / Taker ${e.futuresFees.taker} លើកិច្ចសន្យា Perpetual។${e.tokenDiscount ? ` ${e.tokenDiscount}` : ""} ${e.feeNote}`,
+          a: `នៅកម្រិតស្តង់ដារ ${e.name} គិតកម្រៃ Maker ${spotFee(e).maker} / Taker ${spotFee(e).taker} លើ Spot និង Maker ${e.futuresFees.maker} / Taker ${e.futuresFees.taker} លើកិច្ចសន្យា Perpetual។${e.tokenDiscount ? ` ${e.tokenDiscount}` : ""} ${e.feeNote}`,
         },
         { topic: "safety", q: `${e.name} មិនអាចប្រើបាននៅប្រទេសណាខ្លះ?`, a: e.restricted },
       ];

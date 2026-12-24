@@ -14,7 +14,7 @@ import type { Exchange, Faq, Fee } from "@/data/exchanges";
 import type { CountryKey, FeatureKey } from "@/data/alternatives";
 import { getDictionary } from "@/i18n";
 import { compareText } from "@/i18n/compare";
-import { addLater, altInfo as altInfoIn, feePair, leverageOf } from "@/lib/compare";
+import { addLater, altInfo as altInfoIn, byAccountType, feePair, leverageOf, spotPair } from "@/lib/compare";
 import { formatBn as formatBnIn, prettyDate as prettyDateIn } from "@/lib/seo";
 import type { ScoreRow, ScoreSummary } from "@/lib/versus";
 import { site } from "@/config/site";
@@ -26,7 +26,7 @@ const joinList = getDictionary(locale).list;
 const altInfo = (e: Exchange) => altInfoIn(e, locale);
 const formatBn = (n: number) => formatBnIn(n, locale);
 const prettyDate = (iso: string) => prettyDateIn(iso, locale);
-const { advantages, feeSentence, names } = ct;
+const { advantages, byAccount, feeSentence, names } = ct;
 const featureList = ct.features;
 const countryList = ct.countries;
 type Country = (typeof countryList)[number];
@@ -119,8 +119,8 @@ function leverageSentence(a: Exchange, b: Exchange): string {
 }
 
 function depthSentence(a: Exchange, b: Exchange): string {
-  const deeper = a.market.openInterestBn >= b.market.openInterestBn ? a : b;
-  return `Dalam ${cmc} (${prettyDate(site.marketDataDate)}), ${a.name} mencatat open interest ${formatBn(a.market.openInterestBn)} di ${count(a.market.markets)} pasar dan ${b.name} ${formatBn(b.market.openInterestBn)} di ${count(b.market.markets)} pasar. Pasar ${deeper.name} lebih dalam, dan itu biasanya berarti spread yang lebih sempit untuk order besar.`;
+  const larger = a.market.openInterestBn >= b.market.openInterestBn ? a : b;
+  return `Dalam ${cmc} (${prettyDate(site.marketDataDate)}), ${a.name} mencatat open interest ${formatBn(a.market.openInterestBn)} di ${count(a.market.markets)} pasar dan ${b.name} ${formatBn(b.market.openInterestBn)} di ${count(b.market.markets)} pasar. ${larger.name} memiliki open interest yang lebih besar. Open interest menunjukkan ukuran pasar, bukan biaya trading: kami tidak mengukur spread maupun kedalaman order book.`;
 }
 
 /** Products that `a` shows on its site and `b` does not, as one sentence ("" when there are none). */
@@ -274,19 +274,20 @@ function buildVersusFaqs(a: Exchange, b: Exchange, s: ScoreSummary, differing: C
 /* ------------------------------ comparison hub ------------------------------ */
 
 const hubAnswer = ({ lowF, hi, oi, mica }: HubFacts) =>
-  `${names(lowF)} memiliki biaya futures standar terendah (${makerTaker(lowF[0].futuresFees)}), ${names(hi)} leverage tertinggi (${leverageOf(hi[0])}x), dan ${names(oi)} pasar derivatif terdalam (open interest ${formatBn(oi[0].market.openInterestBn)}). ${names(mica)} menyebutkan platform berizin MiCA untuk penduduk Wilayah Ekonomi Eropa (EEA). Exchange mana yang lebih baik untuk Anda bergantung pada pasangan yang sedang Anda pertimbangkan – pilih di bawah.`;
+  `${names(lowF)} memiliki biaya futures standar terendah (${makerTaker(lowF[0].futuresFees)}), ${names(hi)} leverage tertinggi (${leverageOf(hi[0])}x), dan ${names(oi)} open interest derivatif terbesar (${formatBn(oi[0].market.openInterestBn)}). ${names(mica)} menyebutkan platform berizin MiCA untuk penduduk Wilayah Ekonomi Eropa (EEA). Exchange mana yang lebih baik untuk Anda bergantung pada pasangan yang sedang Anda pertimbangkan – pilih di bawah.`;
 
 function hubFaqs({ all, ranked, lowF, lowS, hi, mica, date, marketDate }: HubFacts): Faq[] {
   const later = all.filter((e) => addLater(e) !== "no");
+  const multi = byAccountType(all);
   const signupOnly = all.filter((e) => addLater(e) === "no");
   const noMica = all.filter((e) => !altInfo(e).mica);
   return [
     {
       q: "Exchange kripto mana yang biayanya paling rendah?",
-      a: `Di level standar, ${names(lowF)} memiliki biaya futures terendah, yaitu ${makerTaker(lowF[0].futuresFees)}, dan ${names(lowS)} biaya spot terendah, yaitu ${feePair(lowS[0].spotFees)}. Exchange lainnya: ${ranked
+      a: `Di level standar, ${names(lowF)} memiliki biaya futures terendah, yaitu ${makerTaker(lowF[0].futuresFees)}, dan ${names(lowS)} biaya spot terendah, yaitu ${spotPair(lowS[0])}. Exchange lainnya: ${ranked
         .filter((e) => !lowF.includes(e))
-        .map((e) => `${e.name} ${feePair(e.futuresFees)} untuk futures dan ${feePair(e.spotFees)} untuk spot`)
-        .join("; ")}. Level VIP dan token exchange menurunkan tarif ini lebih jauh.`,
+        .map((e) => `${e.name} ${feePair(e.futuresFees)} untuk futures dan ${spotPair(e)} untuk spot`)
+        .join("; ")}.${multi.length ? ` ${byAccount(multi)}` : ""} Level VIP dan token exchange menurunkan tarif ini lebih jauh.`,
     },
     {
       q: "Exchange kripto mana yang menawarkan leverage tertinggi?",
@@ -296,8 +297,8 @@ function hubFaqs({ all, ranked, lowF, lowS, hi, mica, date, marketDate }: HubFac
         .join(", ")}. ${leverageRisk}`,
     },
     {
-      q: "Exchange kripto mana yang memiliki pasar futures terdalam?",
-      a: `Diukur dari open interest dalam ${cmc} (${marketDate}): ${ranked.map((e) => `${e.name} ${formatBn(e.market.openInterestBn)}`).join(", ")}. Pasar yang lebih dalam biasanya berarti spread yang lebih sempit untuk order besar.`,
+      q: "Exchange kripto mana yang memiliki pasar futures terbesar?",
+      a: `Diukur dari open interest dalam ${cmc} (${marketDate}): ${ranked.map((e) => `${e.name} ${formatBn(e.market.openInterestBn)}`).join(", ")}. Open interest menunjukkan ukuran pasar, bukan biaya trading: kami tidak mengukur spread maupun kedalaman order book.`,
     },
     {
       q: "Exchange mana yang memiliki platform berizin MiCA untuk Wilayah Ekonomi Eropa (EEA)?",
@@ -321,10 +322,8 @@ export const id: VersusText = {
   rows: {
     futuresFees: { label: "Biaya futures (maker / taker)", topic: "biaya futures" },
     spotFees: { label: "Biaya spot (maker / taker)", topic: "biaya spot" },
-    leverage: { label: "Leverage maksimum", topic: "leverage maksimum" },
-    openInterest: { label: "Open interest derivatif", topic: "open interest" },
-    volume: { label: "Volume derivatif 24 jam", topic: "volume derivatif 24 jam" },
-    markets: { label: "Pasar derivatif", topic: "jumlah pasar derivatif" },
+    leverage: { label: "Leverage maksimum (tidak dihitung)", topic: "" },
+    marketSize: { label: "Pasar derivatif: open interest · volume 24 jam · jumlah pasar", topic: "ukuran pasar derivatif" },
     users: { label: "Pengguna (menurut exchange)", topic: "jumlah pengguna" },
     assets: { label: "Aset terdaftar (menurut exchange)", topic: "" },
     founded: { label: "Tahun berdiri", topic: "" },
@@ -392,7 +391,7 @@ export const id: VersusText = {
       "at-a-glance": "Ringkasan",
       verdict: "Mana yang dipilih",
       fees: "Biaya",
-      leverage: "Leverage & kedalaman",
+      leverage: "Leverage & ukuran pasar",
       products: "Produk",
       countries: "Negara",
       kyc: "Verifikasi (KYC)",
@@ -405,13 +404,14 @@ export const id: VersusText = {
     onThisPage: "Di halaman ini",
 
     /* Hero */
-    updated: (date) => `Diperiksa dan diperbarui ${date}`,
+    updated: (checked, updated) =>
+      checked === updated ? `Diperiksa dan diperbarui ${updated}` : `Fakta diperiksa ${checked} · halaman diperbarui ${updated}`,
     h1: (a, b) => `${a.name} vs ${b.name}: Perbandingan Biaya, Leverage, dan Keamanan`,
     quickAnswer: "Jawaban singkat",
     keyFigures: "Angka utama",
     chips: (a, b, oiA, oiB) => [
       `Futures ${feePair(a.futuresFees)} vs ${feePair(b.futuresFees)}`,
-      `Spot ${feePair(a.spotFees)} vs ${feePair(b.spotFees)}`,
+      `Spot ${spotPair(a)} vs ${spotPair(b)}`,
       `Leverage ${leverageOf(a)}x vs ${leverageOf(b)}x`,
       `Open interest ${oiA} vs ${oiB}`,
     ],
@@ -429,11 +429,13 @@ export const id: VersusText = {
     glanceText: (a, b, s) =>
       `Entah Anda mencari “${a.name} vs ${b.name}” atau “${b.name} vs ${a.name}”, perbandingannya sama. Dari ${s.measurable} poin yang bisa diputuskan lewat angka, ${a.name} unggul di ${s.a.length} poin dan ${b.name} di ${s.b.length} poin${s.tie.length ? `; ${s.tie.length} poin setara` : ""}. Bobot setiap poin tidak sama – bagi trader aktif, biaya yang lebih rendah lebih penting daripada daftar koin yang lebih panjang – jadi perhatikan kolom yang sesuai dengan cara Anda trading.`,
     glanceCaption: (a, b) => `${a.name} vs ${b.name}: biaya, leverage, ukuran pasar, produk, negara, verifikasi, dan aturan referral`,
+    /** Read out before the small line under a fee, which names the platform and the pairs the rate applies to. */
+    appliesTo: "Berlaku untuk:",
     compared: "Aspek",
     ahead: "Unggul",
     level: "Setara",
     glanceNote: (marketDate, date) =>
-      `Biaya: level standar (non-VIP). Open interest, volume, dan pasar: ${cmc}, ${marketDate}. “–” berarti kedua nilai tidak bisa diperingkat satu sama lain. Semua data lain dibaca di situs resmi exchange pada ${date}.`,
+      `Biaya: level standar (non-VIP) di platform yang disebut di bawah setiap tarif; platform regional dari exchange yang sama bisa mengenakan biaya berbeda. Rentang berarti tarifnya bergantung pada jenis akun. Leverage maksimum dicantumkan, tetapi tidak dihitung sebagai poin. Open interest, volume 24 jam, dan jumlah pasar (${cmc}, ${marketDate}) dihitung sebagai satu poin, dan hanya jika ketiganya menunjukkan arah yang sama. “–” berarti kedua nilai tidak bisa diperingkat satu sama lain. Semua data lain dibaca di situs resmi exchange pada ${date}.`,
 
     /* Verdict */
     verdictTitle: (a, b) => `${a.name} atau ${b.name}: mana yang sebaiknya Anda pilih?`,
@@ -463,7 +465,7 @@ export const id: VersusText = {
     noTokenDiscount: "Tidak ada diskon yang dipublikasikan untuk pembayaran biaya dengan token exchange.",
 
     /* Leverage */
-    leverageTitle: "Leverage dan kedalaman pasar",
+    leverageTitle: "Leverage dan ukuran pasar",
     leverageRisk: "Leverage tinggi sangat memperbesar risiko likuidasi – angka maksimum itu batas atas, bukan rekomendasi.",
     leverageCaption: (a, b) => `Leverage dan data pasar derivatif ${a.name} dan ${b.name}`,
     maxLeverage: "Leverage maksimum",
@@ -594,10 +596,11 @@ export const id: VersusText = {
     answer: hubAnswer,
     faqs: hubFaqs,
 
-    updated: (date) => `Diperiksa dan diperbarui ${date}`,
+    updated: (checked, updated) =>
+      checked === updated ? `Diperiksa dan diperbarui ${updated}` : `Fakta diperiksa ${checked} · halaman diperbarui ${updated}`,
     h1: (pairs) => `Perbandingan exchange kripto: ${pairs} perbandingan langsung`,
     lead: (exchangeCount) =>
-      `Ke-${exchangeCount} exchange ini dibandingkan berpasangan pada poin yang sama: biaya, leverage, kedalaman pasar, produk, ketersediaan per negara, verifikasi identitas, regulasi, dan penawaran referral. Setiap perbandingan memakai angka dari situs resmi exchange.`,
+      `Ke-${exchangeCount} exchange ini dibandingkan berpasangan pada poin yang sama: biaya, leverage, ukuran pasar, produk, ketersediaan per negara, verifikasi identitas, regulasi, dan penawaran referral. Setiap perbandingan memakai angka dari situs resmi exchange.`,
     quickAnswer: "Jawaban singkat",
 
     pickTitle: "Pilih dua exchange untuk dibandingkan",
@@ -607,7 +610,7 @@ export const id: VersusText = {
     referralCodeOf: (e) => `Kode referral ${e.name}`,
 
     tableTitle: (exchangeCount) => `Ke-${exchangeCount} exchange berdampingan`,
-    tableText: "Penawaran pengguna baru, biaya standar (non-VIP), leverage, dan kedalaman pasar setiap exchange dalam satu tabel.",
+    tableText: "Penawaran pengguna baru, biaya standar (non-VIP), leverage, dan ukuran pasar setiap exchange dalam satu tabel.",
     tableNote: (date, marketDate) =>
       `Biaya: level standar sesuai yang dipublikasikan masing-masing exchange, diperiksa ${date}. Open interest dan pasar: CoinMarketCap, ${marketDate}.`,
 

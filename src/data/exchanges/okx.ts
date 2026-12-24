@@ -3,6 +3,11 @@ import type { Exchange } from "../types";
 /**
  * Facts checked against okx.com on 2026-11-16. Visitors from Europe are served OKX Europe (okx.com/en-eu, my.okx.com);
  * values for the global site come from OKX's global help articles, its global join page and its public API.
+ *
+ * Fees re-read on 2026-12-24 on OKX Europe's price sheet (okx.com/en-eu/fees). It has two account tabs: "Spot &
+ * derivatives account" and "Spot-only account" (clients who have not opened a derivatives account; rates in force
+ * since 25 September 2026, 10:00 UTC+2). okx.com/fees redirects European visitors to that sheet, so the global
+ * price sheet could not be read again; nothing here states a global spot rate.
  */
 export const okx: Exchange = {
   slug: "okx",
@@ -77,6 +82,7 @@ export const okx: Exchange = {
     { label: "OKX: New User Bonus FAQ (EEA)", url: "https://www.okx.com/en-eu/help/new-user-bonus-program-faq-eea" },
     { label: "OKX: New User Bonus terms and conditions (global)", url: "https://www.okx.com/en-eu/help/new-user-bonus-program-terms-and-conditions" },
     { label: "OKX: Fee schedule", url: "https://www.okx.com/en-eu/fees" },
+    { label: "OKX: Spot fee adjustment for EEA clients from 25 September 2026", url: "https://www.okx.com/en-eu/help/important-notice-upcoming-spot-fee-adjustment-eea" },
     { label: "OKX: Trading fee rules FAQ", url: "https://www.okx.com/en-eu/help/trading-fee-rules-faq" },
     { label: "OKX: X-Perps leverage in the EEA", url: "https://www.okx.com/en-eu/help/okx-x-perps-eea-leverage-explained" },
     { label: "OKX public API: perpetual swap instruments (maximum leverage)", url: "https://www.okx.com/api/v5/public/instruments?instType=SWAP" },
@@ -93,7 +99,7 @@ export const okx: Exchange = {
   bonusHeadline: "Welcome reward of up to €400 or 100 USDT",
   benefits: [
     "OKX Welcome Rewards for new users: up to €400 on OKX Europe, up to 100 USDT on the global site, unlocked through deposit and trading tasks",
-    "Low standard fees: 0.08% maker / 0.10% taker on spot and 0.02% / 0.05% on futures and perpetuals",
+    "Standard fees of 0.02% maker / 0.05% taker on futures and perpetuals; on spot OKX Europe charges 0.08% / 0.10% on an account with derivatives enabled and 0.10% / 0.20% on a spot-only account",
     "A code carried by the link cannot be mistyped – OKX locks a prefilled code",
     "Monthly proof of reserves you can check against your own balance",
   ],
@@ -109,27 +115,48 @@ export const okx: Exchange = {
   users: "120M+ users (per OKX Europe)",
   assets: "270+ coins (per OKX Europe)",
   maxLeverage: "Up to 100x (global site; up to 10x on OKX Europe)",
-  spotFees: { maker: "0.08%", taker: "0.10%" },
-  futuresFees: { maker: "0.02%", taker: "0.05%" },
+  spotFees: {
+    maker: "0.08%",
+    taker: "0.10%",
+    entity: "OKX Europe",
+    account: "spot_and_derivatives",
+    tier: "regular",
+    verifiedAt: "2026-12-24",
+    sourceUrl: "https://www.okx.com/en-eu/fees",
+  },
+  spotFeesOther: [
+    {
+      maker: "0.10%",
+      taker: "0.20%",
+      entity: "OKX Europe",
+      account: "spot_only",
+      pairGroup: "all pairs except stablecoin and zero-fee pairs",
+      tier: "regular",
+      effectiveFrom: "2026-09-25",
+      verifiedAt: "2026-12-24",
+      sourceUrl: "https://www.okx.com/en-eu/help/important-notice-upcoming-spot-fee-adjustment-eea",
+    },
+  ],
+  futuresFees: { maker: "0.02%", taker: "0.05%", entity: "OKX Europe", tier: "regular", verifiedAt: "2026-12-24", sourceUrl: "https://www.okx.com/en-eu/fees" },
   feeNote:
-    "These are the Regular-user rates; the tier above starts at 100,000 in assets or at 1,000,000 of 30-day spot volume (5,000,000 for futures), counted in EUR on OKX Europe and in USD on the global site. Expiry futures carry a 0.01% settlement fee.",
+    "On OKX Europe the spot rate depends on the account type: 0.08% maker / 0.10% taker on a “Spot & derivatives account”, and 0.10% / 0.20% on a “Spot-only account” – an account without derivatives – since 25 September 2026; stablecoin pairs cost a spot-only account 0% / 0.05%, zero-fee pairs nothing. These are the Regular-user rates; the tier above starts at 100,000 in assets or at 1,000,000 of 30-day spot volume (5,000,000 for futures), counted in EUR on OKX Europe and in USD on the global site. Expiry futures carry a 0.01% settlement fee.",
   products: ["Spot", "Perpetual swaps", "Expiry futures", "Options", "Trading bots"],
   market: { rank: 2, openInterestBn: 7.86, volume24hBn: 10.93, markets: 553 },
-  tagline: "Low-fee spot and derivatives with monthly proof of reserves",
+  tagline: "Spot and derivatives with monthly proof of reserves",
   quickAnswer:
     "The OKX referral code is T7IRGAR3. On the website it goes into the “Referral code (optional)” field on the email step of sign-up; the button on this page carries it for you. It only works during sign-up – OKX does not add invite codes retroactively. New users get OKX's Welcome Rewards: up to €400 on OKX Europe or up to 100 USDT on the global site, after identity verification and deposit and trading tasks.",
   about: [
-    "OKX was founded in 2017 and is one of the largest crypto exchanges for both spot and derivatives. OKX Europe's pages speak of more than 120 million users and list over 270 coins. Regular users pay 0.08% maker and 0.10% taker on spot, 0.02% / 0.05% on futures and perpetual swaps and 0.03% on options.",
+    "OKX was founded in 2017 and is one of the largest crypto exchanges for both spot and derivatives. OKX Europe's pages speak of more than 120 million users and list over 270 coins. Regular users pay 0.02% maker and 0.05% taker on futures and perpetual swaps and 0.03% on options; on spot OKX Europe charges 0.08% / 0.10% when the account has derivatives enabled and 0.10% / 0.20% on a spot-only account.",
     "The product range covers spot, perpetual swaps, expiry futures, options and trading bots, but what you can use depends on where you live. On the global site the highest leverage is 100x, available on perpetuals such as BTC-USDT, ETH-USDT, SOL-USDT and XRP-USDT. On OKX Europe the perpetual product is called X-Perps and is limited to 10x, less for larger positions.",
     "OKX publishes a proof of reserves every month. The 49th report covered $33.87 billion across 21 assets; the verification of 1 November 2026 showed reserve ratios of 108% for BTC, 101% for ETH, 106% for USDT and 100% for USDC. It is built on zk-STARK and a Merkle tree, so logged-in users can check that their own balance is included. OKX Europe Limited is authorised by the Malta Financial Services Authority as a crypto-asset service provider under MiCA, and OKX Middle East Fintech FZE holds a licence from Dubai's VARA.",
   ],
   highlights: [
-    { title: "Low standard fees", text: "0.08% / 0.10% on spot and 0.02% / 0.05% on futures and perpetuals." },
+    { title: "Standard fees", text: "0.02% / 0.05% on futures and perpetuals; on spot 0.08% / 0.10% or 0.10% / 0.20%, depending on the account type." },
     { title: "Monthly proof of reserves", text: "49 reports so far, verifiable with zk-STARK and a Merkle tree." },
     { title: "MiCA-authorised in the EEA", text: "OKX Europe Limited is authorised by the Maltese regulator MFSA." },
   ],
   pros: [
-    "Low standard fees on spot, futures and options",
+    "Low standard fees on futures, perpetuals and options",
     "Monthly, self-verifiable proof of reserves with ratios above 100%",
     "MiCA-authorised entity for EEA users and a VARA licence in Dubai",
     "Options and expiry futures alongside perpetual swaps",
@@ -140,7 +167,7 @@ export const okx: Exchange = {
     "Welcome rewards on OKX Europe stay locked for up to 45 days",
     "Not available in Canada, India, Japan, Hong Kong and parts of the United States",
   ],
-  bestFor: ["Fee-conscious spot and futures traders", "Options traders", "EEA users who want a MiCA-authorised platform"],
+  bestFor: ["Fee-conscious futures traders", "Options traders", "EEA users who want a MiCA-authorised platform"],
   signupTip:
     "On a phone, enter your email on the invite page first and install the app through that link – if you download the app separately and sign up there, the referral code may not carry over.",
   safety:

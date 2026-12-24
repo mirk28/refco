@@ -64,7 +64,8 @@ export const fil: AlternativesTexts = {
   noneOfThem: "Wala sa mga ito",
 
   /* ---------------------------------- hero ---------------------------------- */
-  updated: (date) => `Sinuri at na-update noong ${date}`,
+  updated: (checked, updated) =>
+    checked === updated ? `Sinuri at na-update noong ${updated}` : `Sinuri ang mga datos noong ${checked} · na-update ang pahina noong ${updated}`,
   h1: (name, n) => `${name} Alternatives: Paghahambing ng ${n} Exchange`,
   quickAnswer: "Mabilis na sagot",
   chipsLabel: "Mga pinaghahambing",
@@ -163,7 +164,7 @@ export const fil: AlternativesTexts = {
   needLowestFutures: "Pinakamababang futures fees",
   needLowestSpot: "Pinakamababang spot fees",
   needHighestLeverage: "Pinakamataas na leverage",
-  needDeepest: "Pinakamalalim na derivatives market",
+  needDeepest: "Pinakamalaking open interest sa derivatives",
   needMostMarkets: "Pinakamaraming derivatives market",
   needMica: "Platform na awtorisado sa ilalim ng MiCA para sa EEA (European Economic Area)",
   needAddLater: "Puwedeng i-link ang referral code pagkatapos mag-sign up",

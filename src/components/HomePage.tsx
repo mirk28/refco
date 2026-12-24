@@ -106,7 +106,7 @@ export function HomePage({ locale = "en" }: { locale?: Locale }) {
       );
     }
   }
-  const baseFaqs = t.faqs(reviewed);
+  const baseFaqs = t.faqs(reviewed, marketDate);
   const faqs = countryFaq ? [...baseFaqs.slice(0, -1), countryFaq.faq(reviewed), baseFaqs[baseFaqs.length - 1]] : baseFaqs;
 
   const itemList = {

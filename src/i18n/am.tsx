@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { site } from "@/config/site";
 import type { Exchange } from "@/data/types";
+import { spotFee, spotPair } from "@/lib/fees";
 import type { Dictionary } from "./en";
 import { readingOf, withReading } from "./name-readings";
 import { DESC_MAX, TITLE_MAX, fit, variant, yearOf } from "@/lib/fit";
@@ -204,7 +205,7 @@ export const am: Dictionary = {
     compareExchanges: "መድረኮችን ያነጻጽሩ",
 
     compareTitle: "የክሪፕቶ ግብይት መድረኮች ንጽጽር፦ ስፖት እና ፊውቸርስ",
-    compareLead: "የአዲስ ተጠቃሚ ማበረታቻዎች፣ መደበኛ (VIP ያልሆነ) የስፖት እና የፊውቸርስ ክፍያ፣ ሌቨሬጅ እና የገበያ ጥልቀት በአንድ እይታ።",
+    compareLead: "የአዲስ ተጠቃሚ ማበረታቻዎች፣ መደበኛ (VIP ያልሆነ) የስፖት እና የፊውቸርስ ክፍያ፣ ሌቨሬጅ እና የገበያ መጠን በአንድ እይታ።",
     compareNote: (reviewed, market) =>
       `ክፍያዎች፦ እያንዳንዱ መድረክ ያወጣው መደበኛ ደረጃ፣ በ${reviewed} የተረጋገጠ። ኦፕን ኢንተረስት እና ገበያዎች፦ CoinMarketCap፣ ${market}። ክፍያዎች ይቀየራሉ – ከመገበያየትዎ በፊት በመድረኩ ላይ ያረጋግጡ።`,
     versusStrip: {
@@ -225,11 +226,11 @@ export const am: Dictionary = {
     picksEyebrow: "ፈጣን መልስ",
     picksTitle: "የትኛው መድረክ ይሻልዎታል?",
     picks: [
-      { label: "ከፍተኛው ሊኩዊዲቲ", slug: "binance", why: "በዓለም ትልቁ ኦፕን ኢንተረስት እና የፊውቸርስ የግብይት መጠን።" },
+      { label: "ትልቁ የዴሪቬቲቭስ ገበያ", slug: "binance", why: "በCoinMarketCap የዴሪቬቲቭስ ደረጃ ዝርዝር ላይ በኦፕን ኢንተረስት 1ኛ።" },
       {
-        label: "ዝቅተኛ ክፍያ እና ኦፕሽንስ",
+        label: "ዝቅተኛ የፊውቸርስ ክፍያ እና ኦፕሽንስ",
         slug: "okx",
-        why: "ለስፖት 0.08% / 0.10%፣ ለኦፕሽንስ 0.03% እና ወርሃዊ የመጠባበቂያ ክምችት ማረጋገጫ (Proof of Reserves)።",
+        why: "ለፊውቸርስ 0.02% / 0.05%፣ ለኦፕሽንስ 0.03% እና ወርሃዊ የመጠባበቂያ ክምችት ማረጋገጫ (Proof of Reserves)።",
       },
       { label: "በሞባይል ንቁ የፊውቸርስ ግብይት", slug: "bybit", why: "ፈጣን የግብይት ሞተር እና ከምርጥ የግብይት መተግበሪያዎች አንዱ።" },
       { label: "ኮፒ ትሬዲንግ", slug: "bitget", why: "ልምድ ያላቸው የፊውቸርስ ትሬደሮች የሚያደርጉትን ግብይት በራስ-ሰር ይቅዱ።" },
@@ -259,7 +260,7 @@ export const am: Dictionary = {
     trustTitle: "ለክሊክ ሳይሆን ለእምነት የተገነባ",
     trustCards: [
       { title: "የተረጋገጡ ማበረታቻዎች", text: "የእያንዳንዱን መድረክ የአዲስ ተጠቃሚ ማበረታቻ እናረጋግጣለን፤ የምንዘረዝረውም በእርግጥ ሊያገኙት የሚችሉትን ብቻ ነው።" },
-      { title: "ወቅታዊ፣ ቀን የተጻፈባቸው እውነታዎች", text: "ክፍያዎችን፣ ሌቨሬጅን እና ፈቃዶችን በየጊዜው እንደገና እናረጋግጣለን፤ እያንዳንዱ ገጽ የተገመገመበትን ቀን ያሳያል።" },
+      { title: "ቀን የተጻፈባቸው እውነታዎች", text: "የእያንዳንዱ መድረክ ገጽ እና እያንዳንዱ ንጽጽር ክፍያዎች፣ ሌቨሬጅ እና ፈቃዶች ለመጨረሻ ጊዜ የተረጋገጡበትን ቀን ያሳያሉ።" },
       { title: "ግላዊነት ይቀድማል", text: "የማስታወቂያ ፒክሰሎችም ሆነ የማስታወቂያ ኩኪዎች የሉም። ትንታኔ የሚሠራው እርስዎ ከፈቀዱ ብቻ ነው።" },
       { title: "ፈጣን እና ግልጽ", text: "በማንኛውም ስልክ ላይ ወዲያው የሚከፈቱ ቀላል ገጾች – መጀመሪያ መልሱ፣ ከዚያ ዝርዝሩ።" },
       { title: "ሐቀኛ ጠንካራና ደካማ ጎኖች", text: "ድክመቶችን፣ ያጋጠሙ ክስተቶችን እና አካባቢያዊ ገደቦችን እንዘረዝራለን – የማስታወቂያ ቃላትን ብቻ አይደለም።" },
@@ -268,7 +269,7 @@ export const am: Dictionary = {
 
     faqEyebrow: "ተደጋጋሚ ጥያቄዎች",
     faqTitle: "ሪፈራል ኮዶች – ተደጋጋሚ ጥያቄዎች",
-    faqs: (reviewed) => [
+    faqs: (reviewed, marketDate) => [
       {
         q: "የክሪፕቶ ግብይት መድረክ ሪፈራል ኮድ ምንድን ነው?",
         a: "ሪፈራል ኮድ (የግብዣ ኮድ ወይም ሪፈራል ID ተብሎም ይጠራል) አዲስ የመድረክ አካውንትን መድረኩን ከጠቆመው ሰው ወይም ድረ-ገጽ ጋር የሚያገናኝ አጭር መለያ ነው። መድረኮች በዚህ ኮድ ሁለቱንም ወገኖች ይሸልማሉ – አዲስ ተጠቃሚዎች አብዛኛውን ጊዜ የእንኳን ደህና መጡ ሽልማት ወይም የግብይት ክፍያ ቅናሽ ያገኛሉ፣ ጋባዡ ደግሞ ከክፍያዎቹ ድርሻ ያገኛል።",
@@ -295,7 +296,7 @@ export const am: Dictionary = {
       },
       {
         q: "ለክሪፕቶ ዴሪቬቲቭስ የሚሻለው የትኛው መድረክ ነው?",
-        a: "በሚገበያዩት ነገር ይወሰናል። Binance ከፍተኛውን ሊኩዊዲቲ ያቀርባል፣ OKX ዝቅተኛ ክፍያን ከኦፕሽንስ ጋር ያጣምራል፣ Bybit ለፈጣን የፐርፔችዋል ግብይት የተሠራ ነው፣ Bitget ለኮፒ ትሬዲንግ፣ Gate ለአልትኮይን ፊውቸርስ፣ KuCoin ለቦቶች፣ MEXC ደግሞ ለዝቅተኛው ክፍያ።",
+        a: "በሚገበያዩት ነገር ይወሰናል። Binance በኦፕን ኢንተረስት ትልቁ የዴሪቬቲቭስ ገበያ አለው፣ OKX ዝቅተኛ የፊውቸርስ ክፍያን ከኦፕሽንስ ጋር ያጣምራል፣ Bybit ለፈጣን የፐርፔችዋል ግብይት የተሠራ ነው፣ Bitget ለኮፒ ትሬዲንግ፣ Gate ለአልትኮይን ፊውቸርስ፣ KuCoin ለቦቶች፣ MEXC ደግሞ ለዝቅተኛው ክፍያ።",
       },
       {
         q: "እነዚህ መድረኮች በአሜሪካ ይገኛሉ?",
@@ -303,7 +304,7 @@ export const am: Dictionary = {
       },
       {
         q: "ይህ መረጃ በምን ያህል ጊዜ ይሻሻላል?",
-        a: `ክፍያዎችን፣ ሌቨሬጅን፣ ፈቃዶችን እና የገበያ መረጃን በየጊዜው እንደገና እናረጋግጣለን። እያንዳንዱ ገጽ የመጨረሻ ግምገማውን ቀን ያሳያል፤ አሁን ያለው መረጃ በ${reviewed} ተረጋግጧል።`,
+        a: `ቋሚ የጊዜ ሰሌዳ የለም። እያንዳንዱ ገጽ የራሱ ፍተሻ የተደረገበትን ቀን ያሳያል፦ አንድ ገጽ ለአንድ መድረክ ወይም ለክፍያዎቹ የኋለኛ ቀን ካልጠቀሰ በቀር፣ የመድረኮቹ እውነታዎች ለመጨረሻ ጊዜ የተነበቡት በ${reviewed} ነው፤ የገበያ መረጃው ደግሞ የ${marketDate} የCoinMarketCap የዴሪቬቲቭስ ደረጃ ዝርዝር ነው።`,
       },
     ],
     countryFaq: null,
@@ -387,7 +388,8 @@ export const am: Dictionary = {
     howToDescription: (e) => `መድረኩ ራሱ ባብራራው መሠረት የ${e.name} የምዝገባ ደረጃዎች፣ ${e.referralCode} የሚለው ሪፈራል ኮድ የሚገባበትን ቦታ ጨምሮ።`,
 
     /* Hero */
-    updated: (date) => `በ${date} ተረጋግጦ ተሻሽሏል`,
+    updated: (checked, updated) =>
+      checked === updated ? `በ${updated} ተረጋግጦ ተሻሽሏል` : `መረጃው የተረጋገጠው፦ ${checked} · ገጹ የተሻሻለው፦ ${updated}`,
     h1: (e) => `${named(e)} ሪፈራል ኮድ፦ ${e.referralCode}`,
     lead: (e) => (
       <>
@@ -398,7 +400,7 @@ export const am: Dictionary = {
     quickAnswer: "ፈጣን መልስ",
     highlights: "ዋና ዋና ነጥቦች",
     chips: (e) => [
-      `ስፖት ${e.spotFees.maker} / ${e.spotFees.taker}`,
+      `ስፖት ${spotPair(e)}`,
       `ፊውቸርስ ${e.futuresFees.maker} / ${e.futuresFees.taker}`,
       `${shortLeverage(e)} ሌቨሬጅ`,
       `${e.market.markets} የዴሪቬቲቭስ ${e.market.markets === 1 ? "ገበያ" : "ገበያዎች"}`,
@@ -528,6 +530,8 @@ export const am: Dictionary = {
     taker: "ቴከር",
     futuresRow: "ፊውቸርስ / ፐርፔችዋል",
     spotRow: "ስፖት",
+    /** Row labels of the fee table when the spot rate depends on the account type. */
+    spotRowFor: { spot_and_derivatives: "ስፖት – ዴሪቬቲቭስ የተከፈተለት አካውንት", spot_only: "ስፖት – የስፖት ብቻ አካውንት" },
     feesNote: (e, date) => `${e.name} ያወጣው መደበኛ (VIP ያልሆነ) ክፍያ፤ በ${date} የተረጋገጠ።`,
     funding: "በፐርፔችዋል ውሎች ላይ ያለው የፈንዲንግ ክፍያ (Funding Rate) የሚከፈለው በትሬደሮች መካከል እንጂ ለመድረኩ አይደለም።",
     liveSchedule: (e) => `የ${e.name} ወቅታዊ የክፍያ ሰንጠረዥ ይመልከቱ`,
@@ -649,7 +653,7 @@ export const am: Dictionary = {
         {
           topic: "fees",
           q: `የ${e.name} የግብይት ክፍያ ስንት ነው?`,
-          a: `በመደበኛ ደረጃ ${e.name} በስፖት ${e.spotFees.maker} ሜከር / ${e.spotFees.taker} ቴከር፣ በፐርፔችዋል ፊውቸርስ ደግሞ ${e.futuresFees.maker} ሜከር / ${e.futuresFees.taker} ቴከር ያስከፍላል።${e.tokenDiscount ? ` ${e.tokenDiscount}` : ""} ${e.feeNote}`,
+          a: `በመደበኛ ደረጃ ${e.name} በስፖት ${spotFee(e).maker} ሜከር / ${spotFee(e).taker} ቴከር፣ በፐርፔችዋል ፊውቸርስ ደግሞ ${e.futuresFees.maker} ሜከር / ${e.futuresFees.taker} ቴከር ያስከፍላል።${e.tokenDiscount ? ` ${e.tokenDiscount}` : ""} ${e.feeNote}`,
         },
         { topic: "safety", q: `${e.name} በየትኞቹ አገሮች አይገኝም?`, a: e.restricted },
       ];

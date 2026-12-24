@@ -2,6 +2,7 @@ import { DESC_MAX, TITLE_MAX, fit, variant, yearOf } from "@/lib/fit";
 import Link from "next/link";
 import { site } from "@/config/site";
 import type { Exchange } from "@/data/types";
+import { spotFee, spotPair } from "@/lib/fees";
 import type { Dictionary } from "./en";
 
 /**
@@ -215,7 +216,7 @@ export const id: Dictionary = {
     compareExchanges: "Bandingkan exchange",
 
     compareTitle: "Perbandingan exchange kripto: spot & futures",
-    compareLead: "Sekilas: penawaran pengguna baru, biaya standar (non-VIP) spot dan futures, leverage, dan kedalaman pasar.",
+    compareLead: "Sekilas: penawaran pengguna baru, biaya standar (non-VIP) spot dan futures, leverage, dan ukuran pasar.",
     compareNote: (reviewed, market) =>
       `Biaya: level standar sesuai publikasi masing-masing exchange, diperiksa pada ${reviewed}. Open interest dan pasar: CoinMarketCap, ${market}. Biaya bisa berubah – pastikan lagi di exchange sebelum trading.`,
     versusStrip: {
@@ -236,8 +237,8 @@ export const id: Dictionary = {
     picksEyebrow: "Jawaban singkat",
     picksTitle: "Exchange mana yang terbaik untuk Anda?",
     picks: [
-      { label: "Likuiditas terdalam", slug: "binance", why: "Open interest dan volume futures terbesar di dunia." },
-      { label: "Biaya rendah & opsi", slug: "okx", why: "Spot 0,08% / 0,10%, opsi 0,03%, dan bukti cadangan (proof of reserves) setiap bulan." },
+      { label: "Pasar derivatif terbesar", slug: "binance", why: "Posisi 1 berdasarkan open interest di peringkat derivatif CoinMarketCap." },
+      { label: "Biaya futures rendah & opsi", slug: "okx", why: "Futures 0,02% / 0,05%, opsi 0,03%, dan bukti cadangan (proof of reserves) setiap bulan." },
       { label: "Futures aktif di ponsel", slug: "bybit", why: "Mesin trading yang cepat dan salah satu aplikasi trading terbaik." },
       { label: "Copy trading", slug: "bitget", why: "Ikuti posisi trader futures berpengalaman secara otomatis." },
       { label: "Altcoin terbanyak", slug: "gate", why: "Lebih dari 5.400 aset dan futures untuk token yang kurang populer." },
@@ -263,7 +264,7 @@ export const id: Dictionary = {
     trustTitle: "Dibangun untuk kepercayaan, bukan klik",
     trustCards: [
       { title: "Penawaran terverifikasi", text: "Kami memeriksa penawaran pengguna baru setiap exchange dan hanya mencantumkan yang benar-benar bisa Anda klaim." },
-      { title: "Fakta terbaru dan bertanggal", text: "Biaya, leverage, dan lisensi diperiksa ulang secara berkala, dan setiap halaman menampilkan tanggal pemeriksaannya." },
+      { title: "Fakta bertanggal", text: "Setiap halaman exchange dan setiap perbandingan menampilkan tanggal terakhir kali biaya, leverage, dan lisensinya diperiksa." },
       { title: "Privasi diutamakan", text: "Tanpa piksel iklan dan tanpa cookie iklan. Analitik hanya berjalan jika Anda mengizinkannya." },
       { title: "Cepat & jelas", text: "Halaman ringan yang langsung terbuka di ponsel apa pun – jawaban dulu, detail kemudian." },
       { title: "Kelebihan & kekurangan yang jujur", text: "Kami mencantumkan kelemahan, insiden, dan pembatasan regional – bukan hanya materi pemasaran." },
@@ -272,7 +273,7 @@ export const id: Dictionary = {
 
     faqEyebrow: "FAQ",
     faqTitle: "Kode referral – pertanyaan yang sering diajukan",
-    faqs: (reviewed) => [
+    faqs: (reviewed, marketDate) => [
       {
         q: "Apa itu kode referral exchange kripto?",
         a: "Kode referral (disebut juga kode undangan atau ID referral) adalah kode pengenal singkat yang menautkan akun exchange baru dengan orang atau situs yang merekomendasikannya. Exchange memakainya untuk memberi hadiah kepada kedua pihak – pengguna baru biasanya mendapat hadiah selamat datang atau diskon biaya trading, sedangkan pengundang memperoleh bagian dari biaya.",
@@ -299,7 +300,7 @@ export const id: Dictionary = {
       },
       {
         q: "Exchange mana yang terbaik untuk derivatif kripto?",
-        a: "Tergantung pada apa yang Anda perdagangkan. Binance menawarkan likuiditas terdalam, OKX memadukan biaya rendah dengan opsi, Bybit dirancang untuk trading kontrak perpetual yang cepat, Bitget untuk copy trading, Gate untuk futures altcoin, KuCoin untuk bot, dan MEXC untuk biaya terendah.",
+        a: "Tergantung pada apa yang Anda perdagangkan. Binance memiliki pasar derivatif terbesar berdasarkan open interest, OKX memadukan biaya futures rendah dengan opsi, Bybit dirancang untuk trading kontrak perpetual yang cepat, Bitget untuk copy trading, Gate untuk futures altcoin, KuCoin untuk bot, dan MEXC untuk biaya terendah.",
       },
       {
         q: "Apakah exchange ini tersedia di Amerika Serikat?",
@@ -307,7 +308,7 @@ export const id: Dictionary = {
       },
       {
         q: "Seberapa sering informasi ini diperbarui?",
-        a: `Kami memeriksa ulang biaya, leverage, lisensi, dan data pasar secara berkala. Setiap halaman menampilkan tanggal pemeriksaan terakhirnya; data saat ini diperiksa pada ${reviewed}.`,
+        a: `Tidak ada jadwal tetap. Setiap halaman menampilkan tanggal pemeriksaannya sendiri: fakta tentang exchange terakhir dibaca pada ${reviewed}, kecuali jika sebuah halaman menyebut tanggal yang lebih baru untuk suatu exchange atau biayanya, dan data pasar berasal dari peringkat derivatif CoinMarketCap per ${marketDate}.`,
       },
     ],
     countryFaq: null,
@@ -389,7 +390,8 @@ export const id: Dictionary = {
       `Langkah pendaftaran di ${e.name} sesuai dokumentasi exchange ini, termasuk tempat memasukkan kode referral ${e.referralCode}.`,
 
     /* Hero */
-    updated: (date) => `Diperiksa dan diperbarui ${date}`,
+    updated: (checked, updated) =>
+      checked === updated ? `Diperiksa dan diperbarui ${updated}` : `Fakta diperiksa ${checked} · halaman diperbarui ${updated}`,
     h1: (e) => `Kode Referral ${e.name}: ${e.referralCode}`,
     lead: (e) => (
       <>
@@ -400,7 +402,7 @@ export const id: Dictionary = {
     quickAnswer: "Jawaban singkat",
     highlights: "Poin utama",
     chips: (e) => [
-      `Spot ${e.spotFees.maker} / ${e.spotFees.taker}`,
+      `Spot ${spotPair(e)}`,
       `Futures ${e.futuresFees.maker} / ${e.futuresFees.taker}`,
       `Leverage ${lcLeverage(shortLeverage(e))}`,
       `${e.market.markets} pasar derivatif`,
@@ -531,6 +533,8 @@ export const id: Dictionary = {
     taker: "Taker",
     futuresRow: "Futures / kontrak perpetual",
     spotRow: "Spot",
+    /** Row labels of the fee table when the spot rate depends on the account type. */
+    spotRowFor: { spot_and_derivatives: "Spot – akun dengan derivatif aktif", spot_only: "Spot – akun khusus spot" },
     feesNote: (e, date) => `Tarif standar (non-VIP) sesuai publikasi ${e.name}, diperiksa ${date}.`,
     funding: "Funding rate kontrak perpetual dibayar dari trader ke trader, bukan ke exchange.",
     liveSchedule: (e) => `Lihat tabel biaya ${e.name} terbaru`,
@@ -652,7 +656,7 @@ export const id: Dictionary = {
         {
           topic: "fees",
           q: `Berapa biaya trading di ${e.name}?`,
-          a: `Di level standar, ${e.name} mengenakan maker ${e.spotFees.maker} / taker ${e.spotFees.taker} untuk spot dan maker ${e.futuresFees.maker} / taker ${e.futuresFees.taker} untuk futures perpetual.${e.tokenDiscount ? ` ${e.tokenDiscount}` : ""} ${e.feeNote}`,
+          a: `Di level standar, ${e.name} mengenakan maker ${spotFee(e).maker} / taker ${spotFee(e).taker} untuk spot dan maker ${e.futuresFees.maker} / taker ${e.futuresFees.taker} untuk futures perpetual.${e.tokenDiscount ? ` ${e.tokenDiscount}` : ""} ${e.feeNote}`,
         },
         { topic: "safety", q: `Di negara mana saja ${e.name} tidak tersedia?`, a: e.restricted },
       ];

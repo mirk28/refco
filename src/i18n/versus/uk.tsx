@@ -16,7 +16,7 @@ import type { Exchange, Faq } from "@/data/exchanges";
 import type { CountryKey, FeatureKey } from "@/data/alternatives";
 import { getDictionary } from "@/i18n";
 import { compareText } from "@/i18n/compare";
-import { addLater, altInfo as altInfoIn, feePair, leverageOf, verb } from "@/lib/compare";
+import { addLater, altInfo as altInfoIn, byAccountType, feePair, leverageOf, spotPair, verb } from "@/lib/compare";
 import { formatBn as formatBnIn, prettyDate as prettyDateIn } from "@/lib/seo";
 import type { ScoreRow, ScoreSummary } from "@/lib/versus";
 import { site } from "@/config/site";
@@ -31,7 +31,7 @@ const joinList = getDictionary(locale).list;
 const altInfo = (e: Exchange) => altInfoIn(e, locale);
 const formatBn = (n: number) => formatBnIn(n, locale);
 const prettyDate = (iso: string) => prettyDateIn(iso, locale);
-const { advantages, feeSentence, names } = ct;
+const { advantages, byAccount, feeSentence, names } = ct;
 const featureList = ct.features;
 const countryList = ct.countries;
 type Country = (typeof countryList)[number];
@@ -114,8 +114,8 @@ function leverageSentence(a: Exchange, b: Exchange): string {
 }
 
 function depthSentence(a: Exchange, b: Exchange): string {
-  const deeper = a.market.openInterestBn >= b.market.openInterestBn ? a : b;
-  return `У ${cmcRanking} (${prettyDate(site.marketDataDate)}) відкритий інтерес ${a.name} становив ${formatBn(a.market.openInterestBn)} на ${caseCount(a.market.markets, "ринку", "ринках")}, а ${b.name} – ${formatBn(b.market.openInterestBn)} на ${caseCount(b.market.markets, "ринку", "ринках")}. Глибший ринок має ${deeper.name}, а це зазвичай означає вужчі спреди на великих ордерах.`;
+  const larger = a.market.openInterestBn >= b.market.openInterestBn ? a : b;
+  return `У ${cmcRanking} (${prettyDate(site.marketDataDate)}) відкритий інтерес ${a.name} становив ${formatBn(a.market.openInterestBn)} на ${caseCount(a.market.markets, "ринку", "ринках")}, а ${b.name} – ${formatBn(b.market.openInterestBn)} на ${caseCount(b.market.markets, "ринку", "ринках")}. Більший відкритий інтерес має ${larger.name}. Відкритий інтерес показує розмір ринку, а не вартість торгівлі на ньому: ми не вимірювали ні спредів, ні глибини книги ордерів.`;
 }
 
 /** Products that `a` shows on its site and `b` does not, as one sentence ("" when there are none). */
@@ -269,22 +269,23 @@ const hubAnswer = ({ lowF, hi, oi, mica }: HubFacts) => {
   const first = firstMentions();
   const lowest = first(lowF);
   const highest = first(hi);
-  const deepest = first(oi);
+  const largest = first(oi);
   const micaNames = first(mica);
-  return `${lowest} ${verb(lowF, "має", "мають")} найнижчі стандартні комісії на ф'ючерсах (${feePair(lowF[0].futuresFees)}, мейкер / тейкер), ${highest} – найвище кредитне плече (${leverageOf(hi[0])}x), а ${deepest} – найглибший ринок деривативів (відкритий інтерес ${formatBn(oi[0].market.openInterestBn)}). ${micaNames} ${verb(mica, "має", "мають")} платформу з дозволом за MiCA для мешканців Європейської економічної зони (ЄЕЗ). Яка біржа краща саме для вас, залежить від того, між якими двома ви обираєте. Оберіть цю пару нижче.`;
+  return `${lowest} ${verb(lowF, "має", "мають")} найнижчі стандартні комісії на ф'ючерсах (${feePair(lowF[0].futuresFees)}, мейкер / тейкер), ${highest} – найвище кредитне плече (${leverageOf(hi[0])}x), а ${largest} – найбільший відкритий інтерес за деривативами (${formatBn(oi[0].market.openInterestBn)}). ${micaNames} ${verb(mica, "має", "мають")} платформу з дозволом за MiCA для мешканців Європейської економічної зони (ЄЕЗ). Яка біржа краща саме для вас, залежить від того, між якими двома ви обираєте. Оберіть цю пару нижче.`;
 };
 
 function hubFaqs({ all, ranked, lowF, lowS, hi, mica, date, marketDate }: HubFacts): Faq[] {
   const later = all.filter((e) => addLater(e) !== "no");
+  const multi = byAccountType(all);
   const signupOnly = all.filter((e) => addLater(e) === "no");
   const noMica = all.filter((e) => !altInfo(e).mica);
   return [
     {
       q: "Яка криптобіржа має найнижчі комісії?",
-      a: `На стандартному рівні ${names(lowF)} ${verb(lowF, "має", "мають")} найнижчі комісії на ф'ючерсах – ${feePair(lowF[0].futuresFees)} (мейкер / тейкер), а ${names(lowS)} – найнижчі комісії на споті: ${feePair(lowS[0].spotFees)}. Інші біржі: ${ranked
+      a: `На стандартному рівні ${names(lowF)} ${verb(lowF, "має", "мають")} найнижчі комісії на ф'ючерсах – ${feePair(lowF[0].futuresFees)} (мейкер / тейкер), а ${names(lowS)} – найнижчі комісії на споті: ${spotPair(lowS[0])}. Інші біржі: ${ranked
         .filter((e) => !lowF.includes(e))
-        .map((e) => `${e.name} – ${feePair(e.futuresFees)} на ф'ючерсах та ${feePair(e.spotFees)} на споті`)
-        .join("; ")}. VIP-рівні та власні токени бірж знижують ці ставки ще більше.`,
+        .map((e) => `${e.name} – ${feePair(e.futuresFees)} на ф'ючерсах та ${spotPair(e)} на споті`)
+        .join("; ")}.${multi.length ? ` ${byAccount(multi)}` : ""} VIP-рівні та власні токени бірж знижують ці ставки ще більше.`,
     },
     {
       q: "Яка криптобіржа пропонує найвище кредитне плече?",
@@ -294,8 +295,8 @@ function hubFaqs({ all, ranked, lowF, lowS, hi, mica, date, marketDate }: HubFac
         .join(", ")}. ${leverageRisk}`,
     },
     {
-      q: "Яка криптобіржа має найглибший ринок ф'ючерсів?",
-      a: `Відкритий інтерес у ${cmcRanking} (${marketDate}): ${ranked.map((e) => `${e.name} – ${formatBn(e.market.openInterestBn)}`).join(", ")}. Глибший ринок зазвичай означає вужчі спреди на великих ордерах.`,
+      q: "Яка криптобіржа має найбільший ринок ф'ючерсів?",
+      a: `Відкритий інтерес у ${cmcRanking} (${marketDate}): ${ranked.map((e) => `${e.name} – ${formatBn(e.market.openInterestBn)}`).join(", ")}. Відкритий інтерес показує розмір ринку, а не вартість торгівлі на ньому: ми не вимірювали ні спредів, ні глибини книги ордерів.`,
     },
     {
       q: "Які біржі мають платформу з дозволом за MiCA для ЄЕЗ?",
@@ -322,10 +323,8 @@ export const uk: VersusText = {
   rows: {
     futuresFees: { label: "Комісії на ф'ючерсах (мейкер / тейкер)", topic: "комісії на ф'ючерсах" },
     spotFees: { label: "Комісії на споті (мейкер / тейкер)", topic: "комісії на споті" },
-    leverage: { label: "Максимальне кредитне плече", topic: "максимальне кредитне плече" },
-    openInterest: { label: "Відкритий інтерес за деривативами", topic: "відкритий інтерес" },
-    volume: { label: "Обсяг деривативів за 24 год", topic: "обсяг торгів деривативами за 24 години" },
-    markets: { label: "Ринки деривативів", topic: "кількість ринків деривативів" },
+    leverage: { label: "Максимальне кредитне плече (поза підрахунком)", topic: "" },
+    marketSize: { label: "Ринок деривативів: відкритий інтерес · обсяг за 24 год · кількість ринків", topic: "розмір ринку деривативів" },
     users: { label: "Користувачі (дані біржі)", topic: "кількість користувачів" },
     assets: { label: "Активи в лістингу (дані біржі)", topic: "" },
     founded: { label: "Рік заснування", topic: "" },
@@ -411,7 +410,7 @@ export const uk: VersusText = {
       "at-a-glance": "Коротко",
       verdict: "Що обрати",
       fees: "Комісії",
-      leverage: "Плече та глибина ринку",
+      leverage: "Плече та розмір ринку",
       products: "Продукти",
       countries: "Країни",
       kyc: "Верифікація (KYC)",
@@ -424,13 +423,14 @@ export const uk: VersusText = {
     onThisPage: "На цій сторінці",
 
     /* Hero */
-    updated: (date) => `Перевірено та оновлено ${date}`,
+    updated: (checked, updated) =>
+      checked === updated ? `Перевірено та оновлено ${updated}` : `Факти перевірено ${checked} · сторінку оновлено ${updated}`,
     h1: (a, b) => `${withReading(a, locale)} vs ${withReading(b, locale)}: порівняння комісій, кредитного плеча та безпеки`,
     quickAnswer: "Коротка відповідь",
     keyFigures: "Ключові цифри",
     chips: (a, b, oiA, oiB) => [
       `Ф'ючерси ${feePair(a.futuresFees)} vs ${feePair(b.futuresFees)}`,
-      `Спот ${feePair(a.spotFees)} vs ${feePair(b.spotFees)}`,
+      `Спот ${spotPair(a)} vs ${spotPair(b)}`,
       `Плече ${leverageOf(a)}x vs ${leverageOf(b)}x`,
       `Відкритий інтерес ${oiA} vs ${oiB}`,
     ],
@@ -449,11 +449,13 @@ export const uk: VersusText = {
     glanceText: (a, b, s) =>
       `Шукаєте ви «${a.name} vs ${b.name}» чи «${b.name} vs ${a.name}» – порівняння те саме. З ${caseCount(s.measurable, "пункту", "пунктів")}, де все вирішують цифри, ${a.name} попереду за ${caseCount(s.a.length, "пунктом", "пунктами")}, ${b.name} – за ${s.b.length}${s.tie.length ? `; нарівні – ${s.tie.length}` : ""}. Пункти не однаково важливі: для активного трейдера нижчі комісії важать більше, ніж довший список монет, тож орієнтуйтеся на ті рядки, які відповідають вашому стилю торгівлі.`,
     glanceCaption: (a, b) => `${a.name} vs ${b.name}: комісії, кредитне плече, розмір ринку, продукти, країни, верифікація та правила реферальних програм`,
+    /** Read out before the small line under a fee, which names the platform and the pairs the rate applies to. */
+    appliesTo: "Діє для:",
     compared: "Показник",
     ahead: "Попереду",
     level: "Нарівні",
     glanceNote: (marketDate, date) =>
-      `Комісії: стандартний рівень (без VIP). Відкритий інтерес, обсяг і кількість ринків: ${cmcRanking.replace(/^рейтингу/, "рейтинг")} (${marketDate}). «–» означає, що ці два значення не можна зіставити між собою. Усе інше ми перевірили ${date} на власних сайтах бірж.`,
+      `Комісії: стандартний рівень (без VIP) тієї платформи, яку названо під кожною ставкою; регіональна платформа тієї самої біржі може брати інші комісії. Діапазон означає, що ставка залежить від типу акаунта. Максимальне кредитне плече наведено, але до підрахунку пунктів воно не входить. Відкритий інтерес, обсяг за 24 години та кількість ринків (${cmcRanking.replace(/^рейтингу/, "рейтинг")}, ${marketDate}) разом дають один пункт – і лише тоді, коли всі три показники вказують в один бік. «–» означає, що ці два значення не можна зіставити між собою. Усе інше ми перевірили ${date} на власних сайтах бірж.`,
 
     /* Verdict */
     verdictTitle: (a, b) => `${a.name} чи ${b.name}: що обрати?`,
@@ -483,7 +485,7 @@ export const uk: VersusText = {
     noTokenDiscount: "Знижки на комісії за оплату токеном біржі не опубліковано.",
 
     /* Leverage */
-    leverageTitle: "Кредитне плече та глибина ринку",
+    leverageTitle: "Кредитне плече та розмір ринку",
     leverageRisk: "Високе кредитне плече різко підвищує ризик ліквідації: максимум – це межа, а не рекомендація.",
     leverageCaption: (a, b) => `Кредитне плече та дані ринку деривативів ${a.name} та ${b.name}`,
     maxLeverage: "Максимальне кредитне плече",
@@ -619,10 +621,11 @@ export const uk: VersusText = {
     answer: hubAnswer,
     faqs: hubFaqs,
 
-    updated: (date) => `Перевірено та оновлено ${date}`,
+    updated: (checked, updated) =>
+      checked === updated ? `Перевірено та оновлено ${updated}` : `Факти перевірено ${checked} · сторінку оновлено ${updated}`,
     h1: (pairs) => `Порівняння криптобірж: ${slavicCount(pairs, pairForms)}`,
     lead: (exchangeCount) =>
-      `${slavicCount(exchangeCount, exchangeForms)}, і кожну пару порівняно за тими самими пунктами: комісії, кредитне плече, глибина ринку, продукти, доступність у країнах, верифікація особи, регулювання та реферальні пропозиції. Кожне порівняння спирається на цифри з власних сайтів бірж.`,
+      `${slavicCount(exchangeCount, exchangeForms)}, і кожну пару порівняно за тими самими пунктами: комісії, кредитне плече, розмір ринку, продукти, доступність у країнах, верифікація особи, регулювання та реферальні пропозиції. Кожне порівняння спирається на цифри з власних сайтів бірж.`,
     quickAnswer: "Коротка відповідь",
 
     pickTitle: "Оберіть дві біржі для порівняння",
@@ -632,7 +635,7 @@ export const uk: VersusText = {
     referralCodeOf: (e) => `Реферальний код ${e.name}`,
 
     tableTitle: (exchangeCount) => `Усі ${slavicCount(exchangeCount, exchangeForms)} пліч-о-пліч`,
-    tableText: "Пропозиції для нових користувачів, стандартні комісії (без VIP), кредитне плече та глибина ринку кожної біржі в одній таблиці.",
+    tableText: "Пропозиції для нових користувачів, стандартні комісії (без VIP), кредитне плече та розмір ринку кожної біржі в одній таблиці.",
     tableNote: (date, marketDate) =>
       `Комісії: стандартний рівень за даними кожної біржі (перевірено ${date}). Відкритий інтерес і кількість ринків: CoinMarketCap (${marketDate}).`,
 

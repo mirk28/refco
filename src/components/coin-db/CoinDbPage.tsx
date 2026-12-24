@@ -9,7 +9,7 @@ import type { Locale } from "@/i18n/config";
 import { Breadcrumbs, FaqList } from "@/components/Blocks";
 import { JsonLd } from "@/components/JsonLd";
 import { ArrowIcon } from "@/components/Icons";
-import { absoluteUrl, breadcrumbLd, faqLd, graph, monthYearFor, prettyDate, shareImages, shortMonthYearFor } from "@/lib/seo";
+import { absoluteUrl, breadcrumbLd, faqLd, graph, monthYearOf, prettyDate, shareImages, shortMonthYearOf } from "@/lib/seo";
 import { CoinExplorer } from "./CoinExplorer";
 
 /*
@@ -20,6 +20,13 @@ import { CoinExplorer } from "./CoinExplorer";
 
 const dataDate = summary.generated.slice(0, 10);
 const fmtInt = (n: number, locale: Locale) => n.toLocaleString(localeInfo[locale].dateLocale);
+/** The counts by asset type, as the description and the lead name them. They add up to the total. */
+const countsFor = (locale: Locale) => {
+  const { c, s, e, m, f } = summary.byType;
+  if (c + s + e + m + f !== summary.total) throw new Error("coin list: the asset types do not add up to the total");
+  const n = (v: number) => fmtInt(v, locale);
+  return { total: n(summary.total), crypto: n(c), shares: n(s), etfs: n(e), commodities: n(m), fx: n(f) };
+};
 
 function languages() {
   return Object.fromEntries([...coinListLocales.map((l) => [localeInfo[l].htmlLang, coinListPath(l)]), ["x-default", coinListPath("en")]]);
@@ -27,8 +34,9 @@ function languages() {
 
 export function coinDbMetadata(locale: Locale): Metadata {
   const t = coinsText(locale);
-  const title = t.title(fmtInt(summary.total, locale), shortMonthYearFor(locale));
-  const description = t.description(fmtInt(summary.byType.c, locale), fmtInt(summary.byType.s + summary.byType.e, locale));
+  // The month in the title is the month of the data snapshot.
+  const title = t.title(fmtInt(summary.total, locale), shortMonthYearOf(dataDate, locale));
+  const description = t.description(countsFor(locale));
   const path = coinListPath(locale);
   return {
     title: { absolute: title },
@@ -45,7 +53,6 @@ export function CoinDbPage({ locale }: { locale: Locale }) {
   const path = coinListPath(locale);
   const n = (v: number) => fmtInt(v, locale);
   const date = prettyDate(dataDate, locale);
-  const tradfi = summary.total - summary.byType.c;
   const pe = summary.perExchange;
   const maxIdx = (a: number[]) => a.indexOf(Math.max(...a));
   const most = maxIdx(pe.cryptoSpot);
@@ -63,8 +70,8 @@ export function CoinDbPage({ locale }: { locale: Locale }) {
     { name: t.crumbHome, path: homePath(locale) },
     { name: t.crumbPage, path },
   ];
-  const title = t.title(n(summary.total), monthYearFor(locale));
-  const description = t.description(n(summary.byType.c), n(summary.byType.s + summary.byType.e));
+  const title = t.title(n(summary.total), monthYearOf(dataDate, locale));
+  const description = t.description(countsFor(locale));
   const url = absoluteUrl(path);
 
   return (
@@ -109,7 +116,7 @@ export function CoinDbPage({ locale }: { locale: Locale }) {
             </span>
             <h1 style={{ margin: "14px 0", fontSize: "clamp(1.9rem, 3.6vw, 2.7rem)" }}>{t.h1}</h1>
             <p className="lead" style={{ maxWidth: 840 }}>
-              {t.lead(n(summary.total), n(summary.byType.c), n(tradfi))}
+              {t.lead(countsFor(locale))}
             </p>
             <div className="answer">
               <strong>{t.quickAnswer}</strong>

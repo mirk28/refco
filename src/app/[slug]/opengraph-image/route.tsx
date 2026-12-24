@@ -3,7 +3,7 @@ import { exchanges, getExchangeByPathSlug } from "@/data/exchanges";
 import { getExchangeByAlternativesSlug } from "@/data/alternatives";
 import { getPairByPathSlug, versusPairs, versusSlug } from "@/data/versus";
 import { alternativesTo, feePair, leverageOf } from "@/lib/compare";
-import { monthYear } from "@/lib/seo";
+import { factsDate, monthYearOf, oldest } from "@/lib/seo";
 
 /*
  * Share cards of the English referral-code, alternatives and head-to-head pages, at `/<page>/opengraph-image`.
@@ -27,7 +27,7 @@ export async function GET(_request: Request, { params }: { params: Promise<{ slu
       badge: focus.name,
       badgeColor: focus.brandColor,
       badgeInk: focus.brandInk,
-      kicker: `Checked ${monthYear}`,
+      kicker: `Checked ${monthYearOf(oldest([focus, ...alts].map(factsDate)))}`,
       title: `${focus.name} Alternatives`,
       subtitle: `${alts.map((a) => a.name).join(" · ")} – fees, leverage, KYC and countries compared`,
     });
@@ -37,7 +37,7 @@ export async function GET(_request: Request, { params }: { params: Promise<{ slu
     const { a, b } = pair;
     return renderOg({
       badge: "Head to head",
-      kicker: `Checked ${monthYear}`,
+      kicker: `Checked ${monthYearOf(oldest([a, b].map(factsDate)))}`,
       title: `${a.name} vs ${b.name}`,
       subtitle: `Futures fees ${feePair(a.futuresFees)} vs ${feePair(b.futuresFees)} · ${leverageOf(a)}x vs ${leverageOf(b)}x leverage · KYC, countries, bonus`,
     });
@@ -47,7 +47,7 @@ export async function GET(_request: Request, { params }: { params: Promise<{ slu
     badge: e.name,
     badgeColor: e.brandColor,
     badgeInk: e.brandInk,
-    kicker: `Checked ${monthYear}`,
+    kicker: `Checked ${monthYearOf(factsDate(e))}`,
     title: `${e.name} Referral Code`,
     subtitle: `${e.feeDiscount || e.bonusHeadline} · Spot & futures with one link`,
   });

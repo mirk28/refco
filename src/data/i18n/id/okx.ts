@@ -68,6 +68,7 @@ export const okx: ExchangeText = {
     "OKX: FAQ New User Bonus (EEA)",
     "OKX: Syarat dan ketentuan New User Bonus (global)",
     "OKX: Tabel biaya",
+    "OKX: Penyesuaian biaya spot untuk nasabah EEA mulai 25 September 2026",
     "OKX: FAQ aturan biaya trading",
     "OKX: Leverage X-Perps di EEA",
     "API publik OKX: instrumen swap perpetual (leverage maksimum)",
@@ -84,7 +85,7 @@ export const okx: ExchangeText = {
   bonusHeadline: "Hadiah selamat datang hingga €400 atau 100 USDT",
   benefits: [
     "Welcome Rewards OKX untuk pengguna baru: hingga €400 di OKX Europe dan hingga 100 USDT di situs global, dibuka lewat tugas deposit dan trading",
-    "Biaya standar rendah: maker 0,08% / taker 0,10% untuk spot dan 0,02% / 0,05% untuk futures dan kontrak perpetual",
+    "Biaya standar maker 0,02% / taker 0,05% untuk futures dan kontrak perpetual; untuk spot, OKX Europe mengenakan 0,08% / 0,10% pada akun dengan derivatif aktif dan 0,10% / 0,20% pada akun khusus spot",
     "Kode yang dibawa tautan tidak mungkin salah ketik – OKX mengunci kode yang sudah terisi otomatis",
     "Bukti cadangan (proof of reserves) bulanan yang bisa Anda cocokkan dengan saldo sendiri",
   ],
@@ -97,18 +98,21 @@ export const okx: ExchangeText = {
   assets: "270+ koin (menurut OKX Europe)",
   maxLeverage: "Hingga 100x (situs global; hingga 10x di OKX Europe)",
   feeNote:
-    "Tarif ini berlaku untuk pengguna level Regular; level di atasnya dimulai dari aset 100.000 atau volume spot 30 hari sebesar 1.000.000 (5.000.000 untuk futures), dihitung dalam EUR di OKX Europe dan dalam USD di situs global. Futures dengan jatuh tempo dikenai biaya penyelesaian (settlement) 0,01%.",
+    "Di OKX Europe, tarif spot bergantung pada jenis akun: maker 0,08% / taker 0,10% pada “Spot & derivatives account” (akun dengan derivatif aktif), dan 0,10% / 0,20% pada “Spot-only account” – akun tanpa derivatif – sejak 25 September 2026; untuk pasangan stablecoin, akun khusus spot membayar 0% / 0,05%, sedangkan pasangan tanpa biaya tidak dikenai biaya sama sekali. Tarif ini berlaku untuk pengguna level Regular; level di atasnya dimulai dari aset 100.000 atau volume spot 30 hari sebesar 1.000.000 (5.000.000 untuk futures), dihitung dalam EUR di OKX Europe dan dalam USD di situs global. Futures dengan jatuh tempo dikenai biaya penyelesaian (settlement) 0,01%.",
   products: ["Spot", "Swap perpetual", "Futures dengan jatuh tempo", "Opsi", "Bot trading"],
-  tagline: "Spot dan derivatif berbiaya rendah dengan bukti cadangan (proof of reserves) bulanan",
+  tagline: "Spot dan derivatif dengan bukti cadangan (proof of reserves) bulanan",
   quickAnswer:
     "Kode referral OKX adalah T7IRGAR3. Di situs web, kode ini dimasukkan ke kolom “Referral code (optional)” pada langkah email saat pendaftaran; tombol di halaman ini sudah membawanya untuk Anda. Kode hanya berlaku saat pendaftaran – OKX tidak menambahkan kode undangan secara retroaktif. Pengguna baru mendapatkan Welcome Rewards OKX: hingga €400 di OKX Europe atau hingga 100 USDT di situs global, setelah verifikasi identitas serta tugas deposit dan trading.",
   about: [
-    "OKX didirikan pada 2017 dan merupakan salah satu exchange kripto terbesar, baik untuk spot maupun derivatif. Halaman OKX Europe menyebut lebih dari 120 juta pengguna dan mencantumkan lebih dari 270 koin. Pengguna Regular membayar maker 0,08% dan taker 0,10% untuk spot, 0,02% / 0,05% untuk futures dan swap perpetual, serta 0,03% untuk opsi.",
+    "OKX didirikan pada 2017 dan merupakan salah satu exchange kripto terbesar, baik untuk spot maupun derivatif. Halaman OKX Europe menyebut lebih dari 120 juta pengguna dan mencantumkan lebih dari 270 koin. Pengguna Regular membayar maker 0,02% dan taker 0,05% untuk futures dan swap perpetual serta 0,03% untuk opsi; untuk spot, OKX Europe mengenakan 0,08% / 0,10% pada akun dengan derivatif aktif dan 0,10% / 0,20% pada akun khusus spot.",
     "Produknya mencakup spot, swap perpetual, futures dengan jatuh tempo, opsi, dan bot trading, tetapi produk yang bisa Anda gunakan bergantung pada tempat tinggal Anda. Di situs global, leverage tertinggi adalah 100x, tersedia untuk kontrak perpetual seperti BTC-USDT, ETH-USDT, SOL-USDT, dan XRP-USDT. Di OKX Europe, produk perpetual bernama X-Perps dan dibatasi hingga 10x, lebih rendah untuk posisi yang lebih besar.",
     "OKX menerbitkan bukti cadangan (proof of reserves) setiap bulan. Laporan ke-49 mencakup US$33,87 miliar dalam 21 aset; verifikasi 1 November 2026 menunjukkan rasio cadangan 108% untuk BTC, 101% untuk ETH, 106% untuk USDT, dan 100% untuk USDC. Sistemnya dibangun di atas zk-STARK dan Merkle tree, sehingga pengguna yang sudah masuk ke akunnya bisa memastikan saldonya sendiri ikut tercakup. OKX Europe Limited mendapat izin dari Malta Financial Services Authority sebagai penyedia layanan aset kripto berdasarkan MiCA, dan OKX Middle East Fintech FZE memegang lisensi dari VARA Dubai.",
   ],
   highlights: [
-    { title: "Biaya standar rendah", text: "0,08% / 0,10% untuk spot dan 0,02% / 0,05% untuk futures dan kontrak perpetual." },
+    {
+      title: "Biaya standar",
+      text: "0,02% / 0,05% untuk futures dan kontrak perpetual; untuk spot 0,08% / 0,10% atau 0,10% / 0,20%, bergantung pada jenis akun.",
+    },
     {
       title: "Bukti cadangan (proof of reserves) bulanan",
       text: "Sejauh ini sudah ada 49 laporan, yang bisa diverifikasi dengan zk-STARK dan Merkle tree.",
@@ -116,7 +120,7 @@ export const okx: ExchangeText = {
     { title: "Berizin MiCA di Wilayah Ekonomi Eropa (EEA)", text: "OKX Europe Limited mendapat izin dari regulator Malta, MFSA." },
   ],
   pros: [
-    "Biaya standar rendah untuk spot, futures, dan opsi",
+    "Biaya standar rendah untuk futures, kontrak perpetual, dan opsi",
     "Bukti cadangan (proof of reserves) bulanan yang bisa diverifikasi sendiri, dengan rasio di atas 100%",
     "Entitas berizin MiCA untuk pengguna Wilayah Ekonomi Eropa (EEA) dan lisensi VARA di Dubai",
     "Opsi dan futures dengan jatuh tempo, selain swap perpetual",
@@ -128,7 +132,7 @@ export const okx: ExchangeText = {
     "Tidak tersedia di Kanada, India, Jepang, Hong Kong, dan sebagian Amerika Serikat",
   ],
   bestFor: [
-    "Trader spot dan futures yang memperhatikan biaya",
+    "Trader futures yang memperhatikan biaya",
     "Trader opsi",
     "Pengguna di Wilayah Ekonomi Eropa (EEA) yang menginginkan platform berizin MiCA",
   ],

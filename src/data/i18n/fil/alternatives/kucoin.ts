@@ -28,7 +28,7 @@ export const kucoin: AlternativesText = {
     },
     {
       title: "Mas maliit na futures market",
-      text: "Mas mababa ang futures volume ng KuCoin kaysa sa limang nangungunang exchange sa derivatives ranking ng CoinMarketCap. Kadalasan, mas maliit ang spread sa malalaking order kapag mas malaki ang order book.",
+      text: "Mas mababa ang futures volume ng KuCoin kaysa sa limang nangungunang exchange sa derivatives ranking ng CoinMarketCap. Hindi namin sinukat ang spread o ang lalim ng order book.",
     },
     {
       title: "Mas mataas na fees sa maliliit na token",

@@ -15,7 +15,7 @@ import type { Exchange, Faq } from "@/data/exchanges";
 import type { CountryKey, FeatureKey } from "@/data/alternatives";
 import { getDictionary } from "@/i18n";
 import { compareText } from "@/i18n/compare";
-import { addLater, altInfo as altInfoIn, feePair, leverageOf, verb } from "@/lib/compare";
+import { addLater, altInfo as altInfoIn, byAccountType, feePair, leverageOf, spotPair, verb } from "@/lib/compare";
 import { formatBn as formatBnIn, prettyDate as prettyDateIn } from "@/lib/seo";
 import type { ScoreRow, ScoreSummary } from "@/lib/versus";
 import { site } from "@/config/site";
@@ -28,7 +28,7 @@ const joinList = getDictionary(locale).list;
 const altInfo = (e: Exchange) => altInfoIn(e, locale);
 const formatBn = (n: number) => formatBnIn(n, locale);
 const prettyDate = (iso: string) => prettyDateIn(iso, locale);
-const { advantages, feeSentence, names } = ct;
+const { advantages, byAccount, feeSentence, names } = ct;
 const featureList = ct.features;
 const countryList = ct.countries;
 type Country = (typeof countryList)[number];
@@ -70,8 +70,8 @@ function leverageSentence(a: Exchange, b: Exchange): string {
 }
 
 function depthSentence(a: Exchange, b: Exchange): string {
-  const deeper = a.market.openInterestBn >= b.market.openInterestBn ? a : b;
-  return `CoinMarketCap کی ڈیریویٹوز رینکنگ (${prettyDate(site.marketDataDate)}) کے مطابق ${a.name} کا اوپن انٹرسٹ ${a.market.markets} مارکیٹس میں ${formatBn(a.market.openInterestBn)} تھا اور ${b.name} کا ${b.market.markets} مارکیٹس میں ${formatBn(b.market.openInterestBn)}۔ ${deeper.name} کی مارکیٹ زیادہ گہری ہے، جس کا مطلب عموماً بڑے آرڈرز پر کم اسپریڈ ہوتا ہے۔`;
+  const larger = a.market.openInterestBn >= b.market.openInterestBn ? a : b;
+  return `CoinMarketCap کی ڈیریویٹوز رینکنگ (${prettyDate(site.marketDataDate)}) کے مطابق ${a.name} کا اوپن انٹرسٹ ${a.market.markets} مارکیٹس میں ${formatBn(a.market.openInterestBn)} تھا اور ${b.name} کا ${b.market.markets} مارکیٹس میں ${formatBn(b.market.openInterestBn)}۔ ${larger.name} کا اوپن انٹرسٹ زیادہ ہے۔ اوپن انٹرسٹ مارکیٹ کا سائز بتاتا ہے، ٹریڈنگ کی لاگت نہیں: ہم نے اسپریڈ یا آرڈر بک کی گہرائی کی پیمائش نہیں کی۔`;
 }
 
 /** Products that `a` shows on its site and `b` does not, as one sentence ("" when there are none). */
@@ -218,19 +218,20 @@ function buildVersusFaqs(a: Exchange, b: Exchange, s: ScoreSummary, differing: C
 /* ------------------------------ comparison hub ------------------------------ */
 
 const hubAnswer = ({ lowF, hi: top, oi, mica }: HubFacts) =>
-  `سب سے کم اسٹینڈرڈ Futures فیس ${names(lowF)} کی ہے (${feePair(lowF[0].futuresFees)} میکر / ٹیکر)، سب سے زیادہ لیوریج ${names(top)} پر ملتا ہے (${leverageOf(top[0])}x) اور سب سے گہری ڈیریویٹوز مارکیٹ ${names(oi)} کی ہے (${formatBn(oi[0].market.openInterestBn)} اوپن انٹرسٹ)۔ ${names(mica)} EEA (یورپی اکنامک ایریا) کے رہائشیوں کے لیے MiCA کے تحت منظور شدہ پلیٹ فارم کا نام ${verb(mica, "بتاتا ہے", "بتاتے ہیں")}۔ آپ کے لیے کون سا ایکسچینج بہتر ہے، یہ اس پر منحصر ہے کہ آپ کن دو کے درمیان فیصلہ کر رہے ہیں – نیچے وہ جوڑی منتخب کریں۔`;
+  `سب سے کم اسٹینڈرڈ Futures فیس ${names(lowF)} کی ہے (${feePair(lowF[0].futuresFees)} میکر / ٹیکر)، سب سے زیادہ لیوریج ${names(top)} پر ملتا ہے (${leverageOf(top[0])}x) اور ڈیریویٹوز میں سب سے زیادہ اوپن انٹرسٹ ${names(oi)} کا ہے (${formatBn(oi[0].market.openInterestBn)})۔ ${names(mica)} EEA (یورپی اکنامک ایریا) کے رہائشیوں کے لیے MiCA کے تحت منظور شدہ پلیٹ فارم کا نام ${verb(mica, "بتاتا ہے", "بتاتے ہیں")}۔ آپ کے لیے کون سا ایکسچینج بہتر ہے، یہ اس پر منحصر ہے کہ آپ کن دو کے درمیان فیصلہ کر رہے ہیں – نیچے وہ جوڑی منتخب کریں۔`;
 
 function hubFaqs({ all, ranked, lowF, lowS, hi: top, mica, date, marketDate }: HubFacts): Faq[] {
   const later = all.filter((e) => addLater(e) !== "no");
+  const multi = byAccountType(all);
   const signupOnly = all.filter((e) => addLater(e) === "no");
   const noMica = all.filter((e) => !altInfo(e).mica);
   return [
     {
       q: "کس کرپٹو ایکسچینج کی فیس سب سے کم ہے؟",
-      a: `اسٹینڈرڈ ٹیئر پر سب سے کم Futures فیس ${names(lowF)} کی ہے، ${feePair(lowF[0].futuresFees)} (میکر / ٹیکر)، اور سب سے کم Spot فیس ${names(lowS)} کی، ${feePair(lowS[0].spotFees)}۔ باقی ایکسچینجز: ${ranked
+      a: `اسٹینڈرڈ ٹیئر پر سب سے کم Futures فیس ${names(lowF)} کی ہے، ${feePair(lowF[0].futuresFees)} (میکر / ٹیکر)، اور سب سے کم Spot فیس ${names(lowS)} کی، ${spotPair(lowS[0])}۔ باقی ایکسچینجز: ${ranked
         .filter((e) => !lowF.includes(e))
-        .map((e) => `${e.name} – Futures پر ${feePair(e.futuresFees)} اور Spot پر ${feePair(e.spotFees)}`)
-        .join("؛ ")}۔ VIP لیولز اور ایکسچینج ٹوکن ان ریٹس کو مزید کم کر دیتے ہیں۔`,
+        .map((e) => `${e.name} – Futures پر ${feePair(e.futuresFees)} اور Spot پر ${spotPair(e)}`)
+        .join("؛ ")}۔${multi.length ? ` ${byAccount(multi)}` : ""} VIP لیولز اور ایکسچینج ٹوکن ان ریٹس کو مزید کم کر دیتے ہیں۔`,
     },
     {
       q: "کس کرپٹو ایکسچینج پر سب سے زیادہ لیوریج ملتا ہے؟",
@@ -240,8 +241,8 @@ function hubFaqs({ all, ranked, lowF, lowS, hi: top, mica, date, marketDate }: H
         .join("، ")}۔ ${leverageRisk}`,
     },
     {
-      q: "کس کرپٹو ایکسچینج کی Futures مارکیٹ سب سے گہری ہے؟",
-      a: `CoinMarketCap کی ڈیریویٹوز رینکنگ (${marketDate}) میں اوپن انٹرسٹ کے حساب سے: ${ranked.map((e) => `${e.name} ${formatBn(e.market.openInterestBn)}`).join("، ")}۔ زیادہ گہری مارکیٹ کا مطلب عموماً بڑے آرڈرز پر کم اسپریڈ ہوتا ہے۔`,
+      q: "کس کرپٹو ایکسچینج کی Futures مارکیٹ سب سے بڑی ہے؟",
+      a: `CoinMarketCap کی ڈیریویٹوز رینکنگ (${marketDate}) میں اوپن انٹرسٹ کے حساب سے: ${ranked.map((e) => `${e.name} ${formatBn(e.market.openInterestBn)}`).join("، ")}۔ اوپن انٹرسٹ مارکیٹ کا سائز بتاتا ہے، ٹریڈنگ کی لاگت نہیں: ہم نے اسپریڈ یا آرڈر بک کی گہرائی کی پیمائش نہیں کی۔`,
     },
     {
       q: "کن ایکسچینجز کے پاس EEA کے لیے MiCA کے تحت منظور شدہ پلیٹ فارم ہے؟",
@@ -265,10 +266,8 @@ export const ur: VersusText = {
   rows: {
     futuresFees: { label: "Futures فیس (میکر / ٹیکر)", topic: "Futures فیس" },
     spotFees: { label: "Spot فیس (میکر / ٹیکر)", topic: "Spot فیس" },
-    leverage: { label: "زیادہ سے زیادہ لیوریج", topic: "زیادہ سے زیادہ لیوریج" },
-    openInterest: { label: "ڈیریویٹوز اوپن انٹرسٹ", topic: "اوپن انٹرسٹ" },
-    volume: { label: "24 گھنٹے کا ڈیریویٹوز والیوم", topic: "24 گھنٹے کے ڈیریویٹوز والیوم" },
-    markets: { label: "ڈیریویٹوز مارکیٹس", topic: "ڈیریویٹوز مارکیٹس کی تعداد" },
+    leverage: { label: "زیادہ سے زیادہ لیوریج (شمار نہیں ہوتا)", topic: "" },
+    marketSize: { label: "ڈیریویٹوز مارکیٹ: اوپن انٹرسٹ · 24 گھنٹے کا والیوم · مارکیٹس", topic: "ڈیریویٹوز مارکیٹ کے سائز" },
     users: { label: "یوزرز (ایکسچینج کے اپنے اعداد و شمار)", topic: "یوزرز کی تعداد" },
     assets: { label: "لسٹڈ ایسٹس (ایکسچینج کے اپنے اعداد و شمار)", topic: "" },
     founded: { label: "سالِ قیام", topic: "" },
@@ -334,7 +333,7 @@ export const ur: VersusText = {
       "at-a-glance": "ایک نظر میں",
       verdict: "کون سا منتخب کریں",
       fees: "فیس",
-      leverage: "لیوریج اور مارکیٹ ڈیپتھ",
+      leverage: "لیوریج اور مارکیٹ کا سائز",
       products: "پروڈکٹس",
       countries: "ممالک",
       kyc: "ویریفکیشن (KYC)",
@@ -347,13 +346,14 @@ export const ur: VersusText = {
     onThisPage: "اس پیج پر",
 
     /* Hero */
-    updated: (date) => `${date} کو چیک اور اپ ڈیٹ کیا گیا`,
+    updated: (checked, updated) =>
+      checked === updated ? `${updated} کو چیک اور اپ ڈیٹ کیا گیا` : `حقائق ${checked} کو چیک کیے گئے · پیج ${updated} کو اپ ڈیٹ ہوا`,
     h1: (a, b) => `${a.name} vs ${b.name}: فیس، لیوریج اور سیکیورٹی کا موازنہ`,
     quickAnswer: "مختصر جواب",
     keyFigures: "اہم اعداد و شمار",
     chips: (a, b, oiA, oiB) => [
       `Futures ${feePair(a.futuresFees)} vs ${feePair(b.futuresFees)}`,
-      `Spot ${feePair(a.spotFees)} vs ${feePair(b.spotFees)}`,
+      `Spot ${spotPair(a)} vs ${spotPair(b)}`,
       `لیوریج ${leverageOf(a)}x vs ${leverageOf(b)}x`,
       `اوپن انٹرسٹ ${oiA} vs ${oiB}`,
     ],
@@ -371,11 +371,13 @@ export const ur: VersusText = {
     glanceText: (a, b, s) =>
       `آپ ${a.name} vs ${b.name} سرچ کریں یا ${b.name} vs ${a.name}، موازنہ ایک ہی ہے۔ جن ${s.measurable} پوائنٹس کا فیصلہ اعداد و شمار سے ہو سکتا ہے، ان میں سے ${a.name} ${s.a.length} میں آگے ہے اور ${b.name} ${s.b.length} میں${s.tie.length ? `؛ ${s.tie.length} ${points(s.tie.length)} پر دونوں برابر ہیں` : ""}۔ تمام پوائنٹس یکساں اہم نہیں – ایک ایکٹو ٹریڈر کے لیے لمبی کوائن لسٹ سے زیادہ کم فیس اہم ہے – اس لیے وہ کالم دیکھیں جو آپ کے ٹریڈنگ کے انداز سے میل کھاتا ہے۔`,
     glanceCaption: (a, b) => `${a.name} vs ${b.name}: فیس، لیوریج، مارکیٹ کا سائز، پروڈکٹس، ممالک، ویریفکیشن اور ریفرل کے قواعد`,
+    /** Read out before the small line under a fee, which names the platform and the pairs the rate applies to. */
+    appliesTo: "کس پر لاگو:",
     compared: "پیمانہ",
     ahead: "آگے",
     level: "برابر",
     glanceNote: (marketDate, date) =>
-      `فیس: اسٹینڈرڈ (نان-VIP) ٹیئر۔ اوپن انٹرسٹ، والیوم اور مارکیٹس: CoinMarketCap ڈیریویٹوز رینکنگ، ${marketDate}۔ “–” کا مطلب ہے کہ دونوں ویلیوز کو ایک دوسرے کے مقابلے میں کم یا زیادہ نہیں کہا جا سکتا۔ باقی سب کچھ ${date} کو ایکسچینجز کی اپنی ویب سائٹس پر پڑھا گیا۔`,
+      `فیس: ہر ریٹ کے نیچے جس پلیٹ فارم کا نام ہے، اسی کا اسٹینڈرڈ (نان-VIP) ٹیئر؛ اسی ایکسچینج کے علاقائی پلیٹ فارم کی فیس مختلف ہو سکتی ہے۔ رینج کا مطلب ہے کہ ریٹ اکاؤنٹ کی قسم پر منحصر ہے۔ زیادہ سے زیادہ لیوریج درج ہے، مگر پوائنٹ کے طور پر شمار نہیں ہوتا۔ اوپن انٹرسٹ، 24 گھنٹے کا والیوم اور مارکیٹس (CoinMarketCap ڈیریویٹوز رینکنگ، ${marketDate}) مل کر ایک پوائنٹ شمار ہوتے ہیں، اور وہ بھی صرف تب جب تینوں ایک ہی طرف اشارہ کریں۔ “–” کا مطلب ہے کہ دونوں ویلیوز کو ایک دوسرے کے مقابلے میں کم یا زیادہ نہیں کہا جا سکتا۔ باقی سب کچھ ${date} کو ایکسچینجز کی اپنی ویب سائٹس پر پڑھا گیا۔`,
 
     /* Verdict */
     verdictTitle: (a, b) => `${a.name} یا ${b.name}: آپ کو کون سا منتخب کرنا چاہیے؟`,
@@ -404,7 +406,7 @@ export const ur: VersusText = {
     noTokenDiscount: "ایکسچینج ٹوکن میں فیس ادا کرنے پر کوئی ڈسکاؤنٹ شائع نہیں کیا گیا۔",
 
     /* Leverage */
-    leverageTitle: "لیوریج اور مارکیٹ ڈیپتھ",
+    leverageTitle: "لیوریج اور مارکیٹ کا سائز",
     leverageRisk: "زیادہ لیوریج سے لیکویڈیشن کا خطرہ بہت بڑھ جاتا ہے – زیادہ سے زیادہ لیوریج ایک حد ہے، کوئی مشورہ نہیں۔",
     leverageCaption: (a, b) => `${a.name} اور ${b.name} کا لیوریج اور ڈیریویٹوز مارکیٹ ڈیٹا`,
     maxLeverage: "زیادہ سے زیادہ لیوریج",
@@ -530,10 +532,11 @@ export const ur: VersusText = {
     answer: hubAnswer,
     faqs: hubFaqs,
 
-    updated: (date) => `${date} کو چیک اور اپ ڈیٹ کیا گیا`,
+    updated: (checked, updated) =>
+      checked === updated ? `${updated} کو چیک اور اپ ڈیٹ کیا گیا` : `حقائق ${checked} کو چیک کیے گئے · پیج ${updated} کو اپ ڈیٹ ہوا`,
     h1: (pairs) => `کرپٹو ایکسچینج موازنہ: ${pairs} آمنے سامنے مقابلے`,
     lead: (exchangeCount) =>
-      `${exchangeCount} ایکسچینجز، اور ہر جوڑی کا موازنہ ایک جیسے پوائنٹس پر: فیس، لیوریج، مارکیٹ ڈیپتھ، پروڈکٹس، ممالک میں دستیابی، شناختی تصدیق، ریگولیشن اور ریفرل آفرز۔ ہر موازنے میں ایکسچینجز کی اپنی ویب سائٹس کے اعداد و شمار استعمال کیے گئے ہیں۔`,
+      `${exchangeCount} ایکسچینجز، اور ہر جوڑی کا موازنہ ایک جیسے پوائنٹس پر: فیس، لیوریج، مارکیٹ کا سائز، پروڈکٹس، ممالک میں دستیابی، شناختی تصدیق، ریگولیشن اور ریفرل آفرز۔ ہر موازنے میں ایکسچینجز کی اپنی ویب سائٹس کے اعداد و شمار استعمال کیے گئے ہیں۔`,
     quickAnswer: "مختصر جواب",
 
     pickTitle: "موازنے کے لیے دو ایکسچینج منتخب کریں",
@@ -543,7 +546,7 @@ export const ur: VersusText = {
     referralCodeOf: (e) => `${e.name} ریفرل کوڈ`,
 
     tableTitle: (exchangeCount) => `تمام ${exchangeCount} ایکسچینجز ایک ساتھ`,
-    tableText: "ہر ایکسچینج کی نئے یوزرز والی آفرز، اسٹینڈرڈ (نان-VIP) فیس، لیوریج اور مارکیٹ ڈیپتھ ایک ہی ٹیبل میں۔",
+    tableText: "ہر ایکسچینج کی نئے یوزرز والی آفرز، اسٹینڈرڈ (نان-VIP) فیس، لیوریج اور مارکیٹ کا سائز ایک ہی ٹیبل میں۔",
     tableNote: (date, marketDate) =>
       `فیس: ہر ایکسچینج کا شائع کردہ اسٹینڈرڈ ٹیئر، ${date} کو چیک کیا گیا۔ اوپن انٹرسٹ اور مارکیٹس: CoinMarketCap، ${marketDate}۔`,
 

@@ -2,6 +2,7 @@ import { DESC_MAX, TITLE_MAX, fit, variant, yearOf } from "@/lib/fit";
 import Link from "next/link";
 import { site } from "@/config/site";
 import type { Exchange } from "@/data/types";
+import { spotFee, spotPair } from "@/lib/fees";
 import type { Dictionary } from "./en";
 
 /**
@@ -209,7 +210,7 @@ export const es: Dictionary = {
 
     compareTitle: "Exchanges de criptomonedas comparados: spot y futuros",
     compareLead:
-      "Ofertas para nuevos usuarios, comisiones estándar (no VIP) de spot y futuros, apalancamiento y profundidad de mercado de un vistazo.",
+      "Ofertas para nuevos usuarios, comisiones estándar (no VIP) de spot y futuros, apalancamiento y tamaño de mercado de un vistazo.",
     compareNote: (reviewed, market) =>
       `Comisiones: nivel estándar publicado por cada exchange, comprobado el ${reviewed}. Interés abierto y mercados: CoinMarketCap, ${market}. Las comisiones cambian – confírmalas en el exchange antes de operar.`,
     versusStrip: {
@@ -230,8 +231,8 @@ export const es: Dictionary = {
     picksEyebrow: "Respuesta rápida",
     picksTitle: "¿Qué exchange es mejor para ti?",
     picks: [
-      { label: "Mayor liquidez", slug: "binance", why: "El mayor interés abierto y volumen de futuros del mundo." },
-      { label: "Comisiones bajas y opciones", slug: "okx", why: "0.08% / 0.10% en spot, 0.03% en opciones y prueba de reservas mensual." },
+      { label: "Mayor mercado de derivados", slug: "binance", why: "N.º 1 por interés abierto en el ranking de derivados de CoinMarketCap." },
+      { label: "Comisiones de futuros bajas y opciones", slug: "okx", why: "0.02% / 0.05% en futuros, 0.03% en opciones y prueba de reservas mensual." },
       { label: "Futuros activos desde el móvil", slug: "bybit", why: "Motor rápido y una de las mejores apps de trading." },
       { label: "Copy trading", slug: "bitget", why: "Replica automáticamente a traders de futuros con experiencia." },
       { label: "Más altcoins", slug: "gate", why: "5,400+ activos y futuros sobre tokens de nicho." },
@@ -264,8 +265,8 @@ export const es: Dictionary = {
         text: "Comprobamos la oferta para nuevos usuarios de cada exchange y solo mostramos lo que de verdad puedes conseguir.",
       },
       {
-        title: "Datos actuales y con fecha",
-        text: "Comisiones, apalancamiento y licencias se revisan con regularidad, y cada página muestra su fecha de revisión.",
+        title: "Datos con fecha",
+        text: "La página de cada exchange y cada comparación indican la fecha en que se comprobaron por última vez las comisiones, el apalancamiento y las licencias.",
       },
       { title: "La privacidad, primero", text: "Sin píxeles publicitarios ni cookies de publicidad. La analítica solo se activa si la permites." },
       { title: "Rápido y claro", text: "Páginas ligeras que cargan al instante en cualquier teléfono – primero la respuesta, después los detalles." },
@@ -278,7 +279,7 @@ export const es: Dictionary = {
 
     faqEyebrow: "Preguntas frecuentes",
     faqTitle: "Códigos de referido – preguntas frecuentes",
-    faqs: (reviewed) => [
+    faqs: (reviewed, marketDate) => [
       {
         q: "¿Qué es un código de referido de un exchange de criptomonedas?",
         a: "Un código de referido (también llamado código de invitación o referral ID) es un identificador corto que vincula una cuenta nueva en un exchange con la persona o el sitio web que lo recomendó. Los exchanges lo usan para recompensar a ambas partes: los nuevos usuarios suelen recibir recompensas de bienvenida o un descuento en las comisiones de trading, y quien refiere gana una parte de las comisiones.",
@@ -305,7 +306,7 @@ export const es: Dictionary = {
       },
       {
         q: "¿Qué exchange es mejor para derivados de criptomonedas?",
-        a: "Depende de lo que operes. Binance ofrece la mayor liquidez, OKX combina comisiones bajas con opciones, Bybit está pensado para operar perpetuos con rapidez, Bitget para el copy trading, Gate para futuros de altcoins, KuCoin para bots y MEXC para las comisiones más bajas.",
+        a: "Depende de lo que operes. Binance tiene el mayor mercado de derivados por interés abierto, OKX combina comisiones de futuros bajas con opciones, Bybit está pensado para operar perpetuos con rapidez, Bitget para el copy trading, Gate para futuros de altcoins, KuCoin para bots y MEXC para las comisiones más bajas.",
       },
       {
         q: "¿Están disponibles estos exchanges en Estados Unidos?",
@@ -313,7 +314,7 @@ export const es: Dictionary = {
       },
       {
         q: "¿Con qué frecuencia se actualiza esta información?",
-        a: `Revisamos con regularidad las comisiones, el apalancamiento, las licencias y los datos de mercado. Cada página muestra la fecha de su última revisión; los datos actuales se comprobaron el ${reviewed}.`,
+        a: `No hay un calendario fijo. Cada página muestra la fecha de su propia comprobación: los datos de los exchanges se leyeron por última vez el ${reviewed}, salvo que una página indique una fecha posterior para un exchange o para sus comisiones, y los datos de mercado son los del ranking de derivados de CoinMarketCap del ${marketDate}.`,
       },
     ],
     countryFaq: {
@@ -394,7 +395,8 @@ export const es: Dictionary = {
       `Pasos de registro en ${e.name} tal como los documenta el exchange, incluido dónde se introduce el código de referido ${e.referralCode}.`,
 
     /* Hero */
-    updated: (date) => `Comprobado y actualizado el ${date}`,
+    updated: (checked, updated) =>
+      checked === updated ? `Comprobado y actualizado el ${updated}` : `Datos comprobados el ${checked} · página actualizada el ${updated}`,
     h1: (e) => `Código de referido de ${e.name}: ${e.referralCode}`,
     lead: (e) => (
       <>
@@ -405,7 +407,7 @@ export const es: Dictionary = {
     quickAnswer: "Respuesta rápida",
     highlights: "Datos destacados",
     chips: (e) => [
-      `Spot ${e.spotFees.maker} / ${e.spotFees.taker}`,
+      `Spot ${spotPair(e)}`,
       `Futuros ${e.futuresFees.maker} / ${e.futuresFees.taker}`,
       `Apalancamiento ${lcFirst(shortLeverage(e))}`,
       `${e.market.markets} mercados de derivados`,
@@ -536,6 +538,8 @@ export const es: Dictionary = {
     taker: "Taker",
     futuresRow: "Futuros / perpetuos",
     spotRow: "Spot",
+    /** Row labels of the fee table when the spot rate depends on the account type. */
+    spotRowFor: { spot_and_derivatives: "Spot – cuenta con derivados activados", spot_only: "Spot – cuenta solo spot" },
     feesNote: (e, date) => `Tarifas estándar (no VIP) publicadas por ${e.name}, comprobadas el ${date}.`,
     funding: "Las tasas de financiación de los contratos perpetuos se pagan entre traders, no al exchange.",
     liveSchedule: (e) => `Consulta la tabla de comisiones actual de ${e.name}`,
@@ -658,7 +662,7 @@ export const es: Dictionary = {
         {
           topic: "fees",
           q: `¿Cuáles son las comisiones de trading en ${e.name}?`,
-          a: `En el nivel estándar, ${e.name} cobra ${e.spotFees.maker} maker / ${e.spotFees.taker} taker en spot y ${e.futuresFees.maker} maker / ${e.futuresFees.taker} taker en futuros perpetuos.${e.tokenDiscount ? ` ${e.tokenDiscount}` : ""} ${e.feeNote}`,
+          a: `En el nivel estándar, ${e.name} cobra ${spotFee(e).maker} maker / ${spotFee(e).taker} taker en spot y ${e.futuresFees.maker} maker / ${e.futuresFees.taker} taker en futuros perpetuos.${e.tokenDiscount ? ` ${e.tokenDiscount}` : ""} ${e.feeNote}`,
         },
         { topic: "safety", q: `¿En qué países no está disponible ${e.name}?`, a: e.restricted },
       ];

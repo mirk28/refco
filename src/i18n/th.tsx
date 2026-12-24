@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { site } from "@/config/site";
 import type { Exchange } from "@/data/types";
+import { spotFee, spotPair } from "@/lib/fees";
 import type { Dictionary } from "./en";
 import { readingOf, withReading } from "./name-readings";
 import { DESC_MAX, TITLE_MAX, fit, variant, yearOf } from "@/lib/fit";
@@ -210,7 +211,7 @@ export const th: Dictionary = {
     compareExchanges: "เปรียบเทียบกระดานเทรด",
 
     compareTitle: "เปรียบเทียบกระดานเทรดคริปโต: Spot และ Futures",
-    compareLead: "ข้อเสนอสำหรับผู้ใช้ใหม่ ค่าธรรมเนียม Spot และ Futures ระดับมาตรฐาน (ไม่ใช่ VIP) เลเวอเรจ และความลึกของตลาดในตารางเดียว",
+    compareLead: "ข้อเสนอสำหรับผู้ใช้ใหม่ ค่าธรรมเนียม Spot และ Futures ระดับมาตรฐาน (ไม่ใช่ VIP) เลเวอเรจ และขนาดตลาดในตารางเดียว",
     compareNote: (reviewed, market) =>
       `ค่าธรรมเนียม: ระดับมาตรฐานตามที่แต่ละกระดานเทรดประกาศ ตรวจสอบเมื่อ ${reviewed} Open Interest และจำนวนตลาด: CoinMarketCap ณ วันที่ ${market} ค่าธรรมเนียมเปลี่ยนแปลงได้ ตรวจสอบกับกระดานเทรดอีกครั้งก่อนเทรด`,
     versusStrip: {
@@ -231,11 +232,11 @@ export const th: Dictionary = {
     picksEyebrow: "สรุปสั้น ๆ",
     picksTitle: "กระดานเทรดไหนเหมาะกับคุณที่สุด?",
     picks: [
-      { label: "สภาพคล่องสูงที่สุด", slug: "binance", why: "Open Interest และปริมาณการซื้อขาย Futures สูงที่สุดในโลก" },
+      { label: "ตลาดอนุพันธ์ใหญ่ที่สุด", slug: "binance", why: "อันดับ 1 เมื่อวัดจาก Open Interest ในการจัดอันดับตลาดอนุพันธ์ของ CoinMarketCap" },
       {
-        label: "ค่าธรรมเนียมต่ำและมี Options",
+        label: "ค่าธรรมเนียม Futures ต่ำและมี Options",
         slug: "okx",
-        why: "Spot 0.08% / 0.10% Options 0.03% และ Proof of Reserves (หลักฐานการสำรองสินทรัพย์) ทุกเดือน",
+        why: "Futures 0.02% / 0.05% Options 0.03% และ Proof of Reserves (หลักฐานการสำรองสินทรัพย์) ทุกเดือน",
       },
       { label: "เทรด Futures บนมือถือเป็นประจำ", slug: "bybit", why: "ระบบจับคู่คำสั่งเร็ว และเป็นหนึ่งในแอปเทรดที่ดีที่สุด" },
       { label: "Copy Trading", slug: "bitget", why: "คัดลอกการเทรดของเทรดเดอร์ Futures ที่มีประสบการณ์ได้อัตโนมัติ" },
@@ -262,7 +263,7 @@ export const th: Dictionary = {
     trustTitle: "สร้างเพื่อความน่าเชื่อถือ ไม่ใช่ยอดคลิก",
     trustCards: [
       { title: "ข้อเสนอที่ตรวจสอบแล้ว", text: "เราตรวจสอบข้อเสนอสำหรับผู้ใช้ใหม่ของแต่ละกระดานเทรด และลงเฉพาะสิ่งที่รับได้จริง" },
-      { title: "ข้อมูลใหม่ ระบุวันที่", text: "เราตรวจสอบค่าธรรมเนียม เลเวอเรจ และใบอนุญาตซ้ำเป็นประจำ และทุกหน้าแสดงวันที่ตรวจสอบ" },
+      { title: "ข้อมูลระบุวันที่", text: "หน้าของกระดานเทรดแต่ละแห่งและหน้าเปรียบเทียบทุกหน้าแสดงวันที่ตรวจสอบค่าธรรมเนียม เลเวอเรจ และใบอนุญาตครั้งล่าสุด" },
       { title: "ความเป็นส่วนตัวมาก่อน", text: "ไม่มีพิกเซลโฆษณาและไม่มีคุกกี้โฆษณา ระบบวิเคราะห์ทำงานเมื่อคุณอนุญาตเท่านั้น" },
       { title: "เร็วและชัดเจน", text: "หน้าเว็บน้ำหนักเบาที่โหลดทันทีบนมือถือทุกรุ่น คำตอบมาก่อน รายละเอียดตามมา" },
       { title: "ข้อดีข้อเสียตามจริง", text: "เราระบุจุดอ่อน เหตุการณ์ที่เคยเกิดขึ้น และข้อจำกัดตามภูมิภาค ไม่ใช่แค่คำโฆษณา" },
@@ -271,7 +272,7 @@ export const th: Dictionary = {
 
     faqEyebrow: "คำถามที่พบบ่อย",
     faqTitle: "รหัสแนะนำ – คำถามที่พบบ่อย",
-    faqs: (reviewed) => [
+    faqs: (reviewed, marketDate) => [
       {
         q: "รหัสแนะนำกระดานเทรดคริปโตคืออะไร?",
         a: "รหัสแนะนำ (หรือที่เรียกว่าโค้ดแนะนำ รหัสเชิญ หรือ Referral ID) คือรหัสสั้น ๆ ที่เชื่อมบัญชีใหม่บนกระดานเทรดกับบุคคลหรือเว็บไซต์ที่แนะนำ กระดานเทรดใช้รหัสนี้ให้รางวัลทั้งสองฝ่าย โดยผู้ใช้ใหม่มักได้รับรางวัลต้อนรับหรือส่วนลดค่าธรรมเนียมการเทรด ส่วนผู้แนะนำได้รับส่วนแบ่งจากค่าธรรมเนียม",
@@ -298,7 +299,7 @@ export const th: Dictionary = {
       },
       {
         q: "กระดานเทรดไหนดีที่สุดสำหรับอนุพันธ์คริปโต?",
-        a: "ขึ้นอยู่กับสิ่งที่คุณเทรด Binance มีสภาพคล่องสูงที่สุด OKX มีค่าธรรมเนียมต่ำควบคู่กับ Options Bybit สร้างมาเพื่อเทรดสัญญา Perpetual อย่างรวดเร็ว Bitget เหมาะกับ Copy Trading Gate เหมาะกับ Futures ของ Altcoin KuCoin เหมาะกับบอทเทรด และ MEXC เหมาะกับผู้ที่ต้องการค่าธรรมเนียมต่ำที่สุด",
+        a: "ขึ้นอยู่กับสิ่งที่คุณเทรด Binance มีตลาดอนุพันธ์ที่ใหญ่ที่สุดเมื่อวัดจาก Open Interest OKX มีค่าธรรมเนียม Futures ต่ำควบคู่กับ Options Bybit สร้างมาเพื่อเทรดสัญญา Perpetual อย่างรวดเร็ว Bitget เหมาะกับ Copy Trading Gate เหมาะกับ Futures ของ Altcoin KuCoin เหมาะกับบอทเทรด และ MEXC เหมาะกับผู้ที่ต้องการค่าธรรมเนียมต่ำที่สุด",
       },
       {
         q: "กระดานเทรดในหน้านี้ใช้ในสหรัฐอเมริกาได้ไหม?",
@@ -306,7 +307,7 @@ export const th: Dictionary = {
       },
       {
         q: "ข้อมูลในหน้านี้อัปเดตบ่อยแค่ไหน?",
-        a: `เราตรวจสอบค่าธรรมเนียม เลเวอเรจ ใบอนุญาต และข้อมูลตลาดซ้ำเป็นประจำ ทุกหน้าแสดงวันที่ตรวจสอบล่าสุด ข้อมูลปัจจุบันตรวจสอบเมื่อวันที่ ${reviewed}`,
+        a: `ไม่มีกำหนดเวลาตายตัว ทุกหน้าแสดงวันที่ตรวจสอบของหน้านั้นเอง ข้อมูลของกระดานเทรดอ่านครั้งล่าสุดเมื่อวันที่ ${reviewed} เว้นแต่หน้านั้นจะระบุวันที่หลังจากนี้สำหรับกระดานเทรดแห่งใดแห่งหนึ่งหรือค่าธรรมเนียมของกระดานเทรดนั้น ส่วนข้อมูลตลาดคือการจัดอันดับตลาดอนุพันธ์ของ CoinMarketCap ณ วันที่ ${marketDate}`,
       },
     ],
     countryFaq: null,
@@ -394,7 +395,8 @@ export const th: Dictionary = {
     howToDescription: (e) => `ขั้นตอนสมัคร ${e.name} ตามที่กระดานเทรดระบุไว้ รวมถึงจุดที่ต้องกรอกรหัสแนะนำ ${e.referralCode}`,
 
     /* Hero */
-    updated: (date) => `ตรวจสอบและอัปเดตเมื่อ ${date}`,
+    updated: (checked, updated) =>
+      checked === updated ? `ตรวจสอบและอัปเดตเมื่อ ${updated}` : `ตรวจสอบข้อมูลเมื่อ ${checked} · อัปเดตหน้าเมื่อ ${updated}`,
     h1: (e) => `รหัสแนะนำ ${withReading(e, "th")}: ${e.referralCode}`,
     lead: (e) => (
       <>
@@ -405,7 +407,7 @@ export const th: Dictionary = {
     quickAnswer: "สรุปสั้น ๆ",
     highlights: "ข้อมูลเด่น",
     chips: (e) => [
-      `Spot ${e.spotFees.maker} / ${e.spotFees.taker}`,
+      `Spot ${spotPair(e)}`,
       `Futures ${e.futuresFees.maker} / ${e.futuresFees.taker}`,
       glue("เลเวอเรจ", shortLeverage(e)),
       `ตลาดอนุพันธ์ ${e.market.markets} ตลาด`,
@@ -532,6 +534,8 @@ export const th: Dictionary = {
     taker: "Taker",
     futuresRow: "Futures / สัญญา Perpetual",
     spotRow: "Spot",
+    /** Row labels of the fee table when the spot rate depends on the account type. */
+    spotRowFor: { spot_and_derivatives: "Spot – บัญชีที่เปิดใช้อนุพันธ์", spot_only: "Spot – บัญชี Spot อย่างเดียว" },
     feesNote: (e, date) => `อัตรามาตรฐาน (ไม่ใช่ VIP) ตามที่ ${e.name} ประกาศ ตรวจสอบเมื่อ ${date}`,
     funding: "Funding Rate ของสัญญา Perpetual เป็นเงินที่เทรดเดอร์จ่ายให้กันเอง ไม่ได้จ่ายให้กระดานเทรด",
     liveSchedule: (e) => `ดูตารางค่าธรรมเนียมล่าสุดของ ${e.name}`,
@@ -653,7 +657,7 @@ export const th: Dictionary = {
         {
           topic: "fees",
           q: `ค่าธรรมเนียมการเทรด ${e.name} เท่าไร?`,
-          a: `ในระดับมาตรฐาน ${e.name} คิดค่าธรรมเนียม Spot ที่ Maker ${e.spotFees.maker} / Taker ${e.spotFees.taker} และสัญญา Perpetual ที่ Maker ${e.futuresFees.maker} / Taker ${e.futuresFees.taker}${e.tokenDiscount ? ` ${e.tokenDiscount}` : ""} ${e.feeNote}`,
+          a: `ในระดับมาตรฐาน ${e.name} คิดค่าธรรมเนียม Spot ที่ Maker ${spotFee(e).maker} / Taker ${spotFee(e).taker} และสัญญา Perpetual ที่ Maker ${e.futuresFees.maker} / Taker ${e.futuresFees.taker}${e.tokenDiscount ? ` ${e.tokenDiscount}` : ""} ${e.feeNote}`,
         },
         { topic: "safety", q: `${e.name} ไม่เปิดให้บริการในประเทศใดบ้าง?`, a: e.restricted },
       ];

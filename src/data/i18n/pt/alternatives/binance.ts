@@ -1,12 +1,12 @@
 import type { AlternativesText } from "../../../types";
 
 export const binance: AlternativesText = {
-  role: "Maior liquidez",
-  pick: "A Binance tem o mercado de derivativos mais profundo e permite vincular em até 30 dias um código de indicação esquecido",
+  role: "Maior mercado de derivativos",
+  pick: "A Binance tem o maior mercado de derivativos em open interest e permite vincular em até 30 dias um código de indicação esquecido",
   pitch:
-    "A Binance é a maior corretora do ranking de derivativos da CoinMarketCap e a referência em liquidez: spreads apertados nos contratos perpétuos de BTC, ETH e moedas de grande capitalização, 0,02% maker / 0,05% taker em Futuros e até 150x em BTCUSDT e ETHUSDT. Spot, margem, Futuros, opções, robôs e copy trading funcionam com um único login.",
+    "A Binance é a maior corretora do ranking de derivativos da CoinMarketCap, com 0,02% maker / 0,05% taker em Futuros e até 150x em BTCUSDT e ETHUSDT. Spot, margem, Futuros, opções, robôs e copy trading funcionam com um único login.",
   chooseIf: [
-    "Você opera grandes volumes e quer os menores spreads em perpétuos de BTC, ETH e large caps",
+    "Você opera grandes volumes e quer o maior mercado de derivativos em open interest",
     "Você quer Spot, margem, Futuros, opções, robôs e copy trading com um único login",
     "Você se cadastrou sem código de indicação – a Binance permite vincular um em até 30 dias se você não tiver feito depósitos nem operações",
   ],
@@ -44,7 +44,7 @@ export const binance: AlternativesText = {
     },
   ],
   stayIf: [
-    "A liquidez é sua prioridade – a Binance tem o maior open interest e o maior volume de Futuros entre todas as corretoras",
+    "O tamanho do mercado é sua prioridade – a Binance tem o maior open interest e o maior volume em 24 horas entre as sete corretoras do ranking de derivativos da CoinMarketCap",
     "Você paga as taxas em BNB: 25% de desconto no Spot e 10% nos Futuros USDⓈ-M",
     "Você valoriza a regulação da FSRA do ADGM, uma prova de reservas publicada e o fundo SAFU de cerca de US$ 1 bilhão",
   ],

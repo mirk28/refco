@@ -83,7 +83,8 @@ export const th: AlternativesTexts = {
   noneOfThem: "ไม่มีแห่งใด",
 
   /* ---------------------------------- hero ---------------------------------- */
-  updated: (date) => `ตรวจสอบและอัปเดตเมื่อ ${date}`,
+  updated: (checked, updated) =>
+    checked === updated ? `ตรวจสอบและอัปเดตเมื่อ ${updated}` : `ตรวจสอบข้อมูลเมื่อ ${checked} · อัปเดตหน้าเมื่อ ${updated}`,
   h1: (name, n) => `ทางเลือกแทน ${read(name)}: เปรียบเทียบ ${n} กระดานเทรด`,
   quickAnswer: "สรุปสั้น ๆ",
   chipsLabel: "สิ่งที่เปรียบเทียบ",
@@ -180,7 +181,7 @@ export const th: AlternativesTexts = {
   needLowestFutures: "ค่าธรรมเนียม Futures ต่ำที่สุด",
   needLowestSpot: "ค่าธรรมเนียม Spot ต่ำที่สุด",
   needHighestLeverage: "เลเวอเรจสูงที่สุด",
-  needDeepest: "ตลาดอนุพันธ์ที่สภาพคล่องสูงที่สุด",
+  needDeepest: "Open Interest ในตลาดอนุพันธ์สูงที่สุด",
   needMostMarkets: "จำนวนตลาดอนุพันธ์มากที่สุด",
   needMica: "แพลตฟอร์มที่ได้รับอนุญาตตาม MiCA สำหรับเขตเศรษฐกิจยุโรป (EEA)",
   needAddLater: "เพิ่มรหัสแนะนำหลังสมัครได้",

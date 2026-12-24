@@ -57,7 +57,8 @@ export const en = {
   noneOfThem: "None of them",
 
   /* ---------------------------------- hero ---------------------------------- */
-  updated: (date: string) => `Checked and updated ${date}`,
+  updated: (checked: string, updated: string) =>
+    checked === updated ? `Checked and updated ${updated}` : `Facts checked ${checked} · page updated ${updated}`,
   h1: (name: string, n: number) => `${name} Alternatives: ${n} Exchanges Compared`,
   quickAnswer: "Quick answer",
   chipsLabel: "What is compared",
@@ -153,7 +154,7 @@ export const en = {
   needLowestFutures: "Lowest futures fees",
   needLowestSpot: "Lowest spot fees",
   needHighestLeverage: "Highest leverage",
-  needDeepest: "Deepest derivatives market",
+  needDeepest: "Largest derivatives open interest",
   needMostMarkets: "Most derivatives markets",
   needMica: "MiCA-authorised platform for the EEA",
   needAddLater: "Referral code can be added after sign-up",

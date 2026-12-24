@@ -10,7 +10,7 @@ export const binance: ExchangeText = {
       "Binance pide el código de referido en el último paso del registro – después de que hayas confirmado tu correo electrónico o tu número de teléfono y creado una contraseña – tanto en el sitio web como en la app. Si llegas a través de un enlace de referido, Binance completa el código por ti y muestra junto a él una marca de verificación verde con “Linked”. Si no, escribe NAKAMOTOS en el campo “Referral ID (Optional)”. El paso es opcional y se puede omitir.",
     afterSignupShort: "Sí – en un plazo de 30 días, antes de cualquier depósito u operación",
     afterSignup:
-      "Sí, con condiciones. Binance te permite vincular un código de referido que falte en su página de vinculación de referidos (binance.com/en/activity/referral/bind-ref) si tu cuenta tiene menos de 30 días, no tiene depósitos ni actividad de trading, todavía no tiene una relación de referido y es una cuenta principal, si tu verificación de identidad no se usó en otra cuenta en los últimos 180 días y si la cuenta no está marcada por wash trading. Una vez vinculada la relación de referido, Binance indica que no se puede cambiar ni eliminar.",
+      "Sí, con condiciones. La vinculación estándar de Binance te permite añadir un código de referido que falte en su página de vinculación de referidos (binance.com/en/activity/referral/bind-ref) si tu cuenta tiene menos de 30 días, no tiene depósitos ni actividad de trading, todavía no tiene una relación de referido y es una cuenta principal, si tu verificación de identidad no se usó en otra cuenta en los últimos 180 días y si la cuenta no está marcada por wash trading. Una vez vinculada la relación de referido, Binance indica que no se puede cambiar ni eliminar. Para algunas cuentas ya existentes sin referidor, Binance describe una solicitud aparte, Affiliate Rebind (una revinculación a través del afiliado): la inicia el afiliado, Binance fija sus propias condiciones – entre ellas, menos de 5,000 USD de volumen de trading en los últimos 90 días y 150,000 USD de volumen en los 30 días siguientes a la solicitud – y no garantiza la aprobación. Operar tanto volumen cuesta comisiones y conlleva un riesgo real de pérdidas, así que nunca es un motivo para operar más.",
     inviteeReward:
       "NAKAMOTOS te devuelve hasta el 20% de tus comisiones de trading: el 17 de diciembre de 2026, la página de registro de Binance para el código mostraba “Son of Nakamoto (Code: NAKAMOTOS)” con “Up to 20% trade rebates”. Binance suma el reembolso cada hora y lo abona en tu cuenta Spot en un plazo de unas seis horas tras cada operación que haya generado una comisión. Además, NAKAMOTOS es un código de afiliado con el Affiliate-Boosted Welcome Bonus de Binance: tareas por valor de hasta 100 USD nada más registrarte y, una vez verificada tu identidad en un plazo de 30 días, siete niveles de depósito y trading por valor de hasta 19,700 USD más; en total, hasta 19,800 USD en cupones.",
     guide: [
@@ -70,6 +70,7 @@ export const binance: ExchangeText = {
     "Binance: Cómo registrarse en el sitio web (paso del referido)",
     "Binance: Cómo registrarse en la app",
     "Binance: Vincular un código de referido después del registro",
+    "Binance: Función Affiliates Rebind (solicitud aparte para cuentas ya existentes)",
     "Binance: Modos Referral Pro y Referral Lite",
     "Binance: Referral Program Additional Notes (restricciones regionales)",
     "Binance: Recompensas de bienvenida para nuevos usuarios (cupones de reembolso de comisiones)",
@@ -100,7 +101,7 @@ export const binance: ExchangeText = {
     "Bono de bienvenida de afiliado: tareas por valor de hasta 100 USD tras el registro y después hasta 19,700 USD más en siete niveles tras la verificación de identidad en un plazo de 30 días",
     "Un solo referido cubre Spot, Margen y Futuros – no hace falta un segundo código",
     "25% de descuento en las comisiones spot y 10% en las comisiones de futuros USDⓈ-M si pagas las comisiones en BNB",
-    "El código todavía se puede vincular hasta 30 días después del registro si no has depositado ni operado",
+    "La vinculación estándar de Binance todavía admite el código hasta 30 días después del registro si no has depositado ni operado",
   ],
   benefitNote:
     "El bono de bienvenida es el Affiliate-Boosted Welcome Bonus de Binance. Solo se aplica a los registros hechos con el enlace de un afiliado aprobado, como NAKAMOTOS (comprobado el 19 de diciembre de 2026; el 17 de diciembre de 2026, la página de registro de NAKAMOTOS mostraba “Up to $19,800 new user bonus”). Binance paga las recompensas como cupones en el Rewards Hub. Las tareas por valor de hasta 19,700 USD se asignan en las 2 horas siguientes a la verificación de identidad, y solo si te verificas en los 30 días posteriores al registro. Cada nivel exige un depósito neto y un volumen de trading en un plazo de 7 a 30 días: el primero, 100 USD y 3,000 USD; el último, necesario para el importe completo, 20,000 USD y 50,000,000 USD. Binance da estas tareas a los primeros 1,000 nuevos usuarios por afiliado en cada periodo móvil de 30 días, puede mostrar tareas distintas según el usuario y la región, y puede cambiar el programa sin previo aviso. Donde el programa de referidos no se aplica, por ejemplo en el EEE, tampoco se aplica el bono.",
@@ -111,24 +112,24 @@ export const binance: ExchangeText = {
   maxLeverage: "Hasta 150x (perpetuos BTCUSDT y ETHUSDT)",
   feeNote: "Los niveles VIP más altos reducen aún más las tasas.",
   products: ["Spot", "Margen", "Futuros USDⓈ-M y COIN-M", "Opciones", "Copy trading", "Bots de trading", "Earn y Launchpool"],
-  tagline: "La liquidez más profunda en derivados cripto",
+  tagline: "El mayor mercado de derivados por interés abierto",
   quickAnswer:
-    "El código de referido de Binance es NAKAMOTOS. Te devuelve hasta el 20% de tus comisiones de trading y desbloquea el bono de bienvenida de Binance de hasta 19,800 USD en cupones: hasta 100 USD tras el registro y el resto en tareas de depósito y trading tras la verificación de identidad. Introdúcelo en el campo “Referral ID (Optional)” en el último paso del registro; el botón de esta página lo completa por ti. ¿Lo olvidaste? Puedes vincularlo en un plazo de 30 días, antes de cualquier depósito u operación. Los residentes del EEE están excluidos desde el 1 de julio de 2026. Código comprobado el 17 de diciembre de 2026. NAKAMOTOS es nuestro código: Binance nos paga una comisión, sin coste adicional para ti.",
+    "El código de referido de Binance es NAKAMOTOS. Te devuelve hasta el 20% de tus comisiones de trading y desbloquea el bono de bienvenida de Binance de hasta 19,800 USD en cupones: hasta 100 USD tras el registro y el resto en tareas de depósito y trading tras la verificación de identidad. Introdúcelo en el campo “Referral ID (Optional)” en el último paso del registro; el botón de esta página lo completa por ti. ¿Lo olvidaste? La vinculación estándar de Binance lo admite en un plazo de 30 días, antes de cualquier depósito u operación. Los residentes del EEE están excluidos desde el 1 de julio de 2026. Código comprobado el 17 de diciembre de 2026. NAKAMOTOS es nuestro código: Binance nos paga una comisión, sin coste adicional para ti.",
   about: [
-    "Binance se lanzó en julio de 2017 y, según su propio relato, se convirtió en el mayor exchange de criptomonedas del mundo en 180 días. Hoy declara más de 320 millones de usuarios registrados en más de 180 países y lista más de 600 criptomonedas. En derivados es el claro número uno: en la fecha de nuestros datos de mercado tenía más interés abierto que los tres exchanges siguientes del ranking de derivados de CoinMarketCap juntos. Para los traders eso importa, porque unos libros de órdenes profundos significan spreads más ajustados y menos deslizamiento (slippage) en las órdenes grandes.",
+    "Binance se lanzó en julio de 2017 y, según su propio relato, se convirtió en el mayor exchange de criptomonedas del mundo en 180 días. Hoy declara más de 320 millones de usuarios registrados en más de 180 países y lista más de 600 criptomonedas. En derivados es el mayor de los siete exchanges que se comparan aquí: en la fecha de nuestros datos de mercado tenía más interés abierto que los tres exchanges siguientes del ranking de derivados de CoinMarketCap juntos. El interés abierto muestra el tamaño, no los costes de trading – no medimos los spreads ni el deslizamiento (slippage).",
     "Un solo inicio de sesión da acceso al trading spot y con margen, a los futuros con margen en USDⓈ y con margen en criptomonedas, a opciones, bots de trading y copy trading, además de Earn y Launchpool. El apalancamiento en los futuros USDⓈ-M llega hasta 150x en los perpetuos BTCUSDT y ETHUSDT para posiciones de hasta 300,000 USDT; los contratos con margen en criptomonedas llegan hasta 125x. Las cuentas de futuros nuevas no pueden usar más de 20x durante sus primeros 30 días.",
     "Binance.com está regulado por la Financial Services Regulatory Authority de Abu Dhabi Global Market (ADGM) a través de tres entidades con licencia. Binance también enumera licencias y registros en Dubái (VARA), Baréin, Kazajistán, Australia (AUSTRAC), India, Indonesia, Japón, Nueva Zelanda, Tailandia, México, El Salvador, Argentina, Brasil y Sudáfrica. Binance publica una prueba de reservas y permite a los usuarios que han iniciado sesión comprobar que su propio saldo está incluido, y su fondo de emergencia SAFU tenía aproximadamente 1,000 millones de dólares a febrero de 2026.",
   ],
   highlights: [
-    { title: "N.º 1 en liquidez", text: "El mayor interés abierto y el mayor volumen de futuros de todos los exchanges." },
+    { title: "El mayor mercado de derivados", text: "N.º 1 por interés abierto en el ranking de derivados de CoinMarketCap." },
     { title: "Comisiones de futuros bajas", text: "0.02% maker / 0.05% taker en el nivel estándar, un 10% menos con BNB." },
     { title: "Todo en una sola app", text: "Futuros, opciones, bots, copy trading y Earn en una sola cuenta." },
   ],
   pros: [
-    "Liquidez inigualable en los perpetuos de BTC, ETH y las principales altcoins",
+    "El mayor interés abierto del ranking de derivados de CoinMarketCap",
     "Comisiones estándar competitivas con un descuento adicional por BNB",
     "Una prueba de reservas publicada y el fondo SAFU, de aproximadamente 1,000 millones de dólares",
-    "Un código de referido que falte todavía se puede vincular en un plazo de 30 días",
+    "Un código de referido que falte todavía se puede añadir en un plazo de 30 días con la vinculación estándar, antes de cualquier depósito u operación",
   ],
   cons: [
     "No está disponible en Estados Unidos, Canadá ni los Países Bajos",
@@ -137,7 +138,7 @@ export const binance: ExchangeText = {
     "Los residentes del EEE están excluidos del programa de referidos desde julio de 2026",
   ],
   bestFor: [
-    "Traders activos de futuros que necesitan liquidez profunda",
+    "Traders activos de futuros que quieren el mayor mercado de derivados",
     "Traders que quieren una sola plataforma para todo",
     "Usuarios de alto volumen que se benefician de los niveles VIP",
   ],
@@ -179,7 +180,7 @@ export const binance: ExchangeText = {
     {
       topic: "referral",
       q: "¿Puedo cambiar mi código de referido de Binance más adelante?",
-      a: "No. Binance indica que, una vez establecida la relación de referido, no se puede cambiar ni eliminar. Solo una cuenta sin ningún referido puede vincular uno, en un plazo de 30 días desde el registro y antes de su primer depósito u operación.",
+      a: "No. Binance indica que, una vez establecida la relación de referido, no se puede cambiar ni eliminar. Solo una cuenta sin ningún referido puede vincular uno: con la vinculación estándar, en un plazo de 30 días desde el registro y antes de su primer depósito u operación, o – en el caso de algunas cuentas ya existentes – mediante la solicitud aparte Affiliate Rebind, que tiene sus propias condiciones y cuya aprobación no está garantizada.",
     },
     {
       topic: "referral",

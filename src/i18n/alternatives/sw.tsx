@@ -61,7 +61,8 @@ export const sw: AlternativesTexts = {
   noneOfThem: "Hakuna hata moja",
 
   /* ---------------------------------- hero ---------------------------------- */
-  updated: (date) => `Imekaguliwa na kusasishwa ${date}`,
+  updated: (checked, updated) =>
+    checked === updated ? `Imekaguliwa na kusasishwa ${updated}` : `Taarifa zilikaguliwa ${checked} · ukurasa ulisasishwa ${updated}`,
   h1: (name, n) => `Mbadala wa ${name}: majukwaa ${n} yamelinganishwa`,
   quickAnswer: "Jibu fupi",
   chipsLabel: "Tunacholinganisha",
@@ -160,7 +161,7 @@ export const sw: AlternativesTexts = {
   needLowestFutures: "Ada za chini zaidi za futures",
   needLowestSpot: "Ada za chini zaidi za spot",
   needHighestLeverage: "Leverage ya juu zaidi",
-  needDeepest: "Soko la derivatives lenye ukwasi mkubwa zaidi",
+  needDeepest: "Open interest kubwa zaidi ya derivatives",
   needMostMarkets: "Masoko mengi zaidi ya derivatives",
   needMica: "Jukwaa lililoidhinishwa chini ya MiCA kwa Eneo la Kiuchumi la Ulaya (EEA)",
   needAddLater: "Msimbo wa rufaa unaweza kuunganishwa baada ya kujisajili",

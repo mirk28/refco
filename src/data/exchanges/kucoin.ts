@@ -104,8 +104,8 @@ export const kucoin: Exchange = {
   users: "45M+ users (per KuCoin)",
   assets: "1,000+ listed tokens, 1,300+ trading pairs",
   maxLeverage: "Up to 125x (smallest position tier)",
-  spotFees: { maker: "0.10%", taker: "0.10%" },
-  futuresFees: { maker: "0.02%", taker: "0.06%" },
+  spotFees: { maker: "0.10%", taker: "0.10%", entity: "kucoin.com" },
+  futuresFees: { maker: "0.02%", taker: "0.06%", entity: "kucoin.com" },
   feeNote:
     "KuCoin sorts tokens into classes: the spot rate above is for Class A tokens, while Class B and Class C tokens cost more. The class depends on the base currency of the pair.",
   products: ["USDT & coin-margined futures", "Spot", "Margin", "Trading bots", "Copy trading", "Earn", "KuCoin Web3 Wallet"],
